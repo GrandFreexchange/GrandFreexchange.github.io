@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bryophyta's staff (uncharged)","item":"https://osrs.lol/items/bryophyta-s-staff-uncharged"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bryophyta's Staff (uncharged) OSRS Price & Trends","url":"https://osrs.lol/items/bryophyta-s-staff-uncharged","description":"Bryophyta's staff (uncharged) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/22368.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bryophyta's staff (uncharged) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bryophyta's staff (uncharged) last traded at 5,106,164 GP (instant buy) and 4,979,699 GP (instant sell). Its average over the last 30 days was 4,945,013 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bryophyta's staff (uncharged)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Bryophyta's staff (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 39,837,592 GP."}},{"@type":"Question","name":"Is Bryophyta's staff (uncharged) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 39,000 GP, but buying one costs 5,106,164 GP plus 145 GP for a nature rune, a loss of 5,067,309 GP. It becomes worth alching below 38,855 GP."}},{"@type":"Question","name":"What do you need to wear Bryophyta's staff (uncharged)?","acceptedAnswer":{"@type":"Answer","text":"Bryophyta's staff (uncharged) needs 30 Attack and 30 Magic to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Bryophyta&#39;s staff (uncharged)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5106336" data-target="sell">5,106,336 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4949035" data-target="buy">4,949,035 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5106164" data-target="sell">5,106,164 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4979699" data-target="buy">4,979,699 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">55,175 GP (1.11%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">55,175 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">24,342 GP (0.49%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">24,342 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bryophyta&#39;s staff (uncharged)</h2>
             <p class="text-secondary italic mb-4">“It&#39;s a slightly magical stick. All natural, of course.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bryophyta&#39;s staff (uncharged) was trading on the Grand Exchange at 5,106,336 GP (high) and 4,949,035 GP (low), with 18 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 55,175 GP per item, or 441,400 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 5,067,474 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bryophyta&#39;s staff (uncharged) is a free-to-play one-handed weapon (staff) that needs 30 Attack and 30 Magic to equip. It was added to the game on 3 May 2018 and weighs 1.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Bryophyta&#39;s staff (uncharged) was trading on the Grand Exchange at 5,106,164 GP (high) and 4,979,699 GP (low), with 18 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 24,342 GP per item, or 194,736 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 5,067,309 GP after paying for the nature rune. By GP traded in the last 24 hours (about 90,772,767 GP), Bryophyta&#39;s staff (uncharged) ranks #349 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">3 May 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">22368</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bryophyta&#39;s staff (uncharged) price history</h3>
+            <p class="mb-4">Over the last 30 days Bryophyta&#39;s staff (uncharged) held steady (+1.9%), from about 5,004,336 GP to 5,099,459 GP, trading between 4,644,939 GP and 5,173,624 GP with a 30-day average of 4,945,013 GP. In the past week it held steady (+1.5%). The Wiki's price data logged about 173 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bryophyta&#39;s staff (uncharged)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">5,033,657</td>
+                        <td class="col-high">5,165,260</td>
+                        <td class="col-volume">167</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">4,932,707</td>
+                        <td class="col-high">5,070,063</td>
+                        <td class="col-volume">150</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,924,940</td>
+                        <td class="col-high">5,036,204</td>
+                        <td class="col-volume">193</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,986,361</td>
+                        <td class="col-high">5,114,876</td>
+                        <td class="col-volume">175</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">4,961,542</td>
+                        <td class="col-high">5,089,928</td>
+                        <td class="col-volume">188</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">5,028,537</td>
+                        <td class="col-high">5,153,873</td>
+                        <td class="col-volume">164</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">4,960,090</td>
+                        <td class="col-high">5,092,347</td>
+                        <td class="col-volume">184</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+40</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+50</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). Requirements: 30 Attack and 30 Magic.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bryophyta&#39;s staff (uncharged) worth in OSRS?</h4>
+                    <p class="text-secondary">Bryophyta&#39;s staff (uncharged) last traded at 5,106,164 GP (instant buy) and 4,979,699 GP (instant sell). Its average over the last 30 days was 4,945,013 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bryophyta&#39;s staff (uncharged)?</h4>
+                    <p class="text-secondary">You can buy 8 Bryophyta&#39;s staff (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 39,837,592 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bryophyta&#39;s staff (uncharged) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 39,000 GP, but buying one costs 5,106,164 GP plus 145 GP for a nature rune, a loss of 5,067,309 GP. It becomes worth alching below 38,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Bryophyta&#39;s staff (uncharged)?</h4>
+                    <p class="text-secondary">Bryophyta&#39;s staff (uncharged) needs 30 Attack and 30 Magic to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bryophyta-s-essence" class="text-accent hover:underline">Bryophyta&#39;s essence</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Yew sapling","item":"https://osrs.lol/items/yew-sapling"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Yew Sapling OSRS Price & Trends","url":"https://osrs.lol/items/yew-sapling","description":"Yew sapling OSRS GE price: live high and low prices, margin after tax, buy limit (200) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5373.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Yew sapling worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Yew sapling last traded at 12,025 GP (instant buy) and 11,001 GP (instant sell). Its average over the last 30 days was 11,693 GP."}},{"@type":"Question","name":"What is the GE buy limit for Yew sapling?","acceptedAnswer":{"@type":"Answer","text":"You can buy 200 Yew sapling every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,200,200 GP."}},{"@type":"Question","name":"Is Yew sapling worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 12,025 GP plus 145 GP for a nature rune, a loss of 12,169 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Yew sapling</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="12000" data-target="sell">12,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11895" data-target="buy">11,895 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="12025" data-target="sell">12,025 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11001" data-target="buy">11,001 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-135 GP (-1.13%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-135 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">784 GP (7.13%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">784 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4,809</span>
+                    <span class="font-bold text-primary">4,225</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Yew sapling</h2>
             <p class="text-secondary italic mb-4">“This sapling is ready to be replanted in a tree patch.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Yew sapling was trading on the Grand Exchange at 12,000 GP (high) and 11,895 GP (low), with 4,809 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 12,137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Yew sapling is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.907 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Yew sapling was trading on the Grand Exchange at 12,025 GP (high) and 11,001 GP (low), with 4,225 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 784 GP per item, or 156,800 GP for a full buy limit of 200. Buying one at the high price and casting High Level Alchemy on it lost 12,169 GP after paying for the nature rune. By GP traded in the last 24 hours (about 48,642,425 GP), Yew sapling ranks #462 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.907 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5373</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Yew sapling price history</h3>
+            <p class="mb-4">Over the last 30 days Yew sapling rose slightly (+3.3%), from about 11,441 GP to 11,817 GP, trading between 10,756 GP and 12,606 GP with a 30-day average of 11,693 GP. In the past week it held steady (+0.5%). The Wiki's price data logged about 39,616 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Yew sapling</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">11,698</td>
+                        <td class="col-high">11,936</td>
+                        <td class="col-volume">39,278</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">11,545</td>
+                        <td class="col-high">11,748</td>
+                        <td class="col-volume">36,659</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,524</td>
+                        <td class="col-high">11,693</td>
+                        <td class="col-volume">39,547</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">11,417</td>
+                        <td class="col-high">11,729</td>
+                        <td class="col-volume">41,672</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">11,686</td>
+                        <td class="col-high">11,944</td>
+                        <td class="col-volume">41,054</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">11,488</td>
+                        <td class="col-high">11,803</td>
+                        <td class="col-volume">38,262</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">11,650</td>
+                        <td class="col-high">11,866</td>
+                        <td class="col-volume">35,126</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Yew sapling worth in OSRS?</h4>
+                    <p class="text-secondary">Yew sapling last traded at 12,025 GP (instant buy) and 11,001 GP (instant sell). Its average over the last 30 days was 11,693 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Yew sapling?</h4>
+                    <p class="text-secondary">You can buy 200 Yew sapling every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,200,200 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Yew sapling worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 12,025 GP plus 145 GP for a nature rune, a loss of 12,169 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/yew-roots" class="text-accent hover:underline">Yew roots</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

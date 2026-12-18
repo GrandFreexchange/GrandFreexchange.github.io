@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Masori armour set (f)","item":"https://osrs.lol/items/masori-armour-set-f"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Masori Armour Set (f) OSRS Price & Trends","url":"https://osrs.lol/items/masori-armour-set-f","description":"Masori armour set (f) OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/27355.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Masori armour set (f) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Masori armour set (f) last traded at 176,072,663 GP (instant buy) and 176,250,000 GP (instant sell). Its average over the last 30 days was 171,497,493 GP."}},{"@type":"Question","name":"What is the GE buy limit for Masori armour set (f)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Masori armour set (f) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 881,250,000 GP."}},{"@type":"Question","name":"Is Masori armour set (f) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 176,072,663 GP plus 145 GP for a nature rune, a loss of 175,985,808 GP. It becomes worth alching below 86,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Masori armour set (f)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="177499999" data-target="sell">177,499,999 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="173357569" data-target="buy">173,357,569 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="176072663" data-target="sell">176,072,663 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="176250000" data-target="buy">176,250,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">592,431 GP (0.34%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">592,431 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-3,698,790 GP (-2.10%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-3,698,790 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">31</span>
+                    <span class="font-bold text-primary">11</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Masori armour set (f)</h2>
             <p class="text-secondary italic mb-4">“A set containing a Masori mask (f), Masori body (f), Masori chaps (f)”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Masori armour set (f) was trading on the Grand Exchange at 177,499,999 GP (high) and 173,357,569 GP (low), with 31 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 592,431 GP per item, or 2,962,155 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 177,413,137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Masori armour set (f) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 24 August 2022 and weighs 0.05 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Masori armour set (f) was trading on the Grand Exchange at 176,072,663 GP (high) and 176,250,000 GP (low), with 11 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 175,985,808 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,937,774,647 GP), Masori armour set (f) ranks #36 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">24 August 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.05 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">27355</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Masori armour set (f) price history</h3>
+            <p class="mb-4">Over the last 30 days Masori armour set (f) rose slightly (+6.2%), from about 164,127,803 GP to 174,327,109 GP, trading between 162,493,129 GP and 177,025,793 GP with a 30-day average of 171,497,493 GP. In the past week it rose slightly (+2.7%). The Wiki's price data logged about 193 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Masori armour set (f)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">172,850,063</td>
+                        <td class="col-high">175,804,155</td>
+                        <td class="col-volume">169</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">172,224,482</td>
+                        <td class="col-high">174,911,853</td>
+                        <td class="col-volume">183</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">172,674,460</td>
+                        <td class="col-high">175,670,315</td>
+                        <td class="col-volume">185</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">171,581,455</td>
+                        <td class="col-high">174,647,769</td>
+                        <td class="col-volume">202</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">168,548,190</td>
+                        <td class="col-high">171,314,305</td>
+                        <td class="col-volume">270</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">167,819,048</td>
+                        <td class="col-high">170,956,253</td>
+                        <td class="col-volume">196</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">168,495,715</td>
+                        <td class="col-high">170,901,820</td>
+                        <td class="col-volume">170</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Masori armour set (f) worth in OSRS?</h4>
+                    <p class="text-secondary">Masori armour set (f) last traded at 176,072,663 GP (instant buy) and 176,250,000 GP (instant sell). Its average over the last 30 days was 171,497,493 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Masori armour set (f)?</h4>
+                    <p class="text-secondary">You can buy 5 Masori armour set (f) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 881,250,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Masori armour set (f) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 176,072,663 GP plus 145 GP for a nature rune, a loss of 175,985,808 GP. It becomes worth alching below 86,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/masori-body" class="text-accent hover:underline">Masori body</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

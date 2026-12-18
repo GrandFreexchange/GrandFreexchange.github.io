@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Gin","item":"https://osrs.lol/items/gin"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Gin OSRS Price & Trends","url":"https://osrs.lol/items/gin","description":"Gin OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. A strong spirit that tastes of Juniper.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2019.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Gin worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Gin last traded at 331 GP (instant buy) and 250 GP (instant sell). Its average over the last 30 days was 280 GP."}},{"@type":"Question","name":"What is the GE buy limit for Gin?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Gin every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,250,000 GP."}},{"@type":"Question","name":"Is Gin worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 331 GP plus 145 GP for a nature rune, a loss of 473 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">11</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Gin</h2>
             <p class="text-secondary italic mb-4">“A strong spirit that tastes of Juniper.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Gin was trading on the Grand Exchange at 331 GP (high) and 250 GP (low), with 11 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 75 GP per item, or 975,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 466 GP after paying for the nature rune.</p>
+            <p class="mb-4">Gin is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 12 December 2002 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Gin was trading on the Grand Exchange at 331 GP (high) and 250 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 75 GP per item, or 975,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 473 GP after paying for the nature rune. By GP traded in the last 24 hours (about 581 GP), Gin ranks #3,407 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 December 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2019</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Gin price history</h3>
+            <p class="mb-4">Over the last 30 days Gin fell (-17%), from about 306 GP to 253 GP, trading between 13 GP and 397 GP with a 30-day average of 280 GP. In the past week it fell (-11%). The Wiki's price data logged about 2,702 traded a day. The price has swung by 97% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Gin</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">250</td>
+                        <td class="col-high">255</td>
+                        <td class="col-volume">4,797</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">250</td>
+                        <td class="col-high">375</td>
+                        <td class="col-volume">26,339</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">250</td>
+                        <td class="col-high">375</td>
+                        <td class="col-volume">3,123</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">253</td>
+                        <td class="col-high">382</td>
+                        <td class="col-volume">1,186</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">250</td>
+                        <td class="col-high">315</td>
+                        <td class="col-volume">176</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">250</td>
+                        <td class="col-high">320</td>
+                        <td class="col-volume">200</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">250</td>
+                        <td class="col-high">320</td>
+                        <td class="col-volume">426</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Gin worth in OSRS?</h4>
+                    <p class="text-secondary">Gin last traded at 331 GP (instant buy) and 250 GP (instant sell). Its average over the last 30 days was 280 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Gin?</h4>
+                    <p class="text-secondary">You can buy 13,000 Gin every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,250,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Gin worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 331 GP plus 145 GP for a nature rune, a loss of 473 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/gilded-wardrobe-flatpack" rel="prev" class="text-accent hover:underline">← Gilded wardrobe (flatpack)</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +990,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

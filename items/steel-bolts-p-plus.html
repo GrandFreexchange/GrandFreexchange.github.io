@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Steel bolts (p+)","item":"https://osrs.lol/items/steel-bolts-p-plus"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Steel Bolts (p+) OSRS Price & Trends","url":"https://osrs.lol/items/steel-bolts-p-plus","description":"Steel bolts (p+) OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. Some poisoned steel bolts.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/9295.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Steel bolts (p+) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Steel bolts (p+) last traded at 313 GP (instant buy) and 291 GP (instant sell). Its average over the last 4 days was 211 GP."}},{"@type":"Question","name":"What is the GE buy limit for Steel bolts (p+)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Steel bolts (p+) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,201,000 GP."}},{"@type":"Question","name":"Is Steel bolts (p+) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 4 GP, but buying one costs 313 GP plus 145 GP for a nature rune, a loss of 454 GP. Its alch value is less than a nature rune, so it never pays to alch."}},{"@type":"Question","name":"What do you need to wear Steel bolts (p+)?","acceptedAnswer":{"@type":"Answer","text":"Steel bolts (p+) needs 31 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Steel bolts (p+)</h2>
             <p class="text-secondary italic mb-4">“Some poisoned steel bolts.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Steel bolts (p+) was trading on the Grand Exchange at 313 GP (high) and 291 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 16 GP per item, or 176,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 447 GP after paying for the nature rune.</p>
+            <p class="mb-4">Steel bolts (p+) is a members-only ammunition-slot item that needs 31 Ranged to equip. It was added to the game on 31 July 2006.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Steel bolts (p+) was trading on the Grand Exchange at 313 GP (high) and 291 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 16 GP per item, or 176,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 454 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,165 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">31 July 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">9295</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Steel bolts (p+) price history</h3>
+            <p class="mb-4">Over the last 4 days Steel bolts (p+) held steady (-1.9%), from about 319 GP to 313 GP, trading between 1 GP and 319 GP with a 30-day average of 211 GP. The Wiki's price data logged about 115 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Steel bolts (p+)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">313</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">5 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">212</td>
+                        <td class="col-volume">364</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">27 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">18 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">319</td>
+                        <td class="col-volume">80</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+64</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 31 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Steel bolts (p+) comes in 5 versions that trade separately on the GE. 3 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Steel bolts (p+) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/steel-bolts" class="text-accent hover:underline">Steel bolts</a></th>
+                        <td class="col-low">52</td>
+                        <td class="col-high">78</td>
+                        
+                        <td class="col-volume">4,640</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/steel-bolts-p" class="text-accent hover:underline">Steel bolts (p)</a></th>
+                        <td class="col-low">273</td>
+                        <td class="col-high">1,933</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Steel bolts (p+)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">291</td>
+                        <td class="col-high">313</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/steel-bolts-p-plus-plus" class="text-accent hover:underline">Steel bolts (p++)</a></th>
+                        <td class="col-low">1,647</td>
+                        <td class="col-high">1,016</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/steel-bolts-unf" class="text-accent hover:underline">Steel bolts (unf)</a></th>
+                        <td class="col-low">65</td>
+                        <td class="col-high">66</td>
+                        
+                        <td class="col-volume">3,890</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Steel bolts (p+) worth in OSRS?</h4>
+                    <p class="text-secondary">Steel bolts (p+) last traded at 313 GP (instant buy) and 291 GP (instant sell). Its average over the last 4 days was 211 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Steel bolts (p+)?</h4>
+                    <p class="text-secondary">You can buy 11,000 Steel bolts (p+) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,201,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Steel bolts (p+) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 4 GP, but buying one costs 313 GP plus 145 GP for a nature rune, a loss of 454 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Steel bolts (p+)?</h4>
+                    <p class="text-secondary">Steel bolts (p+) needs 31 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/steel-bolts-p" class="text-accent hover:underline">Steel bolts (p)</a></li>
@@ -876,6 +1075,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

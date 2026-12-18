@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"3rd Age druidic robe bottoms","item":"https://osrs.lol/items/3rd-age-druidic-robe-bottoms"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"3rd Age Druidic Robe Bottoms OSRS Price & Trends","url":"https://osrs.lol/items/3rd-age-druidic-robe-bottoms","description":"3rd Age druidic robe bottoms OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23339.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is 3rd Age druidic robe bottoms worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"3rd Age druidic robe bottoms last traded at 1,579,490,499 GP (instant buy) and 1,554,000,004 GP (instant sell). Its average over the last 28 days was 1,500,191,783 GP."}},{"@type":"Question","name":"What is the GE buy limit for 3rd Age druidic robe bottoms?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 3rd Age druidic robe bottoms every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,216,000,016 GP."}},{"@type":"Question","name":"Is 3rd Age druidic robe bottoms worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120,000 GP, but buying one costs 1,579,490,499 GP plus 145 GP for a nature rune, a loss of 1,579,370,644 GP. It becomes worth alching below 119,855 GP."}},{"@type":"Question","name":"What do you need to wear 3rd Age druidic robe bottoms?","acceptedAnswer":{"@type":"Answer","text":"3rd Age druidic robe bottoms needs 65 Prayer and 65 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About 3rd Age druidic robe bottoms</h2>
             <p class="text-secondary italic mb-4">“A fabulously ancient woven robe as worn by the druids of old.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, 3rd Age druidic robe bottoms was trading on the Grand Exchange at 1,579,490,499 GP (high) and 1,554,000,004 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 20,490,495 GP per item, or 81,961,980 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 1,579,370,637 GP after paying for the nature rune.</p>
+            <p class="mb-4">3rd Age druidic robe bottoms is a members-only legs-slot item that needs 65 Prayer and 65 Defence to equip. It was added to the game on 11 April 2019 and weighs 1.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, 3rd Age druidic robe bottoms was trading on the Grand Exchange at 1,579,490,499 GP (high) and 1,554,000,004 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 20,490,495 GP per item, or 81,961,980 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 1,579,370,644 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 April 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23339</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">3rd Age druidic robe bottoms price history</h3>
+            <p class="mb-4">Over the last 28 days 3rd Age druidic robe bottoms rose (+13%), from about 1,391,285,243 GP to 1,566,745,252 GP, trading between 1,368,000,000 GP and 1,595,117,918 GP with a 30-day average of 1,500,191,783 GP. In the past week it rose slightly (+4.8%). The Wiki's price data logged about 4 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for 3rd Age druidic robe bottoms</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,554,000,004</td>
+                        <td class="col-high">1,579,490,499</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,591,420,420</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,533,420,420</td>
+                        <td class="col-high">1,587,000,000</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,542,664,195</td>
+                        <td class="col-high">1,595,117,918</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,508,000,000</td>
+                        <td class="col-high">1,572,814,667</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,478,123,123</td>
+                        <td class="col-high">1,511,349,415</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">1,472,646,187</td>
+                        <td class="col-high">1,488,500,000</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+6</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 65 Prayer and 65 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is 3rd Age druidic robe bottoms worth in OSRS?</h4>
+                    <p class="text-secondary">3rd Age druidic robe bottoms last traded at 1,579,490,499 GP (instant buy) and 1,554,000,004 GP (instant sell). Its average over the last 28 days was 1,500,191,783 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for 3rd Age druidic robe bottoms?</h4>
+                    <p class="text-secondary">You can buy 4 3rd Age druidic robe bottoms every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,216,000,016 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is 3rd Age druidic robe bottoms worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120,000 GP, but buying one costs 1,579,490,499 GP plus 145 GP for a nature rune, a loss of 1,579,370,644 GP. It becomes worth alching below 119,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear 3rd Age druidic robe bottoms?</h4>
+                    <p class="text-secondary">3rd Age druidic robe bottoms needs 65 Prayer and 65 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/3rd-age-druidic-cloak" class="text-accent hover:underline">3rd Age druidic cloak</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

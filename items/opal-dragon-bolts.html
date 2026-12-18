@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Opal dragon bolts","item":"https://osrs.lol/items/opal-dragon-bolts"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Opal Dragon Bolts OSRS Price & Trends","url":"https://osrs.lol/items/opal-dragon-bolts","description":"Opal dragon bolts OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. Dragon crossbow bolts, tipped with opal.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/21955.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Opal dragon bolts worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Opal dragon bolts last traded at 2,517 GP (instant buy) and 2,505 GP (instant sell). Its average over the last 30 days was 2,563 GP."}},{"@type":"Question","name":"What is the GE buy limit for Opal dragon bolts?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Opal dragon bolts every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 27,555,000 GP."}},{"@type":"Question","name":"Is Opal dragon bolts worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 330 GP, but buying one costs 2,517 GP plus 145 GP for a nature rune, a loss of 2,332 GP. It becomes worth alching below 185 GP."}},{"@type":"Question","name":"What do you need to wear Opal dragon bolts?","acceptedAnswer":{"@type":"Answer","text":"Opal dragon bolts needs 64 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Opal dragon bolts</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2530" data-target="sell">2,530 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2517" data-target="sell">2,517 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2505" data-target="buy">2,505 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-25 GP (-1.00%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-25 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-38 GP (-1.52%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-38 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">8,020</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Opal dragon bolts</h2>
             <p class="text-secondary italic mb-4">“Dragon crossbow bolts, tipped with opal.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Opal dragon bolts was trading on the Grand Exchange at 2,530 GP (high) and 2,505 GP (low), with 8,020 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,338 GP after paying for the nature rune.</p>
+            <p class="mb-4">Opal dragon bolts is a members-only ammunition-slot item that needs 64 Ranged to equip. It was added to the game on 4 January 2018.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Opal dragon bolts was trading on the Grand Exchange at 2,517 GP (high) and 2,505 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,332 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,162 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">21955</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Opal dragon bolts price history</h3>
+            <p class="mb-4">Over the last 30 days Opal dragon bolts fell slightly (-4.0%), from about 2,622 GP to 2,517 GP, trading between 2,421 GP and 2,661 GP with a 30-day average of 2,563 GP. In the past week it held steady (-1.1%). The Wiki's price data logged about 60,386 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Opal dragon bolts</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,513</td>
+                        <td class="col-high">2,521</td>
+                        <td class="col-volume">84,962</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,421</td>
+                        <td class="col-high">2,516</td>
+                        <td class="col-volume">62,602</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,495</td>
+                        <td class="col-high">2,518</td>
+                        <td class="col-volume">58,948</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,463</td>
+                        <td class="col-high">2,531</td>
+                        <td class="col-volume">95,345</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,553</td>
+                        <td class="col-high">2,534</td>
+                        <td class="col-volume">69,361</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,562</td>
+                        <td class="col-high">2,584</td>
+                        <td class="col-volume">68,701</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,544</td>
+                        <td class="col-high">2,548</td>
+                        <td class="col-volume">104,371</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+122</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 64 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Opal dragon bolts comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Opal dragon bolts and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Opal dragon bolts</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,505</td>
+                        <td class="col-high">2,517</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/opal-dragon-bolts-e" class="text-accent hover:underline">Opal dragon bolts (e)</a></th>
+                        <td class="col-low">2,629</td>
+                        <td class="col-high">2,689</td>
+                        
+                        <td class="col-volume">32,964</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Opal dragon bolts worth in OSRS?</h4>
+                    <p class="text-secondary">Opal dragon bolts last traded at 2,517 GP (instant buy) and 2,505 GP (instant sell). Its average over the last 30 days was 2,563 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Opal dragon bolts?</h4>
+                    <p class="text-secondary">You can buy 11,000 Opal dragon bolts every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 27,555,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Opal dragon bolts worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 330 GP, but buying one costs 2,517 GP plus 145 GP for a nature rune, a loss of 2,332 GP. It becomes worth alching below 185 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Opal dragon bolts?</h4>
+                    <p class="text-secondary">Opal dragon bolts needs 64 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/opal-bracelet" class="text-accent hover:underline">Opal bracelet</a></li>
@@ -876,6 +1072,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

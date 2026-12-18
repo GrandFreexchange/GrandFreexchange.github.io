@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Huasca seed","item":"https://osrs.lol/items/huasca-seed"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Huasca Seed OSRS Price & Trends","url":"https://osrs.lol/items/huasca-seed","description":"Huasca seed OSRS GE price: live high and low prices, margin after tax, buy limit (200) and high alch value. A huasca seed - plant in a herb patch.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30088.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Huasca seed worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Huasca seed last traded at 64,000 GP (instant buy) and 56,566 GP (instant sell). Its average over the last 30 days was 49,538 GP."}},{"@type":"Question","name":"What is the GE buy limit for Huasca seed?","acceptedAnswer":{"@type":"Answer","text":"You can buy 200 Huasca seed every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,313,200 GP."}},{"@type":"Question","name":"Is Huasca seed worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 42 GP, but buying one costs 64,000 GP plus 145 GP for a nature rune, a loss of 64,103 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Huasca seed</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="58349" data-target="sell">58,349 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="55920" data-target="buy">55,920 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="64000" data-target="sell">64,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="56566" data-target="buy">56,566 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,263 GP (2.26%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,263 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">6,154 GP (10.88%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">6,154 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">725</span>
+                    <span class="font-bold text-primary">385</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Huasca seed</h2>
             <p class="text-secondary italic mb-4">“A huasca seed - plant in a herb patch.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Huasca seed was trading on the Grand Exchange at 58,349 GP (high) and 55,920 GP (low), with 725 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,263 GP per item, or 252,600 GP for a full buy limit of 200. Buying one at the high price and casting High Level Alchemy on it lost 58,445 GP after paying for the nature rune.</p>
+            <p class="mb-4">Huasca seed is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 25 September 2024.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Huasca seed was trading on the Grand Exchange at 64,000 GP (high) and 56,566 GP (low), with 385 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 6,154 GP per item, or 1,230,800 GP for a full buy limit of 200. Buying one at the high price and casting High Level Alchemy on it lost 64,103 GP after paying for the nature rune. By GP traded in the last 24 hours (about 23,208,955 GP), Huasca seed ranks #625 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">25 September 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">30088</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Huasca seed price history</h3>
+            <p class="mb-4">Over the last 30 days Huasca seed rose (+24%), from about 43,233 GP to 53,559 GP, trading between 41,472 GP and 54,289 GP with a 30-day average of 49,538 GP. In the past week it rose slightly (+7.0%). The Wiki's price data logged about 6,671 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Huasca seed</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">52,896</td>
+                        <td class="col-high">54,221</td>
+                        <td class="col-volume">5,804</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">52,997</td>
+                        <td class="col-high">54,289</td>
+                        <td class="col-volume">5,620</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">52,399</td>
+                        <td class="col-high">54,138</td>
+                        <td class="col-volume">6,143</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">50,519</td>
+                        <td class="col-high">51,399</td>
+                        <td class="col-volume">8,088</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">52,197</td>
+                        <td class="col-high">53,052</td>
+                        <td class="col-volume">6,939</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">50,555</td>
+                        <td class="col-high">51,938</td>
+                        <td class="col-volume">7,039</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">49,501</td>
+                        <td class="col-high">50,629</td>
+                        <td class="col-volume">8,574</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Huasca seed worth in OSRS?</h4>
+                    <p class="text-secondary">Huasca seed last traded at 64,000 GP (instant buy) and 56,566 GP (instant sell). Its average over the last 30 days was 49,538 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Huasca seed?</h4>
+                    <p class="text-secondary">You can buy 200 Huasca seed every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,313,200 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Huasca seed worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 42 GP, but buying one costs 64,000 GP plus 145 GP for a nature rune, a loss of 64,103 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/huasca-potion-unf" class="text-accent hover:underline">Huasca potion (unf)</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

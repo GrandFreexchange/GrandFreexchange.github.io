@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Vodka","item":"https://osrs.lol/items/vodka"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Vodka OSRS Price & Trends","url":"https://osrs.lol/items/vodka","description":"Vodka OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. An absolutely clear spirit.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2015.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Vodka worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Vodka last traded at 172 GP (instant buy) and 80 GP (instant sell). Its average over the last 30 days was 149 GP."}},{"@type":"Question","name":"What is the GE buy limit for Vodka?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Vodka every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,040,000 GP."}},{"@type":"Question","name":"Is Vodka worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 172 GP plus 145 GP for a nature rune, a loss of 314 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">146</span>
+                    <span class="font-bold text-primary">75</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Vodka</h2>
             <p class="text-secondary italic mb-4">“An absolutely clear spirit.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Vodka was trading on the Grand Exchange at 172 GP (high) and 80 GP (low), with 146 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 89 GP per item, or 1,157,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 307 GP after paying for the nature rune.</p>
+            <p class="mb-4">Vodka is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 12 December 2002 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Vodka was trading on the Grand Exchange at 172 GP (high) and 80 GP (low), with 75 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 89 GP per item, or 1,157,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 314 GP after paying for the nature rune. By GP traded in the last 24 hours (about 9,450 GP), Vodka ranks #3,011 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 December 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2015</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Vodka price history</h3>
+            <p class="mb-4">Over the last 30 days Vodka rose sharply (+30%), from about 149 GP to 194 GP, trading between 80 GP and 246 GP with a 30-day average of 149 GP. In the past week it fell slightly (-2.0%). The Wiki's price data logged about 2,581 traded a day. The price has swung by 67% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Vodka</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">161</td>
+                        <td class="col-high">226</td>
+                        <td class="col-volume">1,140</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">146</td>
+                        <td class="col-high">220</td>
+                        <td class="col-volume">2,107</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">110</td>
+                        <td class="col-high">234</td>
+                        <td class="col-volume">914</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">83</td>
+                        <td class="col-high">220</td>
+                        <td class="col-volume">3,051</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">214</td>
+                        <td class="col-volume">1,376</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">119</td>
+                        <td class="col-high">246</td>
+                        <td class="col-volume">1,023</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">161</td>
+                        <td class="col-high">234</td>
+                        <td class="col-volume">2,327</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Vodka worth in OSRS?</h4>
+                    <p class="text-secondary">Vodka last traded at 172 GP (instant buy) and 80 GP (instant sell). Its average over the last 30 days was 149 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Vodka?</h4>
+                    <p class="text-secondary">You can buy 13,000 Vodka every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,040,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Vodka worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 172 GP plus 145 GP for a nature rune, a loss of 314 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/virtus-robe-top" rel="prev" class="text-accent hover:underline">← Virtus robe top</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +990,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

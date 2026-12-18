@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Amethyst arrow(p)","item":"https://osrs.lol/items/amethyst-arrow-p"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Amethyst Arrow(p) OSRS Price & Trends","url":"https://osrs.lol/items/amethyst-arrow-p","description":"Amethyst arrow(p) OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. Venomous-looking arrows.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/21332.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Amethyst arrow(p) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Amethyst arrow(p) last traded at 315 GP (instant buy) and 154 GP (instant sell). Its average over the last 30 days was 283 GP."}},{"@type":"Question","name":"What is the GE buy limit for Amethyst arrow(p)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Amethyst arrow(p) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,694,000 GP."}},{"@type":"Question","name":"Is Amethyst arrow(p) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 294 GP, but buying one costs 315 GP plus 145 GP for a nature rune, a loss of 166 GP. It becomes worth alching below 149 GP."}},{"@type":"Question","name":"What do you need to wear Amethyst arrow(p)?","acceptedAnswer":{"@type":"Answer","text":"Amethyst arrow(p) needs 50 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1,510</span>
+                    <span class="font-bold text-primary">2,100</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Amethyst arrow(p)</h2>
             <p class="text-secondary italic mb-4">“Venomous-looking arrows.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Amethyst arrow(p) was trading on the Grand Exchange at 315 GP (high) and 154 GP (low), with 1,510 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 155 GP per item, or 1,705,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 159 GP after paying for the nature rune.</p>
+            <p class="mb-4">Amethyst arrow(p) is a members-only ammunition-slot item that needs 50 Ranged to equip. It was added to the game on 22 June 2017.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Amethyst arrow(p) was trading on the Grand Exchange at 315 GP (high) and 154 GP (low), with 2,100 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 155 GP per item, or 1,705,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 166 GP after paying for the nature rune. By GP traded in the last 24 hours (about 492,450 GP), Amethyst arrow(p) ranks #1,732 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,176 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">22 June 2017</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">21332</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Amethyst arrow(p) price history</h3>
+            <p class="mb-4">Over the last 30 days Amethyst arrow(p) rose (+15%), from about 206 GP to 237 GP, trading between 63 GP and 376 GP with a 30-day average of 283 GP. In the past week it fell (-24%). The Wiki's price data logged about 9,219 traded a day. The price has swung by 83% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Amethyst arrow(p)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">175</td>
+                        <td class="col-high">299</td>
+                        <td class="col-volume">11,363</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">171</td>
+                        <td class="col-high">201</td>
+                        <td class="col-volume">5,437</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">146</td>
+                        <td class="col-high">258</td>
+                        <td class="col-volume">20,384</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">108</td>
+                        <td class="col-high">227</td>
+                        <td class="col-volume">7,618</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">99</td>
+                        <td class="col-high">233</td>
+                        <td class="col-volume">9,614</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">192</td>
+                        <td class="col-high">300</td>
+                        <td class="col-volume">15,865</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">334</td>
+                        <td class="col-high">290</td>
+                        <td class="col-volume">6,427</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+55</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 50 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Amethyst arrow(p) comes in 4 versions that trade separately on the GE. 1 of the others is cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Amethyst arrow(p) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/amethyst-arrow" class="text-accent hover:underline">Amethyst arrow</a></th>
+                        <td class="col-low">129</td>
+                        <td class="col-high">131</td>
+                        
+                        <td class="col-volume">951,249</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Amethyst arrow(p)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">154</td>
+                        <td class="col-high">315</td>
+                        
+                        <td class="col-volume">2,100</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/amethyst-arrow-p-plus" class="text-accent hover:underline">Amethyst arrow(p+)</a></th>
+                        <td class="col-low">546</td>
+                        <td class="col-high">301</td>
+                        
+                        <td class="col-volume">100</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/amethyst-arrow-p-plus-plus" class="text-accent hover:underline">Amethyst arrow(p++)</a></th>
+                        <td class="col-low">582</td>
+                        <td class="col-high">603</td>
+                        
+                        <td class="col-volume">2,183</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Amethyst arrow(p) worth in OSRS?</h4>
+                    <p class="text-secondary">Amethyst arrow(p) last traded at 315 GP (instant buy) and 154 GP (instant sell). Its average over the last 30 days was 283 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Amethyst arrow(p)?</h4>
+                    <p class="text-secondary">You can buy 11,000 Amethyst arrow(p) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,694,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Amethyst arrow(p) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 294 GP, but buying one costs 315 GP plus 145 GP for a nature rune, a loss of 166 GP. It becomes worth alching below 149 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Amethyst arrow(p)?</h4>
+                    <p class="text-secondary">Amethyst arrow(p) needs 50 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/amethyst-arrow" class="text-accent hover:underline">Amethyst arrow</a></li>
@@ -876,6 +1086,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Black dragon mask","item":"https://osrs.lol/items/black-dragon-mask"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Black Dragon Mask OSRS Price & Trends","url":"https://osrs.lol/items/black-dragon-mask","description":"Black dragon mask OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. Do I look scary?","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12524.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Black dragon mask worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Black dragon mask last traded at 55,000 GP (instant buy) and 39,000 GP (instant sell). Its average over the last 30 days was 51,076 GP."}},{"@type":"Question","name":"What is the GE buy limit for Black dragon mask?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Black dragon mask every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 156,000 GP."}},{"@type":"Question","name":"Is Black dragon mask worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 6,000 GP, but buying one costs 55,000 GP plus 145 GP for a nature rune, a loss of 49,145 GP. It becomes worth alching below 5,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Black dragon mask</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="48717" data-target="sell">48,717 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="40000" data-target="buy">40,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="55000" data-target="sell">55,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="39000" data-target="buy">39,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">7,743 GP (19.36%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">7,743 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">14,900 GP (38.21%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">14,900 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">15</span>
+                    <span class="font-bold text-primary">9</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Black dragon mask</h2>
             <p class="text-secondary italic mb-4">“Do I look scary?”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Black dragon mask was trading on the Grand Exchange at 48,717 GP (high) and 40,000 GP (low), with 15 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 7,743 GP per item, or 30,972 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 42,855 GP after paying for the nature rune.</p>
+            <p class="mb-4">Black dragon mask is a members-only head-slot item with no level requirement to equip. It was added to the game on 12 June 2014 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Black dragon mask was trading on the Grand Exchange at 55,000 GP (high) and 39,000 GP (low), with 9 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 14,900 GP per item, or 59,600 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 49,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 423,000 GP), Black dragon mask ranks #1,790 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12524</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Black dragon mask price history</h3>
+            <p class="mb-4">Over the last 30 days Black dragon mask fell sharply (-35%), from about 67,453 GP to 43,624 GP, trading between 35,241 GP and 74,161 GP with a 30-day average of 51,076 GP. In the past week it held steady (-0.8%). The Wiki's price data logged about 113 traded a day. The price has swung by 52% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Black dragon mask</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">39,586</td>
+                        <td class="col-high">47,661</td>
+                        <td class="col-volume">106</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">39,631</td>
+                        <td class="col-high">48,561</td>
+                        <td class="col-volume">107</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">40,650</td>
+                        <td class="col-high">53,090</td>
+                        <td class="col-volume">91</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">40,040</td>
+                        <td class="col-high">52,995</td>
+                        <td class="col-volume">107</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">41,142</td>
+                        <td class="col-high">58,672</td>
+                        <td class="col-volume">121</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">41,423</td>
+                        <td class="col-high">62,168</td>
+                        <td class="col-volume">126</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">35,241</td>
+                        <td class="col-high">52,709</td>
+                        <td class="col-volume">115</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Black dragon mask gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Black dragon mask worth in OSRS?</h4>
+                    <p class="text-secondary">Black dragon mask last traded at 55,000 GP (instant buy) and 39,000 GP (instant sell). Its average over the last 30 days was 51,076 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Black dragon mask?</h4>
+                    <p class="text-secondary">You can buy 4 Black dragon mask every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 156,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Black dragon mask worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 6,000 GP, but buying one costs 55,000 GP plus 145 GP for a nature rune, a loss of 49,145 GP. It becomes worth alching below 5,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/black-dragon-leather" class="text-accent hover:underline">Black dragon leather</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

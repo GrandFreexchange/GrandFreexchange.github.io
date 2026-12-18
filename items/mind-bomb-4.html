@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mind bomb(4)","item":"https://osrs.lol/items/mind-bomb-4"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mind Bomb(4) OSRS Price & Trends","url":"https://osrs.lol/items/mind-bomb-4","description":"Mind bomb(4) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. This keg contains 4 pints of Wizards Mind Bomb.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5801.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mind bomb(4) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mind bomb(4) last traded at 53,114 GP (instant buy) and 56,688 GP (instant sell). Its average over the last 30 days was 56,599 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mind bomb(4)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Mind bomb(4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 113,376,000 GP."}},{"@type":"Question","name":"Is Mind bomb(4) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 53,114 GP plus 145 GP for a nature rune, a loss of 53,258 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">20</span>
+                    <span class="font-bold text-primary">4</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mind bomb(4)</h2>
             <p class="text-secondary italic mb-4">“This keg contains 4 pints of Wizards Mind Bomb.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mind bomb(4) was trading on the Grand Exchange at 53,114 GP (high) and 56,688 GP (low), with 20 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 53,251 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mind bomb(4) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.028 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Mind bomb(4) was trading on the Grand Exchange at 53,114 GP (high) and 56,688 GP (low), with 4 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 53,258 GP after paying for the nature rune. By GP traded in the last 24 hours (about 219,604 GP), Mind bomb(4) ranks #1,961 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.028 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5801</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mind bomb(4) price history</h3>
+            <p class="mb-4">Over the last 30 days Mind bomb(4) held steady (0.0%), from about 56,688 GP to 56,688 GP, trading between 56,688 GP and 57,992 GP with a 30-day average of 56,599 GP. In the past week it held steady (0.0%). The Wiki's price data logged about 75 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mind bomb(4)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">114</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">72</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">54,205</td>
+                        <td class="col-volume">70</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">56,260</td>
+                        <td class="col-volume">174</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">55,769</td>
+                        <td class="col-volume">80</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">53,020</td>
+                        <td class="col-volume">104</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">53</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Mind bomb(4) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Mind bomb(4) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Mind bomb(4)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">56,688</td>
+                        <td class="col-high">53,114</td>
+                        
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/mind-bomb-m4" class="text-accent hover:underline">Mind bomb(m4)</a></th>
+                        <td class="col-low">257,678</td>
+                        <td class="col-high">250,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mind bomb(4) worth in OSRS?</h4>
+                    <p class="text-secondary">Mind bomb(4) last traded at 53,114 GP (instant buy) and 56,688 GP (instant sell). Its average over the last 30 days was 56,599 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mind bomb(4)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Mind bomb(4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 113,376,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mind bomb(4) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 53,114 GP plus 145 GP for a nature rune, a loss of 53,258 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mind-altar-teleport-tablet" class="text-accent hover:underline">Mind altar teleport (tablet)</a></li>
@@ -875,6 +1034,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

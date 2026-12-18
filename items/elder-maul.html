@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Elder maul","item":"https://osrs.lol/items/elder-maul"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Elder Maul OSRS Price & Trends","url":"https://osrs.lol/items/elder-maul","description":"Elder maul OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. A maul crafted from the component parts of Tekton.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/21003.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Elder maul worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Elder maul last traded at 79,276,429 GP (instant buy) and 77,504,037 GP (instant sell). Its average over the last 30 days was 78,555,145 GP."}},{"@type":"Question","name":"What is the GE buy limit for Elder maul?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Elder maul every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 620,032,296 GP."}},{"@type":"Question","name":"Is Elder maul worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300,006 GP, but buying one costs 79,276,429 GP plus 145 GP for a nature rune, a loss of 78,976,568 GP. It becomes worth alching below 299,861 GP."}},{"@type":"Question","name":"What do you need to wear Elder maul?","acceptedAnswer":{"@type":"Answer","text":"Elder maul needs 75 Attack and 75 Strength to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Elder maul</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="79329461" data-target="sell">79,329,461 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="77505000" data-target="buy">77,505,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="79276429" data-target="sell">79,276,429 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="77504037" data-target="buy">77,504,037 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">237,872 GP (0.31%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">237,872 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">186,864 GP (0.24%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">186,864 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">42</span>
+                    <span class="font-bold text-primary">28</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Elder maul</h2>
             <p class="text-secondary italic mb-4">“A maul crafted from the component parts of Tekton.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Elder maul was trading on the Grand Exchange at 79,329,461 GP (high) and 77,505,000 GP (low), with 42 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 237,872 GP per item, or 1,902,976 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 79,029,593 GP after paying for the nature rune.</p>
+            <p class="mb-4">Elder maul is a members-only two-handed weapon (blunt) that needs 75 Attack and 75 Strength to equip. It was added to the game on 5 January 2017 and weighs 5.443 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Elder maul was trading on the Grand Exchange at 79,276,429 GP (high) and 77,504,037 GP (low), with 28 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 186,864 GP per item, or 1,494,912 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 78,976,568 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,194,926,524 GP), Elder maul ranks #32 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 January 2017</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">5.443 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">21003</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Elder maul price history</h3>
+            <p class="mb-4">Over the last 30 days Elder maul rose slightly (+7.4%), from about 73,223,118 GP to 78,608,306 GP, trading between 72,587,778 GP and 83,225,175 GP with a 30-day average of 78,555,145 GP. In the past week it held steady (-0.3%). The Wiki's price data logged about 430 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Elder maul</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">77,918,487</td>
+                        <td class="col-high">79,298,124</td>
+                        <td class="col-volume">398</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">77,787,416</td>
+                        <td class="col-high">79,144,089</td>
+                        <td class="col-volume">370</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">77,751,975</td>
+                        <td class="col-high">79,111,078</td>
+                        <td class="col-volume">363</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">78,324,046</td>
+                        <td class="col-high">79,752,284</td>
+                        <td class="col-volume">384</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">79,071,028</td>
+                        <td class="col-high">80,645,240</td>
+                        <td class="col-volume">481</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">78,592,716</td>
+                        <td class="col-high">80,154,181</td>
+                        <td class="col-volume">491</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">78,132,637</td>
+                        <td class="col-high">79,611,173</td>
+                        <td class="col-volume">378</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+135</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+147</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 6 ticks (3.6 seconds per hit). Requirements: 75 Attack and 75 Strength.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Elder maul worth in OSRS?</h4>
+                    <p class="text-secondary">Elder maul last traded at 79,276,429 GP (instant buy) and 77,504,037 GP (instant sell). Its average over the last 30 days was 78,555,145 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Elder maul?</h4>
+                    <p class="text-secondary">You can buy 8 Elder maul every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 620,032,296 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Elder maul worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300,006 GP, but buying one costs 79,276,429 GP plus 145 GP for a nature rune, a loss of 78,976,568 GP. It becomes worth alching below 299,861 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Elder maul?</h4>
+                    <p class="text-secondary">Elder maul needs 75 Attack and 75 Strength to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/elder-chaos-top" class="text-accent hover:underline">Elder chaos top</a></li>
@@ -870,6 +1034,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

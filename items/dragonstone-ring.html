@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragonstone ring","item":"https://osrs.lol/items/dragonstone-ring"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragonstone Ring OSRS Price & Trends","url":"https://osrs.lol/items/dragonstone-ring","description":"Dragonstone ring OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. A valuable ring.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1645.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragonstone ring worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragonstone ring last traded at 10,689 GP (instant buy) and 10,256 GP (instant sell). Its average over the last 30 days was 11,034 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragonstone ring?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Dragonstone ring every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 102,560,000 GP."}},{"@type":"Question","name":"Is Dragonstone ring worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 10,575 GP, but buying one costs 10,689 GP plus 145 GP for a nature rune, a loss of 259 GP. It becomes worth alching below 10,430 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dragonstone ring</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="10850" data-target="sell">10,850 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10500" data-target="buy">10,500 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="10689" data-target="sell">10,689 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10256" data-target="buy">10,256 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">133 GP (1.27%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">133 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">220 GP (2.15%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">220 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1,150</span>
+                    <span class="font-bold text-primary">985</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragonstone ring</h2>
             <p class="text-secondary italic mb-4">“A valuable ring.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragonstone ring was trading on the Grand Exchange at 10,850 GP (high) and 10,500 GP (low), with 1,150 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 133 GP per item, or 1,330,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 413 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragonstone ring is a members-only ring-slot item with no level requirement to equip. It was added to the game on 27 February 2002 and weighs 0.006 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dragonstone ring was trading on the Grand Exchange at 10,689 GP (high) and 10,256 GP (low), with 985 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 220 GP per item, or 2,200,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 259 GP after paying for the nature rune. By GP traded in the last 24 hours (about 10,315,413 GP), Dragonstone ring ranks #815 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.006 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1645</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragonstone ring price history</h3>
+            <p class="mb-4">Over the last 30 days Dragonstone ring rose slightly (+5.1%), from about 10,399 GP to 10,927 GP, trading between 10,151 GP and 14,789 GP with a 30-day average of 11,034 GP. In the past week it held steady (-1.5%). The Wiki's price data logged about 5,637 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragonstone ring</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">10,747</td>
+                        <td class="col-high">11,107</td>
+                        <td class="col-volume">6,423</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">11,428</td>
+                        <td class="col-high">11,848</td>
+                        <td class="col-volume">8,551</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">10,911</td>
+                        <td class="col-high">11,166</td>
+                        <td class="col-volume">10,033</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">11,018</td>
+                        <td class="col-high">11,156</td>
+                        <td class="col-volume">9,666</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">11,008</td>
+                        <td class="col-high">11,758</td>
+                        <td class="col-volume">10,023</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">11,023</td>
+                        <td class="col-high">11,628</td>
+                        <td class="col-volume">4,013</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">10,983</td>
+                        <td class="col-high">11,213</td>
+                        <td class="col-volume">4,046</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Dragonstone ring gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragonstone ring worth in OSRS?</h4>
+                    <p class="text-secondary">Dragonstone ring last traded at 10,689 GP (instant buy) and 10,256 GP (instant sell). Its average over the last 30 days was 11,034 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragonstone ring?</h4>
+                    <p class="text-secondary">You can buy 10,000 Dragonstone ring every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 102,560,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragonstone ring worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 10,575 GP, but buying one costs 10,689 GP plus 145 GP for a nature rune, a loss of 259 GP. It becomes worth alching below 10,430 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragonstone-platelegs" class="text-accent hover:underline">Dragonstone platelegs</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

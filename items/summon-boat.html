@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Summon boat","item":"https://osrs.lol/items/summon-boat"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Summon Boat OSRS Price & Trends","url":"https://osrs.lol/items/summon-boat","description":"Summon boat OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A tablet containing a magic spell.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31441.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Summon boat worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Summon boat last traded at 668 GP (instant buy) and 666 GP (instant sell). Its average over the last 30 days was 852 GP."}},{"@type":"Question","name":"Is Summon boat worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 668 GP plus 145 GP for a nature rune, a loss of 812 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">236</span>
+                    <span class="font-bold text-primary">224</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Summon boat</h2>
             <p class="text-secondary italic mb-4">“A tablet containing a magic spell.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Summon boat was trading on the Grand Exchange at 668 GP (high) and 666 GP (low), with 236 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 805 GP after paying for the nature rune.</p>
+            <p class="mb-4">Summon boat is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Summon boat was trading on the Grand Exchange at 668 GP (high) and 666 GP (low), with 224 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 812 GP after paying for the nature rune. By GP traded in the last 24 hours (about 149,408 GP), Summon boat ranks #2,115 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">31441</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Summon boat price history</h3>
+            <p class="mb-4">Over the last 30 days Summon boat fell sharply (-53%), from about 1,379 GP to 647 GP, trading between 534 GP and 2,267 GP with a 30-day average of 852 GP. In the past week it fell (-25%). The Wiki's price data logged about 9,563 traded a day. The price has swung by 76% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Summon boat</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">647</td>
+                        <td class="col-volume">5,781</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">655</td>
+                        <td class="col-volume">2,933</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">711</td>
+                        <td class="col-high">835</td>
+                        <td class="col-volume">39,763</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">743</td>
+                        <td class="col-high">1,639</td>
+                        <td class="col-volume">34,725</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">725</td>
+                        <td class="col-high">726</td>
+                        <td class="col-volume">6,320</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">734</td>
+                        <td class="col-high">896</td>
+                        <td class="col-volume">6,875</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">840</td>
+                        <td class="col-high">882</td>
+                        <td class="col-volume">3,848</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Summon boat worth in OSRS?</h4>
+                    <p class="text-secondary">Summon boat last traded at 668 GP (instant buy) and 666 GP (instant sell). Its average over the last 30 days was 852 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Summon boat worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 668 GP plus 145 GP for a nature rune, a loss of 812 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/teleport-to-boat" class="text-accent hover:underline">Teleport to boat</a></li>
@@ -867,6 +982,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

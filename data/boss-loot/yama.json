@@ -1,0 +1,983 @@
+{
+ "name": "Yama",
+ "page": "Yama",
+ "fetched": "2026-12-18",
+ "combat": 1238,
+ "methods": [
+  {
+   "label": "Solo",
+   "guide": "Killing Yama (solo)",
+   "kph": 10,
+   "perKill": true,
+   "wikiProfitPerHour": 5340517,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Strength",
+     "level": "80+"
+    },
+    {
+     "skill": "Defence",
+     "level": "75+"
+    },
+    {
+     "skill": "Magic",
+     "level": "82+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "A Kingdom Divided"
+   ],
+   "inputs": [
+    {
+     "name": "Prayer potion(4)",
+     "qty": 2.5,
+     "perHour": false,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Cooked karambwan",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 309
+    },
+    {
+     "name": "Dark Demonbane",
+     "qty": 12,
+     "perHour": false,
+     "ge": false,
+     "value": 681
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 100,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    },
+    {
+     "name": "Death Charge",
+     "qty": 2,
+     "perHour": false,
+     "ge": false,
+     "value": 1330
+    },
+    {
+     "name": "Mark of Darkness",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 1632
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 2,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Oathplate shards",
+     "qty": 0.70298769771529,
+     "perHour": false,
+     "ge": true,
+     "value": 145018
+    },
+    {
+     "name": "Forgotten lockbox",
+     "qty": 0.03030303030303,
+     "perHour": false,
+     "ge": false,
+     "value": 1175438.9305211
+    },
+    {
+     "name": "Dossier",
+     "qty": 0.082644628099174,
+     "perHour": false,
+     "ge": false,
+     "value": 758299.78620689
+    },
+    {
+     "name": "Soulflame horn",
+     "qty": 0.0033333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 1322224
+    },
+    {
+     "name": "Oathplate helm",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 70672957
+    },
+    {
+     "name": "Oathplate chest",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 72108801
+    },
+    {
+     "name": "Oathplate legs",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 72354702
+    },
+    {
+     "name": "Pineapple pizza",
+     "qty": 0.27601035731244,
+     "perHour": false,
+     "ge": true,
+     "value": 844
+    },
+    {
+     "name": "Wild pie",
+     "qty": 0.27601035731244,
+     "perHour": false,
+     "ge": true,
+     "value": 648
+    },
+    {
+     "name": "Prayer potion(3)",
+     "qty": 0.15772020417854,
+     "perHour": false,
+     "ge": true,
+     "value": 5705
+    },
+    {
+     "name": "Super restore mix(2)",
+     "qty": 0.15772020417854,
+     "perHour": false,
+     "ge": true,
+     "value": 3071
+    },
+    {
+     "name": "Super combat potion(1)",
+     "qty": 0.078860102089269,
+     "perHour": false,
+     "ge": true,
+     "value": 2782
+    },
+    {
+     "name": "Zamorak mix(2)",
+     "qty": 0.078860102089269,
+     "perHour": false,
+     "ge": true,
+     "value": 101
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.42058721114277,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.25235232668566,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 1.6823488445711,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Dragon plateskirt",
+     "qty": 0.021029360557138,
+     "perHour": false,
+     "ge": true,
+     "value": 157681
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.021029360557138,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Blood rune",
+     "qty": 12.617616334283,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Law rune",
+     "qty": 4.7316061253562,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Smoke rune",
+     "qty": 7.3602761949985,
+     "perHour": false,
+     "ge": true,
+     "value": 54
+    },
+    {
+     "name": "Soul rune",
+     "qty": 31.544040835708,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Fire rune",
+     "qty": 420.58721114277,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Wrath rune",
+     "qty": 8.4117442228554,
+     "perHour": false,
+     "ge": true,
+     "value": 316
+    },
+    {
+     "name": "Aether catalyst",
+     "qty": 62.562347657487,
+     "perHour": false,
+     "ge": true,
+     "value": 381
+    },
+    {
+     "name": "Diabolic worms",
+     "qty": 6.6242485754986,
+     "perHour": false,
+     "ge": true,
+     "value": 2524
+    },
+    {
+     "name": "Barrel of demonic tallow (full)",
+     "qty": 0.052573401392846,
+     "perHour": false,
+     "ge": true,
+     "value": 17551
+    },
+    {
+     "name": "Chasm teleport scroll",
+     "qty": 0.25235232668566,
+     "perHour": false,
+     "ge": true,
+     "value": 34042
+    },
+    {
+     "name": "Emerald",
+     "qty": 1.2617616334283,
+     "perHour": false,
+     "ge": true,
+     "value": 418
+    },
+    {
+     "name": "Ruby",
+     "qty": 1.2617616334283,
+     "perHour": false,
+     "ge": true,
+     "value": 799
+    },
+    {
+     "name": "Diamond",
+     "qty": 1.2617616334283,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 1.5772020417854,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    }
+   ]
+  },
+  {
+   "label": "Oathplate contract",
+   "guide": "Killing Yama (Contract of Oathplate Acquisition)",
+   "kph": 5,
+   "perKill": true,
+   "wikiProfitPerHour": 47017854,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Magic",
+     "level": "99"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "99"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    },
+    {
+     "skill": "Defence",
+     "level": "75+"
+    }
+   ],
+   "quests": [
+    "A Kingdom Divided completed to access Yama"
+   ],
+   "inputs": [
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Phoenix necklace",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 2031
+    },
+    {
+     "name": "Contract of Oathplate Acquisition",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 63137227
+    },
+    {
+     "name": "Snowy knight mix (2)",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 4911
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 150,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    },
+    {
+     "name": "Dark Demonbane",
+     "qty": 25,
+     "perHour": false,
+     "ge": false,
+     "value": 1667
+    },
+    {
+     "name": "Death Charge",
+     "qty": 4,
+     "perHour": false,
+     "ge": false,
+     "value": 1330
+    },
+    {
+     "name": "Mark of Darkness",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 1632
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Oathplate legs",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 72354702
+    },
+    {
+     "name": "Forgotten lockbox",
+     "qty": 0.03030303030303,
+     "perHour": false,
+     "ge": false,
+     "value": 1175438.9305211
+    },
+    {
+     "name": "Dossier",
+     "qty": 0.082644628099174,
+     "perHour": false,
+     "ge": false,
+     "value": 758299.78620689
+    },
+    {
+     "name": "Soulflame horn",
+     "qty": 0.0033333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 1322224
+    },
+    {
+     "name": "Oathplate helm",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 70672957
+    },
+    {
+     "name": "Oathplate chest",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 72108801
+    },
+    {
+     "name": "Oathplate legs",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 72354702
+    },
+    {
+     "name": "Oathplate shards",
+     "qty": 0.70298769771529,
+     "perHour": false,
+     "ge": true,
+     "value": 145018
+    }
+   ]
+  },
+  {
+   "label": "Shard contract, duo",
+   "guide": "Killing Yama (Contract of Shard Acquisition, duo)",
+   "kph": 11,
+   "perKill": true,
+   "wikiProfitPerHour": 11118693,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Magic",
+     "level": "99"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "99"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    },
+    {
+     "skill": "Defence",
+     "level": "75+"
+    }
+   ],
+   "quests": [
+    "A Kingdom Divided completed to access Yama"
+   ],
+   "inputs": [
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Phoenix necklace",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 2031
+    },
+    {
+     "name": "Cooked karambwan",
+     "qty": 7,
+     "perHour": false,
+     "ge": true,
+     "value": 309
+    },
+    {
+     "name": "Contract of Shard Acquisition",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 4841191
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 50,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    },
+    {
+     "name": "Dark Demonbane",
+     "qty": 10,
+     "perHour": false,
+     "ge": false,
+     "value": 1667
+    },
+    {
+     "name": "Death Charge",
+     "qty": 2,
+     "perHour": false,
+     "ge": false,
+     "value": 1330
+    },
+    {
+     "name": "Mark of Darkness",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 1632
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 2,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Oathplate shards",
+     "qty": 22.5,
+     "perHour": false,
+     "ge": true,
+     "value": 145018
+    },
+    {
+     "name": "Forgotten lockbox",
+     "qty": 0.03030303030303,
+     "perHour": false,
+     "ge": false,
+     "value": 1175438.9305211
+    },
+    {
+     "name": "Dossier",
+     "qty": 0.082644628099174,
+     "perHour": false,
+     "ge": false,
+     "value": 758299.78620689
+    },
+    {
+     "name": "Soulflame horn",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 1322224
+    },
+    {
+     "name": "Oathplate helm",
+     "qty": 0.00083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 70672957
+    },
+    {
+     "name": "Oathplate chest",
+     "qty": 0.00083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 72108801
+    },
+    {
+     "name": "Oathplate legs",
+     "qty": 0.00083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 72354702
+    },
+    {
+     "name": "Oathplate shards",
+     "qty": 0.35149384885765,
+     "perHour": false,
+     "ge": true,
+     "value": 145018
+    }
+   ]
+  },
+  {
+   "label": "Catalyst contract, duo",
+   "guide": "Killing Yama (Contract of Catalyst Acquisition, duo)",
+   "kph": 11,
+   "perKill": true,
+   "wikiProfitPerHour": 5758630,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Magic",
+     "level": "99"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "99"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    },
+    {
+     "skill": "Defence",
+     "level": "75+"
+    }
+   ],
+   "quests": [
+    "A Kingdom Divided completed to access Yama"
+   ],
+   "inputs": [
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Phoenix necklace",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 2031
+    },
+    {
+     "name": "Cooked karambwan",
+     "qty": 7,
+     "perHour": false,
+     "ge": true,
+     "value": 309
+    },
+    {
+     "name": "Contract of Catalyst Acquisition",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 51938
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 50,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    },
+    {
+     "name": "Dark Demonbane",
+     "qty": 10,
+     "perHour": false,
+     "ge": false,
+     "value": 1667
+    },
+    {
+     "name": "Death Charge",
+     "qty": 2,
+     "perHour": false,
+     "ge": false,
+     "value": 1330
+    },
+    {
+     "name": "Mark of Darkness",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 1632
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 2,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Aether catalyst",
+     "qty": 1000,
+     "perHour": false,
+     "ge": true,
+     "value": 381
+    },
+    {
+     "name": "Forgotten lockbox",
+     "qty": 0.03030303030303,
+     "perHour": false,
+     "ge": false,
+     "value": 1175438.9305211
+    },
+    {
+     "name": "Dossier",
+     "qty": 0.082644628099174,
+     "perHour": false,
+     "ge": false,
+     "value": 758299.78620689
+    },
+    {
+     "name": "Soulflame horn",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 1322224
+    },
+    {
+     "name": "Oathplate helm",
+     "qty": 0.00083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 70672957
+    },
+    {
+     "name": "Oathplate chest",
+     "qty": 0.00083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 72108801
+    },
+    {
+     "name": "Oathplate legs",
+     "qty": 0.00083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 72354702
+    },
+    {
+     "name": "Oathplate shards",
+     "qty": 0.35149384885765,
+     "perHour": false,
+     "ge": true,
+     "value": 145018
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Soulflame horn",
+   "rate": 0.0033333333333333335,
+   "rolls": 1
+  },
+  {
+   "item": "Oathplate helm",
+   "rate": 0.0016666666666666668,
+   "rolls": 1
+  },
+  {
+   "item": "Oathplate chest",
+   "rate": 0.0016666666666666668,
+   "rolls": 1
+  },
+  {
+   "item": "Oathplate legs",
+   "rate": 0.0016666666666666668,
+   "rolls": 1
+  },
+  {
+   "item": "Dossier",
+   "rate": 0.08264462809917356,
+   "rolls": 1
+  },
+  {
+   "item": "Forgotten lockbox",
+   "rate": 0.030303030303030304,
+   "rolls": 1
+  },
+  {
+   "item": "Oathplate shards",
+   "rate": 0.05858230814294083,
+   "rolls": 1
+  },
+  {
+   "item": "Pineapple pizza",
+   "rate": 0.07885606140258648,
+   "rolls": 1
+  },
+  {
+   "item": "Wild pie",
+   "rate": 0.07885606140258648,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(3)",
+   "rate": 0.07885606140258648,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore mix(2)",
+   "rate": 0.07885606140258648,
+   "rolls": 1
+  },
+  {
+   "item": "Super combat potion(1)",
+   "rate": 0.07885606140258648,
+   "rolls": 1
+  },
+  {
+   "item": "Zamorak mix(2)",
+   "rate": 0.07885606140258648,
+   "rolls": 1
+  },
+  {
+   "item": "Rune chainbody",
+   "rate": 0.05257070760172432,
+   "rolls": 1
+  },
+  {
+   "item": "Battlestaff",
+   "rate": 0.042056566081379455,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platebody",
+   "rate": 0.03154242456103459,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon plateskirt",
+   "rate": 0.021028283040689728,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon platelegs",
+   "rate": 0.021028283040689728,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.03154242456103459,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.03154242456103459,
+   "rolls": 1
+  },
+  {
+   "item": "Smoke rune",
+   "rate": 0.021028283040689728,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.021028283040689728,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.021028283040689728,
+   "rolls": 1
+  },
+  {
+   "item": "Fire rune",
+   "rate": 0.010514141520344864,
+   "rolls": 1
+  },
+  {
+   "item": "Wrath rune",
+   "rate": 0.010514141520344864,
+   "rolls": 1
+  },
+  {
+   "item": "Aether catalyst",
+   "rate": 0.07359899064241404,
+   "rolls": 1
+  },
+  {
+   "item": "Diabolic worms",
+   "rate": 0.07359899064241404,
+   "rolls": 1
+  },
+  {
+   "item": "Barrel of demonic tallow (full)",
+   "rate": 0.05257070760172432,
+   "rolls": 1
+  },
+  {
+   "item": "Chasm teleport scroll",
+   "rate": 0.042056566081379455,
+   "rolls": 1
+  },
+  {
+   "item": "Emerald",
+   "rate": 0.03154242456103459,
+   "rolls": 1
+  },
+  {
+   "item": "Ruby",
+   "rate": 0.03154242456103459,
+   "rolls": 1
+  },
+  {
+   "item": "Diamond",
+   "rate": 0.03154242456103459,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.010514141520344864,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.03333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Yami",
+   "rate": 0.0004,
+   "rolls": 1
+  }
+ ]
+}

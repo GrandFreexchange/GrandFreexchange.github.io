@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Blamish blue shell (pointed)","item":"https://osrs.lol/items/blamish-blue-shell-pointed"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Blamish Blue Shell (pointed) OSRS Price & Trends","url":"https://osrs.lol/items/blamish-blue-shell-pointed","description":"Blamish blue shell (pointed) OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/3361.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Blamish blue shell (pointed) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Blamish blue shell (pointed) last traded at 10,000 GP (instant buy) and 1,769 GP (instant sell). Its average over the last 30 days was 1,784 GP."}},{"@type":"Question","name":"What is the GE buy limit for Blamish blue shell (pointed)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Blamish blue shell (pointed) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 22,997,000 GP."}},{"@type":"Question","name":"Is Blamish blue shell (pointed) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 90 GP, but buying one costs 10,000 GP plus 145 GP for a nature rune, a loss of 10,055 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">48</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Blamish blue shell (pointed)</h2>
             <p class="text-secondary italic mb-4">“A large blue coloured blamish snail shell, looks protective.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Blamish blue shell (pointed) was trading on the Grand Exchange at 10,000 GP (high) and 1,769 GP (low), with 48 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 8,031 GP per item, or 104,403,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 10,048 GP after paying for the nature rune.</p>
+            <p class="mb-4">Blamish blue shell (pointed) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 14 October 2004 and weighs 10 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Blamish blue shell (pointed) was trading on the Grand Exchange at 10,000 GP (high) and 1,769 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 8,031 GP per item, or 104,403,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 10,055 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">14 October 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">10 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">3361</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Blamish blue shell (pointed) price history</h3>
+            <p class="mb-4">Over the last 30 days Blamish blue shell (pointed) rose sharply (+47%), from about 1,355 GP to 1,991 GP, trading between 1,403 GP and 7,256 GP with a 30-day average of 1,784 GP. In the past week it rose (+21%). The Wiki's price data logged about 46 traded a day. The price has swung by 81% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Blamish blue shell (pointed)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,742</td>
+                        <td class="col-high">2,240</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,501</td>
+                        <td class="col-high">2,301</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,049</td>
+                        <td class="col-high">7,256</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,861</td>
+                        <td class="col-high">3,013</td>
+                        <td class="col-volume">157</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,835</td>
+                        <td class="col-high">1,798</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,501</td>
+                        <td class="col-high">1,785</td>
+                        <td class="col-volume">20</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,501</td>
+                        <td class="col-high">1,793</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Blamish blue shell (pointed) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Blamish blue shell (pointed) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Blamish blue shell (pointed)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1,769</td>
+                        <td class="col-high">10,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/blamish-blue-shell-round" class="text-accent hover:underline">Blamish blue shell (round)</a></th>
+                        <td class="col-low">4,129</td>
+                        <td class="col-high">12,332</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Blamish blue shell (pointed) worth in OSRS?</h4>
+                    <p class="text-secondary">Blamish blue shell (pointed) last traded at 10,000 GP (instant buy) and 1,769 GP (instant sell). Its average over the last 30 days was 1,784 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Blamish blue shell (pointed)?</h4>
+                    <p class="text-secondary">You can buy 13,000 Blamish blue shell (pointed) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 22,997,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Blamish blue shell (pointed) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 90 GP, but buying one costs 10,000 GP plus 145 GP for a nature rune, a loss of 10,055 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/blamish-bark-shell" class="text-accent hover:underline">Blamish bark shell</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

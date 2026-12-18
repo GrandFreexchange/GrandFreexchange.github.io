@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Tecu salamander","item":"https://osrs.lol/items/tecu-salamander"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Tecu Salamander OSRS Price & Trends","url":"https://osrs.lol/items/tecu-salamander","description":"Tecu salamander OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. I thought this would be slimier.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/28834.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Tecu salamander worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Tecu salamander last traded at 241,474 GP (instant buy) and 194,539 GP (instant sell). Its average over the last 30 days was 207,463 GP."}},{"@type":"Question","name":"What is the GE buy limit for Tecu salamander?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Tecu salamander every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 24,317,375 GP."}},{"@type":"Question","name":"Is Tecu salamander worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 241,474 GP plus 145 GP for a nature rune, a loss of 241,499 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Tecu salamander</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="245510" data-target="sell">245,510 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="207000" data-target="buy">207,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="241474" data-target="sell">241,474 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="194539" data-target="buy">194,539 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">33,600 GP (16.23%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">33,600 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">42,106 GP (21.64%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">42,106 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">16</span>
+                    <span class="font-bold text-primary">4</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Tecu salamander</h2>
             <p class="text-secondary italic mb-4">“I thought this would be slimier.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Tecu salamander was trading on the Grand Exchange at 245,510 GP (high) and 207,000 GP (low), with 16 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 33,600 GP per item, or 4,200,000 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 245,528 GP after paying for the nature rune.</p>
+            <p class="mb-4">Tecu salamander is a members-only two-handed weapon (salamander) with no level requirement to equip. It was added to the game on 20 March 2024 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Tecu salamander was trading on the Grand Exchange at 241,474 GP (high) and 194,539 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 42,106 GP per item, or 5,263,250 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 241,499 GP after paying for the nature rune. By GP traded in the last 24 hours (about 872,026 GP), Tecu salamander ranks #1,553 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 March 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">28834</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Tecu salamander price history</h3>
+            <p class="mb-4">Over the last 30 days Tecu salamander rose (+9.1%), from about 186,394 GP to 203,412 GP, trading between 161,032 GP and 346,422 GP with a 30-day average of 207,463 GP. In the past week it fell (-22%). The Wiki's price data logged about 114 traded a day. The price has swung by 54% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Tecu salamander</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">190,287</td>
+                        <td class="col-high">216,537</td>
+                        <td class="col-volume">67</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">186,576</td>
+                        <td class="col-high">208,696</td>
+                        <td class="col-volume">117</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">216,936</td>
+                        <td class="col-high">240,576</td>
+                        <td class="col-volume">114</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">204,692</td>
+                        <td class="col-high">230,218</td>
+                        <td class="col-volume">158</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">244,067</td>
+                        <td class="col-high">265,089</td>
+                        <td class="col-volume">113</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">230,474</td>
+                        <td class="col-high">255,729</td>
+                        <td class="col-volume">96</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">240,636</td>
+                        <td class="col-high">280,120</td>
+                        <td class="col-volume">123</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+77</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+87</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+91</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Tecu salamander worth in OSRS?</h4>
+                    <p class="text-secondary">Tecu salamander last traded at 241,474 GP (instant buy) and 194,539 GP (instant sell). Its average over the last 30 days was 207,463 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Tecu salamander?</h4>
+                    <p class="text-secondary">You can buy 125 Tecu salamander every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 24,317,375 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Tecu salamander worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 241,474 GP plus 145 GP for a nature rune, a loss of 241,499 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/red-salamander" class="text-accent hover:underline">Red salamander</a></li>
@@ -870,6 +1030,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

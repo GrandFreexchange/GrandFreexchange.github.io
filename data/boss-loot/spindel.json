@@ -1,0 +1,563 @@
+{
+ "name": "Spindel",
+ "page": "Spindel",
+ "fetched": "2026-12-18",
+ "combat": 302,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Spindel",
+   "kph": 60,
+   "perKill": true,
+   "wikiProfitPerHour": 3934654,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Strength",
+     "level": "80+"
+    },
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Blighted super restore(4)",
+     "qty": 18,
+     "perHour": true,
+     "ge": true,
+     "value": 3754
+    },
+    {
+     "name": "Blighted manta ray",
+     "qty": 80,
+     "perHour": true,
+     "ge": true,
+     "value": 140
+    },
+    {
+     "name": "Revenant ether",
+     "qty": 1200,
+     "perHour": true,
+     "ge": true,
+     "value": 175
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Mithril dart",
+     "qty": 300,
+     "perHour": true,
+     "ge": true,
+     "value": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dragon pickaxe",
+     "qty": 0.0027932960893855,
+     "perHour": false,
+     "ge": true,
+     "value": 542753
+    },
+    {
+     "name": "Dragon 2h sword",
+     "qty": 0.0027932960893855,
+     "perHour": false,
+     "ge": true,
+     "value": 129298
+    },
+    {
+     "name": "Treasonous ring",
+     "qty": 0.0013966480446927,
+     "perHour": false,
+     "ge": true,
+     "value": 61135
+    },
+    {
+     "name": "Voidwaker gem",
+     "qty": 0.0010964912280702,
+     "perHour": false,
+     "ge": true,
+     "value": 28763422
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.09375,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Diamond bolts (e)",
+     "qty": 2.34375,
+     "perHour": false,
+     "ge": true,
+     "value": 118
+    },
+    {
+     "name": "Rune knife",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 78
+    },
+    {
+     "name": "Death rune",
+     "qty": 12.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 8.203125,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 0.140625,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 0.5625,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Gold ore",
+     "qty": 8.4375,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Supercompost",
+     "qty": 1.875,
+     "perHour": false,
+     "ge": true,
+     "value": 15
+    },
+    {
+     "name": "Magic logs",
+     "qty": 2.34375,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Limpwurt root",
+     "qty": 0.703125,
+     "perHour": false,
+     "ge": true,
+     "value": 198
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 6.25,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Red spiders' eggs",
+     "qty": 5.859375,
+     "perHour": false,
+     "ge": true,
+     "value": 141
+    },
+    {
+     "name": "Unicorn horn",
+     "qty": 0.46875,
+     "perHour": false,
+     "ge": true,
+     "value": 1719
+    },
+    {
+     "name": "Uncut dragonstone",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 12548
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.46875,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Dark crab",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 971
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.1171875,
+     "perHour": false,
+     "ge": true,
+     "value": 8356
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.140625,
+     "perHour": false,
+     "ge": true,
+     "value": 8511
+    },
+    {
+     "name": "Coins",
+     "qty": 2296.875,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 1.3671875,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Fangs of Venenatis",
+     "qty": 0.0016181229773463,
+     "perHour": false,
+     "ge": true,
+     "value": 56501
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 9.84375,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Blighted anglerfish",
+     "qty": 0.50925925925926,
+     "perHour": false,
+     "ge": true,
+     "value": 74
+    },
+    {
+     "name": "Blighted karambwan",
+     "qty": 0.50925925925926,
+     "perHour": false,
+     "ge": true,
+     "value": 41
+    },
+    {
+     "name": "Blighted super restore(4)",
+     "qty": 0.32407407407407,
+     "perHour": false,
+     "ge": true,
+     "value": 3679
+    },
+    {
+     "name": "Ranging potion(2)",
+     "qty": 0.23148148148148,
+     "perHour": false,
+     "ge": true,
+     "value": 1031
+    },
+    {
+     "name": "Super combat potion(2)",
+     "qty": 0.23148148148148,
+     "perHour": false,
+     "ge": true,
+     "value": 5510
+    },
+    {
+     "name": "Strange fruit",
+     "qty": 0.2,
+     "perHour": false,
+     "ge": true,
+     "value": 441
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Big bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon 2h sword",
+   "rate": 0.002793296089385475,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon pickaxe",
+   "rate": 0.002793296089385475,
+   "rolls": 1
+  },
+  {
+   "item": "Fangs of Venenatis",
+   "rate": 0.0016181229773462784,
+   "rolls": 1
+  },
+  {
+   "item": "Treasonous ring",
+   "rate": 0.0013966480446927375,
+   "rolls": 1
+  },
+  {
+   "item": "Voidwaker gem",
+   "rate": 0.0010964912280701754,
+   "rolls": 1
+  },
+  {
+   "item": "Dark crab",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(4)",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune knife",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune pickaxe",
+   "rate": 0.09375,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Diamond bolts (e)",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.046875,
+   "rolls": 1
+  },
+  {
+   "item": "Magic logs",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Limpwurt root",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Red spiders' eggs",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut dragonstone",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy snapdragon",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Unicorn horn",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.1640625,
+   "rolls": 1
+  },
+  {
+   "item": "Supercompost",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Antidote++(4)",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Dark fishing bait",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Palm tree seed",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted anglerfish",
+   "rate": 0.09259259259259259,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted karambwan",
+   "rate": 0.09259259259259259,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted super restore(3)",
+   "rate": 0.09259259259259259,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted super restore(4)",
+   "rate": 0.09259259259259259,
+   "rolls": 1
+  },
+  {
+   "item": "Ranging potion(2)",
+   "rate": 0.09259259259259259,
+   "rolls": 1
+  },
+  {
+   "item": "Super combat potion(2)",
+   "rate": 0.09259259259259259,
+   "rolls": 1
+  },
+  {
+   "item": "Looting bag",
+   "rate": 0.3333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Strange fruit",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.016666666666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Venenatis spiderling",
+   "rate": 0.00035714285714285714,
+   "rolls": 1
+  },
+  {
+   "item": "Larran's key",
+   "rate": 0.017241379310344827,
+   "rolls": 1
+  },
+  {
+   "item": "Slayer's enchantment",
+   "rate": 0.03333333333333333,
+   "rolls": 1
+  }
+ ]
+}

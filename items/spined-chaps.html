@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Spined chaps","item":"https://osrs.lol/items/spined-chaps"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Spined Chaps OSRS Price & Trends","url":"https://osrs.lol/items/spined-chaps","description":"Spined chaps OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/6135.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Spined chaps worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Spined chaps last traded at 25,000 GP (instant buy) and 16,952 GP (instant sell). Its average over the last 30 days was 17,158 GP."}},{"@type":"Question","name":"What is the GE buy limit for Spined chaps?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Spined chaps every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,186,640 GP."}},{"@type":"Question","name":"Is Spined chaps worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 2,340 GP, but buying one costs 25,000 GP plus 145 GP for a nature rune, a loss of 22,805 GP. It becomes worth alching below 2,195 GP."}},{"@type":"Question","name":"What do you need to wear Spined chaps?","acceptedAnswer":{"@type":"Answer","text":"Spined chaps needs 40 Defence and 40 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Spined chaps</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="19716" data-target="sell">19,716 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="25000" data-target="sell">25,000 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="16952" data-target="buy">16,952 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">2,370 GP (13.98%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,370 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">7,548 GP (44.53%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">7,548 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">14</span>
+                    <span class="font-bold text-primary">5</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Spined chaps</h2>
             <p class="text-secondary italic mb-4">“Stylish leg armour for rangers with a lingering smell of raw fish...”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Spined chaps was trading on the Grand Exchange at 19,716 GP (high) and 16,952 GP (low), with 14 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,370 GP per item, or 165,900 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 17,514 GP after paying for the nature rune.</p>
+            <p class="mb-4">Spined chaps is a members-only legs-slot item that needs 40 Defence and 40 Ranged to equip. It was added to the game on 1 August 2005 and weighs 5.443 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Spined chaps was trading on the Grand Exchange at 25,000 GP (high) and 16,952 GP (low), with 5 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 7,548 GP per item, or 528,360 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 22,805 GP after paying for the nature rune. By GP traded in the last 24 hours (about 104,880 GP), Spined chaps ranks #2,230 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">1 August 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">5.443 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">6135</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Spined chaps price history</h3>
+            <p class="mb-4">Over the last 30 days Spined chaps rose sharply (+95%), from about 10,280 GP to 20,034 GP, trading between 5,901 GP and 25,770 GP with a 30-day average of 17,158 GP. In the past week it rose slightly (+3.3%). The Wiki's price data logged about 111 traded a day. The price has swung by 77% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Spined chaps</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">17,208</td>
+                        <td class="col-high">22,859</td>
+                        <td class="col-volume">98</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">17,499</td>
+                        <td class="col-high">22,854</td>
+                        <td class="col-volume">92</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">17,327</td>
+                        <td class="col-high">22,973</td>
+                        <td class="col-volume">97</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">18,998</td>
+                        <td class="col-high">25,770</td>
+                        <td class="col-volume">139</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">17,337</td>
+                        <td class="col-high">22,772</td>
+                        <td class="col-volume">131</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">16,972</td>
+                        <td class="col-high">20,087</td>
+                        <td class="col-volume">106</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">16,955</td>
+                        <td class="col-high">21,831</td>
+                        <td class="col-volume">95</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+8</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+22</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+16</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+24</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+8</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+22</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Defence and 40 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Spined chaps worth in OSRS?</h4>
+                    <p class="text-secondary">Spined chaps last traded at 25,000 GP (instant buy) and 16,952 GP (instant sell). Its average over the last 30 days was 17,158 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Spined chaps?</h4>
+                    <p class="text-secondary">You can buy 70 Spined chaps every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,186,640 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Spined chaps worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 2,340 GP, but buying one costs 25,000 GP plus 145 GP for a nature rune, a loss of 22,805 GP. It becomes worth alching below 2,195 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Spined chaps?</h4>
+                    <p class="text-secondary">Spined chaps needs 40 Defence and 40 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/spined-boots" class="text-accent hover:underline">Spined boots</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Demonic trident ornament kit","item":"https://osrs.lol/items/demonic-trident-ornament-kit"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Demonic Trident Ornament Kit OSRS Price & Trends","url":"https://osrs.lol/items/demonic-trident-ornament-kit","description":"Demonic trident ornament kit OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33311.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Demonic trident ornament kit worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Demonic trident ornament kit last traded at 735,594 GP (instant buy) and 646,351 GP (instant sell). Its average over the last 30 days was 704,923 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Demonic trident ornament kit</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="750169" data-target="sell">750,169 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="730000" data-target="buy">730,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="735594" data-target="sell">735,594 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="646351" data-target="buy">646,351 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">5,166 GP (0.71%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5,166 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">74,532 GP (11.53%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">74,532 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Demonic trident ornament kit</h2>
             <p class="text-secondary italic mb-4">“Used on a Trident of the Seas or Swamp, to decorate it in the style of Leagues VI: Demonic Pacts.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Demonic trident ornament kit was trading on the Grand Exchange at 750,169 GP (high) and 730,000 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5,166 GP per item.</p>
+            <p class="mb-4">Demonic trident ornament kit is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Demonic trident ornament kit was trading on the Grand Exchange at 735,594 GP (high) and 646,351 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 74,532 GP per item. By GP traded in the last 24 hours (about 690,973 GP), Demonic trident ornament kit ranks #1,623 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,73 @@
                     <dd class="font-bold text-primary">33311</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Demonic trident ornament kit price history</h3>
+            <p class="mb-4">Over the last 30 days Demonic trident ornament kit rose slightly (+7.5%), from about 628,382 GP to 675,512 GP, trading between 432,349 GP and 983,584 GP with a 30-day average of 704,923 GP. In the past week it fell (-21%). The Wiki's price data logged about 43 traded a day. The price has swung by 56% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Demonic trident ornament kit</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">625,323</td>
+                        <td class="col-high">725,700</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">723,931</td>
+                        <td class="col-high">787,465</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">659,066</td>
+                        <td class="col-high">820,707</td>
+                        <td class="col-volume">31</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">773,828</td>
+                        <td class="col-high">877,866</td>
+                        <td class="col-volume">48</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">767,481</td>
+                        <td class="col-high">855,867</td>
+                        <td class="col-volume">66</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">715,612</td>
+                        <td class="col-high">848,238</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">826,778</td>
+                        <td class="col-high">879,229</td>
+                        <td class="col-volume">46</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Demonic trident ornament kit worth in OSRS?</h4>
+                    <p class="text-secondary">Demonic trident ornament kit last traded at 735,594 GP (instant buy) and 646,351 GP (instant sell). Its average over the last 30 days was 704,923 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/demonic-tallow" class="text-accent hover:underline">Demonic tallow</a></li>
@@ -876,6 +987,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

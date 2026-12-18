@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Climbing boots (g)","item":"https://osrs.lol/items/climbing-boots-g"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Climbing Boots (g) OSRS Price & Trends","url":"https://osrs.lol/items/climbing-boots-g","description":"Climbing boots (g) OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. Boots made for climbing. Nice trim!","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23413.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Climbing boots (g) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Climbing boots (g) last traded at 45,358 GP (instant buy) and 43,000 GP (instant sell). Its average over the last 30 days was 45,691 GP."}},{"@type":"Question","name":"What is the GE buy limit for Climbing boots (g)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Climbing boots (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 172,000 GP."}},{"@type":"Question","name":"Is Climbing boots (g) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 45,000 GP, but buying one costs 45,358 GP plus 145 GP for a nature rune, a loss of 503 GP. It becomes worth alching below 44,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Climbing boots (g)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="45000" data-target="sell">45,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="45358" data-target="sell">45,358 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="43000" data-target="buy">43,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,100 GP (2.56%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,100 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,451 GP (3.37%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,451 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">15</span>
+                    <span class="font-bold text-primary">13</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Climbing boots (g)</h2>
             <p class="text-secondary italic mb-4">“Boots made for climbing. Nice trim!”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Climbing boots (g) was trading on the Grand Exchange at 45,000 GP (high) and 43,000 GP (low), with 15 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,100 GP per item, or 4,400 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Climbing boots (g) is a members-only feet-slot item with no level requirement to equip. It was added to the game on 11 April 2019 and weighs 0.34 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Climbing boots (g) was trading on the Grand Exchange at 45,358 GP (high) and 43,000 GP (low), with 13 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,451 GP per item, or 5,804 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 503 GP after paying for the nature rune. By GP traded in the last 24 hours (about 574,327 GP), Climbing boots (g) ranks #1,679 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 April 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.34 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23413</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Climbing boots (g) price history</h3>
+            <p class="mb-4">Over the last 30 days Climbing boots (g) fell slightly (-4.9%), from about 46,889 GP to 44,611 GP, trading between 42,736 GP and 48,695 GP with a 30-day average of 45,691 GP. In the past week it held steady (-1.7%). The Wiki's price data logged about 101 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Climbing boots (g)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">43,688</td>
+                        <td class="col-high">45,534</td>
+                        <td class="col-volume">93</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">44,539</td>
+                        <td class="col-high">46,831</td>
+                        <td class="col-volume">79</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">42,748</td>
+                        <td class="col-high">46,954</td>
+                        <td class="col-volume">129</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">43,986</td>
+                        <td class="col-high">47,860</td>
+                        <td class="col-volume">111</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">44,177</td>
+                        <td class="col-high">47,031</td>
+                        <td class="col-volume">90</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">44,214</td>
+                        <td class="col-high">47,847</td>
+                        <td class="col-volume">90</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">43,262</td>
+                        <td class="col-high">47,467</td>
+                        <td class="col-volume">81</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Climbing boots (g) comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Climbing boots (g) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/climbing-boots" class="text-accent hover:underline">Climbing boots</a></th>
+                        <td class="col-low">565</td>
+                        <td class="col-high">700</td>
+                        
+                        <td class="col-volume">1,771</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Climbing boots (g)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">43,000</td>
+                        <td class="col-high">45,358</td>
+                        
+                        <td class="col-volume">13</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Climbing boots (g) worth in OSRS?</h4>
+                    <p class="text-secondary">Climbing boots (g) last traded at 45,358 GP (instant buy) and 43,000 GP (instant sell). Its average over the last 30 days was 45,691 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Climbing boots (g)?</h4>
+                    <p class="text-secondary">You can buy 4 Climbing boots (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 172,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Climbing boots (g) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 45,000 GP, but buying one costs 45,358 GP plus 145 GP for a nature rune, a loss of 503 GP. It becomes worth alching below 44,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/climbing-boots" class="text-accent hover:underline">Climbing boots</a></li>
@@ -876,6 +1068,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

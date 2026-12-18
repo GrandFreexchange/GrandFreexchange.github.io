@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Superantipoison(1)","item":"https://osrs.lol/items/superantipoison-1"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Superantipoison(1) OSRS Price & Trends","url":"https://osrs.lol/items/superantipoison-1","description":"Superantipoison(1) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. 1 dose of super antipoison potion.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/185.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Superantipoison(1) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Superantipoison(1) last traded at 700 GP (instant buy) and 465 GP (instant sell). Its average over the last 30 days was 755 GP."}},{"@type":"Question","name":"What is the GE buy limit for Superantipoison(1)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Superantipoison(1) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 930,000 GP."}},{"@type":"Question","name":"Is Superantipoison(1) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 86 GP, but buying one costs 700 GP plus 145 GP for a nature rune, a loss of 759 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="700" data-target="sell">700 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="489" data-target="buy">489 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="465" data-target="buy">465 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">197 GP (40.29%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">197 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">221 GP (47.53%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">221 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">49</span>
+                    <span class="font-bold text-primary">408</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Superantipoison(1)</h2>
             <p class="text-secondary italic mb-4">“1 dose of super antipoison potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Superantipoison(1) was trading on the Grand Exchange at 700 GP (high) and 489 GP (low), with 49 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 197 GP per item, or 394,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 752 GP after paying for the nature rune.</p>
+            <p class="mb-4">Superantipoison(1) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 February 2002 and weighs 0.02 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Superantipoison(1) was trading on the Grand Exchange at 700 GP (high) and 465 GP (low), with 408 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 221 GP per item, or 442,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 759 GP after paying for the nature rune. By GP traded in the last 24 hours (about 237,660 GP), Superantipoison(1) ranks #1,942 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.02 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">185</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Superantipoison(1) price history</h3>
+            <p class="mb-4">Over the last 30 days Superantipoison(1) fell sharply (-31%), from about 889 GP to 609 GP, trading between 275 GP and 8,105 GP with a 30-day average of 755 GP. In the past week it rose sharply (+50%). The Wiki's price data logged about 429 traded a day. The price has swung by 97% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Superantipoison(1)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">518</td>
+                        <td class="col-high">700</td>
+                        <td class="col-volume">417</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">500</td>
+                        <td class="col-high">700</td>
+                        <td class="col-volume">570</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">493</td>
+                        <td class="col-high">699</td>
+                        <td class="col-volume">292</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">489</td>
+                        <td class="col-high">698</td>
+                        <td class="col-volume">258</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">489</td>
+                        <td class="col-high">776</td>
+                        <td class="col-volume">879</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">491</td>
+                        <td class="col-high">777</td>
+                        <td class="col-volume">706</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">305</td>
+                        <td class="col-high">508</td>
+                        <td class="col-volume">1,594</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Superantipoison(1) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Superantipoison(2) at 299 GP a dose, against 465 GP for Superantipoison(1). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Superantipoison(1) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Superantipoison(1)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">465</td>
+                        <td class="col-high">700</td>
+                        <td class="col-margin">465</td>
+                        <td class="col-volume">408</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/superantipoison-2" class="text-accent hover:underline">Superantipoison(2)</a></th>
+                        <td class="col-low">598</td>
+                        <td class="col-high">763</td>
+                        <td class="col-margin">299</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/superantipoison-3" class="text-accent hover:underline">Superantipoison(3)</a></th>
+                        <td class="col-low">1,177</td>
+                        <td class="col-high">1,273</td>
+                        <td class="col-margin">392</td>
+                        <td class="col-volume">1,266</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/superantipoison-4" class="text-accent hover:underline">Superantipoison(4)</a></th>
+                        <td class="col-low">1,689</td>
+                        <td class="col-high">1,917</td>
+                        <td class="col-margin">422</td>
+                        <td class="col-volume">746</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Superantipoison(1) worth in OSRS?</h4>
+                    <p class="text-secondary">Superantipoison(1) last traded at 700 GP (instant buy) and 465 GP (instant sell). Its average over the last 30 days was 755 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Superantipoison(1)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Superantipoison(1) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 930,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Superantipoison(1) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 86 GP, but buying one costs 700 GP plus 145 GP for a nature rune, a loss of 759 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/superantipoison-2" class="text-accent hover:underline">Superantipoison(2)</a></li>
@@ -869,6 +1042,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

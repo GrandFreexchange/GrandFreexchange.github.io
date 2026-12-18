@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bagged oak tree","item":"https://osrs.lol/items/bagged-oak-tree"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bagged Oak Tree OSRS Price & Trends","url":"https://osrs.lol/items/bagged-oak-tree","description":"Bagged oak tree OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. You can plant this in your garden.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/8421.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bagged oak tree worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bagged oak tree last traded at 7,350 GP (instant buy) and 6,380 GP (instant sell). Its average over the last 30 days was 6,846 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bagged oak tree?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Bagged oak tree every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 63,800,000 GP."}},{"@type":"Question","name":"Is Bagged oak tree worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 7,350 GP plus 145 GP for a nature rune, a loss of 4,495 GP. It becomes worth alching below 2,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3</span>
+                    <span class="font-bold text-primary">558</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bagged oak tree</h2>
             <p class="text-secondary italic mb-4">“You can plant this in your garden.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bagged oak tree was trading on the Grand Exchange at 7,350 GP (high) and 6,380 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 823 GP per item, or 8,230,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 4,488 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bagged oak tree is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 31 May 2006 and weighs 10 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Bagged oak tree was trading on the Grand Exchange at 7,350 GP (high) and 6,380 GP (low), with 558 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 823 GP per item, or 8,230,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 4,495 GP after paying for the nature rune. By GP traded in the last 24 hours (about 3,830,670 GP), Bagged oak tree ranks #1,086 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">31 May 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">10 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">8421</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bagged oak tree price history</h3>
+            <p class="mb-4">Over the last 30 days Bagged oak tree fell (-14%), from about 7,948 GP to 6,831 GP, trading between 6,223 GP and 8,676 GP with a 30-day average of 6,846 GP. In the past week it fell slightly (-2.1%). The Wiki's price data logged about 2,129 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bagged oak tree</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">6,385</td>
+                        <td class="col-high">7,277</td>
+                        <td class="col-volume">1,705</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">6,409</td>
+                        <td class="col-high">7,089</td>
+                        <td class="col-volume">1,840</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">6,373</td>
+                        <td class="col-high">6,507</td>
+                        <td class="col-volume">1,914</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">6,390</td>
+                        <td class="col-high">7,039</td>
+                        <td class="col-volume">1,903</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">6,371</td>
+                        <td class="col-high">7,345</td>
+                        <td class="col-volume">1,568</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">6,757</td>
+                        <td class="col-high">7,023</td>
+                        <td class="col-volume">1,188</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">6,561</td>
+                        <td class="col-high">7,397</td>
+                        <td class="col-volume">1,876</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bagged oak tree worth in OSRS?</h4>
+                    <p class="text-secondary">Bagged oak tree last traded at 7,350 GP (instant buy) and 6,380 GP (instant sell). Its average over the last 30 days was 6,846 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bagged oak tree?</h4>
+                    <p class="text-secondary">You can buy 10,000 Bagged oak tree every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 63,800,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bagged oak tree worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 7,350 GP plus 145 GP for a nature rune, a loss of 4,495 GP. It becomes worth alching below 2,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bagged-nice-tree" class="text-accent hover:underline">Bagged nice tree</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

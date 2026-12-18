@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Spined gloves","item":"https://osrs.lol/items/spined-gloves"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Spined Gloves OSRS Price & Trends","url":"https://osrs.lol/items/spined-gloves","description":"Spined gloves OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/6149.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Spined gloves worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Spined gloves last traded at 7,401 GP (instant buy) and 7,500 GP (instant sell). Its average over the last 30 days was 33,560 GP."}},{"@type":"Question","name":"What is the GE buy limit for Spined gloves?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Spined gloves every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 937,500 GP."}},{"@type":"Question","name":"Is Spined gloves worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 390 GP, but buying one costs 7,401 GP plus 145 GP for a nature rune, a loss of 7,156 GP. It becomes worth alching below 245 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="7401" data-target="sell">7,401 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2586" data-target="buy">2,586 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="7500" data-target="buy">7,500 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">4,667 GP (180.47%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4,667 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-247 GP (-3.29%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-247 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Spined gloves</h2>
             <p class="text-secondary italic mb-4">“Fremennik gloves stitched together from spined dagannoth hide.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Spined gloves was trading on the Grand Exchange at 7,401 GP (high) and 2,586 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,667 GP per item, or 583,375 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 7,149 GP after paying for the nature rune.</p>
+            <p class="mb-4">Spined gloves is a members-only hands-slot item with no level requirement to equip. It was added to the game on 1 August 2005 and weighs 3.175 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Spined gloves was trading on the Grand Exchange at 7,401 GP (high) and 7,500 GP (low), with 1 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 7,156 GP after paying for the nature rune. By GP traded in the last 24 hours (about 7,451 GP), Spined gloves ranks #3,056 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">1 August 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3.175 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">6149</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Spined gloves price history</h3>
+            <p class="mb-4">Over the last 30 days Spined gloves fell sharply (-56%), from about 10,620 GP to 4,644 GP, trading between 2,586 GP and 889,000 GP with a 30-day average of 33,560 GP. In the past week it fell sharply (-62%). The Wiki's price data logged about 9 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Spined gloves</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,586</td>
+                        <td class="col-high">6,701</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">11,598</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">15,498</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">12,555</td>
+                        <td class="col-high">12,354</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">22,685</td>
+                        <td class="col-high">306,432</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">13,055</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">12,208</td>
+                        <td class="col-high">12,354</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Spined gloves worth in OSRS?</h4>
+                    <p class="text-secondary">Spined gloves last traded at 7,401 GP (instant buy) and 7,500 GP (instant sell). Its average over the last 30 days was 33,560 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Spined gloves?</h4>
+                    <p class="text-secondary">You can buy 125 Spined gloves every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 937,500 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Spined gloves worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 390 GP, but buying one costs 7,401 GP plus 145 GP for a nature rune, a loss of 7,156 GP. It becomes worth alching below 245 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/spined-chaps" class="text-accent hover:underline">Spined chaps</a></li>
@@ -876,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

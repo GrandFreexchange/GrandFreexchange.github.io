@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Contract of Glyphic Attenuation","item":"https://osrs.lol/items/contract-of-glyphic-attenuation"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Contract Of Glyphic Attenuation OSRS Price & Trends","url":"https://osrs.lol/items/contract-of-glyphic-attenuation","description":"Contract of Glyphic Attenuation OSRS GE price: live high and low prices, margin after tax, buy limit (50) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30810.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Contract of Glyphic Attenuation worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Contract of Glyphic Attenuation last traded at 82,000 GP (instant buy) and 65,272 GP (instant sell). Its average over the last 30 days was 62,490 GP."}},{"@type":"Question","name":"What is the GE buy limit for Contract of Glyphic Attenuation?","acceptedAnswer":{"@type":"Answer","text":"You can buy 50 Contract of Glyphic Attenuation every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,263,600 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Contract of Glyphic Attenuation</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="86361" data-target="sell">86,361 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="75000" data-target="buy">75,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="82000" data-target="sell">82,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="65272" data-target="buy">65,272 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">9,634 GP (12.85%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9,634 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">15,088 GP (23.12%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">15,088 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">333</span>
+                    <span class="font-bold text-primary">85</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Contract of Glyphic Attenuation</h2>
             <p class="text-secondary italic mb-4">“A contract issued by Yama. Present it to him to discuss some new terms.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Contract of Glyphic Attenuation was trading on the Grand Exchange at 86,361 GP (high) and 75,000 GP (low), with 333 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9,634 GP per item, or 481,700 GP for a full buy limit of 50.</p>
+            <p class="mb-4">Contract of Glyphic Attenuation is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Contract of Glyphic Attenuation was trading on the Grand Exchange at 82,000 GP (high) and 65,272 GP (low), with 85 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 15,088 GP per item, or 754,400 GP for a full buy limit of 50. By GP traded in the last 24 hours (about 6,259,060 GP), Contract of Glyphic Attenuation ranks #951 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">30810</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Contract of Glyphic Attenuation price history</h3>
+            <p class="mb-4">Over the last 30 days Contract of Glyphic Attenuation rose sharply (+60%), from about 46,559 GP to 74,335 GP, trading between 44,510 GP and 83,786 GP with a 30-day average of 62,490 GP. In the past week it fell slightly (-2.2%). The Wiki's price data logged about 1,199 traded a day. The price has swung by 47% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Contract of Glyphic Attenuation</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">69,951</td>
+                        <td class="col-high">78,719</td>
+                        <td class="col-volume">1,499</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">66,387</td>
+                        <td class="col-high">73,071</td>
+                        <td class="col-volume">1,618</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">62,146</td>
+                        <td class="col-high">65,498</td>
+                        <td class="col-volume">1,379</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">62,898</td>
+                        <td class="col-high">68,032</td>
+                        <td class="col-volume">1,438</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">67,498</td>
+                        <td class="col-high">72,945</td>
+                        <td class="col-volume">1,851</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">62,089</td>
+                        <td class="col-high">68,471</td>
+                        <td class="col-volume">1,381</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">72,448</td>
+                        <td class="col-high">79,590</td>
+                        <td class="col-volume">1,254</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Contract of Glyphic Attenuation worth in OSRS?</h4>
+                    <p class="text-secondary">Contract of Glyphic Attenuation last traded at 82,000 GP (instant buy) and 65,272 GP (instant sell). Its average over the last 30 days was 62,490 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Contract of Glyphic Attenuation?</h4>
+                    <p class="text-secondary">You can buy 50 Contract of Glyphic Attenuation every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,263,600 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/contract-of-forfeit-breath" class="text-accent hover:underline">Contract of Forfeit Breath</a></li>
@@ -872,6 +987,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

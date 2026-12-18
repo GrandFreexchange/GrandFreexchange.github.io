@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Target teleport","item":"https://osrs.lol/items/target-teleport"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Target Teleport OSRS Price & Trends","url":"https://osrs.lol/items/target-teleport","description":"Target teleport OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A teleport to your target.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24336.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Target teleport worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Target teleport last traded at 2,614 GP (instant buy) and 1,951 GP (instant sell). Its average over the last 30 days was 1,453 GP."}},{"@type":"Question","name":"Is Target teleport worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 2,614 GP plus 145 GP for a nature rune, a loss of 2,758 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2614" data-target="sell">2,614 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1950" data-target="buy">1,950 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1951" data-target="buy">1,951 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">612 GP (31.38%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">612 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">611 GP (31.32%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">611 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">251</span>
+                    <span class="font-bold text-primary">207</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Target teleport</h2>
             <p class="text-secondary italic mb-4">“A teleport to your target.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Target teleport was trading on the Grand Exchange at 2,614 GP (high) and 1,950 GP (low), with 251 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 612 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 2,751 GP after paying for the nature rune.</p>
+            <p class="mb-4">Target teleport is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 7 November 2019.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Target teleport was trading on the Grand Exchange at 2,614 GP (high) and 1,951 GP (low), with 207 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 611 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 2,758 GP after paying for the nature rune. By GP traded in the last 24 hours (about 472,478 GP), Target teleport ranks #1,741 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,89 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 November 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24336</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Target teleport price history</h3>
+            <p class="mb-4">Over the last 30 days Target teleport rose sharply (+56%), from about 1,399 GP to 2,184 GP, trading between 527 GP and 4,248 GP with a 30-day average of 1,453 GP. In the past week it rose (+21%). The Wiki's price data logged about 4,891 traded a day. The price has swung by 88% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Target teleport</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,022</td>
+                        <td class="col-high">2,346</td>
+                        <td class="col-volume">3,606</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,726</td>
+                        <td class="col-high">2,327</td>
+                        <td class="col-volume">3,286</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,748</td>
+                        <td class="col-high">2,899</td>
+                        <td class="col-volume">2,356</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,756</td>
+                        <td class="col-high">2,149</td>
+                        <td class="col-volume">1,247</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,619</td>
+                        <td class="col-high">1,808</td>
+                        <td class="col-volume">7,337</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,619</td>
+                        <td class="col-high">1,824</td>
+                        <td class="col-volume">11,007</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,615</td>
+                        <td class="col-high">2,008</td>
+                        <td class="col-volume">4,968</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Target teleport worth in OSRS?</h4>
+                    <p class="text-secondary">Target teleport last traded at 2,614 GP (instant buy) and 1,951 GP (instant sell). Its average over the last 30 days was 1,453 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Target teleport worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 2,614 GP plus 145 GP for a nature rune, a loss of 2,758 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/target-teleport-scroll" class="text-accent hover:underline">Target teleport scroll</a></li>
@@ -876,6 +999,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

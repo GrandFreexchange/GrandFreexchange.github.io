@@ -1,0 +1,494 @@
+{
+ "name": "Giant Mole",
+ "page": "Giant Mole",
+ "fetched": "2026-12-18",
+ "combat": 230,
+ "methods": [
+  {
+   "label": "Twisted bow",
+   "guide": "Killing the Giant Mole (Twisted bow)",
+   "kph": 85,
+   "perKill": true,
+   "wikiProfitPerHour": 1000013,
+   "intensity": "Low",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "85+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 1,
+     "perHour": true,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 20,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Amethyst arrow",
+     "qty": 200,
+     "perHour": true,
+     "ge": true,
+     "value": 131
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 197
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Mole claw",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 4076
+    },
+    {
+     "name": "Mole skin",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 3844
+    },
+    {
+     "name": "Immaculate mole skin",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": false,
+     "value": 26483.105263158
+    },
+    {
+     "name": "Yew logs",
+     "qty": 7.6335877862595,
+     "perHour": false,
+     "ge": true,
+     "value": 87
+    },
+    {
+     "name": "Law rune",
+     "qty": 0.57251908396947,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Death rune",
+     "qty": 0.16030534351145,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 2.175572519084,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Fire rune",
+     "qty": 8.8167938931298,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Air rune",
+     "qty": 16.030534351145,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Iron arrow",
+     "qty": 52.671755725191,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Rune med helm",
+     "qty": 0.0076335877862595,
+     "perHour": false,
+     "ge": true,
+     "value": 11068
+    },
+    {
+     "name": "Iron ore",
+     "qty": 1.5267175572519,
+     "perHour": false,
+     "ge": true,
+     "value": 61
+    },
+    {
+     "name": "Adamant longsword",
+     "qty": 0.076335877862595,
+     "perHour": false,
+     "ge": true,
+     "value": 1652
+    },
+    {
+     "name": "Mithril platebody",
+     "qty": 0.068702290076336,
+     "perHour": false,
+     "ge": true,
+     "value": 2705
+    },
+    {
+     "name": "Amulet of strength",
+     "qty": 0.053435114503817,
+     "perHour": false,
+     "ge": true,
+     "value": 1336
+    },
+    {
+     "name": "Mithril axe",
+     "qty": 0.015267175572519,
+     "perHour": false,
+     "ge": true,
+     "value": 175
+    },
+    {
+     "name": "Mithril battleaxe",
+     "qty": 0.0076335877862595,
+     "perHour": false,
+     "ge": true,
+     "value": 804
+    },
+    {
+     "name": "Shark",
+     "qty": 0.12213740458015,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Mithril bar",
+     "qty": 0.022900763358779,
+     "perHour": false,
+     "ge": true,
+     "value": 830
+    },
+    {
+     "name": "Oyster pearls",
+     "qty": 0.0076335877862595,
+     "perHour": false,
+     "ge": true,
+     "value": 552
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.022900763358779,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.030534351145038,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.045801526717557,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Big bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Mole claw",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Mole skin",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant longsword",
+   "rate": 0.07633587786259542,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril platebody",
+   "rate": 0.06870229007633588,
+   "rolls": 1
+  },
+  {
+   "item": "Amulet of strength",
+   "rate": 0.05343511450381679,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril axe",
+   "rate": 0.015267175572519083,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril battleaxe",
+   "rate": 0.007633587786259542,
+   "rolls": 1
+  },
+  {
+   "item": "Rune med helm",
+   "rate": 0.007633587786259542,
+   "rolls": 1
+  },
+  {
+   "item": "Air rune",
+   "rate": 0.15267175572519084,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.1450381679389313,
+   "rolls": 1
+  },
+  {
+   "item": "Fire rune",
+   "rate": 0.08396946564885496,
+   "rolls": 1
+  },
+  {
+   "item": "Iron arrow",
+   "rate": 0.07633587786259542,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.03816793893129771,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.022900763358778626,
+   "rolls": 1
+  },
+  {
+   "item": "Yew logs",
+   "rate": 0.07633587786259542,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "rate": 0.030534351145038167,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril bar",
+   "rate": 0.022900763358778626,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.022900763358778626,
+   "rolls": 1
+  },
+  {
+   "item": "Iron ore",
+   "rate": 0.015267175572519083,
+   "rolls": 1
+  },
+  {
+   "item": "Oyster pearls",
+   "rate": 0.007633587786259542,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.0050095180843602845,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.012643823492224048,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.005166089786640492,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.005166089786640492,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.006321512105695683,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0031607560528478414,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.0011927480916030535,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.0007156505621435166,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0007156505621435166,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0007156505621435166,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.00047709923664122136,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0011852975689546862,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.000790195257248066,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00023854961832061068,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00023854961832061068,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00024833368100048674,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.000395097628624033,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.0001241669946744776,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00009312521709816236,
+   "rolls": 1
+  },
+  {
+   "item": "Immaculate mole skin",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.013513513513513514,
+   "rolls": 1
+  },
+  {
+   "item": "Long bone",
+   "rate": 0.0025,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.002,
+   "rolls": 1
+  },
+  {
+   "item": "Baby Mole",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Curved bone",
+   "rate": 0.00019950124688279303,
+   "rolls": 1
+  }
+ ]
+}

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ring of stone","item":"https://osrs.lol/items/ring-of-stone"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ring Of Stone OSRS Price & Trends","url":"https://osrs.lol/items/ring-of-stone","description":"Ring of stone OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. An enchanted ring.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/6583.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ring of stone worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ring of stone last traded at 725,000 GP (instant buy) and 657,029 GP (instant sell). Its average over the last 30 days was 741,662 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ring of stone?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Ring of stone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 45,992,030 GP."}},{"@type":"Question","name":"Is Ring of stone worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 121,200 GP, but buying one costs 725,000 GP plus 145 GP for a nature rune, a loss of 603,945 GP. It becomes worth alching below 121,055 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ring of stone</h2>
             <p class="text-secondary italic mb-4">“An enchanted ring.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ring of stone was trading on the Grand Exchange at 725,000 GP (high) and 657,029 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 53,471 GP per item, or 3,742,970 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 603,938 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ring of stone is a members-only ring-slot item with no level requirement to equip. It was added to the game on 4 October 2005 and weighs 0.006 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Ring of stone was trading on the Grand Exchange at 725,000 GP (high) and 657,029 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 53,471 GP per item, or 3,742,970 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 603,945 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 October 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.006 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">6583</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ring of stone price history</h3>
+            <p class="mb-4">Over the last 30 days Ring of stone fell (-9.0%), from about 760,177 GP to 691,450 GP, trading between 636,542 GP and 814,145 GP with a 30-day average of 741,662 GP. In the past week it fell slightly (-6.7%). The Wiki's price data logged about 49 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ring of stone</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">656,205</td>
+                        <td class="col-high">726,695</td>
+                        <td class="col-volume">91</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">658,418</td>
+                        <td class="col-high">729,878</td>
+                        <td class="col-volume">52</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">664,201</td>
+                        <td class="col-high">742,023</td>
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">655,000</td>
+                        <td class="col-high">742,079</td>
+                        <td class="col-volume">17</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">636,542</td>
+                        <td class="col-high">744,433</td>
+                        <td class="col-volume">30</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">645,788</td>
+                        <td class="col-high">748,956</td>
+                        <td class="col-volume">30</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">724,922</td>
+                        <td class="col-high">756,863</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Ring of stone gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ring of stone worth in OSRS?</h4>
+                    <p class="text-secondary">Ring of stone last traded at 725,000 GP (instant buy) and 657,029 GP (instant sell). Its average over the last 30 days was 741,662 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ring of stone?</h4>
+                    <p class="text-secondary">You can buy 70 Ring of stone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 45,992,030 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ring of stone worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 121,200 GP, but buying one costs 725,000 GP plus 145 GP for a nature rune, a loss of 603,945 GP. It becomes worth alching below 121,055 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ring-of-returning-5" class="text-accent hover:underline">Ring of returning(5)</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

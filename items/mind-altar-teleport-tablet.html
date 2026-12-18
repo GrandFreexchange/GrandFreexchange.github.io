@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mind altar teleport (tablet)","item":"https://osrs.lol/items/mind-altar-teleport-tablet"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mind Altar Teleport (tablet) OSRS Price & Trends","url":"https://osrs.lol/items/mind-altar-teleport-tablet","description":"Mind altar teleport (tablet) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. A teleport to the Mind Altar.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19617.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mind altar teleport (tablet) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mind altar teleport (tablet) last traded at 3,924 GP (instant buy) and 3,233 GP (instant sell). Its average over the last 30 days was 3,974 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mind altar teleport (tablet)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Mind altar teleport (tablet) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 32,330,000 GP."}},{"@type":"Question","name":"Is Mind altar teleport (tablet) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 3,924 GP plus 145 GP for a nature rune, a loss of 4,068 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3924" data-target="sell">3,924 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3232" data-target="buy">3,232 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3233" data-target="buy">3,233 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">614 GP (19.00%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">614 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">613 GP (18.96%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">613 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">591</span>
+                    <span class="font-bold text-primary">175</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mind altar teleport (tablet)</h2>
             <p class="text-secondary italic mb-4">“A teleport to the Mind Altar.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mind altar teleport (tablet) was trading on the Grand Exchange at 3,924 GP (high) and 3,232 GP (low), with 591 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 614 GP per item, or 6,140,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 4,061 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mind altar teleport (tablet) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 12 May 2016.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Mind altar teleport (tablet) was trading on the Grand Exchange at 3,924 GP (high) and 3,233 GP (low), with 175 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 613 GP per item, or 6,130,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 4,068 GP after paying for the nature rune. By GP traded in the last 24 hours (about 626,238 GP), Mind altar teleport (tablet) ranks #1,654 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19617</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mind altar teleport (tablet) price history</h3>
+            <p class="mb-4">Over the last 30 days Mind altar teleport (tablet) fell sharply (-43%), from about 5,489 GP to 3,148 GP, trading between 2,939 GP and 6,189 GP with a 30-day average of 3,974 GP. In the past week it fell (-18%). The Wiki's price data logged about 10,001 traded a day. The price has swung by 53% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mind altar teleport (tablet)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,948</td>
+                        <td class="col-high">3,347</td>
+                        <td class="col-volume">11,597</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">3,587</td>
+                        <td class="col-high">3,735</td>
+                        <td class="col-volume">12,109</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">3,669</td>
+                        <td class="col-high">3,934</td>
+                        <td class="col-volume">9,244</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">3,654</td>
+                        <td class="col-high">3,952</td>
+                        <td class="col-volume">9,070</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">3,507</td>
+                        <td class="col-high">3,888</td>
+                        <td class="col-volume">7,926</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,646</td>
+                        <td class="col-high">3,859</td>
+                        <td class="col-volume">23,796</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,696</td>
+                        <td class="col-high">3,965</td>
+                        <td class="col-volume">7,768</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mind altar teleport (tablet) worth in OSRS?</h4>
+                    <p class="text-secondary">Mind altar teleport (tablet) last traded at 3,924 GP (instant buy) and 3,233 GP (instant sell). Its average over the last 30 days was 3,974 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mind altar teleport (tablet)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Mind altar teleport (tablet) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 32,330,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mind altar teleport (tablet) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 3,924 GP plus 145 GP for a nature rune, a loss of 4,068 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mind-bomb-4" class="text-accent hover:underline">Mind bomb(4)</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bronze med helm","item":"https://osrs.lol/items/bronze-med-helm"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bronze Med Helm OSRS Price & Trends","url":"https://osrs.lol/items/bronze-med-helm","description":"Bronze med helm OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. A medium sized helmet.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1139.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bronze med helm worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bronze med helm last traded at 50 GP (instant buy) and 45 GP (instant sell). Its average over the last 30 days was 94 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bronze med helm?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Bronze med helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,625 GP."}},{"@type":"Question","name":"Is Bronze med helm worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 14 GP, but buying one costs 50 GP plus 145 GP for a nature rune, a loss of 181 GP. Its alch value is less than a nature rune, so it never pays to alch."}},{"@type":"Question","name":"What do you need to wear Bronze med helm?","acceptedAnswer":{"@type":"Answer","text":"Bronze med helm needs 1 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">707</span>
+                    <span class="font-bold text-primary">589</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bronze med helm</h2>
             <p class="text-secondary italic mb-4">“A medium sized helmet.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bronze med helm was trading on the Grand Exchange at 50 GP (high) and 45 GP (low), with 707 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4 GP per item, or 500 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 174 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bronze med helm is a free-to-play head-slot item that needs 1 Defence to equip. It was added to the game on 4 January 2001 and weighs 1.814 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Bronze med helm was trading on the Grand Exchange at 50 GP (high) and 45 GP (low), with 589 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4 GP per item, or 500 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 181 GP after paying for the nature rune. By GP traded in the last 24 hours (about 27,978 GP), Bronze med helm ranks #2,691 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.814 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1139</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bronze med helm price history</h3>
+            <p class="mb-4">Over the last 30 days Bronze med helm fell slightly (-3.7%), from about 95 GP to 92 GP, trading between 21 GP and 395 GP with a 30-day average of 94 GP. In the past week it fell sharply (-56%). The Wiki's price data logged about 4,762 traded a day. The price has swung by 95% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bronze med helm</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">85</td>
+                        <td class="col-high">98</td>
+                        <td class="col-volume">3,154</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">78</td>
+                        <td class="col-high">94</td>
+                        <td class="col-volume">3,080</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">67</td>
+                        <td class="col-high">91</td>
+                        <td class="col-volume">3,373</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">83</td>
+                        <td class="col-high">96</td>
+                        <td class="col-volume">3,059</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">69</td>
+                        <td class="col-high">98</td>
+                        <td class="col-volume">3,587</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">76</td>
+                        <td class="col-high">113</td>
+                        <td class="col-volume">3,379</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">110</td>
+                        <td class="col-high">305</td>
+                        <td class="col-volume">4,421</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 1 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bronze med helm worth in OSRS?</h4>
+                    <p class="text-secondary">Bronze med helm last traded at 50 GP (instant buy) and 45 GP (instant sell). Its average over the last 30 days was 94 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bronze med helm?</h4>
+                    <p class="text-secondary">You can buy 125 Bronze med helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,625 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bronze med helm worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 14 GP, but buying one costs 50 GP plus 145 GP for a nature rune, a loss of 181 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Bronze med helm?</h4>
+                    <p class="text-secondary">Bronze med helm needs 1 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bronze-mace" class="text-accent hover:underline">Bronze mace</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

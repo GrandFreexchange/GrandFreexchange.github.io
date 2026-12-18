@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mixed hide top","item":"https://osrs.lol/items/mixed-hide-top"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mixed Hide Top OSRS Price & Trends","url":"https://osrs.lol/items/mixed-hide-top","description":"Mixed hide top OSRS GE price: live high and low prices, margin after tax, buy limit (100) and high alch value. Made from the hide of a few different creatures.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29280.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mixed hide top worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mixed hide top last traded at 27,500 GP (instant buy) and 24,970 GP (instant sell). Its average over the last 30 days was 20,642 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mixed hide top?","acceptedAnswer":{"@type":"Answer","text":"You can buy 100 Mixed hide top every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,497,000 GP."}},{"@type":"Question","name":"Is Mixed hide top worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 2,400 GP, but buying one costs 27,500 GP plus 145 GP for a nature rune, a loss of 25,245 GP. It becomes worth alching below 2,255 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Mixed hide top</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="29000" data-target="sell">29,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="23781" data-target="buy">23,781 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="27500" data-target="sell">27,500 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="24970" data-target="buy">24,970 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">4,639 GP (19.51%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4,639 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,980 GP (7.93%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,980 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">475</span>
+                    <span class="font-bold text-primary">284</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mixed hide top</h2>
             <p class="text-secondary italic mb-4">“Made from the hide of a few different creatures.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mixed hide top was trading on the Grand Exchange at 29,000 GP (high) and 23,781 GP (low), with 475 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,639 GP per item, or 463,900 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 26,738 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mixed hide top is a members-only body-slot item with no level requirement to equip. It was added to the game on 20 March 2024 and weighs 3 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Mixed hide top was trading on the Grand Exchange at 27,500 GP (high) and 24,970 GP (low), with 284 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,980 GP per item, or 198,000 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 25,245 GP after paying for the nature rune. By GP traded in the last 24 hours (about 7,450,740 GP), Mixed hide top ranks #910 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 March 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29280</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mixed hide top price history</h3>
+            <p class="mb-4">Over the last 30 days Mixed hide top rose (+14%), from about 19,485 GP to 22,118 GP, trading between 18,751 GP and 23,118 GP with a 30-day average of 20,642 GP. In the past week it rose slightly (+3.6%). The Wiki's price data logged about 7,529 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mixed hide top</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">21,945</td>
+                        <td class="col-high">22,291</td>
+                        <td class="col-volume">4,632</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">22,115</td>
+                        <td class="col-high">23,116</td>
+                        <td class="col-volume">4,659</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">22,378</td>
+                        <td class="col-high">23,118</td>
+                        <td class="col-volume">4,587</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">21,439</td>
+                        <td class="col-high">22,138</td>
+                        <td class="col-volume">4,089</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">21,833</td>
+                        <td class="col-high">22,198</td>
+                        <td class="col-volume">5,706</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">21,640</td>
+                        <td class="col-high">21,834</td>
+                        <td class="col-volume">6,845</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">21,002</td>
+                        <td class="col-high">21,705</td>
+                        <td class="col-volume">8,127</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-2</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+27</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+33</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+39</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+43</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+30</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+32</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mixed hide top worth in OSRS?</h4>
+                    <p class="text-secondary">Mixed hide top last traded at 27,500 GP (instant buy) and 24,970 GP (instant sell). Its average over the last 30 days was 20,642 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mixed hide top?</h4>
+                    <p class="text-secondary">You can buy 100 Mixed hide top every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,497,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mixed hide top worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 2,400 GP, but buying one costs 27,500 GP plus 145 GP for a nature rune, a loss of 25,245 GP. It becomes worth alching below 2,255 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mixed-hide-legs" class="text-accent hover:underline">Mixed hide legs</a></li>
@@ -876,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

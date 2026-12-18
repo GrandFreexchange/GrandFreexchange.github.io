@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Contract of Sensory Clouding","item":"https://osrs.lol/items/contract-of-sensory-clouding"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Contract Of Sensory Clouding OSRS Price & Trends","url":"https://osrs.lol/items/contract-of-sensory-clouding","description":"Contract of Sensory Clouding OSRS GE price: live high and low prices, margin after tax, buy limit (50) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30813.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Contract of Sensory Clouding worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Contract of Sensory Clouding last traded at 63,783 GP (instant buy) and 56,091 GP (instant sell). Its average over the last 30 days was 51,845 GP."}},{"@type":"Question","name":"What is the GE buy limit for Contract of Sensory Clouding?","acceptedAnswer":{"@type":"Answer","text":"You can buy 50 Contract of Sensory Clouding every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,804,550 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Contract of Sensory Clouding</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="60899" data-target="sell">60,899 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="60899" data-target="buy">60,899 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="63783" data-target="sell">63,783 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="56091" data-target="buy">56,091 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-1,217 GP (-2.00%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-1,217 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">6,417 GP (11.44%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">6,417 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">251</span>
+                    <span class="font-bold text-primary">154</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Contract of Sensory Clouding</h2>
             <p class="text-secondary italic mb-4">“A contract issued by Yama. Present it to him to discuss some new terms.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Contract of Sensory Clouding was trading on the Grand Exchange at 60,899 GP (high) and 60,899 GP (low), with 251 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip.</p>
+            <p class="mb-4">Contract of Sensory Clouding is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Contract of Sensory Clouding was trading on the Grand Exchange at 63,783 GP (high) and 56,091 GP (low), with 154 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 6,417 GP per item, or 320,850 GP for a full buy limit of 50. By GP traded in the last 24 hours (about 9,230,298 GP), Contract of Sensory Clouding ranks #856 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">30813</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Contract of Sensory Clouding price history</h3>
+            <p class="mb-4">Over the last 30 days Contract of Sensory Clouding rose sharply (+52%), from about 42,293 GP to 64,438 GP, trading between 40,779 GP and 67,548 GP with a 30-day average of 51,845 GP. In the past week it rose slightly (+4.6%). The Wiki's price data logged about 1,181 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Contract of Sensory Clouding</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">61,328</td>
+                        <td class="col-high">67,548</td>
+                        <td class="col-volume">1,274</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">57,230</td>
+                        <td class="col-high">63,532</td>
+                        <td class="col-volume">1,323</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">54,628</td>
+                        <td class="col-high">62,638</td>
+                        <td class="col-volume">1,398</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">50,623</td>
+                        <td class="col-high">54,055</td>
+                        <td class="col-volume">1,569</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">50,385</td>
+                        <td class="col-high">55,471</td>
+                        <td class="col-volume">2,249</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">48,043</td>
+                        <td class="col-high">51,091</td>
+                        <td class="col-volume">1,349</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">57,250</td>
+                        <td class="col-high">65,953</td>
+                        <td class="col-volume">1,189</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Contract of Sensory Clouding worth in OSRS?</h4>
+                    <p class="text-secondary">Contract of Sensory Clouding last traded at 63,783 GP (instant buy) and 56,091 GP (instant sell). Its average over the last 30 days was 51,845 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Contract of Sensory Clouding?</h4>
+                    <p class="text-secondary">You can buy 50 Contract of Sensory Clouding every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,804,550 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/contract-of-oathplate-acquisition" class="text-accent hover:underline">Contract of Oathplate Acquisition</a></li>
@@ -872,6 +987,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Raw cod","item":"https://osrs.lol/items/raw-cod"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Raw Cod OSRS Price & Trends","url":"https://osrs.lol/items/raw-cod","description":"Raw cod OSRS GE price: live high and low prices, margin after tax, buy limit (15,000) and high alch value. I should try cooking this.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/341.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Raw cod worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Raw cod last traded at 24 GP (instant buy) and 22 GP (instant sell). Its average over the last 30 days was 46 GP."}},{"@type":"Question","name":"What is the GE buy limit for Raw cod?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15,000 Raw cod every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 330,000 GP."}},{"@type":"Question","name":"Is Raw cod worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 6 GP, but buying one costs 24 GP plus 145 GP for a nature rune, a loss of 163 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1,059</span>
+                    <span class="font-bold text-primary">3,862</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Raw cod</h2>
             <p class="text-secondary italic mb-4">“I should try cooking this.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Raw cod was trading on the Grand Exchange at 24 GP (high) and 22 GP (low), with 1,059 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2 GP per item, or 30,000 GP for a full buy limit of 15,000. Buying one at the high price and casting High Level Alchemy on it lost 156 GP after paying for the nature rune.</p>
+            <p class="mb-4">Raw cod is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 February 2002 and weighs 0.45 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Raw cod was trading on the Grand Exchange at 24 GP (high) and 22 GP (low), with 3,862 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2 GP per item, or 30,000 GP for a full buy limit of 15,000. Buying one at the high price and casting High Level Alchemy on it lost 163 GP after paying for the nature rune. By GP traded in the last 24 hours (about 88,826 GP), Raw cod ranks #2,291 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.45 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">341</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Raw cod price history</h3>
+            <p class="mb-4">Over the last 30 days Raw cod fell (-22%), from about 30 GP to 23 GP, trading between 17 GP and 225 GP with a 30-day average of 46 GP. In the past week it rose slightly (+7.0%). The Wiki's price data logged about 20,497 traded a day. The price has swung by 92% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Raw cod</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">22</td>
+                        <td class="col-high">24</td>
+                        <td class="col-volume">11,846</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">22</td>
+                        <td class="col-high">24</td>
+                        <td class="col-volume">10,705</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">22</td>
+                        <td class="col-high">24</td>
+                        <td class="col-volume">21,552</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">24</td>
+                        <td class="col-high">34</td>
+                        <td class="col-volume">19,577</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">23</td>
+                        <td class="col-high">26</td>
+                        <td class="col-volume">19,360</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">17</td>
+                        <td class="col-high">25</td>
+                        <td class="col-volume">23,755</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">19</td>
+                        <td class="col-high">24</td>
+                        <td class="col-volume">14,477</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Raw cod worth in OSRS?</h4>
+                    <p class="text-secondary">Raw cod last traded at 24 GP (instant buy) and 22 GP (instant sell). Its average over the last 30 days was 46 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Raw cod?</h4>
+                    <p class="text-secondary">You can buy 15,000 Raw cod every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 330,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Raw cod worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 6 GP, but buying one costs 24 GP plus 145 GP for a nature rune, a loss of 163 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/raw-chompy" class="text-accent hover:underline">Raw chompy</a></li>
@@ -873,6 +1000,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

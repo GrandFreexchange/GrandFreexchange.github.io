@@ -1,0 +1,1227 @@
+{
+ "name": "Zulrah",
+ "page": "Zulrah",
+ "fetched": "2026-12-18",
+ "combat": 725,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Zulrah",
+   "kph": 20,
+   "perKill": true,
+   "wikiProfitPerHour": 1539590,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Defence",
+     "level": "70+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "45+"
+    }
+   ],
+   "quests": [
+    "Started Regicide"
+   ],
+   "inputs": [
+    {
+     "name": "Zul-andra teleport",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 17695
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 0.15,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Ring of recoil",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 832
+    },
+    {
+     "name": "Dark crab",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Amethyst dart",
+     "qty": 6.5,
+     "perHour": false,
+     "ge": true,
+     "value": 183
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 4.35,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Trident of the Swamp",
+     "qty": 26,
+     "perHour": false,
+     "ge": false,
+     "value": 469
+    },
+    {
+     "name": "Magic potion(4)",
+     "qty": 0.15,
+     "perHour": false,
+     "ge": true,
+     "value": 92
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Zulrah's scales",
+     "qty": 219.58032128514,
+     "perHour": false,
+     "ge": true,
+     "value": 122
+    },
+    {
+     "name": "Tanzanite fang",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 6993140
+    },
+    {
+     "name": "Magic fang",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 2407638
+    },
+    {
+     "name": "Serpentine visage",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 2398813
+    },
+    {
+     "name": "Uncut onyx",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 2104901
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Dragon halberd",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 146033
+    },
+    {
+     "name": "Law rune",
+     "qty": 19.277108433735,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Death rune",
+     "qty": 24.096385542169,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 38.55421686747,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Pure essence",
+     "qty": 120.48192771084,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Toadflax",
+     "qty": 0.40160642570281,
+     "perHour": false,
+     "ge": true,
+     "value": 1937
+    },
+    {
+     "name": "Snapdragon",
+     "qty": 0.16064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 5987
+    },
+    {
+     "name": "Dwarf weed",
+     "qty": 0.48192771084337,
+     "perHour": false,
+     "ge": true,
+     "value": 1354
+    },
+    {
+     "name": "Torstol",
+     "qty": 0.16064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 3230
+    },
+    {
+     "name": "Flax",
+     "qty": 80.321285140562,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Snakeskin",
+     "qty": 3.0923694779116,
+     "perHour": false,
+     "ge": true,
+     "value": 11
+    },
+    {
+     "name": "Dragonstone bolt tips",
+     "qty": 0.7710843373494,
+     "perHour": false,
+     "ge": true,
+     "value": 338
+    },
+    {
+     "name": "Yew logs",
+     "qty": 2.8112449799197,
+     "perHour": false,
+     "ge": true,
+     "value": 87
+    },
+    {
+     "name": "Coal",
+     "qty": 12.85140562249,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.17670682730924,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.032128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Calquat tree seed",
+     "qty": 0.096385542168675,
+     "perHour": false,
+     "ge": true,
+     "value": 237
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.14457831325301,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.048192771084337,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.032128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Dwarf weed seed",
+     "qty": 0.032128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 446
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.0040160642570281,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Zul-andra teleport",
+     "qty": 0.48192771084337,
+     "perHour": false,
+     "ge": true,
+     "value": 17342
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 0.7710843373494,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Coconut",
+     "qty": 0.96385542168675,
+     "perHour": false,
+     "ge": true,
+     "value": 948
+    },
+    {
+     "name": "Swamp tar",
+     "qty": 40.160642570281,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Grapes",
+     "qty": 12.048192771084,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.80321285140562,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.72289156626506,
+     "perHour": false,
+     "ge": true,
+     "value": 8511
+    },
+    {
+     "name": "Raw shark",
+     "qty": 1.2650602409639,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 2.5301204819277,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Manta ray",
+     "qty": 0.8433734939759,
+     "perHour": false,
+     "ge": true,
+     "value": 1255
+    },
+    {
+     "name": "Mahogany logs",
+     "qty": 3.2128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 1.285140562249,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Jar of Swamp",
+     "qty": 0.00033333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 38887
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.040160642570281,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    }
+   ]
+  },
+  {
+   "label": "Max efficiency",
+   "guide": "Killing Zulrah (max efficiency)",
+   "kph": 40,
+   "perKill": true,
+   "wikiProfitPerHour": 2546568,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Defence",
+     "level": "70+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "95+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Started Regicide"
+   ],
+   "inputs": [
+    {
+     "name": "Zul-andra teleport",
+     "qty": 40,
+     "perHour": true,
+     "ge": true,
+     "value": 17695
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Dark crab",
+     "qty": 24,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Dragon dart",
+     "qty": 50,
+     "perHour": true,
+     "ge": true,
+     "value": 944
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 16,
+     "perHour": true,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Fire rune",
+     "qty": 440,
+     "perHour": true,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 2360,
+     "perHour": true,
+     "ge": true,
+     "value": 102
+    },
+    {
+     "name": "Death rune",
+     "qty": 520,
+     "perHour": true,
+     "ge": true,
+     "value": 218
+    },
+    {
+     "name": "Soul rune",
+     "qty": 944,
+     "perHour": true,
+     "ge": true,
+     "value": 323
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 30,
+     "perHour": true,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Dragon knife",
+     "qty": 30,
+     "perHour": true,
+     "ge": true,
+     "value": 2868
+    },
+    {
+     "name": "Blood rune",
+     "qty": 608,
+     "perHour": true,
+     "ge": true,
+     "value": 296
+    },
+    {
+     "name": "Cosmic rune",
+     "qty": 44,
+     "perHour": true,
+     "ge": true,
+     "value": 113
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Zulrah's scales",
+     "qty": 219.58032128514,
+     "perHour": false,
+     "ge": true,
+     "value": 122
+    },
+    {
+     "name": "Tanzanite fang",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 6993140
+    },
+    {
+     "name": "Magic fang",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 2407638
+    },
+    {
+     "name": "Serpentine visage",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 2398813
+    },
+    {
+     "name": "Uncut onyx",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 2104901
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Dragon halberd",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 146033
+    },
+    {
+     "name": "Law rune",
+     "qty": 19.277108433735,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Death rune",
+     "qty": 24.096385542169,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 38.55421686747,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Pure essence",
+     "qty": 120.48192771084,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Toadflax",
+     "qty": 0.40160642570281,
+     "perHour": false,
+     "ge": true,
+     "value": 1937
+    },
+    {
+     "name": "Snapdragon",
+     "qty": 0.16064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 5987
+    },
+    {
+     "name": "Dwarf weed",
+     "qty": 0.48192771084337,
+     "perHour": false,
+     "ge": true,
+     "value": 1354
+    },
+    {
+     "name": "Torstol",
+     "qty": 0.16064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 3230
+    },
+    {
+     "name": "Flax",
+     "qty": 80.321285140562,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Snakeskin",
+     "qty": 3.0923694779116,
+     "perHour": false,
+     "ge": true,
+     "value": 11
+    },
+    {
+     "name": "Dragonstone bolt tips",
+     "qty": 0.7710843373494,
+     "perHour": false,
+     "ge": true,
+     "value": 338
+    },
+    {
+     "name": "Yew logs",
+     "qty": 2.8112449799197,
+     "perHour": false,
+     "ge": true,
+     "value": 87
+    },
+    {
+     "name": "Coal",
+     "qty": 12.85140562249,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.17670682730924,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.032128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Calquat tree seed",
+     "qty": 0.096385542168675,
+     "perHour": false,
+     "ge": true,
+     "value": 237
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.14457831325301,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.048192771084337,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.032128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Dwarf weed seed",
+     "qty": 0.032128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 446
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.016064257028112,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.0040160642570281,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Zul-andra teleport",
+     "qty": 0.48192771084337,
+     "perHour": false,
+     "ge": true,
+     "value": 17342
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 0.7710843373494,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Coconut",
+     "qty": 0.96385542168675,
+     "perHour": false,
+     "ge": true,
+     "value": 948
+    },
+    {
+     "name": "Swamp tar",
+     "qty": 40.160642570281,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Grapes",
+     "qty": 12.048192771084,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.80321285140562,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.72289156626506,
+     "perHour": false,
+     "ge": true,
+     "value": 8511
+    },
+    {
+     "name": "Raw shark",
+     "qty": 1.2650602409639,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 2.5301204819277,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Manta ray",
+     "qty": 0.8433734939759,
+     "perHour": false,
+     "ge": true,
+     "value": 1255
+    },
+    {
+     "name": "Mahogany logs",
+     "qty": 3.2128514056225,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 1.285140562249,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Jar of Swamp",
+     "qty": 0.00033333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 38887
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.040160642570281,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Zulrah's scales",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Tanzanite fang",
+   "rate": 0.0009765625,
+   "rolls": 2
+  },
+  {
+   "item": "Magic fang",
+   "rate": 0.0009765625,
+   "rolls": 2
+  },
+  {
+   "item": "Serpentine visage",
+   "rate": 0.0009765625,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut onyx",
+   "rate": 0.0009765625,
+   "rolls": 2
+  },
+  {
+   "item": "Flax",
+   "rate": 0.040160642570281124,
+   "rolls": 2
+  },
+  {
+   "item": "Tanzanite mutagen",
+   "rate": 0.00007629510948348211,
+   "rolls": 2
+  },
+  {
+   "item": "Magma mutagen",
+   "rate": 0.00007629510948348211,
+   "rolls": 2
+  },
+  {
+   "item": "Battlestaff",
+   "rate": 0.040160642570281124,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon halberd",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.04819277108433735,
+   "rolls": 2
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.04819277108433735,
+   "rolls": 2
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.04819277108433735,
+   "rolls": 2
+  },
+  {
+   "item": "Snapdragon",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Dwarf weed",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Toadflax",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Torstol",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Palm tree seed",
+   "rate": 0.024096385542168676,
+   "rolls": 2
+  },
+  {
+   "item": "Papaya tree seed",
+   "rate": 0.024096385542168676,
+   "rolls": 2
+  },
+  {
+   "item": "Calquat tree seed",
+   "rate": 0.024096385542168676,
+   "rolls": 2
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.01606425702811245,
+   "rolls": 2
+  },
+  {
+   "item": "Toadflax seed",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Dwarf weed seed",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.008032128514056224,
+   "rolls": 2
+  },
+  {
+   "item": "Spirit seed",
+   "rate": 0.004016064257028112,
+   "rolls": 2
+  },
+  {
+   "item": "Snakeskin",
+   "rate": 0.04417670682730924,
+   "rolls": 2
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.04417670682730924,
+   "rolls": 2
+  },
+  {
+   "item": "Pure essence",
+   "rate": 0.040160642570281124,
+   "rolls": 2
+  },
+  {
+   "item": "Yew logs",
+   "rate": 0.040160642570281124,
+   "rolls": 2
+  },
+  {
+   "item": "Adamantite bar",
+   "rate": 0.0321285140562249,
+   "rolls": 2
+  },
+  {
+   "item": "Coal",
+   "rate": 0.0321285140562249,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon bones",
+   "rate": 0.0321285140562249,
+   "rolls": 2
+  },
+  {
+   "item": "Mahogany logs",
+   "rate": 0.0321285140562249,
+   "rolls": 2
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.018072289156626505,
+   "rolls": 2
+  },
+  {
+   "item": "Shark lure",
+   "rate": 0.018072289156626505,
+   "rolls": 2
+  },
+  {
+   "item": "Manta ray",
+   "rate": 0.012048192771084338,
+   "rolls": 2
+  },
+  {
+   "item": "Zul-andra teleport",
+   "rate": 0.060240963855421686,
+   "rolls": 2
+  },
+  {
+   "item": "Antidote++(4)",
+   "rate": 0.03614457831325301,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone bolt tips",
+   "rate": 0.0321285140562249,
+   "rolls": 2
+  },
+  {
+   "item": "Grapes",
+   "rate": 0.024096385542168676,
+   "rolls": 2
+  },
+  {
+   "item": "Coconut",
+   "rate": 0.024096385542168676,
+   "rolls": 2
+  },
+  {
+   "item": "Swamp tar",
+   "rate": 0.020080321285140562,
+   "rolls": 2
+  },
+  {
+   "item": "Zulrah's scales",
+   "rate": 0.020080321285140562,
+   "rolls": 2
+  },
+  {
+   "item": "Coins",
+   "rate": 0.006588917440864465,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.0015687751004016062,
+   "rolls": 2
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.006324310650139135,
+   "rolls": 2
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.006324310650139135,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0007843875502008031,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.00039219377510040155,
+   "rolls": 2
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.0015687751004016062,
+   "rolls": 2
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.0009412650602409637,
+   "rolls": 2
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0009412650602409637,
+   "rolls": 2
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0009412650602409637,
+   "rolls": 2
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0006275100401606426,
+   "rolls": 2
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.00014707266566265062,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.00009804844377510039,
+   "rolls": 2
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.0003137550200803213,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.0003137550200803213,
+   "rolls": 2
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00029720950000445813,
+   "rolls": 2
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.000049024221887550194,
+   "rolls": 2
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00014860475000222907,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.0001114535210953652,
+   "rolls": 2
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.013333333333333334,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Swamp",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Pet Snakeling",
+   "rate": 0.00025,
+   "rolls": 1
+  }
+ ]
+}

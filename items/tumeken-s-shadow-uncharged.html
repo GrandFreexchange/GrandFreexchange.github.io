@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Tumeken's shadow (uncharged)","item":"https://osrs.lol/items/tumeken-s-shadow-uncharged"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Tumeken's Shadow (uncharged) OSRS Price & Trends","url":"https://osrs.lol/items/tumeken-s-shadow-uncharged","description":"Tumeken's shadow (uncharged) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/27277.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Tumeken's shadow (uncharged) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Tumeken's shadow (uncharged) last traded at 798,933,832 GP (instant buy) and 797,982,699 GP (instant sell). Its average over the last 30 days was 727,429,122 GP."}},{"@type":"Question","name":"What is the GE buy limit for Tumeken's shadow (uncharged)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Tumeken's shadow (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,383,861,592 GP."}},{"@type":"Question","name":"Is Tumeken's shadow (uncharged) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 4,200,000 GP, but buying one costs 798,933,832 GP plus 145 GP for a nature rune, a loss of 794,733,977 GP. It becomes worth alching below 4,199,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Tumeken&#39;s shadow (uncharged)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="792084602" data-target="sell">792,084,602 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="785545054" data-target="buy">785,545,054 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="798933832" data-target="sell">798,933,832 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="797982699" data-target="buy">797,982,699 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,539,548 GP (0.20%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,539,548 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-4,048,867 GP (-0.51%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-4,048,867 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">39</span>
+                    <span class="font-bold text-primary">28</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Tumeken&#39;s shadow (uncharged)</h2>
             <p class="text-secondary italic mb-4">“An ancient staff created using a higher power.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Tumeken&#39;s shadow (uncharged) was trading on the Grand Exchange at 792,084,602 GP (high) and 785,545,054 GP (low), with 39 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,539,548 GP per item, or 12,316,384 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 787,884,740 GP after paying for the nature rune.</p>
+            <p class="mb-4">Tumeken&#39;s shadow (uncharged) is a members-only two-handed weapon (powered staff) with no level requirement to equip. It was added to the game on 24 August 2022 and weighs 4 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Tumeken&#39;s shadow (uncharged) was trading on the Grand Exchange at 798,933,832 GP (high) and 797,982,699 GP (low), with 28 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 794,733,977 GP after paying for the nature rune. By GP traded in the last 24 hours (about 22,356,831,434 GP), Tumeken&#39;s shadow (uncharged) ranks #2 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">24 August 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">4 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">27277</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Tumeken&#39;s shadow (uncharged) price history</h3>
+            <p class="mb-4">Over the last 30 days Tumeken&#39;s shadow (uncharged) rose (+14%), from about 686,351,639 GP to 785,545,419 GP, trading between 684,597,884 GP and 787,217,468 GP with a 30-day average of 727,429,122 GP. In the past week it rose slightly (+7.1%). The Wiki's price data logged about 368 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Tumeken&#39;s shadow (uncharged)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">783,873,369</td>
+                        <td class="col-high">787,217,468</td>
+                        <td class="col-volume">336</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">769,783,553</td>
+                        <td class="col-high">773,502,561</td>
+                        <td class="col-volume">315</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">763,207,887</td>
+                        <td class="col-high">767,743,641</td>
+                        <td class="col-volume">324</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">758,640,788</td>
+                        <td class="col-high">763,007,151</td>
+                        <td class="col-volume">315</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">754,584,735</td>
+                        <td class="col-high">758,541,373</td>
+                        <td class="col-volume">430</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">738,596,164</td>
+                        <td class="col-high">743,201,957</td>
+                        <td class="col-volume">370</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">731,246,076</td>
+                        <td class="col-high">735,396,107</td>
+                        <td class="col-volume">329</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+35</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+20</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Tumeken&#39;s shadow (uncharged) worth in OSRS?</h4>
+                    <p class="text-secondary">Tumeken&#39;s shadow (uncharged) last traded at 798,933,832 GP (instant buy) and 797,982,699 GP (instant sell). Its average over the last 30 days was 727,429,122 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Tumeken&#39;s shadow (uncharged)?</h4>
+                    <p class="text-secondary">You can buy 8 Tumeken&#39;s shadow (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,383,861,592 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Tumeken&#39;s shadow (uncharged) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 4,200,000 GP, but buying one costs 798,933,832 GP plus 145 GP for a nature rune, a loss of 794,733,977 GP. It becomes worth alching below 4,199,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/corrupted-tumeken-s-shadow-uncharged" class="text-accent hover:underline">Corrupted tumeken&#39;s shadow (uncharged)</a></li>
@@ -867,6 +1027,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

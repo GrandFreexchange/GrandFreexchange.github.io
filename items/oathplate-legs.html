@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Oathplate legs","item":"https://osrs.lol/items/oathplate-legs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Oathplate Legs OSRS Price & Trends","url":"https://osrs.lol/items/oathplate-legs","description":"Oathplate legs OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. Platelegs forged from infernal metal.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30756.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Oathplate legs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Oathplate legs last traded at 73,988,000 GP (instant buy) and 73,100,011 GP (instant sell). Its average over the last 30 days was 70,709,263 GP."}},{"@type":"Question","name":"Is Oathplate legs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 240,000 GP, but buying one costs 73,988,000 GP plus 145 GP for a nature rune, a loss of 73,748,145 GP. It becomes worth alching below 239,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Oathplate legs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="74800000" data-target="sell">74,800,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="73831328" data-target="buy">73,831,328 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="73988000" data-target="sell">73,988,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="73100011" data-target="buy">73,100,011 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-527,328 GP (-0.71%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-527,328 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-591,771 GP (-0.81%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-591,771 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">46</span>
+                    <span class="font-bold text-primary">29</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Oathplate legs</h2>
             <p class="text-secondary italic mb-4">“Platelegs forged from infernal metal.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Oathplate legs was trading on the Grand Exchange at 74,800,000 GP (high) and 73,831,328 GP (low), with 46 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 74,560,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Oathplate legs is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Oathplate legs was trading on the Grand Exchange at 73,988,000 GP (high) and 73,100,011 GP (low), with 29 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 73,748,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,132,776,160 GP), Oathplate legs ranks #33 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">30756</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Oathplate legs price history</h3>
+            <p class="mb-4">Over the last 30 days Oathplate legs rose slightly (+7.8%), from about 66,716,286 GP to 71,896,640 GP, trading between 64,931,426 GP and 73,780,480 GP with a 30-day average of 70,709,263 GP. In the past week it held steady (-0.6%). The Wiki's price data logged about 376 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Oathplate legs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">71,387,675</td>
+                        <td class="col-high">72,405,604</td>
+                        <td class="col-volume">320</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">70,476,716</td>
+                        <td class="col-high">71,497,519</td>
+                        <td class="col-volume">345</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">70,112,738</td>
+                        <td class="col-high">71,217,495</td>
+                        <td class="col-volume">320</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">71,407,064</td>
+                        <td class="col-high">72,588,849</td>
+                        <td class="col-volume">380</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">72,433,884</td>
+                        <td class="col-high">73,542,908</td>
+                        <td class="col-volume">443</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">72,168,533</td>
+                        <td class="col-high">73,291,661</td>
+                        <td class="col-volume">412</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">71,742,651</td>
+                        <td class="col-high">72,919,975</td>
+                        <td class="col-volume">392</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Oathplate legs worth in OSRS?</h4>
+                    <p class="text-secondary">Oathplate legs last traded at 73,988,000 GP (instant buy) and 73,100,011 GP (instant sell). Its average over the last 30 days was 70,709,263 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Oathplate legs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 240,000 GP, but buying one costs 73,988,000 GP plus 145 GP for a nature rune, a loss of 73,748,145 GP. It becomes worth alching below 239,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/oathplate-helm" class="text-accent hover:underline">Oathplate helm</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

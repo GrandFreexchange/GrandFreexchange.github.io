@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rune platebody","item":"https://osrs.lol/items/rune-platebody"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rune Platebody OSRS Price & Trends","url":"https://osrs.lol/items/rune-platebody","description":"Rune platebody OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. Provides excellent protection.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1127.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rune platebody worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rune platebody last traded at 38,480 GP (instant buy) and 38,300 GP (instant sell). Its average over the last 30 days was 38,387 GP."}},{"@type":"Question","name":"What is the GE buy limit for Rune platebody?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Rune platebody every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,681,000 GP."}},{"@type":"Question","name":"Is Rune platebody worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 39,000 GP, so buying at 38,480 GP and paying 145 GP for a nature rune leaves 375 GP profit per cast."}},{"@type":"Question","name":"What do you need to wear Rune platebody?","acceptedAnswer":{"@type":"Answer","text":"Rune platebody needs 40 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Rune platebody</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="39198" data-target="sell">39,198 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="38418" data-target="buy">38,418 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="38480" data-target="sell">38,480 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="38300" data-target="buy">38,300 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-3 GP (-0.01%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-3 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-589 GP (-1.54%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-589 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">18,863</span>
+                    <span class="font-bold text-primary">15,060</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rune platebody</h2>
             <p class="text-secondary italic mb-4">“Provides excellent protection.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rune platebody was trading on the Grand Exchange at 39,198 GP (high) and 38,418 GP (low), with 18,863 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 336 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rune platebody is a free-to-play body-slot item that needs 40 Defence to equip. It was added to the game on 23 September 2001 and weighs 9.979 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Rune platebody was trading on the Grand Exchange at 38,480 GP (high) and 38,300 GP (low), with 15,060 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 375 GP after paying for the nature rune. By GP traded in the last 24 hours (about 578,153,400 GP), Rune platebody ranks #117 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,205 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">23 September 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.979 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1127</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rune platebody price history</h3>
+            <p class="mb-4">Over the last 30 days Rune platebody held steady (-0.7%), from about 38,577 GP to 38,301 GP, trading between 38,113 GP and 38,725 GP with a 30-day average of 38,387 GP. In the past week it held steady (-0.0%). The Wiki's price data logged about 128,842 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rune platebody</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">38,208</td>
+                        <td class="col-high">38,393</td>
+                        <td class="col-volume">133,585</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">38,204</td>
+                        <td class="col-high">38,329</td>
+                        <td class="col-volume">122,770</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">38,205</td>
+                        <td class="col-high">38,343</td>
+                        <td class="col-volume">124,988</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">38,178</td>
+                        <td class="col-high">38,391</td>
+                        <td class="col-volume">137,159</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">38,214</td>
+                        <td class="col-high">38,403</td>
+                        <td class="col-volume">144,294</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">38,232</td>
+                        <td class="col-high">38,390</td>
+                        <td class="col-volume">147,632</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">38,235</td>
+                        <td class="col-high">38,374</td>
+                        <td class="col-volume">143,104</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-30</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-15</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+82</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+80</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+72</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+80</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Rune platebody comes in 8 versions that trade separately on the GE. 4 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Rune platebody and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Rune platebody</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">38,300</td>
+                        <td class="col-high">38,480</td>
+                        
+                        <td class="col-volume">15,060</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-platebody-g" class="text-accent hover:underline">Rune platebody (g)</a></th>
+                        <td class="col-low">73,320</td>
+                        <td class="col-high">65,635</td>
+                        
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-platebody-h1" class="text-accent hover:underline">Rune platebody (h1)</a></th>
+                        <td class="col-low">37,509</td>
+                        <td class="col-high">37,749</td>
+                        
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-platebody-h2" class="text-accent hover:underline">Rune platebody (h2)</a></th>
+                        <td class="col-low">37,509</td>
+                        <td class="col-high">39,790</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-platebody-h3" class="text-accent hover:underline">Rune platebody (h3)</a></th>
+                        <td class="col-low">44,126</td>
+                        <td class="col-high">125,516</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-platebody-h4" class="text-accent hover:underline">Rune platebody (h4)</a></th>
+                        <td class="col-low">37,900</td>
+                        <td class="col-high">39,225</td>
+                        
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-platebody-h5" class="text-accent hover:underline">Rune platebody (h5)</a></th>
+                        <td class="col-low">40,001</td>
+                        <td class="col-high">70,000</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-platebody-t" class="text-accent hover:underline">Rune platebody (t)</a></th>
+                        <td class="col-low">25,069</td>
+                        <td class="col-high">40,186</td>
+                        
+                        <td class="col-volume">13</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rune platebody worth in OSRS?</h4>
+                    <p class="text-secondary">Rune platebody last traded at 38,480 GP (instant buy) and 38,300 GP (instant sell). Its average over the last 30 days was 38,387 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Rune platebody?</h4>
+                    <p class="text-secondary">You can buy 70 Rune platebody every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,681,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rune platebody worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 39,000 GP, so buying at 38,480 GP and paying 145 GP for a nature rune leaves 375 GP profit per cast.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Rune platebody?</h4>
+                    <p class="text-secondary">Rune platebody needs 40 Defence to equip.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/general-graardor" class="text-accent hover:underline">General Graardor</a>, <a href="/bosses/alchemical-hydra" class="text-accent hover:underline">Alchemical Hydra</a>, <a href="/bosses/cerberus" class="text-accent hover:underline">Cerberus</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rune-pickaxe" class="text-accent hover:underline">Rune pickaxe</a></li>
@@ -876,6 +1115,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

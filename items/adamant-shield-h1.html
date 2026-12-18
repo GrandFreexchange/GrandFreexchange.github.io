@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Adamant shield (h1)","item":"https://osrs.lol/items/adamant-shield-h1"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Adamant Shield (h1) OSRS Price & Trends","url":"https://osrs.lol/items/adamant-shield-h1","description":"Adamant shield (h1) OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. A shield with a heraldic design","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/7334.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Adamant shield (h1) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Adamant shield (h1) last traded at 2,698 GP (instant buy) and 2,570 GP (instant sell). Its average over the last 30 days was 3,681 GP."}},{"@type":"Question","name":"What is the GE buy limit for Adamant shield (h1)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Adamant shield (h1) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 179,900 GP."}},{"@type":"Question","name":"Is Adamant shield (h1) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 3,264 GP, so buying at 2,698 GP and paying 145 GP for a nature rune leaves 421 GP profit per cast."}},{"@type":"Question","name":"What do you need to wear Adamant shield (h1)?","acceptedAnswer":{"@type":"Answer","text":"Adamant shield (h1) needs 30 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Adamant shield (h1)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2616" data-target="sell">2,616 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2500" data-target="buy">2,500 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2698" data-target="sell">2,698 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2570" data-target="buy">2,570 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">64 GP (2.56%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">64 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">75 GP (2.92%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">75 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Adamant shield (h1)</h2>
             <p class="text-secondary italic mb-4">“A shield with a heraldic design”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Adamant shield (h1) was trading on the Grand Exchange at 2,616 GP (high) and 2,500 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 64 GP per item, or 4,480 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it made 510 GP after paying for the nature rune.</p>
+            <p class="mb-4">Adamant shield (h1) is a free-to-play shield-slot item that needs 30 Defence to equip. It was added to the game on 20 February 2006 and weighs 5.896 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Adamant shield (h1) was trading on the Grand Exchange at 2,698 GP (high) and 2,570 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 75 GP per item, or 5,250 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it made 421 GP after paying for the nature rune. By GP traded in the last 24 hours (about 10,536 GP), Adamant shield (h1) ranks #2,982 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,183 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 February 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">5.896 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">7334</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Adamant shield (h1) price history</h3>
+            <p class="mb-4">Over the last 30 days Adamant shield (h1) rose slightly (+5.2%), from about 3,503 GP to 3,685 GP, trading between 1,610 GP and 15,000 GP with a 30-day average of 3,681 GP. In the past week it fell sharply (-59%). The Wiki's price data logged about 35 traded a day. The price has swung by 89% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Adamant shield (h1)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,724</td>
+                        <td class="col-high">4,645</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,500</td>
+                        <td class="col-high">3,264</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,282</td>
+                        <td class="col-high">3,699</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,209</td>
+                        <td class="col-high">2,581</td>
+                        <td class="col-volume">33</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,218</td>
+                        <td class="col-high">2,609</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,449</td>
+                        <td class="col-high">2,584</td>
+                        <td class="col-volume">53</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,907</td>
+                        <td class="col-high">15,000</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-8</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+27</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+31</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+29</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+29</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 30 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Adamant shield (h1) comes in 5 versions that trade separately on the GE. 3 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Adamant shield (h1) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Adamant shield (h1)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,570</td>
+                        <td class="col-high">2,698</td>
+                        
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-shield-h2" class="text-accent hover:underline">Adamant shield (h2)</a></th>
+                        <td class="col-low">2,421</td>
+                        <td class="col-high">2,990</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-shield-h3" class="text-accent hover:underline">Adamant shield (h3)</a></th>
+                        <td class="col-low">2,499</td>
+                        <td class="col-high">2,621</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-shield-h4" class="text-accent hover:underline">Adamant shield (h4)</a></th>
+                        <td class="col-low">2,700</td>
+                        <td class="col-high">2,613</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-shield-h5" class="text-accent hover:underline">Adamant shield (h5)</a></th>
+                        <td class="col-low">2,500</td>
+                        <td class="col-high">2,597</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Adamant shield (h1) worth in OSRS?</h4>
+                    <p class="text-secondary">Adamant shield (h1) last traded at 2,698 GP (instant buy) and 2,570 GP (instant sell). Its average over the last 30 days was 3,681 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Adamant shield (h1)?</h4>
+                    <p class="text-secondary">You can buy 70 Adamant shield (h1) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 179,900 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Adamant shield (h1) worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 3,264 GP, so buying at 2,698 GP and paying 145 GP for a nature rune leaves 421 GP profit per cast.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Adamant shield (h1)?</h4>
+                    <p class="text-secondary">Adamant shield (h1) needs 30 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/adamant-set-sk" class="text-accent hover:underline">Adamant set (sk)</a></li>
@@ -876,6 +1093,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

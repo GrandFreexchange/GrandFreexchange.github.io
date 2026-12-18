@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mithril longsword","item":"https://osrs.lol/items/mithril-longsword"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mithril Longsword OSRS Price & Trends","url":"https://osrs.lol/items/mithril-longsword","description":"Mithril longsword OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. A razor sharp longsword.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1299.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mithril longsword worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mithril longsword last traded at 498 GP (instant buy) and 605 GP (instant sell). Its average over the last 30 days was 487 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mithril longsword?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Mithril longsword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 75,625 GP."}},{"@type":"Question","name":"Is Mithril longsword worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 780 GP, so buying at 498 GP and paying 145 GP for a nature rune leaves 137 GP profit per cast."}},{"@type":"Question","name":"What do you need to wear Mithril longsword?","acceptedAnswer":{"@type":"Answer","text":"Mithril longsword needs 20 Attack to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Mithril longsword</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="641" data-target="sell">641 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="611" data-target="buy">611 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="498" data-target="sell">498 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="605" data-target="buy">605 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">18 GP (2.95%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">18 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-116 GP (-19.17%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-116 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3,419</span>
+                    <span class="font-bold text-primary">967</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mithril longsword</h2>
             <p class="text-secondary italic mb-4">“A razor sharp longsword.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mithril longsword was trading on the Grand Exchange at 641 GP (high) and 611 GP (low), with 3,419 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 18 GP per item, or 2,250 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it made 1 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mithril longsword is a free-to-play one-handed weapon (slash sword) that needs 20 Attack to equip. It was added to the game on 4 January 2001 and weighs 1.587 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Mithril longsword was trading on the Grand Exchange at 498 GP (high) and 605 GP (low), with 967 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 137 GP after paying for the nature rune. By GP traded in the last 24 hours (about 533,301 GP), Mithril longsword ranks #1,700 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,131 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.587 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1299</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mithril longsword price history</h3>
+            <p class="mb-4">Over the last 30 days Mithril longsword fell (-11%), from about 493 GP to 438 GP, trading between 407 GP and 569 GP with a 30-day average of 487 GP. In the past week it fell slightly (-4.7%). The Wiki's price data logged about 17,369 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mithril longsword</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">415</td>
+                        <td class="col-high">461</td>
+                        <td class="col-volume">22,723</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">407</td>
+                        <td class="col-high">432</td>
+                        <td class="col-volume">12,081</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">419</td>
+                        <td class="col-high">447</td>
+                        <td class="col-volume">11,520</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">430</td>
+                        <td class="col-high">453</td>
+                        <td class="col-volume">7,458</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">459</td>
+                        <td class="col-high">490</td>
+                        <td class="col-volume">20,289</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">505</td>
+                        <td class="col-high">514</td>
+                        <td class="col-volume">13,340</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">461</td>
+                        <td class="col-high">458</td>
+                        <td class="col-volume">21,921</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+20</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-loss">-2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+22</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). Requirements: 20 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mithril longsword worth in OSRS?</h4>
+                    <p class="text-secondary">Mithril longsword last traded at 498 GP (instant buy) and 605 GP (instant sell). Its average over the last 30 days was 487 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mithril longsword?</h4>
+                    <p class="text-secondary">You can buy 125 Mithril longsword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 75,625 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mithril longsword worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 780 GP, so buying at 498 GP and paying 145 GP for a nature rune leaves 137 GP profit per cast.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Mithril longsword?</h4>
+                    <p class="text-secondary">Mithril longsword needs 20 Attack to equip.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/the-whisperer" class="text-accent hover:underline">The Whisperer</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mithril-limbs" class="text-accent hover:underline">Mithril limbs</a></li>
@@ -876,6 +1041,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

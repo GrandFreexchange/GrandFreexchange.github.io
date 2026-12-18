@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Desert shirt","item":"https://osrs.lol/items/desert-shirt"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Desert Shirt OSRS Price & Trends","url":"https://osrs.lol/items/desert-shirt","description":"Desert shirt OSRS GE price: live high and low prices, margin after tax, buy limit (150) and high alch value. A cool, light desert shirt.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1833.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Desert shirt worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Desert shirt last traded at 403 GP (instant buy) and 250 GP (instant sell). Its average over the last 30 days was 603 GP."}},{"@type":"Question","name":"What is the GE buy limit for Desert shirt?","acceptedAnswer":{"@type":"Answer","text":"You can buy 150 Desert shirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 37,500 GP."}},{"@type":"Question","name":"Is Desert shirt worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 403 GP plus 145 GP for a nature rune, a loss of 524 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">95</span>
+                    <span class="font-bold text-primary">66</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Desert shirt</h2>
             <p class="text-secondary italic mb-4">“A cool, light desert shirt.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Desert shirt was trading on the Grand Exchange at 403 GP (high) and 250 GP (low), with 95 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 145 GP per item, or 21,750 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 517 GP after paying for the nature rune.</p>
+            <p class="mb-4">Desert shirt is a members-only body-slot item with no level requirement to equip. It was added to the game on 14 April 2003 and weighs 0.907 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Desert shirt was trading on the Grand Exchange at 403 GP (high) and 250 GP (low), with 66 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 145 GP per item, or 21,750 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 524 GP after paying for the nature rune. By GP traded in the last 24 hours (about 21,549 GP), Desert shirt ranks #2,768 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">14 April 2003</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.907 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1833</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Desert shirt price history</h3>
+            <p class="mb-4">Over the last 30 days Desert shirt rose (+13%), from about 286 GP to 322 GP, trading between 181 GP and 2,496 GP with a 30-day average of 603 GP. In the past week it fell sharply (-78%). The Wiki's price data logged about 842 traded a day. The price has swung by 93% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Desert shirt</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">252</td>
+                        <td class="col-high">391</td>
+                        <td class="col-volume">760</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">250</td>
+                        <td class="col-high">575</td>
+                        <td class="col-volume">606</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">576</td>
+                        <td class="col-high">780</td>
+                        <td class="col-volume">945</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">749</td>
+                        <td class="col-high">907</td>
+                        <td class="col-volume">951</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">799</td>
+                        <td class="col-high">1,308</td>
+                        <td class="col-volume">960</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">864</td>
+                        <td class="col-high">2,496</td>
+                        <td class="col-volume">894</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">782</td>
+                        <td class="col-high">2,097</td>
+                        <td class="col-volume">1,033</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Desert shirt gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Desert shirt worth in OSRS?</h4>
+                    <p class="text-secondary">Desert shirt last traded at 403 GP (instant buy) and 250 GP (instant sell). Its average over the last 30 days was 603 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Desert shirt?</h4>
+                    <p class="text-secondary">You can buy 150 Desert shirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 37,500 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Desert shirt worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 403 GP plus 145 GP for a nature rune, a loss of 524 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/desert-robes" class="text-accent hover:underline">Desert robes</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

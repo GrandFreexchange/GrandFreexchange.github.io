@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Super antifire mix(2)","item":"https://osrs.lol/items/super-antifire-mix-2"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Super Antifire Mix(2) OSRS Price & Trends","url":"https://osrs.lol/items/super-antifire-mix-2","description":"Super antifire mix(2) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/21994.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Super antifire mix(2) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Super antifire mix(2) last traded at 3,033 GP (instant buy) and 4,710 GP (instant sell). Its average over the last 13 days was 12,734 GP."}},{"@type":"Question","name":"What is the GE buy limit for Super antifire mix(2)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Super antifire mix(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,420,000 GP."}},{"@type":"Question","name":"Is Super antifire mix(2) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 118 GP, but buying one costs 3,033 GP plus 145 GP for a nature rune, a loss of 3,060 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Super antifire mix(2)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2714" data-target="sell">2,714 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3033" data-target="sell">3,033 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4710" data-target="buy">4,710 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-2,050 GP (-43.52%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2,050 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-1,737 GP (-36.88%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-1,737 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Super antifire mix(2)</h2>
             <p class="text-secondary italic mb-4">“Two doses of fishy super anti-firebreath potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Super antifire mix(2) was trading on the Grand Exchange at 2,714 GP (high) and 4,710 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,734 GP after paying for the nature rune.</p>
+            <p class="mb-4">Super antifire mix(2) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 4 January 2018 and weighs 0.075 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Super antifire mix(2) was trading on the Grand Exchange at 3,033 GP (high) and 4,710 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 3,060 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.075 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">21994</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Super antifire mix(2) price history</h3>
+            <p class="mb-4">Over the last 13 days Super antifire mix(2) rose sharply (+145%), from about 2,696 GP to 6,593 GP, trading between 5 GP and 40,000 GP with a 30-day average of 12,734 GP. In the past week it fell sharply (-84%). The Wiki's price data logged about 53 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Super antifire mix(2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">4,710</td>
+                        <td class="col-high">8,476</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">20,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">40,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">40,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">18,454</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">1 Dec</th>
+                        <td class="col-low">5</td>
+                        <td class="col-high">40,000</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">26 Nov</th>
+                        <td class="col-low">5,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">453</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Super antifire mix(2) is sold in 2 dose sizes. At today's low prices the cheapest per dose is Super antifire mix(2) at 2,355 GP a dose, against 2,500 GP for Super antifire mix(1). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Super antifire mix(2) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/super-antifire-mix-1" class="text-accent hover:underline">Super antifire mix(1)</a></th>
+                        <td class="col-low">2,500</td>
+                        <td class="col-high">2,500</td>
+                        <td class="col-margin">2,500</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Super antifire mix(2)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">4,710</td>
+                        <td class="col-high">3,033</td>
+                        <td class="col-margin">2,355</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Super antifire mix(2) worth in OSRS?</h4>
+                    <p class="text-secondary">Super antifire mix(2) last traded at 3,033 GP (instant buy) and 4,710 GP (instant sell). Its average over the last 13 days was 12,734 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Super antifire mix(2)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Super antifire mix(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,420,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Super antifire mix(2) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 118 GP, but buying one costs 3,033 GP plus 145 GP for a nature rune, a loss of 3,060 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/super-antifire-mix-1" class="text-accent hover:underline">Super antifire mix(1)</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

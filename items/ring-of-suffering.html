@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ring of suffering","item":"https://osrs.lol/items/ring-of-suffering"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ring Of Suffering OSRS Price & Trends","url":"https://osrs.lol/items/ring-of-suffering","description":"Ring of suffering OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19550.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ring of suffering worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ring of suffering last traded at 17,371,492 GP (instant buy) and 16,885,010 GP (instant sell). Its average over the last 30 days was 16,161,060 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ring of suffering?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Ring of suffering every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 135,080,080 GP."}},{"@type":"Question","name":"Is Ring of suffering worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120,600 GP, but buying one costs 17,371,492 GP plus 145 GP for a nature rune, a loss of 17,251,037 GP. It becomes worth alching below 120,455 GP."}},{"@type":"Question","name":"What do you need to wear Ring of suffering?","acceptedAnswer":{"@type":"Answer","text":"Ring of suffering needs 75 Hitpoints to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ring of suffering</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="17358764" data-target="sell">17,358,764 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="17205939" data-target="buy">17,205,939 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="17371492" data-target="sell">17,371,492 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="16885010" data-target="buy">16,885,010 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-194,350 GP (-1.13%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-194,350 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">139,053 GP (0.82%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">139,053 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">69</span>
+                    <span class="font-bold text-primary">43</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ring of suffering</h2>
             <p class="text-secondary italic mb-4">“A deep sense of suffering burns within this powerful ring.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ring of suffering was trading on the Grand Exchange at 17,358,764 GP (high) and 17,205,939 GP (low), with 69 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 17,238,302 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ring of suffering is a members-only ring-slot item that needs 75 Hitpoints to equip. It was added to the game on 6 May 2016 and weighs 0.006 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Ring of suffering was trading on the Grand Exchange at 17,371,492 GP (high) and 16,885,010 GP (low), with 43 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 139,053 GP per item, or 1,112,424 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 17,251,037 GP after paying for the nature rune. By GP traded in the last 24 hours (about 736,514,793 GP), Ring of suffering ranks #100 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.006 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19550</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ring of suffering price history</h3>
+            <p class="mb-4">Over the last 30 days Ring of suffering rose (+24%), from about 13,808,479 GP to 17,071,294 GP, trading between 13,670,825 GP and 17,437,910 GP with a 30-day average of 16,161,060 GP. In the past week it held steady (+0.9%). The Wiki's price data logged about 552 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ring of suffering</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">16,907,934</td>
+                        <td class="col-high">17,234,654</td>
+                        <td class="col-volume">482</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">16,846,435</td>
+                        <td class="col-high">17,169,630</td>
+                        <td class="col-volume">481</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">16,866,399</td>
+                        <td class="col-high">17,205,465</td>
+                        <td class="col-volume">501</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">16,604,900</td>
+                        <td class="col-high">16,954,479</td>
+                        <td class="col-volume">551</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">16,705,261</td>
+                        <td class="col-high">17,047,103</td>
+                        <td class="col-volume">578</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">16,931,793</td>
+                        <td class="col-high">17,270,737</td>
+                        <td class="col-volume">546</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">16,740,864</td>
+                        <td class="col-high">17,084,979</td>
+                        <td class="col-volume">550</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+10</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+2</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 75 Hitpoints.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ring of suffering worth in OSRS?</h4>
+                    <p class="text-secondary">Ring of suffering last traded at 17,371,492 GP (instant buy) and 16,885,010 GP (instant sell). Its average over the last 30 days was 16,161,060 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ring of suffering?</h4>
+                    <p class="text-secondary">You can buy 8 Ring of suffering every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 135,080,080 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ring of suffering worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120,600 GP, but buying one costs 17,371,492 GP plus 145 GP for a nature rune, a loss of 17,251,037 GP. It becomes worth alching below 120,455 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Ring of suffering?</h4>
+                    <p class="text-secondary">Ring of suffering needs 75 Hitpoints to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ring-of-stone" class="text-accent hover:underline">Ring of stone</a></li>
@@ -872,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

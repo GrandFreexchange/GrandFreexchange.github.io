@@ -1,0 +1,1033 @@
+{
+ "name": "Tombs of Amascut",
+ "page": null,
+ "fetched": "2026-12-18",
+ "combat": null,
+ "methods": [
+  {
+   "label": "Solo 450",
+   "guide": "Tombs of Amascut (solo 450 raid level)",
+   "kph": 1.5,
+   "perKill": true,
+   "wikiProfitPerHour": 6320131,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "95+"
+    },
+    {
+     "skill": "Strength",
+     "level": "95+"
+    },
+    {
+     "skill": "Defence",
+     "level": "90+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "95+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "94+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Beneath Cursed Sands completed to access Tombs of Amascut"
+   ],
+   "inputs": [
+    {
+     "name": "Super combat potion(2)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 5622
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Toxic blowpipe",
+     "qty": 75,
+     "perHour": false,
+     "ge": false,
+     "value": 312.8
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 15,
+     "perHour": false,
+     "ge": false,
+     "value": 1643
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Tumeken's shadow (uncharged)",
+     "qty": 0.0037277777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 785160898
+    },
+    {
+     "name": "Masori mask",
+     "qty": 0.0081333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 15221255
+    },
+    {
+     "name": "Masori body",
+     "qty": 0.0081333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 54861886
+    },
+    {
+     "name": "Masori chaps",
+     "qty": 0.0081333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 35041900
+    },
+    {
+     "name": "Elidinis' ward",
+     "qty": 0.0122,
+     "perHour": false,
+     "ge": true,
+     "value": 3239549
+    },
+    {
+     "name": "Osmumten's fang",
+     "qty": 0.014911111111111,
+     "perHour": false,
+     "ge": true,
+     "value": 13071733
+    },
+    {
+     "name": "Lightbearer",
+     "qty": 0.014911111111111,
+     "perHour": false,
+     "ge": true,
+     "value": 3604540
+    },
+    {
+     "name": "Coins",
+     "qty": 1038.9396333333,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Cache of runes",
+     "qty": 0.15548333333333,
+     "perHour": false,
+     "ge": false,
+     "value": 313875
+    },
+    {
+     "name": "Blood essence",
+     "qty": 0.15548333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 69370
+    },
+    {
+     "name": "Death rune",
+     "qty": 44.882855555556,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Soul rune",
+     "qty": 21.4567,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.51827777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.88107222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.88107222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.57010555555556,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.20731111111111,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Coconut milk",
+     "qty": 0.88107222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 244
+    },
+    {
+     "name": "Cactus spine",
+     "qty": 1.4511777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 1636
+    },
+    {
+     "name": "Potato cactus",
+     "qty": 4.1462222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 49
+    },
+    {
+     "name": "Lily of the Sands",
+     "qty": 0.98472777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 1862
+    },
+    {
+     "name": "Raw shark",
+     "qty": 3.8870833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Raw manta ray",
+     "qty": 2.3840777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 823
+    },
+    {
+     "name": "Mahogany logs",
+     "qty": 5.1827777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Sapphire",
+     "qty": 3.9907388888889,
+     "perHour": false,
+     "ge": true,
+     "value": 223
+    },
+    {
+     "name": "Emerald",
+     "qty": 3.7834277777778,
+     "perHour": false,
+     "ge": true,
+     "value": 418
+    },
+    {
+     "name": "Ruby",
+     "qty": 2.9541833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 799
+    },
+    {
+     "name": "Diamond",
+     "qty": 2.5913888888889,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Dragonstone",
+     "qty": 3.1614944444444,
+     "perHour": false,
+     "ge": true,
+     "value": 10359
+    },
+    {
+     "name": "Gold ore",
+     "qty": 10.676522222222,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Gold bar",
+     "qty": 4.8199833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 101
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.36279444444444,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 19.953694444444,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 1.4511777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    }
+   ]
+  },
+  {
+   "label": "Solo 545",
+   "guide": "Tombs of Amascut (solo 545 raid level)",
+   "kph": 1.7,
+   "perKill": true,
+   "wikiProfitPerHour": 8959414,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "95+"
+    },
+    {
+     "skill": "Strength",
+     "level": "95+"
+    },
+    {
+     "skill": "Defence",
+     "level": "90+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "95+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "94+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Beneath Cursed Sands completed to access Tombs of Amascut"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(2)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 8360
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Prayer regeneration potion(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 51679
+    },
+    {
+     "name": "Surge potion(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 5041.3333333332
+    },
+    {
+     "name": "Toxic blowpipe",
+     "qty": 75,
+     "perHour": false,
+     "ge": false,
+     "value": 312.8
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 15,
+     "perHour": false,
+     "ge": false,
+     "value": 1643
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 20,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 150,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    },
+    {
+     "name": "Black chinchompa",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 3971
+    },
+    {
+     "name": "Ruby dragon bolts (e)",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 2590
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Tumeken's shadow (uncharged)",
+     "qty": 0.0051636363636364,
+     "perHour": false,
+     "ge": true,
+     "value": 785160898
+    },
+    {
+     "name": "Masori mask",
+     "qty": 0.010327272727273,
+     "perHour": false,
+     "ge": true,
+     "value": 15221255
+    },
+    {
+     "name": "Masori body",
+     "qty": 0.010327272727273,
+     "perHour": false,
+     "ge": true,
+     "value": 54861886
+    },
+    {
+     "name": "Masori chaps",
+     "qty": 0.010327272727273,
+     "perHour": false,
+     "ge": true,
+     "value": 35041900
+    },
+    {
+     "name": "Elidinis' ward",
+     "qty": 0.015490909090909,
+     "perHour": false,
+     "ge": true,
+     "value": 3239549
+    },
+    {
+     "name": "Osmumten's fang",
+     "qty": 0.018089171974522,
+     "perHour": false,
+     "ge": true,
+     "value": 13071733
+    },
+    {
+     "name": "Lightbearer",
+     "qty": 0.015490909090909,
+     "perHour": false,
+     "ge": true,
+     "value": 3604540
+    },
+    {
+     "name": "Coins",
+     "qty": 1018.7822666667,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Cache of runes",
+     "qty": 0.15246666666667,
+     "perHour": false,
+     "ge": false,
+     "value": 313875
+    },
+    {
+     "name": "Blood essence",
+     "qty": 0.15246666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 69370
+    },
+    {
+     "name": "Death rune",
+     "qty": 44.012044444444,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Soul rune",
+     "qty": 21.0404,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.50822222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.86397777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.86397777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.55904444444444,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.20328888888889,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Coconut milk",
+     "qty": 0.86397777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 244
+    },
+    {
+     "name": "Cactus spine",
+     "qty": 1.4230222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 1636
+    },
+    {
+     "name": "Potato cactus",
+     "qty": 4.0657777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 49
+    },
+    {
+     "name": "Lily of the Sands",
+     "qty": 0.96562222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 1862
+    },
+    {
+     "name": "Raw shark",
+     "qty": 3.8116666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Raw manta ray",
+     "qty": 2.3378222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 823
+    },
+    {
+     "name": "Mahogany logs",
+     "qty": 5.0822222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Sapphire",
+     "qty": 3.9133111111111,
+     "perHour": false,
+     "ge": true,
+     "value": 223
+    },
+    {
+     "name": "Emerald",
+     "qty": 3.7100222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 418
+    },
+    {
+     "name": "Ruby",
+     "qty": 2.8968666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 799
+    },
+    {
+     "name": "Diamond",
+     "qty": 2.5411111111111,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Dragonstone",
+     "qty": 3.1001555555556,
+     "perHour": false,
+     "ge": true,
+     "value": 10359
+    },
+    {
+     "name": "Gold ore",
+     "qty": 10.469377777778,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Gold bar",
+     "qty": 4.7264666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 101
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.35575555555556,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 19.566555555556,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 1.4230222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    }
+   ]
+  },
+  {
+   "label": "Expert",
+   "guide": "Tombs of Amascut (Expert)",
+   "kph": 1.75,
+   "perKill": true,
+   "wikiProfitPerHour": 3720936,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "82+"
+    },
+    {
+     "skill": "Strength",
+     "level": "85"
+    },
+    {
+     "skill": "Defence",
+     "level": "80+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "85+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "90"
+    },
+    {
+     "skill": "Magic",
+     "level": "94+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Beneath Cursed Sands completed to access Tombs of Amascut"
+   ],
+   "inputs": [
+    {
+     "name": "Super combat potion(4)",
+     "qty": 1.25,
+     "perHour": false,
+     "ge": true,
+     "value": 10836
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 260,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Dragon dart",
+     "qty": 72,
+     "perHour": false,
+     "ge": true,
+     "value": 944
+    },
+    {
+     "name": "Death rune",
+     "qty": 64,
+     "perHour": false,
+     "ge": true,
+     "value": 218
+    },
+    {
+     "name": "Blood rune",
+     "qty": 167,
+     "perHour": false,
+     "ge": true,
+     "value": 296
+    },
+    {
+     "name": "Water rune",
+     "qty": 128,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Soul rune",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 323
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 11,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Tumeken's shadow (uncharged)",
+     "qty": 0.0018518518518519,
+     "perHour": false,
+     "ge": true,
+     "value": 785160898
+    },
+    {
+     "name": "Masori mask",
+     "qty": 0.0037037037037037,
+     "perHour": false,
+     "ge": true,
+     "value": 15221255
+    },
+    {
+     "name": "Masori body",
+     "qty": 0.0037037037037037,
+     "perHour": false,
+     "ge": true,
+     "value": 54861886
+    },
+    {
+     "name": "Masori chaps",
+     "qty": 0.0037037037037037,
+     "perHour": false,
+     "ge": true,
+     "value": 35041900
+    },
+    {
+     "name": "Elidinis' ward",
+     "qty": 0.0055555555555556,
+     "perHour": false,
+     "ge": true,
+     "value": 3239549
+    },
+    {
+     "name": "Osmumten's fang",
+     "qty": 0.012962962962963,
+     "perHour": false,
+     "ge": true,
+     "value": 13071733
+    },
+    {
+     "name": "Lightbearer",
+     "qty": 0.012962962962963,
+     "perHour": false,
+     "ge": true,
+     "value": 3604540
+    },
+    {
+     "name": "Coins",
+     "qty": 2333.7716166667,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Cache of runes",
+     "qty": 0.10617222222222,
+     "perHour": false,
+     "ge": false,
+     "value": 313875
+    },
+    {
+     "name": "Blood essence",
+     "qty": 0.21234444444444,
+     "perHour": false,
+     "ge": true,
+     "value": 69370
+    },
+    {
+     "name": "Death rune",
+     "qty": 116.5771,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Soul rune",
+     "qty": 58.182377777778,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 1.1678944444444,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 1.4864111111111,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.95555,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.95555,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.21234444444444,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Coconut milk",
+     "qty": 2.0172722222222,
+     "perHour": false,
+     "ge": true,
+     "value": 244
+    },
+    {
+     "name": "Cactus spine",
+     "qty": 3.7160277777778,
+     "perHour": false,
+     "ge": true,
+     "value": 1636
+    },
+    {
+     "name": "Potato cactus",
+     "qty": 9.2369833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 49
+    },
+    {
+     "name": "Lily of the Sands",
+     "qty": 2.0172722222222,
+     "perHour": false,
+     "ge": true,
+     "value": 1862
+    },
+    {
+     "name": "Raw shark",
+     "qty": 9.2369833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Raw manta ray",
+     "qty": 5.0962666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 823
+    },
+    {
+     "name": "Mahogany logs",
+     "qty": 12.846838888889,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Sapphire",
+     "qty": 11.572772222222,
+     "perHour": false,
+     "ge": true,
+     "value": 223
+    },
+    {
+     "name": "Emerald",
+     "qty": 9.2369833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 418
+    },
+    {
+     "name": "Ruby",
+     "qty": 7.6444,
+     "perHour": false,
+     "ge": true,
+     "value": 799
+    },
+    {
+     "name": "Diamond",
+     "qty": 5.7333,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Dragonstone",
+     "qty": 3.7160277777778,
+     "perHour": false,
+     "ge": true,
+     "value": 10359
+    },
+    {
+     "name": "Gold ore",
+     "qty": 25.79985,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Gold bar",
+     "qty": 9.2369833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 101
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.42468888888889,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 23.251716666667,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 2.0172722222222,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    }
+   ]
+  }
+ ],
+ "drops": []
+}

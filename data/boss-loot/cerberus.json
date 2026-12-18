@@ -1,0 +1,678 @@
+{
+ "name": "Cerberus",
+ "page": "Cerberus",
+ "fetched": "2026-12-18",
+ "combat": 318,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Cerberus",
+   "kph": 50,
+   "perKill": true,
+   "wikiProfitPerHour": 3051386,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Slayer",
+     "level": "91"
+    },
+    {
+     "skill": "Attack",
+     "level": "85+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 36,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Dark crab",
+     "qty": 56,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Primordial crystal",
+     "qty": 0.0019230769230769,
+     "perHour": false,
+     "ge": true,
+     "value": 15423510
+    },
+    {
+     "name": "Pegasian crystal",
+     "qty": 0.0019230769230769,
+     "perHour": false,
+     "ge": true,
+     "value": 68336
+    },
+    {
+     "name": "Eternal crystal",
+     "qty": 0.0019230769230769,
+     "perHour": false,
+     "ge": true,
+     "value": 2606655
+    },
+    {
+     "name": "Smouldering stone",
+     "qty": 0.0019230769230769,
+     "perHour": false,
+     "ge": true,
+     "value": 3719873
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.038461538461538,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.030769230769231,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 0.030769230769231,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Black d'hide body",
+     "qty": 0.023076923076923,
+     "perHour": false,
+     "ge": true,
+     "value": 7184
+    },
+    {
+     "name": "Rune axe",
+     "qty": 0.023076923076923,
+     "perHour": false,
+     "ge": true,
+     "value": 7296
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.023076923076923,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.13846153846154,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Rune full helm",
+     "qty": 0.023076923076923,
+     "perHour": false,
+     "ge": true,
+     "value": 20343
+    },
+    {
+     "name": "Lava battlestaff",
+     "qty": 0.015384615384615,
+     "perHour": false,
+     "ge": true,
+     "value": 9115
+    },
+    {
+     "name": "Rune halberd",
+     "qty": 0.015384615384615,
+     "perHour": false,
+     "ge": true,
+     "value": 36785
+    },
+    {
+     "name": "Fire rune",
+     "qty": 13.846153846154,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Soul rune",
+     "qty": 4.6153846153846,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Pure essence",
+     "qty": 11.538461538462,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Blood rune",
+     "qty": 1.8461538461538,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Runite bolts (unf)",
+     "qty": 1.2307692307692,
+     "perHour": false,
+     "ge": true,
+     "value": 98
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 1.5384615384615,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Death rune",
+     "qty": 2.3076923076923,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.092307692307692,
+     "perHour": false,
+     "ge": true,
+     "value": 8356
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 0.18461538461538,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.046153846153846,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.030769230769231,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Coal",
+     "qty": 5.5384615384615,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.11538461538462,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Summer pie",
+     "qty": 0.13846153846154,
+     "perHour": false,
+     "ge": true,
+     "value": 2072
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 0.11538461538462,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Unholy symbol",
+     "qty": 0.038461538461538,
+     "perHour": false,
+     "ge": true,
+     "value": 142
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 0.76923076923077,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Wine of Zamorak",
+     "qty": 0.57692307692308,
+     "perHour": false,
+     "ge": true,
+     "value": 1081
+    },
+    {
+     "name": "Ashes",
+     "qty": 1.5384615384615,
+     "perHour": false,
+     "ge": true,
+     "value": 35
+    },
+    {
+     "name": "Fire orb",
+     "qty": 0.61538461538462,
+     "perHour": false,
+     "ge": true,
+     "value": 1672
+    },
+    {
+     "name": "Ensouled hellhound head",
+     "qty": 0.066666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 3999
+    },
+    {
+     "name": "Jar of Souls",
+     "qty": 0.0005,
+     "perHour": false,
+     "ge": true,
+     "value": 37828
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.023076923076923,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Coins",
+     "qty": 576.92307692308,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Infernal ashes",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 3630
+    },
+    {
+     "name": "Key master teleport",
+     "qty": 0.10769230769231,
+     "perHour": false,
+     "ge": true,
+     "value": 27596
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Infernal ashes",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Primordial crystal",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Pegasian crystal",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Eternal crystal",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Smouldering stone",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platebody",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Rune chainbody",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Black d'hide body",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Rune axe",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Rune pickaxe",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Battlestaff",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Rune full helm",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Lava battlestaff",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Rune halberd",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Fire rune",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Pure essence",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bolts (unf)",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(4)",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Summer pie",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon bones",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Unholy symbol",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Wine of Zamorak",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Ashes",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Fire orb",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy torstol",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Key master teleport",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.003786014462575247,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.0009014450163612271,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.0036339850279816844,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.0036339850279816844,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0004507204766819761,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.00022536074621450287,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.0009014450163612271,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.0005408650595762863,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0005408650595762863,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0005408650595762863,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.00008451020841062497,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.000056340154811477385,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00018028835319209544,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00018028835319209544,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.000170781067210889,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.000028170069470208323,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.0000853905336054445,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00006404291387572985,
+   "rolls": 1
+  },
+  {
+   "item": "Ensouled hellhound head",
+   "rate": 0.06666666666666667,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.022222222222222223,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Souls",
+   "rate": 0.0005,
+   "rolls": 1
+  },
+  {
+   "item": "Hellpuppy",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

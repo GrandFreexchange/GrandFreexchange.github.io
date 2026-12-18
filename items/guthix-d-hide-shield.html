@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Guthix d'hide shield","item":"https://osrs.lol/items/guthix-d-hide-shield"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Guthix D'hide Shield OSRS Price & Trends","url":"https://osrs.lol/items/guthix-d-hide-shield","description":"Guthix d'hide shield OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23188.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Guthix d'hide shield worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Guthix d'hide shield last traded at 242,000 GP (instant buy) and 107,001 GP (instant sell). Its average over the last 30 days was 101,326 GP."}},{"@type":"Question","name":"What is the GE buy limit for Guthix d'hide shield?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Guthix d'hide shield every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 856,008 GP."}},{"@type":"Question","name":"Is Guthix d'hide shield worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 17,000 GP, but buying one costs 242,000 GP plus 145 GP for a nature rune, a loss of 225,145 GP. It becomes worth alching below 16,855 GP."}},{"@type":"Question","name":"What do you need to wear Guthix d'hide shield?","acceptedAnswer":{"@type":"Answer","text":"Guthix d'hide shield needs 40 Defence and 70 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Guthix d&#39;hide shield</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="249999" data-target="sell">249,999 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="105110" data-target="buy">105,110 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="242000" data-target="sell">242,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="107001" data-target="buy">107,001 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">139,890 GP (133.09%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">139,890 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">130,159 GP (121.64%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">130,159 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Guthix d&#39;hide shield</h2>
             <p class="text-secondary italic mb-4">“Guthix blessed wooden shield covered in dragon leather.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Guthix d&#39;hide shield was trading on the Grand Exchange at 249,999 GP (high) and 105,110 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 139,890 GP per item, or 1,119,120 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 233,137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Guthix d&#39;hide shield is a members-only shield-slot item that needs 40 Defence and 70 Ranged to equip. It was added to the game on 11 April 2019 and weighs 8 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Guthix d&#39;hide shield was trading on the Grand Exchange at 242,000 GP (high) and 107,001 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 130,159 GP per item, or 1,041,272 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 225,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 174,501 GP), Guthix d&#39;hide shield ranks #2,056 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 April 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">8 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23188</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Guthix d&#39;hide shield price history</h3>
+            <p class="mb-4">Over the last 30 days Guthix d&#39;hide shield held steady (-0.9%), from about 84,186 GP to 83,388 GP, trading between 50,533 GP and 209,186 GP with a 30-day average of 101,326 GP. In the past week it rose slightly (+7.6%). The Wiki's price data logged about 37 traded a day. The price has swung by 76% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Guthix d&#39;hide shield</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">72,385</td>
+                        <td class="col-high">94,390</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">50,533</td>
+                        <td class="col-high">94,954</td>
+                        <td class="col-volume">46</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">101,686</td>
+                        <td class="col-high">70,709</td>
+                        <td class="col-volume">42</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">105,372</td>
+                        <td class="col-high">167,284</td>
+                        <td class="col-volume">43</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">93,871</td>
+                        <td class="col-high">154,605</td>
+                        <td class="col-volume">44</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">80,044</td>
+                        <td class="col-high">118,537</td>
+                        <td class="col-volume">61</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">69,257</td>
+                        <td class="col-high">85,767</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-loss">-15</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-15</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-loss">-11</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+7</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+21</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+18</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+16</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+14</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Defence and 70 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Guthix d&#39;hide shield worth in OSRS?</h4>
+                    <p class="text-secondary">Guthix d&#39;hide shield last traded at 242,000 GP (instant buy) and 107,001 GP (instant sell). Its average over the last 30 days was 101,326 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Guthix d&#39;hide shield?</h4>
+                    <p class="text-secondary">You can buy 8 Guthix d&#39;hide shield every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 856,008 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Guthix d&#39;hide shield worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 17,000 GP, but buying one costs 242,000 GP plus 145 GP for a nature rune, a loss of 225,145 GP. It becomes worth alching below 16,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Guthix d&#39;hide shield?</h4>
+                    <p class="text-secondary">Guthix d&#39;hide shield needs 40 Defence and 70 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/guthix-d-hide-boots" class="text-accent hover:underline">Guthix d&#39;hide boots</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

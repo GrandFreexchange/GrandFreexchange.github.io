@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Iron gold-trimmed set (sk)","item":"https://osrs.lol/items/iron-gold-trimmed-set-sk"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Iron Gold-trimmed Set (sk) OSRS Price & Trends","url":"https://osrs.lol/items/iron-gold-trimmed-set-sk","description":"Iron gold-trimmed set (sk) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12982.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Iron gold-trimmed set (sk) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Iron gold-trimmed set (sk) last traded at 250,000 GP (instant buy) and 300,000 GP (instant sell). Its average over the last 30 days was 236,998 GP."}},{"@type":"Question","name":"What is the GE buy limit for Iron gold-trimmed set (sk)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Iron gold-trimmed set (sk) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,400,000 GP."}},{"@type":"Question","name":"Is Iron gold-trimmed set (sk) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 540 GP, but buying one costs 250,000 GP plus 145 GP for a nature rune, a loss of 249,605 GP. It becomes worth alching below 395 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">2</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Iron gold-trimmed set (sk)</h2>
             <p class="text-secondary italic mb-4">“A set containing a full helm, platebody, skirt and kiteshield.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Iron gold-trimmed set (sk) was trading on the Grand Exchange at 250,000 GP (high) and 300,000 GP (low), with 2 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 249,598 GP after paying for the nature rune.</p>
+            <p class="mb-4">Iron gold-trimmed set (sk) is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 26 February 2015 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Iron gold-trimmed set (sk) was trading on the Grand Exchange at 250,000 GP (high) and 300,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 249,605 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 February 2015</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12982</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Iron gold-trimmed set (sk) price history</h3>
+            <p class="mb-4">Over the last 30 days Iron gold-trimmed set (sk) rose sharply (+64%), from about 191,944 GP to 314,013 GP, trading between 101,547 GP and 514,831 GP with a 30-day average of 236,998 GP. In the past week it fell (-11%). The Wiki's price data logged about 11 traded a day. The price has swung by 80% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Iron gold-trimmed set (sk)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">314,013</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">300,000</td>
+                        <td class="col-high">395,987</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">186,822</td>
+                        <td class="col-high">241,250</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">184,114</td>
+                        <td class="col-high">214,187</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">189,371</td>
+                        <td class="col-high">222,580</td>
+                        <td class="col-volume">12</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">309,500</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">192,289</td>
+                        <td class="col-high">514,831</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Iron gold-trimmed set (sk) comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Iron gold-trimmed set (sk) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/iron-gold-trimmed-set-lg" class="text-accent hover:underline">Iron gold-trimmed set (lg)</a></th>
+                        <td class="col-low">290,296</td>
+                        <td class="col-high">295,273</td>
+                        
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Iron gold-trimmed set (sk)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">300,000</td>
+                        <td class="col-high">250,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Iron gold-trimmed set (sk) worth in OSRS?</h4>
+                    <p class="text-secondary">Iron gold-trimmed set (sk) last traded at 250,000 GP (instant buy) and 300,000 GP (instant sell). Its average over the last 30 days was 236,998 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Iron gold-trimmed set (sk)?</h4>
+                    <p class="text-secondary">You can buy 8 Iron gold-trimmed set (sk) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,400,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Iron gold-trimmed set (sk) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 540 GP, but buying one costs 250,000 GP plus 145 GP for a nature rune, a loss of 249,605 GP. It becomes worth alching below 395 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/iron-gold-trimmed-set-lg" class="text-accent hover:underline">Iron gold-trimmed set (lg)</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

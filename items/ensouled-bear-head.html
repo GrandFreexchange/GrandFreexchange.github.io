@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ensouled bear head","item":"https://osrs.lol/items/ensouled-bear-head"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ensouled Bear Head OSRS Price & Trends","url":"https://osrs.lol/items/ensouled-bear-head","description":"Ensouled bear head OSRS GE price: live high and low prices, margin after tax, buy limit (3,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13463.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ensouled bear head worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ensouled bear head last traded at 509 GP (instant buy) and 424 GP (instant sell). Its average over the last 30 days was 535 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ensouled bear head?","acceptedAnswer":{"@type":"Answer","text":"You can buy 3,000 Ensouled bear head every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,272,000 GP."}},{"@type":"Question","name":"Is Ensouled bear head worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 156 GP, but buying one costs 509 GP plus 145 GP for a nature rune, a loss of 498 GP. It becomes worth alching below 11 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ensouled bear head</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="484" data-target="sell">484 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="509" data-target="sell">509 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="424" data-target="buy">424 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">51 GP (12.03%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">51 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">75 GP (17.69%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">75 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">8</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ensouled bear head</h2>
             <p class="text-secondary italic mb-4">“The creature&#39;s soul is still in here. I could reanimate it with Basic Reanimation.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ensouled bear head was trading on the Grand Exchange at 484 GP (high) and 424 GP (low), with 8 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 51 GP per item, or 153,000 GP for a full buy limit of 3,000. Buying one at the high price and casting High Level Alchemy on it lost 466 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ensouled bear head is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 7 January 2016 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Ensouled bear head was trading on the Grand Exchange at 509 GP (high) and 424 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 75 GP per item, or 225,000 GP for a full buy limit of 3,000. Buying one at the high price and casting High Level Alchemy on it lost 498 GP after paying for the nature rune. By GP traded in the last 24 hours (about 467 GP), Ensouled bear head ranks #3,425 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 January 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13463</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ensouled bear head price history</h3>
+            <p class="mb-4">Over the last 30 days Ensouled bear head fell (-21%), from about 690 GP to 544 GP, trading between 200 GP and 714 GP with a 30-day average of 535 GP. In the past week it rose (+12%). The Wiki's price data logged about 422 traded a day. The price has swung by 72% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ensouled bear head</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">547</td>
+                        <td class="col-high">540</td>
+                        <td class="col-volume">239</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">445</td>
+                        <td class="col-high">535</td>
+                        <td class="col-volume">214</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">470</td>
+                        <td class="col-high">530</td>
+                        <td class="col-volume">164</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">490</td>
+                        <td class="col-high">700</td>
+                        <td class="col-volume">1,330</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">460</td>
+                        <td class="col-high">587</td>
+                        <td class="col-volume">318</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">415</td>
+                        <td class="col-high">423</td>
+                        <td class="col-volume">86</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">459</td>
+                        <td class="col-high">508</td>
+                        <td class="col-volume">79</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ensouled bear head worth in OSRS?</h4>
+                    <p class="text-secondary">Ensouled bear head last traded at 509 GP (instant buy) and 424 GP (instant sell). Its average over the last 30 days was 535 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ensouled bear head?</h4>
+                    <p class="text-secondary">You can buy 3,000 Ensouled bear head every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,272,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ensouled bear head worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 156 GP, but buying one costs 509 GP plus 145 GP for a nature rune, a loss of 498 GP. It becomes worth alching below 11 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ensouled-aviansie-head" class="text-accent hover:underline">Ensouled aviansie head</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

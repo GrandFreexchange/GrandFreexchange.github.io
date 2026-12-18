@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragonstone dragon bolts","item":"https://osrs.lol/items/dragonstone-dragon-bolts"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragonstone Dragon Bolts OSRS Price & Trends","url":"https://osrs.lol/items/dragonstone-dragon-bolts","description":"Dragonstone dragon bolts OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/21971.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragonstone dragon bolts worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragonstone dragon bolts last traded at 2,685 GP (instant buy) and 2,674 GP (instant sell). Its average over the last 30 days was 2,673 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragonstone dragon bolts?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Dragonstone dragon bolts every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 29,414,000 GP."}},{"@type":"Question","name":"Is Dragonstone dragon bolts worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 597 GP, but buying one costs 2,685 GP plus 145 GP for a nature rune, a loss of 2,233 GP. It becomes worth alching below 452 GP."}},{"@type":"Question","name":"What do you need to wear Dragonstone dragon bolts?","acceptedAnswer":{"@type":"Answer","text":"Dragonstone dragon bolts needs 64 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dragonstone dragon bolts</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2689" data-target="sell">2,689 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2685" data-target="sell">2,685 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2674" data-target="buy">2,674 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-38 GP (-1.42%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-38 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-42 GP (-1.57%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-42 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">7,074</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragonstone dragon bolts</h2>
             <p class="text-secondary italic mb-4">“Dragon crossbow bolts, tipped with dragonstone. Double dragon!”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragonstone dragon bolts was trading on the Grand Exchange at 2,689 GP (high) and 2,674 GP (low), with 7,074 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,230 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragonstone dragon bolts is a members-only ammunition-slot item that needs 64 Ranged to equip. It was added to the game on 4 January 2018.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dragonstone dragon bolts was trading on the Grand Exchange at 2,685 GP (high) and 2,674 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,233 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,162 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">21971</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragonstone dragon bolts price history</h3>
+            <p class="mb-4">Over the last 30 days Dragonstone dragon bolts fell slightly (-3.0%), from about 2,754 GP to 2,671 GP, trading between 2,217 GP and 3,053 GP with a 30-day average of 2,673 GP. In the past week it fell (-8.4%). The Wiki's price data logged about 45,403 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragonstone dragon bolts</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,674</td>
+                        <td class="col-high">2,668</td>
+                        <td class="col-volume">40,991</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,740</td>
+                        <td class="col-high">2,766</td>
+                        <td class="col-volume">75,152</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,796</td>
+                        <td class="col-high">2,878</td>
+                        <td class="col-volume">61,444</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,822</td>
+                        <td class="col-high">2,943</td>
+                        <td class="col-volume">73,540</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,793</td>
+                        <td class="col-high">2,898</td>
+                        <td class="col-volume">33,232</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,798</td>
+                        <td class="col-high">2,908</td>
+                        <td class="col-volume">29,960</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,810</td>
+                        <td class="col-high">3,019</td>
+                        <td class="col-volume">28,793</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+122</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 64 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Dragonstone dragon bolts comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Dragonstone dragon bolts and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Dragonstone dragon bolts</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,674</td>
+                        <td class="col-high">2,685</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/dragonstone-dragon-bolts-e" class="text-accent hover:underline">Dragonstone dragon bolts (e)</a></th>
+                        <td class="col-low">2,103</td>
+                        <td class="col-high">2,159</td>
+                        
+                        <td class="col-volume">7,465</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragonstone dragon bolts worth in OSRS?</h4>
+                    <p class="text-secondary">Dragonstone dragon bolts last traded at 2,685 GP (instant buy) and 2,674 GP (instant sell). Its average over the last 30 days was 2,673 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragonstone dragon bolts?</h4>
+                    <p class="text-secondary">You can buy 11,000 Dragonstone dragon bolts every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 29,414,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragonstone dragon bolts worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 597 GP, but buying one costs 2,685 GP plus 145 GP for a nature rune, a loss of 2,233 GP. It becomes worth alching below 452 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Dragonstone dragon bolts?</h4>
+                    <p class="text-secondary">Dragonstone dragon bolts needs 64 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragonstone-bracelet" class="text-accent hover:underline">Dragonstone bracelet</a></li>
@@ -876,6 +1072,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

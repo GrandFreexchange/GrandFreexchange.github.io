@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Magic longbow (u)","item":"https://osrs.lol/items/magic-longbow-u"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Magic Longbow (u) OSRS Price & Trends","url":"https://osrs.lol/items/magic-longbow-u","description":"Magic longbow (u) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/70.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Magic longbow (u) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Magic longbow (u) last traded at 830 GP (instant buy) and 825 GP (instant sell). Its average over the last 30 days was 784 GP."}},{"@type":"Question","name":"What is the GE buy limit for Magic longbow (u)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Magic longbow (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,250,000 GP."}},{"@type":"Question","name":"Is Magic longbow (u) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 768 GP, but buying one costs 830 GP plus 145 GP for a nature rune, a loss of 207 GP. It becomes worth alching below 623 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Magic longbow (u)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="801" data-target="sell">801 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="790" data-target="buy">790 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="830" data-target="sell">830 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="825" data-target="buy">825 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-5 GP (-0.63%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-5 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-11 GP (-1.33%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-11 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">277,138</span>
+                    <span class="font-bold text-primary">265,565</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Magic longbow (u)</h2>
             <p class="text-secondary italic mb-4">“An unstrung magic longbow; I need a bowstring for this.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Magic longbow (u) was trading on the Grand Exchange at 801 GP (high) and 790 GP (low), with 277,138 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 171 GP after paying for the nature rune.</p>
+            <p class="mb-4">Magic longbow (u) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 25 March 2002 and weighs 1.332 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Magic longbow (u) was trading on the Grand Exchange at 830 GP (high) and 825 GP (low), with 265,565 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 207 GP after paying for the nature rune. By GP traded in the last 24 hours (about 219,755,038 GP), Magic longbow (u) ranks #221 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">25 March 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.332 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">70</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Magic longbow (u) price history</h3>
+            <p class="mb-4">Over the last 30 days Magic longbow (u) rose (+20%), from about 670 GP to 803 GP, trading between 663 GP and 867 GP with a 30-day average of 784 GP. In the past week it held steady (-1.8%). The Wiki's price data logged about 1,841,692 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Magic longbow (u)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">792</td>
+                        <td class="col-high">813</td>
+                        <td class="col-volume">2,253,809</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">802</td>
+                        <td class="col-high">819</td>
+                        <td class="col-volume">1,693,702</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">813</td>
+                        <td class="col-high">834</td>
+                        <td class="col-volume">1,824,153</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">813</td>
+                        <td class="col-high">830</td>
+                        <td class="col-volume">1,896,144</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">806</td>
+                        <td class="col-high">825</td>
+                        <td class="col-volume">2,053,271</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">810</td>
+                        <td class="col-high">830</td>
+                        <td class="col-volume">2,071,979</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">808</td>
+                        <td class="col-high">826</td>
+                        <td class="col-volume">2,043,800</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Magic longbow (u) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Magic longbow (u) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/magic-longbow" class="text-accent hover:underline">Magic longbow</a></th>
+                        <td class="col-low">1,150</td>
+                        <td class="col-high">1,175</td>
+                        
+                        <td class="col-volume">434,159</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Magic longbow (u)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">825</td>
+                        <td class="col-high">830</td>
+                        
+                        <td class="col-volume">265,565</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Magic longbow (u) worth in OSRS?</h4>
+                    <p class="text-secondary">Magic longbow (u) last traded at 830 GP (instant buy) and 825 GP (instant sell). Its average over the last 30 days was 784 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Magic longbow (u)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Magic longbow (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,250,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Magic longbow (u) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 768 GP, but buying one costs 830 GP plus 145 GP for a nature rune, a loss of 207 GP. It becomes worth alching below 623 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/magic-longbow" class="text-accent hover:underline">Magic longbow</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

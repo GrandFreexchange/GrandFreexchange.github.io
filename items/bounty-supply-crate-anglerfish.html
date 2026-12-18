@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bounty supply crate (anglerfish)","item":"https://osrs.lol/items/bounty-supply-crate-anglerfish"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bounty Supply Crate (anglerfish) OSRS Price & Trends","url":"https://osrs.lol/items/bounty-supply-crate-anglerfish","description":"Bounty supply crate (anglerfish) OSRS GE price: live high and low prices, margin after tax, buy limit (100) and high alch value. A crate full of supplies.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30619.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bounty supply crate (anglerfish) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bounty supply crate (anglerfish) last traded at 5,641 GP (instant buy) and 5,206 GP (instant sell). Its average over the last 30 days was 5,880 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bounty supply crate (anglerfish)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 100 Bounty supply crate (anglerfish) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 520,600 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Bounty supply crate (anglerfish)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="6485" data-target="sell">6,485 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5800" data-target="buy">5,800 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5641" data-target="sell">5,641 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5206" data-target="buy">5,206 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">556 GP (9.59%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">556 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">323 GP (6.20%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">323 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">835</span>
+                    <span class="font-bold text-primary">421</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bounty supply crate (anglerfish)</h2>
             <p class="text-secondary italic mb-4">“A crate full of supplies.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bounty supply crate (anglerfish) was trading on the Grand Exchange at 6,485 GP (high) and 5,800 GP (low), with 835 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 556 GP per item, or 55,600 GP for a full buy limit of 100.</p>
+            <p class="mb-4">Bounty supply crate (anglerfish) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Bounty supply crate (anglerfish) was trading on the Grand Exchange at 5,641 GP (high) and 5,206 GP (low), with 421 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 323 GP per item, or 32,300 GP for a full buy limit of 100. By GP traded in the last 24 hours (about 2,283,294 GP), Bounty supply crate (anglerfish) ranks #1,239 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,116 @@
                     <dd class="font-bold text-primary">30619</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bounty supply crate (anglerfish) price history</h3>
+            <p class="mb-4">Over the last 30 days Bounty supply crate (anglerfish) rose (+18%), from about 4,881 GP to 5,747 GP, trading between 4,685 GP and 6,768 GP with a 30-day average of 5,880 GP. In the past week it fell slightly (-5.5%). The Wiki's price data logged about 5,676 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bounty supply crate (anglerfish)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">5,352</td>
+                        <td class="col-high">6,142</td>
+                        <td class="col-volume">4,845</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">4,685</td>
+                        <td class="col-high">5,942</td>
+                        <td class="col-volume">8,167</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,878</td>
+                        <td class="col-high">5,801</td>
+                        <td class="col-volume">5,375</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,702</td>
+                        <td class="col-high">5,148</td>
+                        <td class="col-volume">5,289</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">5,704</td>
+                        <td class="col-high">6,045</td>
+                        <td class="col-volume">6,091</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">6,035</td>
+                        <td class="col-high">6,222</td>
+                        <td class="col-volume">5,111</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">5,906</td>
+                        <td class="col-high">6,255</td>
+                        <td class="col-volume">4,807</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Bounty supply crate (anglerfish) comes in 3 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Bounty supply crate (anglerfish) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/bounty-supply-crate" class="text-accent hover:underline">Bounty supply crate</a></th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">–</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Bounty supply crate (anglerfish)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">5,206</td>
+                        <td class="col-high">5,641</td>
+                        
+                        <td class="col-volume">421</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/bounty-supply-crate-manta-ray" class="text-accent hover:underline">Bounty supply crate (manta ray)</a></th>
+                        <td class="col-low">6,326</td>
+                        <td class="col-high">6,500</td>
+                        
+                        <td class="col-volume">402</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bounty supply crate (anglerfish) worth in OSRS?</h4>
+                    <p class="text-secondary">Bounty supply crate (anglerfish) last traded at 5,641 GP (instant buy) and 5,206 GP (instant sell). Its average over the last 30 days was 5,880 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bounty supply crate (anglerfish)?</h4>
+                    <p class="text-secondary">You can buy 100 Bounty supply crate (anglerfish) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 520,600 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bounty-supply-crate" class="text-accent hover:underline">Bounty supply crate</a></li>
@@ -876,6 +1030,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

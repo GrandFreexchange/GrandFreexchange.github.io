@@ -1,0 +1,573 @@
+{
+ "name": "Kraken",
+ "page": "Kraken",
+ "fetched": "2026-12-18",
+ "combat": 291,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing the Kraken",
+   "kph": 60,
+   "perKill": true,
+   "wikiProfitPerHour": 820524,
+   "intensity": "Low",
+   "skills": [
+    {
+     "skill": "Slayer",
+     "level": "87+"
+    },
+    {
+     "skill": "Magic",
+     "level": "85+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Shark",
+     "qty": 34,
+     "perHour": true,
+     "ge": true,
+     "value": 752
+    },
+    {
+     "name": "Demon tear",
+     "qty": 1200,
+     "perHour": true,
+     "ge": true,
+     "value": 272
+    },
+    {
+     "name": "Fishing explosive",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 60
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Kraken tentacle",
+     "qty": 0.0025,
+     "perHour": false,
+     "ge": true,
+     "value": 160123
+    },
+    {
+     "name": "Trident of the Seas (full)",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 864496
+    },
+    {
+     "name": "Pirate boots",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 1225
+    },
+    {
+     "name": "Mystic water staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24384
+    },
+    {
+     "name": "Rune warhammer",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 24042
+    },
+    {
+     "name": "Rune longsword",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 18579
+    },
+    {
+     "name": "Mystic robe top",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 69848
+    },
+    {
+     "name": "Mystic robe bottom",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 46337
+    },
+    {
+     "name": "Water rune",
+     "qty": 31.25,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 15.625,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 11.71875,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 4.6875,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Soul rune",
+     "qty": 2.734375,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Mist rune",
+     "qty": 3.125,
+     "perHour": false,
+     "ge": true,
+     "value": 79
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.5625,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Seaweed",
+     "qty": 2.9296875,
+     "perHour": false,
+     "ge": true,
+     "value": 6
+    },
+    {
+     "name": "Oak plank",
+     "qty": 1.40625,
+     "perHour": false,
+     "ge": true,
+     "value": 440
+    },
+    {
+     "name": "Unpowered orb",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 48
+    },
+    {
+     "name": "Raw shark",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Raw monkfish",
+     "qty": 1.5625,
+     "perHour": false,
+     "ge": true,
+     "value": 81
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.09375,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Diamond",
+     "qty": 0.0625,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Runite bar",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 11867
+    },
+    {
+     "name": "Coins",
+     "qty": 1757.75390625,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Shark",
+     "qty": 0.2734375,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 0.0625,
+     "perHour": false,
+     "ge": true,
+     "value": 15783
+    },
+    {
+     "name": "Edible seaweed",
+     "qty": 0.1171875,
+     "perHour": false,
+     "ge": true,
+     "value": 42
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 8511
+    },
+    {
+     "name": "Crystal key",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 18651
+    },
+    {
+     "name": "Dragonstone ring",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 10579
+    },
+    {
+     "name": "Harpoon",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 456
+    },
+    {
+     "name": "Bucket",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 17
+    },
+    {
+     "name": "Jar of Dirt",
+     "qty": 0.001,
+     "perHour": false,
+     "ge": true,
+     "value": 39942
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Mystic water staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Rune warhammer",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune longsword",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe top",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe bottom",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Trident of the Seas (full)",
+   "rate": 0.001953125,
+   "rolls": 1
+  },
+  {
+   "item": "Water rune",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Mist rune",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Watermelon seed",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Seaweed",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Battlestaff",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Unpowered orb",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Diamond",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Oak plank",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Raw monkfish",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy snapdragon",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.1171875,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Pirate boots",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Sanfew serum(4)",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Edible seaweed",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Harpoon",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Bucket",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Crystal key",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Rusty sword",
+   "rate": 0.013671875,
+   "rolls": 1
+  },
+  {
+   "item": "Antidote++(4)",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone ring",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Kraken tentacle",
+   "rate": 0.0025,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.00390625,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.001953125,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos talisman",
+   "rate": 0.0003662104904657099,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0003662104904657099,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.000244140625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.0001220703125,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.0001220703125,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.0001220703125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00000762939453125,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.000003814697265625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.0000028610229765035913,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02040816326530612,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.002,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Dirt",
+   "rate": 0.001,
+   "rolls": 1
+  },
+  {
+   "item": "Pet Kraken",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

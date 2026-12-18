@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Torag's platelegs","item":"https://osrs.lol/items/torag-s-platelegs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Torag's Platelegs OSRS Price & Trends","url":"https://osrs.lol/items/torag-s-platelegs","description":"Torag's platelegs OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. Torag the Corrupted's plate leg armour.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4751.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Torag's platelegs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Torag's platelegs last traded at 267,000 GP (instant buy) and 255,726 GP (instant sell). Its average over the last 30 days was 251,506 GP."}},{"@type":"Question","name":"What is the GE buy limit for Torag's platelegs?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Torag's platelegs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,835,890 GP."}},{"@type":"Question","name":"Is Torag's platelegs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 165,000 GP, but buying one costs 267,000 GP plus 145 GP for a nature rune, a loss of 102,145 GP. It becomes worth alching below 164,855 GP."}},{"@type":"Question","name":"What do you need to wear Torag's platelegs?","acceptedAnswer":{"@type":"Answer","text":"Torag's platelegs needs 70 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Torag&#39;s platelegs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="254775" data-target="sell">254,775 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="254611" data-target="buy">254,611 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="267000" data-target="sell">267,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="255726" data-target="buy">255,726 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-4,931 GP (-1.94%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-4,931 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">5,934 GP (2.32%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5,934 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">186</span>
+                    <span class="font-bold text-primary">97</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Torag&#39;s platelegs</h2>
             <p class="text-secondary italic mb-4">“Torag the Corrupted&#39;s plate leg armour.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Torag&#39;s platelegs was trading on the Grand Exchange at 254,775 GP (high) and 254,611 GP (low), with 186 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 89,913 GP after paying for the nature rune.</p>
+            <p class="mb-4">Torag&#39;s platelegs is a members-only legs-slot item that needs 70 Defence to equip. It was added to the game on 9 May 2005 and weighs 9.071 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Torag&#39;s platelegs was trading on the Grand Exchange at 267,000 GP (high) and 255,726 GP (low), with 97 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5,934 GP per item, or 89,010 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 102,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 25,352,211 GP), Torag&#39;s platelegs ranks #598 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,162 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">9 May 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.071 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4751</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Torag&#39;s platelegs price history</h3>
+            <p class="mb-4">Over the last 30 days Torag&#39;s platelegs rose (+15%), from about 223,612 GP to 257,199 GP, trading between 210,972 GP and 295,541 GP with a 30-day average of 251,506 GP. In the past week it held steady (-0.5%). The Wiki's price data logged about 963 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Torag&#39;s platelegs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">251,629</td>
+                        <td class="col-high">262,769</td>
+                        <td class="col-volume">1,181</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">238,620</td>
+                        <td class="col-high">248,432</td>
+                        <td class="col-volume">939</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">239,186</td>
+                        <td class="col-high">246,836</td>
+                        <td class="col-volume">1,040</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">245,537</td>
+                        <td class="col-high">255,018</td>
+                        <td class="col-volume">1,084</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">248,150</td>
+                        <td class="col-high">260,493</td>
+                        <td class="col-volume">1,067</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">246,097</td>
+                        <td class="col-high">256,022</td>
+                        <td class="col-volume">998</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">252,501</td>
+                        <td class="col-high">264,355</td>
+                        <td class="col-volume">854</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-21</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-11</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+85</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+82</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+83</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+92</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 70 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Torag&#39;s platelegs comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Torag&#39;s platelegs and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Torag&#39;s platelegs</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">255,726</td>
+                        <td class="col-high">267,000</td>
+                        
+                        <td class="col-volume">97</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/torag-s-platelegs-0" class="text-accent hover:underline">Torag&#39;s platelegs 0</a></th>
+                        <td class="col-low">180,123</td>
+                        <td class="col-high">253,905</td>
+                        
+                        <td class="col-volume">23</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Torag&#39;s platelegs worth in OSRS?</h4>
+                    <p class="text-secondary">Torag&#39;s platelegs last traded at 267,000 GP (instant buy) and 255,726 GP (instant sell). Its average over the last 30 days was 251,506 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Torag&#39;s platelegs?</h4>
+                    <p class="text-secondary">You can buy 15 Torag&#39;s platelegs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,835,890 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Torag&#39;s platelegs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 165,000 GP, but buying one costs 267,000 GP plus 145 GP for a nature rune, a loss of 102,145 GP. It becomes worth alching below 164,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Torag&#39;s platelegs?</h4>
+                    <p class="text-secondary">Torag&#39;s platelegs needs 70 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/torag-s-platebody-0" class="text-accent hover:underline">Torag&#39;s platebody 0</a></li>
@@ -876,6 +1072,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Large bronze keel parts","item":"https://osrs.lol/items/large-bronze-keel-parts"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Large Bronze Keel Parts OSRS Price & Trends","url":"https://osrs.lol/items/large-bronze-keel-parts","description":"Large bronze keel parts OSRS GE price: live high and low prices, margin after tax, buy limit (100) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/32020.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Large bronze keel parts worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Large bronze keel parts last traded at 1,917 GP (instant buy) and 1,500 GP (instant sell). Its average over the last 25 days was 2,534 GP."}},{"@type":"Question","name":"What is the GE buy limit for Large bronze keel parts?","acceptedAnswer":{"@type":"Answer","text":"You can buy 100 Large bronze keel parts every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 150,000 GP."}},{"@type":"Question","name":"Is Large bronze keel parts worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 105 GP, but buying one costs 1,917 GP plus 145 GP for a nature rune, a loss of 1,957 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Large bronze keel parts</h2>
             <p class="text-secondary italic mb-4">“Parts for creating a bronze keel for larger boats.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Large bronze keel parts was trading on the Grand Exchange at 1,917 GP (high) and 1,500 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 379 GP per item, or 37,900 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 1,950 GP after paying for the nature rune.</p>
+            <p class="mb-4">Large bronze keel parts is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Large bronze keel parts was trading on the Grand Exchange at 1,917 GP (high) and 1,500 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 379 GP per item, or 37,900 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 1,957 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">32020</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Large bronze keel parts price history</h3>
+            <p class="mb-4">Over the last 25 days Large bronze keel parts fell sharply (-68%), from about 6,000 GP to 1,917 GP, trading between 1 GP and 6,215 GP with a 30-day average of 2,534 GP. In the past week it rose sharply (+28%). The Wiki's price data logged about 27 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Large bronze keel parts</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,917</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,500</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,500</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,500</td>
+                        <td class="col-high">3,000</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">2,969</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,500</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">1,500</td>
+                        <td class="col-high">3,000</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Large bronze keel parts worth in OSRS?</h4>
+                    <p class="text-secondary">Large bronze keel parts last traded at 1,917 GP (instant buy) and 1,500 GP (instant sell). Its average over the last 25 days was 2,534 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Large bronze keel parts?</h4>
+                    <p class="text-secondary">You can buy 100 Large bronze keel parts every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 150,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Large bronze keel parts worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 105 GP, but buying one costs 1,917 GP plus 145 GP for a nature rune, a loss of 1,957 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/large-adamant-keel-parts" class="text-accent hover:underline">Large adamant keel parts</a></li>
@@ -876,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

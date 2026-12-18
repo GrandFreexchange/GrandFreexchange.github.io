@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Tribal mask (disease)","item":"https://osrs.lol/items/tribal-mask-disease"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Tribal Mask (disease) OSRS Price & Trends","url":"https://osrs.lol/items/tribal-mask-disease","description":"Tribal mask (disease) OSRS GE price: live high and low prices, margin after tax, buy limit (150) and high alch value. A ceremonial wooden mask.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/6337.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Tribal mask (disease) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Tribal mask (disease) last traded at 7,105 GP (instant buy) and 7,000 GP (instant sell). Its average over the last 30 days was 6,421 GP."}},{"@type":"Question","name":"What is the GE buy limit for Tribal mask (disease)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 150 Tribal mask (disease) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,050,000 GP."}},{"@type":"Question","name":"Is Tribal mask (disease) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 7,105 GP plus 145 GP for a nature rune, a loss of 6,950 GP. It becomes worth alching below 155 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1</span>
+                    <span class="font-bold text-primary">7</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Tribal mask (disease)</h2>
             <p class="text-secondary italic mb-4">“A ceremonial wooden mask.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Tribal mask (disease) was trading on the Grand Exchange at 7,105 GP (high) and 7,000 GP (low), with 1 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 6,943 GP after paying for the nature rune.</p>
+            <p class="mb-4">Tribal mask (disease) is a members-only head-slot item with no level requirement to equip. It was added to the game on 9 August 2005 and weighs 2 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Tribal mask (disease) was trading on the Grand Exchange at 7,105 GP (high) and 7,000 GP (low), with 7 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 6,950 GP after paying for the nature rune. By GP traded in the last 24 hours (about 49,368 GP), Tribal mask (disease) ranks #2,509 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,135 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">9 August 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">6337</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Tribal mask (disease) price history</h3>
+            <p class="mb-4">Over the last 30 days Tribal mask (disease) rose (+13%), from about 6,250 GP to 7,053 GP, trading between 2,500 GP and 18,552 GP with a 30-day average of 6,421 GP. In the past week it held steady (+0.3%). The Wiki's price data logged about 49 traded a day. The price has swung by 87% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Tribal mask (disease)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">7,105</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">8,000</td>
+                        <td class="col-volume">81</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">8,891</td>
+                        <td class="col-high">8,837</td>
+                        <td class="col-volume">57</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">88</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">7,397</td>
+                        <td class="col-high">7,077</td>
+                        <td class="col-volume">87</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">7,022</td>
+                        <td class="col-volume">58</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">7,059</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Tribal mask (disease) gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Tribal mask (disease) comes in 3 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Tribal mask (disease) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/tribal-mask-combat" class="text-accent hover:underline">Tribal mask (combat)</a></th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">7,500</td>
+                        
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Tribal mask (disease)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">7,105</td>
+                        
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/tribal-mask-poison" class="text-accent hover:underline">Tribal mask (poison)</a></th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">27,709</td>
+                        
+                        <td class="col-volume">6</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Tribal mask (disease) worth in OSRS?</h4>
+                    <p class="text-secondary">Tribal mask (disease) last traded at 7,105 GP (instant buy) and 7,000 GP (instant sell). Its average over the last 30 days was 6,421 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Tribal mask (disease)?</h4>
+                    <p class="text-secondary">You can buy 150 Tribal mask (disease) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,050,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Tribal mask (disease) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 7,105 GP plus 145 GP for a nature rune, a loss of 6,950 GP. It becomes worth alching below 155 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/tribal-mask-combat" class="text-accent hover:underline">Tribal mask (combat)</a></li>
@@ -876,6 +1045,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

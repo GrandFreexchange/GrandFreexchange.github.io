@@ -1,0 +1,144 @@
+{
+ "name": "Scurrius",
+ "page": "Scurrius",
+ "fetched": "2026-12-18",
+ "combat": 250,
+ "methods": [
+  {
+   "label": "Group",
+   "guide": "Killing Scurrius",
+   "kph": 40,
+   "perKill": true,
+   "wikiProfitPerHour": 216897,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Combat level",
+     "level": "60+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "43+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 10,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Dark crab",
+     "qty": 10,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Rune chainbody",
+     "qty": 0.06,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Rune battleaxe",
+     "qty": 0.06,
+     "perHour": false,
+     "ge": true,
+     "value": 24251
+    },
+    {
+     "name": "Rune sq shield",
+     "qty": 0.06,
+     "perHour": false,
+     "ge": true,
+     "value": 22102
+    },
+    {
+     "name": "Rune full helm",
+     "qty": 0.06,
+     "perHour": false,
+     "ge": true,
+     "value": 20343
+    },
+    {
+     "name": "Rune med helm",
+     "qty": 0.06,
+     "perHour": false,
+     "ge": true,
+     "value": 11068
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 0.06,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 2.1,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Adamant arrow",
+     "qty": 2.1,
+     "perHour": false,
+     "ge": true,
+     "value": 20
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 5.85,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 1.95,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Law rune",
+     "qty": 0.6,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.06,
+     "perHour": false,
+     "ge": true,
+     "value": 7856
+    },
+    {
+     "name": "Coins",
+     "qty": 300,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "drops": []
+}

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Torva platebody (damaged)","item":"https://osrs.lol/items/torva-platebody-damaged"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Torva Platebody (damaged) OSRS Price & Trends","url":"https://osrs.lol/items/torva-platebody-damaged","description":"Torva platebody (damaged) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. An ancient warrior's platebody.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/26378.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Torva platebody (damaged) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Torva platebody (damaged) last traded at 131,000,000 GP (instant buy) and 130,811,455 GP (instant sell). Its average over the last 30 days was 128,443,030 GP."}},{"@type":"Question","name":"What is the GE buy limit for Torva platebody (damaged)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Torva platebody (damaged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,046,491,640 GP."}},{"@type":"Question","name":"Is Torva platebody (damaged) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 360,000 GP, but buying one costs 131,000,000 GP plus 145 GP for a nature rune, a loss of 130,640,145 GP. It becomes worth alching below 359,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Torva platebody (damaged)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="130178222" data-target="sell">130,178,222 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="130277000" data-target="buy">130,277,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="131000000" data-target="sell">131,000,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="130811455" data-target="buy">130,811,455 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-2,702,342 GP (-2.07%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2,702,342 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-2,431,455 GP (-1.86%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2,431,455 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Torva platebody (damaged)</h2>
             <p class="text-secondary italic mb-4">“An ancient warrior&#39;s platebody.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Torva platebody (damaged) was trading on the Grand Exchange at 130,178,222 GP (high) and 130,277,000 GP (low), with 1 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 129,818,360 GP after paying for the nature rune.</p>
+            <p class="mb-4">Torva platebody (damaged) is a members-only body-slot item with no level requirement to equip. It was added to the game on 5 January 2022 and weighs 9.979 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Torva platebody (damaged) was trading on the Grand Exchange at 131,000,000 GP (high) and 130,811,455 GP (low), with 1 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 130,640,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 130,905,728 GP), Torva platebody (damaged) ranks #294 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 January 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.979 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">26378</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Torva platebody (damaged) price history</h3>
+            <p class="mb-4">Over the last 30 days Torva platebody (damaged) rose slightly (+7.7%), from about 120,819,600 GP to 130,110,311 GP, trading between 120,639,199 GP and 137,000,000 GP with a 30-day average of 128,443,030 GP. In the past week it held steady (+1.1%). The Wiki's price data logged about 18 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Torva platebody (damaged)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">130,042,400</td>
+                        <td class="col-high">130,178,222</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">128,752,103</td>
+                        <td class="col-high">129,500,000</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">128,230,102</td>
+                        <td class="col-high">128,422,435</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">127,013,216</td>
+                        <td class="col-high">128,011,878</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">126,677,887</td>
+                        <td class="col-high">130,000,000</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">127,334,321</td>
+                        <td class="col-high">129,056,177</td>
+                        <td class="col-volume">20</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">128,417,530</td>
+                        <td class="col-high">128,976,149</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-18</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-14</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+117</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+111</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+117</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-11</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+142</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+6</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Torva platebody (damaged) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Torva platebody (damaged) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/torva-platebody" class="text-accent hover:underline">Torva platebody</a></th>
+                        <td class="col-low">147,000,000</td>
+                        <td class="col-high">148,685,620</td>
+                        
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Torva platebody (damaged)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">130,811,455</td>
+                        <td class="col-high">131,000,000</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Torva platebody (damaged) worth in OSRS?</h4>
+                    <p class="text-secondary">Torva platebody (damaged) last traded at 131,000,000 GP (instant buy) and 130,811,455 GP (instant sell). Its average over the last 30 days was 128,443,030 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Torva platebody (damaged)?</h4>
+                    <p class="text-secondary">You can buy 8 Torva platebody (damaged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,046,491,640 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Torva platebody (damaged) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 360,000 GP, but buying one costs 131,000,000 GP plus 145 GP for a nature rune, a loss of 130,640,145 GP. It becomes worth alching below 359,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/torva-platebody" class="text-accent hover:underline">Torva platebody</a></li>
@@ -876,6 +1068,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

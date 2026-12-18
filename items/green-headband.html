@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Green headband","item":"https://osrs.lol/items/green-headband"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Green Headband OSRS Price & Trends","url":"https://osrs.lol/items/green-headband","description":"Green headband OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. A minimalist's hat.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12307.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Green headband worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Green headband last traded at 3,871 GP (instant buy) and 1,010 GP (instant sell). Its average over the last 30 days was 1,599 GP."}},{"@type":"Question","name":"What is the GE buy limit for Green headband?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Green headband every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 4,040 GP."}},{"@type":"Question","name":"Is Green headband worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 3,871 GP plus 145 GP for a nature rune, a loss of 3,992 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Green headband</h2>
             <p class="text-secondary italic mb-4">“A minimalist&#39;s hat.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Green headband was trading on the Grand Exchange at 3,871 GP (high) and 1,010 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,784 GP per item, or 11,136 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 3,985 GP after paying for the nature rune.</p>
+            <p class="mb-4">Green headband is a members-only head-slot item with no level requirement to equip. It was added to the game on 12 June 2014 and weighs 0.04 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Green headband was trading on the Grand Exchange at 3,871 GP (high) and 1,010 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,784 GP per item, or 11,136 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 3,992 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,441 GP), Green headband ranks #3,267 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.04 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12307</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Green headband price history</h3>
+            <p class="mb-4">Over the last 30 days Green headband rose (+19%), from about 1,092 GP to 1,302 GP, trading between 796 GP and 4,813 GP with a 30-day average of 1,599 GP. In the past week it fell sharply (-45%). The Wiki's price data logged about 39 traded a day. The price has swung by 83% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Green headband</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,204</td>
+                        <td class="col-high">1,400</td>
+                        <td class="col-volume">33</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">981</td>
+                        <td class="col-high">1,468</td>
+                        <td class="col-volume">27</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,729</td>
+                        <td class="col-high">2,807</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,347</td>
+                        <td class="col-high">1,452</td>
+                        <td class="col-volume">52</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,501</td>
+                        <td class="col-high">2,121</td>
+                        <td class="col-volume">44</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,625</td>
+                        <td class="col-high">2,644</td>
+                        <td class="col-volume">40</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,706</td>
+                        <td class="col-high">3,057</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Green headband gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Green headband worth in OSRS?</h4>
+                    <p class="text-secondary">Green headband last traded at 3,871 GP (instant buy) and 1,010 GP (instant sell). Its average over the last 30 days was 1,599 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Green headband?</h4>
+                    <p class="text-secondary">You can buy 4 Green headband every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 4,040 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Green headband worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 3,871 GP plus 145 GP for a nature rune, a loss of 3,992 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/green-hat" class="text-accent hover:underline">Green hat</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

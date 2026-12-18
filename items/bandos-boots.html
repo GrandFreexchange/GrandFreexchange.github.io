@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bandos boots","item":"https://osrs.lol/items/bandos-boots"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bandos Boots OSRS Price & Trends","url":"https://osrs.lol/items/bandos-boots","description":"Bandos boots OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Some sturdy boots.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11836.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bandos boots worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bandos boots last traded at 840,008 GP (instant buy) and 798,876 GP (instant sell). Its average over the last 30 days was 817,943 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bandos boots?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Bandos boots every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,391,008 GP."}},{"@type":"Question","name":"Is Bandos boots worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 173,406 GP, but buying one costs 840,008 GP plus 145 GP for a nature rune, a loss of 666,747 GP. It becomes worth alching below 173,261 GP."}},{"@type":"Question","name":"What do you need to wear Bandos boots?","acceptedAnswer":{"@type":"Answer","text":"Bandos boots needs 65 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Bandos boots</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="821668" data-target="sell">821,668 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="754008" data-target="buy">754,008 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="840008" data-target="sell">840,008 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="798876" data-target="buy">798,876 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">51,227 GP (6.79%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">51,227 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">24,332 GP (3.05%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">24,332 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">30</span>
+                    <span class="font-bold text-primary">27</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bandos boots</h2>
             <p class="text-secondary italic mb-4">“Some sturdy boots.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bandos boots was trading on the Grand Exchange at 821,668 GP (high) and 754,008 GP (low), with 30 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 51,227 GP per item, or 409,816 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 648,400 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bandos boots is a members-only feet-slot item that needs 65 Defence to equip. It was added to the game on 17 October 2013 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Bandos boots was trading on the Grand Exchange at 840,008 GP (high) and 798,876 GP (low), with 27 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 24,332 GP per item, or 194,656 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 666,747 GP after paying for the nature rune. By GP traded in the last 24 hours (about 22,124,934 GP), Bandos boots ranks #631 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,131 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">17 October 2013</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11836</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bandos boots price history</h3>
+            <p class="mb-4">Over the last 30 days Bandos boots rose slightly (+4.1%), from about 783,037 GP to 814,765 GP, trading between 766,939 GP and 887,901 GP with a 30-day average of 817,943 GP. In the past week it held steady (+1.1%). The Wiki's price data logged about 273 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bandos boots</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">801,211</td>
+                        <td class="col-high">828,319</td>
+                        <td class="col-volume">255</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">799,411</td>
+                        <td class="col-high">837,345</td>
+                        <td class="col-volume">305</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">787,787</td>
+                        <td class="col-high">811,645</td>
+                        <td class="col-volume">258</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">774,140</td>
+                        <td class="col-high">799,489</td>
+                        <td class="col-volume">296</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">781,187</td>
+                        <td class="col-high">809,697</td>
+                        <td class="col-volume">352</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">782,027</td>
+                        <td class="col-high">808,149</td>
+                        <td class="col-volume">284</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">794,217</td>
+                        <td class="col-high">817,956</td>
+                        <td class="col-volume">242</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-5</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+17</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+18</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+19</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+15</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 65 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bandos boots worth in OSRS?</h4>
+                    <p class="text-secondary">Bandos boots last traded at 840,008 GP (instant buy) and 798,876 GP (instant sell). Its average over the last 30 days was 817,943 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bandos boots?</h4>
+                    <p class="text-secondary">You can buy 8 Bandos boots every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,391,008 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bandos boots worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 173,406 GP, but buying one costs 840,008 GP plus 145 GP for a nature rune, a loss of 666,747 GP. It becomes worth alching below 173,261 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Bandos boots?</h4>
+                    <p class="text-secondary">Bandos boots needs 65 Defence to equip, and a members account.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/general-graardor" class="text-accent hover:underline">General Graardor</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bandos-bracers" class="text-accent hover:underline">Bandos bracers</a></li>
@@ -876,6 +1041,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

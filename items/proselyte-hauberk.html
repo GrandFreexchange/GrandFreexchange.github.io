@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Proselyte hauberk","item":"https://osrs.lol/items/proselyte-hauberk"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Proselyte Hauberk OSRS Price & Trends","url":"https://osrs.lol/items/proselyte-hauberk","description":"Proselyte hauberk OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. A Proselyte Temple Knight's armour.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/9674.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Proselyte hauberk worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Proselyte hauberk last traded at 9,498 GP (instant buy) and 9,035 GP (instant sell). Its average over the last 30 days was 6,889 GP."}},{"@type":"Question","name":"What is the GE buy limit for Proselyte hauberk?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Proselyte hauberk every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 632,450 GP."}},{"@type":"Question","name":"Is Proselyte hauberk worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 7,200 GP, but buying one costs 9,498 GP plus 145 GP for a nature rune, a loss of 2,443 GP. It becomes worth alching below 7,055 GP."}},{"@type":"Question","name":"What do you need to wear Proselyte hauberk?","acceptedAnswer":{"@type":"Answer","text":"Proselyte hauberk needs 30 Defence and 20 Prayer to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Proselyte hauberk</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="6819" data-target="sell">6,819 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="6350" data-target="buy">6,350 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="9498" data-target="sell">9,498 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="9035" data-target="buy">9,035 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">333 GP (5.24%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">333 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">274 GP (3.03%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">274 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">82</span>
+                    <span class="font-bold text-primary">33</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Proselyte hauberk</h2>
             <p class="text-secondary italic mb-4">“A Proselyte Temple Knight&#39;s armour.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Proselyte hauberk was trading on the Grand Exchange at 6,819 GP (high) and 6,350 GP (low), with 82 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 333 GP per item, or 23,310 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it made 243 GP after paying for the nature rune.</p>
+            <p class="mb-4">Proselyte hauberk is a members-only body-slot item that needs 30 Defence and 20 Prayer to equip. It was added to the game on 20 September 2006 and weighs 8.618 kg. It is also used in a quest.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Proselyte hauberk was trading on the Grand Exchange at 9,498 GP (high) and 9,035 GP (low), with 33 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 274 GP per item, or 19,180 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 2,443 GP after paying for the nature rune. By GP traded in the last 24 hours (about 305,795 GP), Proselyte hauberk ranks #1,872 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 September 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">8.618 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">9674</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Proselyte hauberk price history</h3>
+            <p class="mb-4">Over the last 30 days Proselyte hauberk rose (+15%), from about 6,442 GP to 7,401 GP, trading between 6,047 GP and 9,716 GP with a 30-day average of 6,889 GP. In the past week it rose slightly (+4.2%). The Wiki's price data logged about 913 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Proselyte hauberk</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">6,797</td>
+                        <td class="col-high">8,004</td>
+                        <td class="col-volume">734</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">6,596</td>
+                        <td class="col-high">7,642</td>
+                        <td class="col-volume">990</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">6,230</td>
+                        <td class="col-high">7,396</td>
+                        <td class="col-volume">908</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">6,061</td>
+                        <td class="col-high">6,618</td>
+                        <td class="col-volume">1,045</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">6,297</td>
+                        <td class="col-high">7,019</td>
+                        <td class="col-volume">791</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">6,485</td>
+                        <td class="col-high">7,661</td>
+                        <td class="col-volume">708</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">6,543</td>
+                        <td class="col-high">7,656</td>
+                        <td class="col-volume">773</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-30</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-15</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+65</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+63</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+55</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+63</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+8</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 30 Defence and 20 Prayer.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Proselyte hauberk worth in OSRS?</h4>
+                    <p class="text-secondary">Proselyte hauberk last traded at 9,498 GP (instant buy) and 9,035 GP (instant sell). Its average over the last 30 days was 6,889 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Proselyte hauberk?</h4>
+                    <p class="text-secondary">You can buy 70 Proselyte hauberk every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 632,450 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Proselyte hauberk worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 7,200 GP, but buying one costs 9,498 GP plus 145 GP for a nature rune, a loss of 2,443 GP. It becomes worth alching below 7,055 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Proselyte hauberk?</h4>
+                    <p class="text-secondary">Proselyte hauberk needs 30 Defence and 20 Prayer to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/proselyte-harness-m" class="text-accent hover:underline">Proselyte harness m</a></li>
@@ -873,6 +1037,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

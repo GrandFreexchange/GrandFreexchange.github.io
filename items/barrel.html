@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Barrel","item":"https://osrs.lol/items/barrel"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Barrel OSRS Price & Trends","url":"https://osrs.lol/items/barrel","description":"Barrel OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. An empty barrel.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/3216.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Barrel worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Barrel last traded at 1,551 GP (instant buy) and 950 GP (instant sell). Its average over the last 30 days was 996 GP."}},{"@type":"Question","name":"What is the GE buy limit for Barrel?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Barrel every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 14,250 GP."}},{"@type":"Question","name":"Is Barrel worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 1,551 GP plus 145 GP for a nature rune, a loss of 1,695 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Barrel</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="990" data-target="sell">990 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1551" data-target="sell">1,551 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="950" data-target="buy">950 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">21 GP (2.21%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">21 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">570 GP (60.00%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">570 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">100</span>
+                    <span class="font-bold text-primary">26</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Barrel</h2>
             <p class="text-secondary italic mb-4">“An empty barrel.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Barrel was trading on the Grand Exchange at 990 GP (high) and 950 GP (low), with 100 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 21 GP per item, or 315 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 1,127 GP after paying for the nature rune.</p>
+            <p class="mb-4">Barrel is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 20 September 2004 and weighs 10 kg. It is also used in a quest.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Barrel was trading on the Grand Exchange at 1,551 GP (high) and 950 GP (low), with 26 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 570 GP per item, or 8,550 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 1,695 GP after paying for the nature rune. By GP traded in the last 24 hours (about 32,513 GP), Barrel ranks #2,647 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 September 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">10 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">3216</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Barrel price history</h3>
+            <p class="mb-4">Over the last 30 days Barrel rose slightly (+5.7%), from about 946 GP to 999 GP, trading between 845 GP and 1,453 GP with a 30-day average of 996 GP. In the past week it rose slightly (+3.8%). The Wiki's price data logged about 382 traded a day. The price has swung by 42% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Barrel</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">962</td>
+                        <td class="col-high">1,036</td>
+                        <td class="col-volume">342</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">964</td>
+                        <td class="col-high">1,147</td>
+                        <td class="col-volume">345</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">956</td>
+                        <td class="col-high">1,048</td>
+                        <td class="col-volume">360</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">961</td>
+                        <td class="col-high">998</td>
+                        <td class="col-volume">285</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">978</td>
+                        <td class="col-high">1,233</td>
+                        <td class="col-volume">333</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">951</td>
+                        <td class="col-high">1,052</td>
+                        <td class="col-volume">597</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">950</td>
+                        <td class="col-high">975</td>
+                        <td class="col-volume">364</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Barrel worth in OSRS?</h4>
+                    <p class="text-secondary">Barrel last traded at 1,551 GP (instant buy) and 950 GP (instant sell). Its average over the last 30 days was 996 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Barrel?</h4>
+                    <p class="text-secondary">You can buy 15 Barrel every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 14,250 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Barrel worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 1,551 GP plus 145 GP for a nature rune, a loss of 1,695 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/barrel-of-demonic-tallow-full" class="text-accent hover:underline">Barrel of demonic tallow (full)</a></li>
@@ -867,6 +994,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Armadyl crozier","item":"https://osrs.lol/items/armadyl-crozier"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Armadyl Crozier OSRS Price & Trends","url":"https://osrs.lol/items/armadyl-crozier","description":"Armadyl crozier OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. An Armadyl crozier.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12263.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Armadyl crozier worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Armadyl crozier last traded at 11,111 GP (instant buy) and 2,222 GP (instant sell). Its average over the last 30 days was 5,102 GP."}},{"@type":"Question","name":"What is the GE buy limit for Armadyl crozier?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Armadyl crozier every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 17,776 GP."}},{"@type":"Question","name":"Is Armadyl crozier worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 11,111 GP plus 145 GP for a nature rune, a loss of 8,256 GP. It becomes worth alching below 2,855 GP."}},{"@type":"Question","name":"What do you need to wear Armadyl crozier?","acceptedAnswer":{"@type":"Answer","text":"Armadyl crozier needs 60 Prayer to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Armadyl crozier</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="20000" data-target="sell">20,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11111" data-target="sell">11,111 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2222" data-target="buy">2,222 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">17,378 GP (782.09%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">17,378 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">8,667 GP (390.05%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">8,667 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">5</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Armadyl crozier</h2>
             <p class="text-secondary italic mb-4">“An Armadyl crozier.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Armadyl crozier was trading on the Grand Exchange at 20,000 GP (high) and 2,222 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 17,378 GP per item, or 139,024 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 17,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Armadyl crozier is a members-only one-handed weapon (staff) that needs 60 Prayer to equip. It was added to the game on 12 June 2014 and weighs 2 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Armadyl crozier was trading on the Grand Exchange at 11,111 GP (high) and 2,222 GP (low), with 5 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 8,667 GP per item, or 69,336 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 8,256 GP after paying for the nature rune. By GP traded in the last 24 hours (about 33,333 GP), Armadyl crozier ranks #2,640 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12263</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Armadyl crozier price history</h3>
+            <p class="mb-4">Over the last 30 days Armadyl crozier fell (-23%), from about 6,484 GP to 4,961 GP, trading between 1,907 GP and 13,732 GP with a 30-day average of 5,102 GP. In the past week it fell (-21%). The Wiki's price data logged about 42 traded a day. The price has swung by 86% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Armadyl crozier</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,242</td>
+                        <td class="col-high">7,680</td>
+                        <td class="col-volume">51</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,418</td>
+                        <td class="col-high">6,864</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,280</td>
+                        <td class="col-high">7,103</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,202</td>
+                        <td class="col-high">9,029</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,907</td>
+                        <td class="col-high">8,338</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,213</td>
+                        <td class="col-high">7,914</td>
+                        <td class="col-volume">53</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,060</td>
+                        <td class="col-high">9,467</td>
+                        <td class="col-volume">43</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+25</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+32</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+6</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). Requirements: 60 Prayer.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Armadyl crozier worth in OSRS?</h4>
+                    <p class="text-secondary">Armadyl crozier last traded at 11,111 GP (instant buy) and 2,222 GP (instant sell). Its average over the last 30 days was 5,102 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Armadyl crozier?</h4>
+                    <p class="text-secondary">You can buy 8 Armadyl crozier every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 17,776 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Armadyl crozier worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 11,111 GP plus 145 GP for a nature rune, a loss of 8,256 GP. It becomes worth alching below 2,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Armadyl crozier?</h4>
+                    <p class="text-secondary">Armadyl crozier needs 60 Prayer to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/armadyl-crossbow" class="text-accent hover:underline">Armadyl crossbow</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

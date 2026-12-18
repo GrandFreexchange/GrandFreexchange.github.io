@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Archaic emblem (tier 1)","item":"https://osrs.lol/items/archaic-emblem-tier-1"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Archaic Emblem (tier 1) OSRS Price & Trends","url":"https://osrs.lol/items/archaic-emblem-tier-1","description":"Archaic emblem (tier 1) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. An emblem of ancient times, now superseded.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12746.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Archaic emblem (tier 1) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Archaic emblem (tier 1) last traded at 99,841 GP (instant buy) and 122,522 GP (instant sell)."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Archaic emblem (tier 1)</h2>
             <p class="text-secondary italic mb-4">“An emblem of ancient times, now superseded.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Archaic emblem (tier 1) was trading on the Grand Exchange at 99,841 GP (high) and 122,522 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip.</p>
+            <p class="mb-4">Archaic emblem (tier 1) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Archaic emblem (tier 1) was trading on the Grand Exchange at 99,841 GP (high) and 122,522 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,45 @@
                     <dd class="font-bold text-primary">12746</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Archaic emblem (tier 1) comes in 2 versions that trade separately on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Archaic emblem (tier 1) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Archaic emblem (tier 1)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">122,522</td>
+                        <td class="col-high">99,841</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/archaic-emblem-tier-5" class="text-accent hover:underline">Archaic emblem (tier 5)</a></th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">–</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Archaic emblem (tier 1) worth in OSRS?</h4>
+                    <p class="text-secondary">Archaic emblem (tier 1) last traded at 99,841 GP (instant buy) and 122,522 GP (instant sell).</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/archaic-emblem-tier-5" class="text-accent hover:underline">Archaic emblem (tier 5)</a></li>
@@ -873,6 +956,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

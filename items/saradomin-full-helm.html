@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Saradomin full helm","item":"https://osrs.lol/items/saradomin-full-helm"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Saradomin Full Helm OSRS Price & Trends","url":"https://osrs.lol/items/saradomin-full-helm","description":"Saradomin full helm OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Rune full helmet in the colours of Saradomin.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2665.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Saradomin full helm worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Saradomin full helm last traded at 60,000 GP (instant buy) and 54,354 GP (instant sell). Its average over the last 30 days was 59,737 GP."}},{"@type":"Question","name":"What is the GE buy limit for Saradomin full helm?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Saradomin full helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 434,832 GP."}},{"@type":"Question","name":"Is Saradomin full helm worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 21,120 GP, but buying one costs 60,000 GP plus 145 GP for a nature rune, a loss of 39,025 GP. It becomes worth alching below 20,975 GP."}},{"@type":"Question","name":"What do you need to wear Saradomin full helm?","acceptedAnswer":{"@type":"Answer","text":"Saradomin full helm needs 40 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">19</span>
+                    <span class="font-bold text-primary">11</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Saradomin full helm</h2>
             <p class="text-secondary italic mb-4">“Rune full helmet in the colours of Saradomin.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Saradomin full helm was trading on the Grand Exchange at 60,000 GP (high) and 54,354 GP (low), with 19 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,446 GP per item, or 35,568 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 39,018 GP after paying for the nature rune.</p>
+            <p class="mb-4">Saradomin full helm is a free-to-play head-slot item that needs 40 Defence to equip. It was added to the game on 5 May 2004 and weighs 2.721 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Saradomin full helm was trading on the Grand Exchange at 60,000 GP (high) and 54,354 GP (low), with 11 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,446 GP per item, or 35,568 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 39,025 GP after paying for the nature rune. By GP traded in the last 24 hours (about 628,947 GP), Saradomin full helm ranks #1,651 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 May 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.721 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2665</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Saradomin full helm price history</h3>
+            <p class="mb-4">Over the last 30 days Saradomin full helm fell slightly (-4.1%), from about 58,770 GP to 56,384 GP, trading between 45,171 GP and 91,515 GP with a 30-day average of 59,737 GP. In the past week it rose slightly (+3.9%). The Wiki's price data logged about 123 traded a day. The price has swung by 51% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Saradomin full helm</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">53,270</td>
+                        <td class="col-high">59,497</td>
+                        <td class="col-volume">107</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">53,074</td>
+                        <td class="col-high">60,853</td>
+                        <td class="col-volume">118</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">51,386</td>
+                        <td class="col-high">58,716</td>
+                        <td class="col-volume">135</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">45,171</td>
+                        <td class="col-high">52,642</td>
+                        <td class="col-volume">196</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">48,205</td>
+                        <td class="col-high">54,321</td>
+                        <td class="col-volume">135</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">54,580</td>
+                        <td class="col-high">54,393</td>
+                        <td class="col-volume">142</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">52,399</td>
+                        <td class="col-high">56,174</td>
+                        <td class="col-volume">172</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+30</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+32</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+27</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+30</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Saradomin full helm worth in OSRS?</h4>
+                    <p class="text-secondary">Saradomin full helm last traded at 60,000 GP (instant buy) and 54,354 GP (instant sell). Its average over the last 30 days was 59,737 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Saradomin full helm?</h4>
+                    <p class="text-secondary">You can buy 8 Saradomin full helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 434,832 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Saradomin full helm worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 21,120 GP, but buying one costs 60,000 GP plus 145 GP for a nature rune, a loss of 39,025 GP. It becomes worth alching below 20,975 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Saradomin full helm?</h4>
+                    <p class="text-secondary">Saradomin full helm needs 40 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/saradomin-dragonhide-set" class="text-accent hover:underline">Saradomin dragonhide set</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Broken dragon hook","item":"https://osrs.lol/items/broken-dragon-hook"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Broken Dragon Hook OSRS Price & Trends","url":"https://osrs.lol/items/broken-dragon-hook","description":"Broken dragon hook OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A broken hook from an exquisite salvaging hook.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31961.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Broken dragon hook worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Broken dragon hook last traded at 850,000 GP (instant buy) and 814,371 GP (instant sell). Its average over the last 30 days was 1,337,082 GP."}},{"@type":"Question","name":"Is Broken dragon hook worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 4,800 GP, but buying one costs 850,000 GP plus 145 GP for a nature rune, a loss of 845,345 GP. It becomes worth alching below 4,655 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Broken dragon hook</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="825172" data-target="sell">825,172 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="788675" data-target="buy">788,675 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="850000" data-target="sell">850,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="814371" data-target="buy">814,371 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">19,994 GP (2.54%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">19,994 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">18,629 GP (2.29%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">18,629 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">55</span>
+                    <span class="font-bold text-primary">30</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Broken dragon hook</h2>
             <p class="text-secondary italic mb-4">“A broken hook from an exquisite salvaging hook.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Broken dragon hook was trading on the Grand Exchange at 825,172 GP (high) and 788,675 GP (low), with 55 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 19,994 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 820,510 GP after paying for the nature rune.</p>
+            <p class="mb-4">Broken dragon hook is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Broken dragon hook was trading on the Grand Exchange at 850,000 GP (high) and 814,371 GP (low), with 30 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 18,629 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 845,345 GP after paying for the nature rune. By GP traded in the last 24 hours (about 24,965,565 GP), Broken dragon hook ranks #607 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">31961</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Broken dragon hook price history</h3>
+            <p class="mb-4">Over the last 30 days Broken dragon hook fell sharply (-38%), from about 1,343,357 GP to 827,490 GP, trading between 798,340 GP and 1,700,351 GP with a 30-day average of 1,337,082 GP. In the past week it fell sharply (-28%). The Wiki's price data logged about 360 traded a day. The price has swung by 53% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Broken dragon hook</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">798,340</td>
+                        <td class="col-high">856,639</td>
+                        <td class="col-volume">367</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">856,755</td>
+                        <td class="col-high">913,052</td>
+                        <td class="col-volume">283</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">946,265</td>
+                        <td class="col-high">997,400</td>
+                        <td class="col-volume">427</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,116,710</td>
+                        <td class="col-high">1,154,669</td>
+                        <td class="col-volume">384</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,102,379</td>
+                        <td class="col-high">1,146,981</td>
+                        <td class="col-volume">444</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,105,734</td>
+                        <td class="col-high">1,155,659</td>
+                        <td class="col-volume">342</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,119,491</td>
+                        <td class="col-high">1,164,036</td>
+                        <td class="col-volume">312</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Broken dragon hook worth in OSRS?</h4>
+                    <p class="text-secondary">Broken dragon hook last traded at 850,000 GP (instant buy) and 814,371 GP (instant sell). Its average over the last 30 days was 1,337,082 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Broken dragon hook worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 4,800 GP, but buying one costs 850,000 GP plus 145 GP for a nature rune, a loss of 845,345 GP. It becomes worth alching below 4,655 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/broken-dragon-hasta" class="text-accent hover:underline">Broken dragon hasta</a></li>
@@ -872,6 +987,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

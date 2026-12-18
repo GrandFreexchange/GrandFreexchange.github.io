@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Zamorak robe legs","item":"https://osrs.lol/items/zamorak-robe-legs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Zamorak Robe Legs OSRS Price & Trends","url":"https://osrs.lol/items/zamorak-robe-legs","description":"Zamorak robe legs OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Leggings from the Zamorak Vestments.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10468.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Zamorak robe legs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Zamorak robe legs last traded at 29,244 GP (instant buy) and 24,000 GP (instant sell). Its average over the last 30 days was 32,867 GP."}},{"@type":"Question","name":"What is the GE buy limit for Zamorak robe legs?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Zamorak robe legs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 192,000 GP."}},{"@type":"Question","name":"Is Zamorak robe legs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 4,200 GP, but buying one costs 29,244 GP plus 145 GP for a nature rune, a loss of 25,189 GP. It becomes worth alching below 4,055 GP."}},{"@type":"Question","name":"What do you need to wear Zamorak robe legs?","acceptedAnswer":{"@type":"Answer","text":"Zamorak robe legs needs 20 Prayer to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Zamorak robe legs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="37322" data-target="sell">37,322 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="29244" data-target="sell">29,244 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="24000" data-target="buy">24,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">12,576 GP (52.40%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">12,576 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">4,660 GP (19.42%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4,660 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">7</span>
+                    <span class="font-bold text-primary">8</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Zamorak robe legs</h2>
             <p class="text-secondary italic mb-4">“Leggings from the Zamorak Vestments.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Zamorak robe legs was trading on the Grand Exchange at 37,322 GP (high) and 24,000 GP (low), with 7 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 12,576 GP per item, or 100,608 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 33,260 GP after paying for the nature rune.</p>
+            <p class="mb-4">Zamorak robe legs is a members-only legs-slot item that needs 20 Prayer to equip. It was added to the game on 5 December 2006 and weighs 2.7 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Zamorak robe legs was trading on the Grand Exchange at 29,244 GP (high) and 24,000 GP (low), with 8 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,660 GP per item, or 37,280 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 25,189 GP after paying for the nature rune. By GP traded in the last 24 hours (about 212,976 GP), Zamorak robe legs ranks #1,979 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.7 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10468</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Zamorak robe legs price history</h3>
+            <p class="mb-4">Over the last 30 days Zamorak robe legs rose slightly (+7.6%), from about 33,134 GP to 35,668 GP, trading between 22,372 GP and 59,464 GP with a 30-day average of 32,867 GP. In the past week it rose (+10%). The Wiki's price data logged about 98 traded a day. The price has swung by 62% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Zamorak robe legs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">26,779</td>
+                        <td class="col-high">44,556</td>
+                        <td class="col-volume">83</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">27,885</td>
+                        <td class="col-high">46,616</td>
+                        <td class="col-volume">81</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">22,937</td>
+                        <td class="col-high">37,831</td>
+                        <td class="col-volume">82</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">25,676</td>
+                        <td class="col-high">29,137</td>
+                        <td class="col-volume">73</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">32,029</td>
+                        <td class="col-high">47,292</td>
+                        <td class="col-volume">118</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">35,907</td>
+                        <td class="col-high">40,723</td>
+                        <td class="col-volume">100</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">27,652</td>
+                        <td class="col-high">36,933</td>
+                        <td class="col-volume">89</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+5</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 20 Prayer.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Zamorak robe legs worth in OSRS?</h4>
+                    <p class="text-secondary">Zamorak robe legs last traded at 29,244 GP (instant buy) and 24,000 GP (instant sell). Its average over the last 30 days was 32,867 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Zamorak robe legs?</h4>
+                    <p class="text-secondary">You can buy 8 Zamorak robe legs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 192,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Zamorak robe legs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 4,200 GP, but buying one costs 29,244 GP plus 145 GP for a nature rune, a loss of 25,189 GP. It becomes worth alching below 4,055 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Zamorak robe legs?</h4>
+                    <p class="text-secondary">Zamorak robe legs needs 20 Prayer to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/zamorak-plateskirt" class="text-accent hover:underline">Zamorak plateskirt</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

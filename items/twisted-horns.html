@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Twisted horns","item":"https://osrs.lol/items/twisted-horns"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Twisted Horns OSRS Price & Trends","url":"https://osrs.lol/items/twisted-horns","description":"Twisted horns OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24466.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Twisted horns worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Twisted horns last traded at 1,794,899 GP (instant buy) and 1,670,374 GP (instant sell). Its average over the last 30 days was 1,711,889 GP."}},{"@type":"Question","name":"What is the GE buy limit for Twisted horns?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Twisted horns every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,351,870 GP."}},{"@type":"Question","name":"Is Twisted horns worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 60,000 GP, but buying one costs 1,794,899 GP plus 145 GP for a nature rune, a loss of 1,735,044 GP. It becomes worth alching below 59,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">4</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Twisted horns</h2>
             <p class="text-secondary italic mb-4">“These look like they can be attached to a slayer helmet.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Twisted horns was trading on the Grand Exchange at 1,794,899 GP (high) and 1,670,374 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 88,628 GP per item, or 443,140 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 1,735,037 GP after paying for the nature rune.</p>
+            <p class="mb-4">Twisted horns is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 16 January 2020 and weighs 0.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Twisted horns was trading on the Grand Exchange at 1,794,899 GP (high) and 1,670,374 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 88,628 GP per item, or 443,140 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 1,735,044 GP after paying for the nature rune. By GP traded in the last 24 hours (about 6,930,546 GP), Twisted horns ranks #928 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">16 January 2020</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24466</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Twisted horns price history</h3>
+            <p class="mb-4">Over the last 30 days Twisted horns held steady (-0.5%), from about 1,741,553 GP to 1,733,193 GP, trading between 1,359,996 GP and 1,878,045 GP with a 30-day average of 1,711,889 GP. In the past week it rose slightly (+3.1%). The Wiki's price data logged about 41 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Twisted horns</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,689,376</td>
+                        <td class="col-high">1,777,009</td>
+                        <td class="col-volume">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,701,230</td>
+                        <td class="col-high">1,791,141</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,694,408</td>
+                        <td class="col-high">1,801,327</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,636,674</td>
+                        <td class="col-high">1,785,933</td>
+                        <td class="col-volume">52</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,565,711</td>
+                        <td class="col-high">1,747,059</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,587,094</td>
+                        <td class="col-high">1,744,757</td>
+                        <td class="col-volume">59</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,592,582</td>
+                        <td class="col-high">1,769,681</td>
+                        <td class="col-volume">30</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Twisted horns worth in OSRS?</h4>
+                    <p class="text-secondary">Twisted horns last traded at 1,794,899 GP (instant buy) and 1,670,374 GP (instant sell). Its average over the last 30 days was 1,711,889 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Twisted horns?</h4>
+                    <p class="text-secondary">You can buy 5 Twisted horns every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,351,870 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Twisted horns worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 60,000 GP, but buying one costs 1,794,899 GP plus 145 GP for a nature rune, a loss of 1,735,044 GP. It becomes worth alching below 59,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/twisted-hat-t3" class="text-accent hover:underline">Twisted hat (t3)</a></li>
@@ -872,6 +999,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

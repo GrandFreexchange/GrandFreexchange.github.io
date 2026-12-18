@@ -1,0 +1,995 @@
+{
+ "name": "Phantom Muspah",
+ "page": "Phantom Muspah",
+ "fetched": "2026-12-18",
+ "combat": 741,
+ "methods": [
+  {
+   "label": "Twisted bow",
+   "guide": "Killing Phantom Muspah (Twisted bow)",
+   "kph": 25,
+   "perKill": true,
+   "wikiProfitPerHour": 5556850,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    },
+    {
+     "skill": "Magic",
+     "level": "85+"
+    }
+   ],
+   "quests": [
+    "Secrets of the North"
+   ],
+   "inputs": [
+    {
+     "name": "Dark crab",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 0.12,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 25,
+     "perHour": true,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 8,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Sapphire dragon bolts (e)",
+     "qty": 1.2,
+     "perHour": false,
+     "ge": true,
+     "value": 2367
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 30,
+     "perHour": true,
+     "ge": false,
+     "value": 1643
+    },
+    {
+     "name": "Greater Corruption",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 1265
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Ancient essence",
+     "qty": 759.4,
+     "perHour": false,
+     "ge": true,
+     "value": 12
+    },
+    {
+     "name": "Venator shard",
+     "qty": 0.01,
+     "perHour": false,
+     "ge": true,
+     "value": 13233017
+    },
+    {
+     "name": "Frozen cache",
+     "qty": 0.0396,
+     "perHour": false,
+     "ge": false,
+     "value": 100978.21656452
+    },
+    {
+     "name": "Ancient icon",
+     "qty": 0.0198,
+     "perHour": false,
+     "ge": false,
+     "value": 60000
+    },
+    {
+     "name": "Shark",
+     "qty": 0.55,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Summer pie",
+     "qty": 0.55,
+     "perHour": false,
+     "ge": true,
+     "value": 2072
+    },
+    {
+     "name": "Ancient brew(3)",
+     "qty": 0.165,
+     "perHour": false,
+     "ge": true,
+     "value": 1745
+    },
+    {
+     "name": "Ranging potion(3)",
+     "qty": 0.165,
+     "perHour": false,
+     "ge": true,
+     "value": 1599
+    },
+    {
+     "name": "Super restore(3)",
+     "qty": 0.275,
+     "perHour": false,
+     "ge": true,
+     "value": 6097
+    },
+    {
+     "name": "Prayer potion(3)",
+     "qty": 0.275,
+     "perHour": false,
+     "ge": true,
+     "value": 5705
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.25276595744681,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Dragon plateskirt",
+     "qty": 0.042127659574468,
+     "perHour": false,
+     "ge": true,
+     "value": 157681
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.12638297872341,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Black d'hide body",
+     "qty": 0.042127659574468,
+     "perHour": false,
+     "ge": true,
+     "value": 7184
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.067404255319149,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Rune shortsword",
+     "qty": 0.0084255319148936,
+     "perHour": false,
+     "ge": true,
+     "value": 11927
+    },
+    {
+     "name": "Law rune",
+     "qty": 12.301276595745,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Soul rune",
+     "qty": 32.017021276596,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Death rune",
+     "qty": 36.061276595745,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Smoke rune",
+     "qty": 39.684255319149,
+     "perHour": false,
+     "ge": true,
+     "value": 54
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 20.221276595745,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Fire rune",
+     "qty": 82.738723404255,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 28.225531914893,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Grimy toadflax",
+     "qty": 1.0110638297873,
+     "perHour": false,
+     "ge": true,
+     "value": 1809
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 0.078989361702127,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Grimy cadantine",
+     "qty": 0.063191489361703,
+     "perHour": false,
+     "ge": true,
+     "value": 1729
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 0.063191489361703,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy lantadyme",
+     "qty": 0.047393617021277,
+     "perHour": false,
+     "ge": true,
+     "value": 1058
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.093354893617022,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.095377021276596,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.089310638297873,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.26793191489362,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.18266553191489,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.17339744680851,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Willow seed",
+     "qty": 0.010110638297873,
+     "perHour": false,
+     "ge": true,
+     "value": 38
+    },
+    {
+     "name": "Mahogany seed",
+     "qty": 0.0090995744680851,
+     "perHour": false,
+     "ge": true,
+     "value": 88
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.0090995744680851,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Teak seed",
+     "qty": 0.0090995744680851,
+     "perHour": false,
+     "ge": true,
+     "value": 47
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.0070774468085107,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0055608510638297,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Dragonfruit tree seed",
+     "qty": 0.0030331914893617,
+     "perHour": false,
+     "ge": true,
+     "value": 147742
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.0020221276595745,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Redwood tree seed",
+     "qty": 0.0020221276595745,
+     "perHour": false,
+     "ge": true,
+     "value": 11821
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.020895319148936,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 1.8536170212766,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Gold ore",
+     "qty": 15.165957446808,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Teak plank",
+     "qty": 1.8536170212766,
+     "perHour": false,
+     "ge": true,
+     "value": 833
+    },
+    {
+     "name": "Molten glass",
+     "qty": 11.248085106383,
+     "perHour": false,
+     "ge": true,
+     "value": 128
+    },
+    {
+     "name": "Coal",
+     "qty": 6.8668085106383,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Pure essence",
+     "qty": 97.483404255319,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.45497872340426,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Silver ore",
+     "qty": 1.7019574468085,
+     "perHour": false,
+     "ge": true,
+     "value": 52
+    },
+    {
+     "name": "Raw shark",
+     "qty": 0.88468085106383,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 1.7693617021277,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Manta ray",
+     "qty": 0.58978723404255,
+     "perHour": false,
+     "ge": true,
+     "value": 1255
+    },
+    {
+     "name": "Water orb",
+     "qty": 1.7693617021277,
+     "perHour": false,
+     "ge": true,
+     "value": 1075
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 7.4987234042553,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Limpwurt root",
+     "qty": 0.5308085106383,
+     "perHour": false,
+     "ge": true,
+     "value": 198
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.042127659574468,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Ancient essence",
+   "rate": 0.6,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient essence",
+   "rate": 0.23,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient essence",
+   "rate": 0.1,
+   "rolls": 1
+  },
+  {
+   "item": "Frozen cache",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient icon",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Venator shard",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Summer pie",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient brew(3)",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Ranging potion(3)",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(3)",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(3)",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon plateskirt",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Rune platelegs",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Black d'hide body",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon platelegs",
+   "rate": 0.01702127659574468,
+   "rolls": 2
+  },
+  {
+   "item": "Rune shortsword",
+   "rate": 0.00425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Smoke rune",
+   "rate": 0.06382978723404255,
+   "rolls": 2
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Fire rune",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy toadflax",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy kwuarm",
+   "rate": 0.006648936170212766,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy dwarf weed",
+   "rate": 0.005319148936170213,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy cadantine",
+   "rate": 0.005319148936170213,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy lantadyme",
+   "rate": 0.003989361702127659,
+   "rolls": 2
+  },
+  {
+   "item": "Yew seed",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Palm tree seed",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.01702127659574468,
+   "rolls": 2
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Spirit seed",
+   "rate": 0.00851063829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.002552974214960429,
+   "rolls": 2
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.002383222116301239,
+   "rolls": 2
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.0018723085564501028,
+   "rolls": 2
+  },
+  {
+   "item": "Watermelon seed",
+   "rate": 0.0017873100983020554,
+   "rolls": 2
+  },
+  {
+   "item": "Willow seed",
+   "rate": 0.001702127659574468,
+   "rolls": 2
+  },
+  {
+   "item": "Mahogany seed",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Maple seed",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Teak seed",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Yew seed",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Papaya tree seed",
+   "rate": 0.0011914690813773384,
+   "rolls": 2
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.0009361542782250514,
+   "rolls": 2
+  },
+  {
+   "item": "Palm tree seed",
+   "rate": 0.000851063829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Spirit seed",
+   "rate": 0.0006808278867102397,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonfruit tree seed",
+   "rate": 0.0005106469897359955,
+   "rolls": 2
+  },
+  {
+   "item": "Celastrus seed",
+   "rate": 0.00034042553191489364,
+   "rolls": 2
+  },
+  {
+   "item": "Redwood tree seed",
+   "rate": 0.00034042553191489364,
+   "rolls": 2
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Teak plank",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Molten glass",
+   "rate": 0.06382978723404255,
+   "rolls": 2
+  },
+  {
+   "item": "Pure essence",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Coal",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.00851063829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Water orb",
+   "rate": 0.06382978723404255,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon bolts (unf)",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Limpwurt root",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.015957446808510637,
+   "rolls": 2
+  },
+  {
+   "item": "Shark lure",
+   "rate": 0.015957446808510637,
+   "rolls": 2
+  },
+  {
+   "item": "Manta ray",
+   "rate": 0.010638297872340425,
+   "rolls": 2
+  },
+  {
+   "item": "Coins",
+   "rate": 0.0034906450712091593,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.0008311170212765958,
+   "rolls": 2
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.0033504204777699597,
+   "rolls": 2
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.0033504204777699597,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0004155585106382979,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.00020777925531914894,
+   "rolls": 2
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.0008311170212765958,
+   "rolls": 2
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.0004986710416739389,
+   "rolls": 2
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0004986710416739389,
+   "rolls": 2
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0004986710416739389,
+   "rolls": 2
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.00007791724098166373,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.000051944813829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00016622340425531914,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00016622340425531914,
+   "rolls": 2
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00015745775014919123,
+   "rolls": 2
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.000025972406914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00007872887507459561,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00005904665630594671,
+   "rolls": 2
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "rate": 0.03333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.022222222222222223,
+   "rolls": 1
+  },
+  {
+   "item": "Charged ice",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Muphin",
+   "rate": 0.0004,
+   "rolls": 1
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "name": "Thermonuclear smoke devil",
+ "page": "Thermonuclear smoke devil",
+ "fetched": "2026-12-18",
+ "combat": 301,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing the Thermonuclear smoke devil",
+   "kph": 80,
+   "perKill": true,
+   "wikiProfitPerHour": 1643380,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Slayer",
+     "level": "93+"
+    },
+    {
+     "skill": "Combat level",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "94+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 19,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Occult necklace",
+     "qty": 0.0028571428571429,
+     "perHour": false,
+     "ge": true,
+     "value": 310317
+    },
+    {
+     "name": "Smoke battlestaff",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 1914272
+    },
+    {
+     "name": "Dragon chainbody",
+     "qty": 0.0005,
+     "perHour": false,
+     "ge": true,
+     "value": 168171
+    },
+    {
+     "name": "Rune dagger",
+     "qty": 0.046728971962617,
+     "perHour": false,
+     "ge": true,
+     "value": 4502
+    },
+    {
+     "name": "Rune battleaxe",
+     "qty": 0.02803738317757,
+     "perHour": false,
+     "ge": true,
+     "value": 24251
+    },
+    {
+     "name": "Mystic air staff",
+     "qty": 0.02803738317757,
+     "perHour": false,
+     "ge": true,
+     "value": 24422
+    },
+    {
+     "name": "Mystic fire staff",
+     "qty": 0.02803738317757,
+     "perHour": false,
+     "ge": true,
+     "value": 24335
+    },
+    {
+     "name": "Rune scimitar",
+     "qty": 0.018691588785047,
+     "perHour": false,
+     "ge": true,
+     "value": 14799
+    },
+    {
+     "name": "Dragon scimitar",
+     "qty": 0.0093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 58292
+    },
+    {
+     "name": "Ancient staff",
+     "qty": 0.0093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 59506
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.037383177570093,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Red d'hide body",
+     "qty": 0.02803738317757,
+     "perHour": false,
+     "ge": true,
+     "value": 5620
+    },
+    {
+     "name": "Smoke rune",
+     "qty": 9.3457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 54
+    },
+    {
+     "name": "Air rune",
+     "qty": 22.429906542056,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Soul rune",
+     "qty": 7.4766355140187,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 1.8691588785047,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Rune knife(p++)",
+     "qty": 0.46728971962617,
+     "perHour": false,
+     "ge": true,
+     "value": 85
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.037383177570093,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Pure essence",
+     "qty": 5.607476635514,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Goat horn",
+     "qty": 0.93457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 56
+    },
+    {
+     "name": "Molten glass",
+     "qty": 1.8691588785047,
+     "perHour": false,
+     "ge": true,
+     "value": 128
+    },
+    {
+     "name": "Mithril bar",
+     "qty": 0.37383177570093,
+     "perHour": false,
+     "ge": true,
+     "value": 830
+    },
+    {
+     "name": "Grimy toadflax",
+     "qty": 0.2803738317757,
+     "perHour": false,
+     "ge": true,
+     "value": 1809
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.037383177570093,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 0.22429906542056,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Magic logs",
+     "qty": 0.37383177570093,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Gold ore",
+     "qty": 3.7383177570093,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Grapes",
+     "qty": 0.93457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Diamond",
+     "qty": 0.093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Ugthanki kebab",
+     "qty": 0.02803738317757,
+     "perHour": false,
+     "ge": true,
+     "value": 519
+    },
+    {
+     "name": "Tuna potato",
+     "qty": 0.08411214953271,
+     "perHour": false,
+     "ge": true,
+     "value": 1092
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 0.05607476635514,
+     "perHour": false,
+     "ge": true,
+     "value": 15783
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.018691588785047,
+     "perHour": false,
+     "ge": true,
+     "value": 7856
+    },
+    {
+     "name": "Coins",
+     "qty": 2102.8037383178,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Tinderbox",
+     "qty": 0.0093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 135
+    },
+    {
+     "name": "Fire talisman",
+     "qty": 0.0093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 1776
+    },
+    {
+     "name": "Raw shark",
+     "qty": 0.14018691588785,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 0.2803738317757,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Dragonstone ring",
+     "qty": 0.0093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 10579
+    },
+    {
+     "name": "Crystal key",
+     "qty": 0.0093457943925234,
+     "perHour": false,
+     "ge": true,
+     "value": 18651
+    },
+    {
+     "name": "Jar of Smoke",
+     "qty": 0.0005,
+     "perHour": false,
+     "ge": true,
+     "value": 91757
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.018691588785047,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Ashes",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Occult necklace",
+   "rate": 0.002857142857142857,
+   "rolls": 1
+  },
+  {
+   "item": "Smoke battlestaff",
+   "rate": 0.001953125,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon chainbody",
+   "rate": 0.0005,
+   "rolls": 1
+  },
+  {
+   "item": "Rune dagger",
+   "rate": 0.04672897196261682,
+   "rolls": 1
+  },
+  {
+   "item": "Rune chainbody",
+   "rate": 0.037383177570093455,
+   "rolls": 1
+  },
+  {
+   "item": "Red d'hide body",
+   "rate": 0.028037383177570093,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.028037383177570093,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic air staff",
+   "rate": 0.028037383177570093,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic fire staff",
+   "rate": 0.028037383177570093,
+   "rolls": 1
+  },
+  {
+   "item": "Rune scimitar",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Rune knife(p++)",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon scimitar",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient staff",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Smoke rune",
+   "rate": 0.09345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Air rune",
+   "rate": 0.07476635514018691,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.07476635514018691,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Ugthanki kebab",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Tuna potato",
+   "rate": 0.028037383177570093,
+   "rolls": 1
+  },
+  {
+   "item": "Sanfew serum(4)",
+   "rate": 0.028037383177570093,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(4)",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Pure essence",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Molten glass",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril bar",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Magic logs",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Diamond",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.005841121495327103,
+   "rolls": 1
+  },
+  {
+   "item": "Shark lure",
+   "rate": 0.0035046728971962616,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.14018691588785046,
+   "rolls": 1
+  },
+  {
+   "item": "Tinderbox",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Fire talisman",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Goat horn",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy toadflax",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.018691588785046728,
+   "rolls": 1
+  },
+  {
+   "item": "Grapes",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone ring",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Crystal key",
+   "rate": 0.009345794392523364,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.004672897196261682,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.002336448598130841,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0011682242990654205,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0004380834724248358,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.0002920560747663551,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.00014602803738317756,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.00014602803738317756,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.00014602803738317756,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.000009126752336448597,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.000004563376168224299,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.0000034225321652139783,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.020833333333333332,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "rate": 0.010416666666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.002,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Smoke",
+   "rate": 0.0005,
+   "rolls": 1
+  },
+  {
+   "item": "Pet Smoke Devil",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

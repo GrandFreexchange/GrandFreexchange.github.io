@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ascension shards","item":"https://osrs.lol/items/ascension-shards"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ascension Shards OSRS Price & Trends","url":"https://osrs.lol/items/ascension-shards","description":"Ascension shards OSRS GE price: live high and low prices, margin after tax, buy limit (30,000) and high alch value. Shards of powerful crystal.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/34669.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ascension shards worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ascension shards last traded at 793 GP (instant buy) and 772 GP (instant sell). Its average over the last 30 days was 690 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ascension shards?","acceptedAnswer":{"@type":"Answer","text":"You can buy 30,000 Ascension shards every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 23,160,000 GP."}},{"@type":"Question","name":"Is Ascension shards worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 600 GP, but buying one costs 793 GP plus 145 GP for a nature rune, a loss of 338 GP. It becomes worth alching below 455 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ascension shards</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="794" data-target="sell">794 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="774" data-target="buy">774 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="793" data-target="sell">793 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="772" data-target="buy">772 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">5 GP (0.65%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">6 GP (0.78%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">6 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">233,328</span>
+                    <span class="font-bold text-primary">179,521</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ascension shards</h2>
             <p class="text-secondary italic mb-4">“Shards of powerful crystal.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ascension shards was trading on the Grand Exchange at 794 GP (high) and 774 GP (low), with 233,328 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5 GP per item, or 150,000 GP for a full buy limit of 30,000. Buying one at the high price and casting High Level Alchemy on it lost 332 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ascension shards is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Ascension shards was trading on the Grand Exchange at 793 GP (high) and 772 GP (low), with 179,521 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 6 GP per item, or 180,000 GP for a full buy limit of 30,000. Buying one at the high price and casting High Level Alchemy on it lost 338 GP after paying for the nature rune. By GP traded in the last 24 hours (about 140,475,183 GP), Ascension shards ranks #285 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">34669</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ascension shards price history</h3>
+            <p class="mb-4">Over the last 30 days Ascension shards rose sharply (+82%), from about 422 GP to 766 GP, trading between 417 GP and 796 GP with a 30-day average of 690 GP. In the past week it rose slightly (+6.3%). The Wiki's price data logged about 3,328,093 traded a day. The price has swung by 48% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ascension shards</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">757</td>
+                        <td class="col-high">774</td>
+                        <td class="col-volume">2,605,639</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">751</td>
+                        <td class="col-high">768</td>
+                        <td class="col-volume">2,491,915</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">748</td>
+                        <td class="col-high">761</td>
+                        <td class="col-volume">2,578,831</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">736</td>
+                        <td class="col-high">752</td>
+                        <td class="col-volume">2,934,785</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">723</td>
+                        <td class="col-high">740</td>
+                        <td class="col-volume">3,267,142</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">715</td>
+                        <td class="col-high">728</td>
+                        <td class="col-volume">2,532,694</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">712</td>
+                        <td class="col-high">728</td>
+                        <td class="col-volume">2,881,539</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ascension shards worth in OSRS?</h4>
+                    <p class="text-secondary">Ascension shards last traded at 793 GP (instant buy) and 772 GP (instant sell). Its average over the last 30 days was 690 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ascension shards?</h4>
+                    <p class="text-secondary">You can buy 30,000 Ascension shards every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 23,160,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ascension shards worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 600 GP, but buying one costs 793 GP plus 145 GP for a nature rune, a loss of 338 GP. It becomes worth alching below 455 GP.</p>
+                </div>
+            </div>
             <p class="mt-6">Guide: <a href="/guides/fractured-archive-raid-4-items" class="text-accent hover:underline">Fractured Archive (Raids 4) items and prices</a></p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
@@ -870,6 +989,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

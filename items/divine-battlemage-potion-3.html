@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Divine battlemage potion(3)","item":"https://osrs.lol/items/divine-battlemage-potion-3"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Divine Battlemage Potion(3) OSRS Price & Trends","url":"https://osrs.lol/items/divine-battlemage-potion-3","description":"Divine battlemage potion(3) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24626.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Divine battlemage potion(3) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Divine battlemage potion(3) last traded at 11,605 GP (instant buy) and 9,700 GP (instant sell). Its average over the last 29 days was 11,605 GP."}},{"@type":"Question","name":"What is the GE buy limit for Divine battlemage potion(3)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Divine battlemage potion(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 19,400,000 GP."}},{"@type":"Question","name":"Is Divine battlemage potion(3) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 324 GP, but buying one costs 11,605 GP plus 145 GP for a nature rune, a loss of 11,426 GP. It becomes worth alching below 179 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Divine battlemage potion(3)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="10474" data-target="sell">10,474 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11605" data-target="sell">11,605 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="9700" data-target="buy">9,700 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">565 GP (5.82%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">565 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,673 GP (17.25%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,673 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Divine battlemage potion(3)</h2>
             <p class="text-secondary italic mb-4">“3 doses of divine battlemage potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Divine battlemage potion(3) was trading on the Grand Exchange at 10,474 GP (high) and 9,700 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 565 GP per item, or 1,130,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 10,288 GP after paying for the nature rune.</p>
+            <p class="mb-4">Divine battlemage potion(3) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 30 April 2020 and weighs 0.03 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Divine battlemage potion(3) was trading on the Grand Exchange at 11,605 GP (high) and 9,700 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,673 GP per item, or 3,346,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 11,426 GP after paying for the nature rune. By GP traded in the last 24 hours (about 10,653 GP), Divine battlemage potion(3) ranks #2,977 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">30 April 2020</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.03 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24626</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Divine battlemage potion(3) price history</h3>
+            <p class="mb-4">Over the last 29 days Divine battlemage potion(3) fell (-8.6%), from about 12,488 GP to 11,411 GP, trading between 2,913 GP and 15,628 GP with a 30-day average of 11,605 GP. In the past week it fell (-11%). The Wiki's price data logged about 101 traded a day. The price has swung by 81% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Divine battlemage potion(3)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">9,700</td>
+                        <td class="col-high">13,122</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">11,187</td>
+                        <td class="col-high">13,711</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,234</td>
+                        <td class="col-high">12,902</td>
+                        <td class="col-volume">12</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">9,700</td>
+                        <td class="col-high">11,025</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">9,700</td>
+                        <td class="col-high">13,587</td>
+                        <td class="col-volume">27</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">16,572</td>
+                        <td class="col-high">12,000</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">11,021</td>
+                        <td class="col-high">14,595</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Divine battlemage potion(3) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Divine battlemage potion(2) at 1,500 GP a dose, against 3,832 GP for Divine battlemage potion(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Divine battlemage potion(3) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/divine-battlemage-potion-1" class="text-accent hover:underline">Divine battlemage potion(1)</a></th>
+                        <td class="col-low">2,989</td>
+                        <td class="col-high">4,947</td>
+                        <td class="col-margin">2,989</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/divine-battlemage-potion-2" class="text-accent hover:underline">Divine battlemage potion(2)</a></th>
+                        <td class="col-low">3,000</td>
+                        <td class="col-high">18,151</td>
+                        <td class="col-margin">1,500</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Divine battlemage potion(3)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">9,700</td>
+                        <td class="col-high">11,605</td>
+                        <td class="col-margin">3,233</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/divine-battlemage-potion-4" class="text-accent hover:underline">Divine battlemage potion(4)</a></th>
+                        <td class="col-low">15,327</td>
+                        <td class="col-high">16,820</td>
+                        <td class="col-margin">3,832</td>
+                        <td class="col-volume">189</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Divine battlemage potion(3) worth in OSRS?</h4>
+                    <p class="text-secondary">Divine battlemage potion(3) last traded at 11,605 GP (instant buy) and 9,700 GP (instant sell). Its average over the last 29 days was 11,605 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Divine battlemage potion(3)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Divine battlemage potion(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 19,400,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Divine battlemage potion(3) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 324 GP, but buying one costs 11,605 GP plus 145 GP for a nature rune, a loss of 11,426 GP. It becomes worth alching below 179 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/divine-battlemage-potion-2" class="text-accent hover:underline">Divine battlemage potion(2)</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

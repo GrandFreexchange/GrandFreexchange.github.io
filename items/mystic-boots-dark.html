@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mystic boots (dark)","item":"https://osrs.lol/items/mystic-boots-dark"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mystic Boots (dark) OSRS Price & Trends","url":"https://osrs.lol/items/mystic-boots-dark","description":"Mystic boots (dark) OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. Dark magical boots.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4107.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mystic boots (dark) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mystic boots (dark) last traded at 22,000 GP (instant buy) and 23,334 GP (instant sell). Its average over the last 30 days was 20,297 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mystic boots (dark)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Mystic boots (dark) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,633,380 GP."}},{"@type":"Question","name":"Is Mystic boots (dark) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 6,000 GP, but buying one costs 22,000 GP plus 145 GP for a nature rune, a loss of 16,145 GP. It becomes worth alching below 5,855 GP."}},{"@type":"Question","name":"What do you need to wear Mystic boots (dark)?","acceptedAnswer":{"@type":"Answer","text":"Mystic boots (dark) needs 40 Magic and 20 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Mystic boots (dark)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="26000" data-target="sell">26,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="19879" data-target="buy">19,879 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="22000" data-target="sell">22,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="23334" data-target="buy">23,334 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">5,601 GP (28.18%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5,601 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-1,774 GP (-7.60%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-1,774 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">32</span>
+                    <span class="font-bold text-primary">19</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mystic boots (dark)</h2>
             <p class="text-secondary italic mb-4">“Dark magical boots.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mystic boots (dark) was trading on the Grand Exchange at 26,000 GP (high) and 19,879 GP (low), with 32 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5,601 GP per item, or 392,070 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 20,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mystic boots (dark) is a members-only feet-slot item that needs 40 Magic and 20 Defence to equip. It was added to the game on 26 January 2005 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Mystic boots (dark) was trading on the Grand Exchange at 22,000 GP (high) and 23,334 GP (low), with 19 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 16,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 430,673 GP), Mystic boots (dark) ranks #1,780 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,176 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 January 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4107</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mystic boots (dark) price history</h3>
+            <p class="mb-4">Over the last 30 days Mystic boots (dark) fell sharply (-27%), from about 27,825 GP to 20,400 GP, trading between 16,281 GP and 34,930 GP with a 30-day average of 20,297 GP. In the past week it rose (+18%). The Wiki's price data logged about 253 traded a day. The price has swung by 53% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mystic boots (dark)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">19,447</td>
+                        <td class="col-high">21,353</td>
+                        <td class="col-volume">241</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">16,930</td>
+                        <td class="col-high">18,904</td>
+                        <td class="col-volume">230</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">19,306</td>
+                        <td class="col-high">25,309</td>
+                        <td class="col-volume">312</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">18,268</td>
+                        <td class="col-high">23,418</td>
+                        <td class="col-volume">233</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">17,457</td>
+                        <td class="col-high">22,848</td>
+                        <td class="col-volume">330</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">16,358</td>
+                        <td class="col-high">18,219</td>
+                        <td class="col-volume">238</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">16,331</td>
+                        <td class="col-high">18,329</td>
+                        <td class="col-volume">250</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Magic and 20 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Mystic boots (dark) comes in 4 versions that trade separately on the GE. 2 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Mystic boots (dark) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/mystic-boots" class="text-accent hover:underline">Mystic boots</a></th>
+                        <td class="col-low">5,633</td>
+                        <td class="col-high">5,803</td>
+                        
+                        <td class="col-volume">270</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Mystic boots (dark)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">23,334</td>
+                        <td class="col-high">22,000</td>
+                        
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/mystic-boots-dusk" class="text-accent hover:underline">Mystic boots (dusk)</a></th>
+                        <td class="col-low">60,001</td>
+                        <td class="col-high">74,262</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/mystic-boots-light" class="text-accent hover:underline">Mystic boots (light)</a></th>
+                        <td class="col-low">8,650</td>
+                        <td class="col-high">9,364</td>
+                        
+                        <td class="col-volume">19</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mystic boots (dark) worth in OSRS?</h4>
+                    <p class="text-secondary">Mystic boots (dark) last traded at 22,000 GP (instant buy) and 23,334 GP (instant sell). Its average over the last 30 days was 20,297 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mystic boots (dark)?</h4>
+                    <p class="text-secondary">You can buy 70 Mystic boots (dark) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,633,380 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mystic boots (dark) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 6,000 GP, but buying one costs 22,000 GP plus 145 GP for a nature rune, a loss of 16,145 GP. It becomes worth alching below 5,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Mystic boots (dark)?</h4>
+                    <p class="text-secondary">Mystic boots (dark) needs 40 Magic and 20 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mystic-boots" class="text-accent hover:underline">Mystic boots</a></li>
@@ -876,6 +1086,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

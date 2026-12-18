@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Worm batta","item":"https://osrs.lol/items/worm-batta"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Worm Batta OSRS Price & Trends","url":"https://osrs.lol/items/worm-batta","description":"Worm batta OSRS GE price: live high and low prices, margin after tax, buy limit (6,000) and high alch value. It actually smells quite good.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2253.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Worm batta worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Worm batta last traded at 372 GP (instant buy) and 2 GP (instant sell). Its average over the last 30 days was 4,155 GP."}},{"@type":"Question","name":"What is the GE buy limit for Worm batta?","acceptedAnswer":{"@type":"Answer","text":"You can buy 6,000 Worm batta every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,000 GP."}},{"@type":"Question","name":"Is Worm batta worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 372 GP plus 145 GP for a nature rune, a loss of 516 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">N/A</span>
+                    <span class="font-bold text-primary">10</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Worm batta</h2>
             <p class="text-secondary italic mb-4">“It actually smells quite good.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Worm batta was trading on the Grand Exchange at 372 GP (high) and 2 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 363 GP per item, or 2,178,000 GP for a full buy limit of 6,000. Buying one at the high price and casting High Level Alchemy on it lost 509 GP after paying for the nature rune.</p>
+            <p class="mb-4">Worm batta is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 12 December 2002 and weighs 0.25 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Worm batta was trading on the Grand Exchange at 372 GP (high) and 2 GP (low), with 10 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 363 GP per item, or 2,178,000 GP for a full buy limit of 6,000. Buying one at the high price and casting High Level Alchemy on it lost 516 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,870 GP), Worm batta ranks #3,296 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 December 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.25 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2253</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Worm batta price history</h3>
+            <p class="mb-4">Over the last 30 days Worm batta fell sharply (-95%), from about 7,839 GP to 398 GP, trading between 2 GP and 23,059 GP with a 30-day average of 4,155 GP. In the past week it fell sharply (-95%). The Wiki's price data logged about 95 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Worm batta</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2</td>
+                        <td class="col-high">794</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">889</td>
+                        <td class="col-high">1,000</td>
+                        <td class="col-volume">59</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">985</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">767</td>
+                        <td class="col-volume">66</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">491</td>
+                        <td class="col-volume">42</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">5,897</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">8,178</td>
+                        <td class="col-volume">136</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Worm batta worth in OSRS?</h4>
+                    <p class="text-secondary">Worm batta last traded at 372 GP (instant buy) and 2 GP (instant sell). Its average over the last 30 days was 4,155 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Worm batta?</h4>
+                    <p class="text-secondary">You can buy 6,000 Worm batta every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Worm batta worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 372 GP plus 145 GP for a nature rune, a loss of 516 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/worm-crunchies" class="text-accent hover:underline">Worm crunchies</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

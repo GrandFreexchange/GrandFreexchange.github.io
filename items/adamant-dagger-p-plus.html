@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Adamant dagger(p+)","item":"https://osrs.lol/items/adamant-dagger-p-plus"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Adamant Dagger(p+) OSRS Price & Trends","url":"https://osrs.lol/items/adamant-dagger-p-plus","description":"Adamant dagger(p+) OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. A very dangerous poisoned dagger.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5676.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Adamant dagger(p+) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Adamant dagger(p+) last traded at 1,867 GP (instant buy) and 2,274 GP (instant sell). Its average over the last 8 days was 1,740 GP."}},{"@type":"Question","name":"What is the GE buy limit for Adamant dagger(p+)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Adamant dagger(p+) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 284,250 GP."}},{"@type":"Question","name":"Is Adamant dagger(p+) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 480 GP, but buying one costs 1,867 GP plus 145 GP for a nature rune, a loss of 1,532 GP. It becomes worth alching below 335 GP."}},{"@type":"Question","name":"What do you need to wear Adamant dagger(p+)?","acceptedAnswer":{"@type":"Answer","text":"Adamant dagger(p+) needs 30 Attack to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Adamant dagger(p+)</h2>
             <p class="text-secondary italic mb-4">“A very dangerous poisoned dagger.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Adamant dagger(p+) was trading on the Grand Exchange at 1,867 GP (high) and 2,274 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,525 GP after paying for the nature rune.</p>
+            <p class="mb-4">Adamant dagger(p+) is a members-only one-handed weapon (stab sword) that needs 30 Attack to equip. It was added to the game on 11 July 2005 and weighs 0.51 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Adamant dagger(p+) was trading on the Grand Exchange at 1,867 GP (high) and 2,274 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,532 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,176 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.51 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5676</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Adamant dagger(p+) price history</h3>
+            <p class="mb-4">Over the last 8 days Adamant dagger(p+) fell slightly (-5.0%), from about 1,965 GP to 1,867 GP, trading between 492 GP and 1,965 GP with a 30-day average of 1,740 GP. The Wiki's price data logged about 3 traded a day. The price has swung by 75% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Adamant dagger(p+)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,867</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,965</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">492</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">30 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,965</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">29 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,965</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">23 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,735</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">22 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,965</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+8</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+14</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 4 ticks (2.4 seconds per hit). Requirements: 30 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Adamant dagger(p+) comes in 4 versions that trade separately on the GE. 2 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Adamant dagger(p+) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-dagger" class="text-accent hover:underline">Adamant dagger</a></th>
+                        <td class="col-low">231</td>
+                        <td class="col-high">385</td>
+                        
+                        <td class="col-volume">471</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-dagger-p" class="text-accent hover:underline">Adamant dagger(p)</a></th>
+                        <td class="col-low">425</td>
+                        <td class="col-high">60</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Adamant dagger(p+)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,274</td>
+                        <td class="col-high">1,867</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-dagger-p-plus-plus" class="text-accent hover:underline">Adamant dagger(p++)</a></th>
+                        <td class="col-low">5,188</td>
+                        <td class="col-high">2,445</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Adamant dagger(p+) worth in OSRS?</h4>
+                    <p class="text-secondary">Adamant dagger(p+) last traded at 1,867 GP (instant buy) and 2,274 GP (instant sell). Its average over the last 8 days was 1,740 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Adamant dagger(p+)?</h4>
+                    <p class="text-secondary">You can buy 125 Adamant dagger(p+) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 284,250 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Adamant dagger(p+) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 480 GP, but buying one costs 1,867 GP plus 145 GP for a nature rune, a loss of 1,532 GP. It becomes worth alching below 335 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Adamant dagger(p+)?</h4>
+                    <p class="text-secondary">Adamant dagger(p+) needs 30 Attack to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/adamant-dagger-p" class="text-accent hover:underline">Adamant dagger(p)</a></li>
@@ -876,6 +1086,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

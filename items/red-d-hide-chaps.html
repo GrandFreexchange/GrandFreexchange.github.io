@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Red d'hide chaps","item":"https://osrs.lol/items/red-d-hide-chaps"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Red D'hide Chaps OSRS Price & Trends","url":"https://osrs.lol/items/red-d-hide-chaps","description":"Red d'hide chaps OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. Made from 100% real dragonhide.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2495.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Red d'hide chaps worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Red d'hide chaps last traded at 2,498 GP (instant buy) and 2,094 GP (instant sell). Its average over the last 30 days was 2,747 GP."}},{"@type":"Question","name":"What is the GE buy limit for Red d'hide chaps?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Red d'hide chaps every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 146,580 GP."}},{"@type":"Question","name":"Is Red d'hide chaps worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 3,108 GP, so buying at 2,498 GP and paying 145 GP for a nature rune leaves 465 GP profit per cast."}},{"@type":"Question","name":"What do you need to wear Red d'hide chaps?","acceptedAnswer":{"@type":"Answer","text":"Red d'hide chaps needs 60 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Red d&#39;hide chaps</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2613" data-target="sell">2,613 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2254" data-target="buy">2,254 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2498" data-target="sell">2,498 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2094" data-target="buy">2,094 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">307 GP (13.62%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">307 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">355 GP (16.95%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">355 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">794</span>
+                    <span class="font-bold text-primary">464</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Red d&#39;hide chaps</h2>
             <p class="text-secondary italic mb-4">“Made from 100% real dragonhide.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Red d&#39;hide chaps was trading on the Grand Exchange at 2,613 GP (high) and 2,254 GP (low), with 794 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 307 GP per item, or 21,490 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it made 357 GP after paying for the nature rune.</p>
+            <p class="mb-4">Red d&#39;hide chaps is a members-only legs-slot item that needs 60 Ranged to equip. It was added to the game on 29 March 2004 and weighs 5.443 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Red d&#39;hide chaps was trading on the Grand Exchange at 2,498 GP (high) and 2,094 GP (low), with 464 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 355 GP per item, or 24,850 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it made 465 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,065,344 GP), Red d&#39;hide chaps ranks #1,490 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,169 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">29 March 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">5.443 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2495</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Red d&#39;hide chaps price history</h3>
+            <p class="mb-4">Over the last 30 days Red d&#39;hide chaps rose (+24%), from about 2,164 GP to 2,686 GP, trading between 2,272 GP and 5,025 GP with a 30-day average of 2,747 GP. In the past week it rose slightly (+5.7%). The Wiki's price data logged about 5,879 traded a day. The price has swung by 55% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Red d&#39;hide chaps</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,608</td>
+                        <td class="col-high">2,763</td>
+                        <td class="col-volume">4,018</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,554</td>
+                        <td class="col-high">2,814</td>
+                        <td class="col-volume">3,737</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,418</td>
+                        <td class="col-high">2,473</td>
+                        <td class="col-volume">7,021</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,357</td>
+                        <td class="col-high">2,421</td>
+                        <td class="col-volume">9,317</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,374</td>
+                        <td class="col-high">2,449</td>
+                        <td class="col-volume">7,838</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,353</td>
+                        <td class="col-high">2,289</td>
+                        <td class="col-volume">8,606</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,454</td>
+                        <td class="col-high">2,629</td>
+                        <td class="col-volume">5,031</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+14</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+18</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+22</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+18</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+20</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 60 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Red d&#39;hide chaps comes in 3 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Red d&#39;hide chaps and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Red d&#39;hide chaps</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,094</td>
+                        <td class="col-high">2,498</td>
+                        
+                        <td class="col-volume">464</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/red-d-hide-chaps-g" class="text-accent hover:underline">Red d&#39;hide chaps (g)</a></th>
+                        <td class="col-low">8,755</td>
+                        <td class="col-high">12,000</td>
+                        
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/red-d-hide-chaps-t" class="text-accent hover:underline">Red d&#39;hide chaps (t)</a></th>
+                        <td class="col-low">4,198</td>
+                        <td class="col-high">29,777</td>
+                        
+                        <td class="col-volume">4</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Red d&#39;hide chaps worth in OSRS?</h4>
+                    <p class="text-secondary">Red d&#39;hide chaps last traded at 2,498 GP (instant buy) and 2,094 GP (instant sell). Its average over the last 30 days was 2,747 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Red d&#39;hide chaps?</h4>
+                    <p class="text-secondary">You can buy 70 Red d&#39;hide chaps every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 146,580 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Red d&#39;hide chaps worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 3,108 GP, so buying at 2,498 GP and paying 145 GP for a nature rune leaves 465 GP profit per cast.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Red d&#39;hide chaps?</h4>
+                    <p class="text-secondary">Red d&#39;hide chaps needs 60 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/red-d-hide-body-t" class="text-accent hover:underline">Red d&#39;hide body (t)</a></li>
@@ -876,6 +1079,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rune dart tip","item":"https://osrs.lol/items/rune-dart-tip"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rune Dart Tip OSRS Price & Trends","url":"https://osrs.lol/items/rune-dart-tip","description":"Rune dart tip OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/824.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rune dart tip worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rune dart tip last traded at 1,089 GP (instant buy) and 1,087 GP (instant sell). Its average over the last 30 days was 1,029 GP."}},{"@type":"Question","name":"What is the GE buy limit for Rune dart tip?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Rune dart tip every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,957,000 GP."}},{"@type":"Question","name":"Is Rune dart tip worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 105 GP, but buying one costs 1,089 GP plus 145 GP for a nature rune, a loss of 1,129 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Rune dart tip</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1071" data-target="sell">1,071 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1065" data-target="buy">1,065 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1089" data-target="sell">1,089 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1087" data-target="buy">1,087 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-15 GP (-1.41%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-15 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-19 GP (-1.75%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-19 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">89,261</span>
+                    <span class="font-bold text-primary">29,389</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rune dart tip</h2>
             <p class="text-secondary italic mb-4">“A deadly-looking dart tip made of runite - needs feathers for flight.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rune dart tip was trading on the Grand Exchange at 1,071 GP (high) and 1,065 GP (low), with 89,261 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,104 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rune dart tip is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 14 April 2003.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Rune dart tip was trading on the Grand Exchange at 1,089 GP (high) and 1,087 GP (low), with 29,389 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,129 GP after paying for the nature rune. By GP traded in the last 24 hours (about 31,975,232 GP), Rune dart tip ranks #549 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">14 April 2003</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">824</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rune dart tip price history</h3>
+            <p class="mb-4">Over the last 30 days Rune dart tip rose (+13%), from about 986 GP to 1,119 GP, trading between 954 GP and 1,141 GP with a 30-day average of 1,029 GP. In the past week it rose (+11%). The Wiki's price data logged about 705,050 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rune dart tip</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,106</td>
+                        <td class="col-high">1,132</td>
+                        <td class="col-volume">568,068</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,054</td>
+                        <td class="col-high">1,086</td>
+                        <td class="col-volume">675,170</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,016</td>
+                        <td class="col-high">1,045</td>
+                        <td class="col-volume">782,801</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,002</td>
+                        <td class="col-high">1,029</td>
+                        <td class="col-volume">742,237</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">985</td>
+                        <td class="col-high">1,014</td>
+                        <td class="col-volume">767,373</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">980</td>
+                        <td class="col-high">1,012</td>
+                        <td class="col-volume">697,594</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">995</td>
+                        <td class="col-high">1,017</td>
+                        <td class="col-volume">630,191</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rune dart tip worth in OSRS?</h4>
+                    <p class="text-secondary">Rune dart tip last traded at 1,089 GP (instant buy) and 1,087 GP (instant sell). Its average over the last 30 days was 1,029 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Rune dart tip?</h4>
+                    <p class="text-secondary">You can buy 11,000 Rune dart tip every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,957,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rune dart tip worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 105 GP, but buying one costs 1,089 GP plus 145 GP for a nature rune, a loss of 1,129 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/vorkath" class="text-accent hover:underline">Vorkath</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rune-dart" class="text-accent hover:underline">Rune dart</a></li>
@@ -876,6 +1004,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

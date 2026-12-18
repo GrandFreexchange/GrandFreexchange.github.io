@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Crystal grail","item":"https://osrs.lol/items/crystal-grail"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Crystal Grail OSRS Price & Trends","url":"https://osrs.lol/items/crystal-grail","description":"Crystal grail OSRS GE price: live high and low prices, margin after tax, buy limit (250) and high alch value. Smells of victory.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24000.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Crystal grail worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Crystal grail last traded at 188,999 GP (instant buy) and 176,340 GP (instant sell). Its average over the last 30 days was 142,693 GP."}},{"@type":"Question","name":"What is the GE buy limit for Crystal grail?","acceptedAnswer":{"@type":"Answer","text":"You can buy 250 Crystal grail every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 44,085,000 GP."}},{"@type":"Question","name":"Is Crystal grail worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 18,000 GP, but buying one costs 188,999 GP plus 145 GP for a nature rune, a loss of 171,144 GP. It becomes worth alching below 17,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Crystal grail</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="145077" data-target="sell">145,077 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="111000" data-target="buy">111,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="188999" data-target="sell">188,999 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="176340" data-target="buy">176,340 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">31,176 GP (28.09%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">31,176 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">8,880 GP (5.04%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">8,880 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Crystal grail</h2>
             <p class="text-secondary italic mb-4">“Smells of victory.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Crystal grail was trading on the Grand Exchange at 145,077 GP (high) and 111,000 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 31,176 GP per item, or 7,794,000 GP for a full buy limit of 250. Buying one at the high price and casting High Level Alchemy on it lost 127,215 GP after paying for the nature rune.</p>
+            <p class="mb-4">Crystal grail is a members-only one-handed weapon with no level requirement to equip. It was added to the game on 25 July 2019 and weighs 0.001 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Crystal grail was trading on the Grand Exchange at 188,999 GP (high) and 176,340 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 8,880 GP per item, or 2,220,000 GP for a full buy limit of 250. Buying one at the high price and casting High Level Alchemy on it lost 171,144 GP after paying for the nature rune. By GP traded in the last 24 hours (about 548,009 GP), Crystal grail ranks #1,692 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">25 July 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.001 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24000</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Crystal grail price history</h3>
+            <p class="mb-4">Over the last 30 days Crystal grail rose slightly (+4.6%), from about 149,313 GP to 156,249 GP, trading between 85,592 GP and 200,982 GP with a 30-day average of 142,693 GP. In the past week it rose slightly (+4.8%). The Wiki's price data logged about 32 traded a day. The price has swung by 57% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Crystal grail</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">128,604</td>
+                        <td class="col-high">183,894</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">109,468</td>
+                        <td class="col-high">178,914</td>
+                        <td class="col-volume">88</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">118,715</td>
+                        <td class="col-high">172,968</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">106,988</td>
+                        <td class="col-high">157,371</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">117,286</td>
+                        <td class="col-high">159,883</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">136,986</td>
+                        <td class="col-high">200,982</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">122,482</td>
+                        <td class="col-high">175,759</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Crystal grail gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">Attack speed: 4 ticks (2.4 seconds per hit). No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Crystal grail worth in OSRS?</h4>
+                    <p class="text-secondary">Crystal grail last traded at 188,999 GP (instant buy) and 176,340 GP (instant sell). Its average over the last 30 days was 142,693 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Crystal grail?</h4>
+                    <p class="text-secondary">You can buy 250 Crystal grail every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 44,085,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Crystal grail worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 18,000 GP, but buying one costs 188,999 GP plus 145 GP for a nature rune, a loss of 171,144 GP. It becomes worth alching below 17,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/crystal-ball-flatpack" class="text-accent hover:underline">Crystal ball (flatpack)</a></li>
@@ -872,6 +1002,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

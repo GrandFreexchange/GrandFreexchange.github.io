@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Iron kiteshield (g)","item":"https://osrs.lol/items/iron-kiteshield-g"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Iron Kiteshield (g) OSRS Price & Trends","url":"https://osrs.lol/items/iron-kiteshield-g","description":"Iron kiteshield (g) OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. Iron kiteshield with gold trim.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12243.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Iron kiteshield (g) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Iron kiteshield (g) last traded at 25,941 GP (instant buy) and 20,202 GP (instant sell). Its average over the last 30 days was 34,598 GP."}},{"@type":"Question","name":"What is the GE buy limit for Iron kiteshield (g)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Iron kiteshield (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 80,808 GP."}},{"@type":"Question","name":"Is Iron kiteshield (g) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 144 GP, but buying one costs 25,941 GP plus 145 GP for a nature rune, a loss of 25,942 GP. Its alch value is less than a nature rune, so it never pays to alch."}},{"@type":"Question","name":"What do you need to wear Iron kiteshield (g)?","acceptedAnswer":{"@type":"Answer","text":"Iron kiteshield (g) needs 1 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Iron kiteshield (g)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="35000" data-target="sell">35,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="31847" data-target="buy">31,847 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="25941" data-target="sell">25,941 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="20202" data-target="buy">20,202 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">2,453 GP (7.70%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,453 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">5,221 GP (25.84%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5,221 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">12</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Iron kiteshield (g)</h2>
             <p class="text-secondary italic mb-4">“Iron kiteshield with gold trim.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Iron kiteshield (g) was trading on the Grand Exchange at 35,000 GP (high) and 31,847 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,453 GP per item, or 9,812 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 34,994 GP after paying for the nature rune.</p>
+            <p class="mb-4">Iron kiteshield (g) is a free-to-play shield-slot item that needs 1 Defence to equip. It was added to the game on 12 June 2014 and weighs 5.443 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Iron kiteshield (g) was trading on the Grand Exchange at 25,941 GP (high) and 20,202 GP (low), with 12 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5,221 GP per item, or 20,884 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 25,942 GP after paying for the nature rune. By GP traded in the last 24 hours (about 276,858 GP), Iron kiteshield (g) ranks #1,890 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,169 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">5.443 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12243</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Iron kiteshield (g) price history</h3>
+            <p class="mb-4">Over the last 30 days Iron kiteshield (g) fell (-15%), from about 37,268 GP to 31,853 GP, trading between 24,400 GP and 67,499 GP with a 30-day average of 34,598 GP. In the past week it fell (-11%). The Wiki's price data logged about 51 traded a day. The price has swung by 64% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Iron kiteshield (g)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">31,105</td>
+                        <td class="col-high">32,601</td>
+                        <td class="col-volume">60</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">31,103</td>
+                        <td class="col-high">33,060</td>
+                        <td class="col-volume">54</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">29,584</td>
+                        <td class="col-high">33,128</td>
+                        <td class="col-volume">49</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">28,815</td>
+                        <td class="col-high">32,123</td>
+                        <td class="col-volume">61</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">33,873</td>
+                        <td class="col-high">39,152</td>
+                        <td class="col-volume">67</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">34,821</td>
+                        <td class="col-high">43,090</td>
+                        <td class="col-volume">56</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">33,298</td>
+                        <td class="col-high">38,364</td>
+                        <td class="col-volume">56</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-8</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+8</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+9</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+9</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 1 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Iron kiteshield (g) comes in 3 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Iron kiteshield (g) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/iron-kiteshield" class="text-accent hover:underline">Iron kiteshield</a></th>
+                        <td class="col-low">89</td>
+                        <td class="col-high">300</td>
+                        
+                        <td class="col-volume">419</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Iron kiteshield (g)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">20,202</td>
+                        <td class="col-high">25,941</td>
+                        
+                        <td class="col-volume">12</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/iron-kiteshield-t" class="text-accent hover:underline">Iron kiteshield (t)</a></th>
+                        <td class="col-low">15,834</td>
+                        <td class="col-high">8,861</td>
+                        
+                        <td class="col-volume">6</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Iron kiteshield (g) worth in OSRS?</h4>
+                    <p class="text-secondary">Iron kiteshield (g) last traded at 25,941 GP (instant buy) and 20,202 GP (instant sell). Its average over the last 30 days was 34,598 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Iron kiteshield (g)?</h4>
+                    <p class="text-secondary">You can buy 4 Iron kiteshield (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 80,808 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Iron kiteshield (g) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 144 GP, but buying one costs 25,941 GP plus 145 GP for a nature rune, a loss of 25,942 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Iron kiteshield (g)?</h4>
+                    <p class="text-secondary">Iron kiteshield (g) needs 1 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/iron-kiteshield" class="text-accent hover:underline">Iron kiteshield</a></li>
@@ -876,6 +1079,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

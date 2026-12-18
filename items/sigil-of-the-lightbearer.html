@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -816,6 +858,7 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Sigil of the Lightbearer</h2>
             <p class="text-secondary italic mb-4">“Special attack regeneration will become 15 seconds per 10%. If a lightbearer ring is also equipped, special attack regeneration will become 10 seconds per 10%.”</p>
+            <p class="mb-4">Sigil of the Lightbearer is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 23 August 2023 and weighs 0.4 kg.</p>
             <p class="mb-4">The OSRS Wiki has no recent Grand Exchange trades recorded for Sigil of the Lightbearer, so there is no current margin. The tool above shows any trades as soon as they happen.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
@@ -837,6 +880,14 @@
                 <div>
                     <dt class="text-sm text-secondary">Members</dt>
                     <dd class="font-bold text-primary">Yes</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">23 August 2023</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.4 kg</dd>
                 </div>
                 <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
@@ -867,6 +918,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

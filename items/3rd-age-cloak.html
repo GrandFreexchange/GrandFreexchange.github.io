@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"3rd Age cloak","item":"https://osrs.lol/items/3rd-age-cloak"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"3rd Age Cloak OSRS Price & Trends","url":"https://osrs.lol/items/3rd-age-cloak","description":"3rd Age cloak OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. A beautiful cloak woven by ancient tailors.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12437.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is 3rd Age cloak worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"3rd Age cloak last traded at 259,390,000 GP (instant buy) and 254,720,000 GP (instant sell). Its average over the last 29 days was 257,323,170 GP."}},{"@type":"Question","name":"What is the GE buy limit for 3rd Age cloak?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 3rd Age cloak every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,037,760,000 GP."}},{"@type":"Question","name":"Is 3rd Age cloak worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 51,000 GP, but buying one costs 259,390,000 GP plus 145 GP for a nature rune, a loss of 259,339,145 GP. It becomes worth alching below 50,855 GP."}},{"@type":"Question","name":"What do you need to wear 3rd Age cloak?","acceptedAnswer":{"@type":"Answer","text":"3rd Age cloak needs 65 Prayer to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About 3rd Age cloak</h2>
             <p class="text-secondary italic mb-4">“A beautiful cloak woven by ancient tailors.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, 3rd Age cloak was trading on the Grand Exchange at 259,390,000 GP (high) and 254,720,000 GP (low), with 1 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 259,339,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">3rd Age cloak is a members-only cape-slot item that needs 65 Prayer to equip. It was added to the game on 12 June 2014 and weighs 0.005 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, 3rd Age cloak was trading on the Grand Exchange at 259,390,000 GP (high) and 254,720,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 259,339,145 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.005 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12437</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">3rd Age cloak price history</h3>
+            <p class="mb-4">Over the last 29 days 3rd Age cloak fell slightly (-4.8%), from about 262,760,579 GP to 250,050,000 GP, trading between 245,123,124 GP and 271,000,000 GP with a 30-day average of 257,323,170 GP. In the past week it fell slightly (-2.1%). The Wiki's price data logged about 4 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for 3rd Age cloak</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">250,050,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">250,000,000</td>
+                        <td class="col-high">259,438,340</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">250,106,083</td>
+                        <td class="col-high">259,681,156</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">245,123,124</td>
+                        <td class="col-high">257,959,539</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">247,033,510</td>
+                        <td class="col-high">258,056,620</td>
+                        <td class="col-volume">12</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">249,333,806</td>
+                        <td class="col-high">255,000,000</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">253,412,127</td>
+                        <td class="col-high">257,166,500</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+9</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+9</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+9</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+9</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+9</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+5</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 65 Prayer.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is 3rd Age cloak worth in OSRS?</h4>
+                    <p class="text-secondary">3rd Age cloak last traded at 259,390,000 GP (instant buy) and 254,720,000 GP (instant sell). Its average over the last 29 days was 257,323,170 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for 3rd Age cloak?</h4>
+                    <p class="text-secondary">You can buy 8 3rd Age cloak every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,037,760,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is 3rd Age cloak worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 51,000 GP, but buying one costs 259,390,000 GP plus 145 GP for a nature rune, a loss of 259,339,145 GP. It becomes worth alching below 50,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear 3rd Age cloak?</h4>
+                    <p class="text-secondary">3rd Age cloak needs 65 Prayer to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/3rd-age-bow" class="text-accent hover:underline">3rd Age bow</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

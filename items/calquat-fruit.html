@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Calquat fruit","item":"https://osrs.lol/items/calquat-fruit"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Calquat Fruit OSRS Price & Trends","url":"https://osrs.lol/items/calquat-fruit","description":"Calquat fruit OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. This is the largest fruit I've ever seen.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5980.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Calquat fruit worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Calquat fruit last traded at 263 GP (instant buy) and 101 GP (instant sell). Its average over the last 30 days was 96 GP."}},{"@type":"Question","name":"What is the GE buy limit for Calquat fruit?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Calquat fruit every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,111,000 GP."}},{"@type":"Question","name":"Is Calquat fruit worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 32 GP, but buying one costs 263 GP plus 145 GP for a nature rune, a loss of 376 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Calquat fruit</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="113" data-target="sell">113 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="110" data-target="buy">110 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="263" data-target="sell">263 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="101" data-target="buy">101 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1 GP (0.91%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">157 GP (155.45%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">157 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1,978</span>
+                    <span class="font-bold text-primary">1,749</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Calquat fruit</h2>
             <p class="text-secondary italic mb-4">“This is the largest fruit I&#39;ve ever seen.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Calquat fruit was trading on the Grand Exchange at 113 GP (high) and 110 GP (low), with 1,978 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1 GP per item, or 11,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 219 GP after paying for the nature rune.</p>
+            <p class="mb-4">Calquat fruit is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.028 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Calquat fruit was trading on the Grand Exchange at 263 GP (high) and 101 GP (low), with 1,749 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 157 GP per item, or 1,727,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 376 GP after paying for the nature rune. By GP traded in the last 24 hours (about 318,318 GP), Calquat fruit ranks #1,864 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.028 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5980</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Calquat fruit price history</h3>
+            <p class="mb-4">Over the last 30 days Calquat fruit rose (+13%), from about 93 GP to 106 GP, trading between 82 GP and 416 GP with a 30-day average of 96 GP. In the past week it rose (+8.8%). The Wiki's price data logged about 18,164 traded a day. The price has swung by 80% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Calquat fruit</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">103</td>
+                        <td class="col-high">108</td>
+                        <td class="col-volume">10,979</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">101</td>
+                        <td class="col-volume">13,596</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">10,013</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">102</td>
+                        <td class="col-high">102</td>
+                        <td class="col-volume">15,444</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">15,622</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">93</td>
+                        <td class="col-high">89</td>
+                        <td class="col-volume">26,698</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">82</td>
+                        <td class="col-high">112</td>
+                        <td class="col-volume">20,033</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Calquat fruit worth in OSRS?</h4>
+                    <p class="text-secondary">Calquat fruit last traded at 263 GP (instant buy) and 101 GP (instant sell). Its average over the last 30 days was 96 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Calquat fruit?</h4>
+                    <p class="text-secondary">You can buy 11,000 Calquat fruit every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,111,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Calquat fruit worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 32 GP, but buying one costs 263 GP plus 145 GP for a nature rune, a loss of 376 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/calquat-keg" class="text-accent hover:underline">Calquat keg</a></li>
@@ -871,6 +998,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

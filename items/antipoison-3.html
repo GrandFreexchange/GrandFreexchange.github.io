@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Antipoison(3)","item":"https://osrs.lol/items/antipoison-3"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Antipoison(3) OSRS Price & Trends","url":"https://osrs.lol/items/antipoison-3","description":"Antipoison(3) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. 3 doses of antipoison potion.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/175.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Antipoison(3) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Antipoison(3) last traded at 758 GP (instant buy) and 820 GP (instant sell). Its average over the last 30 days was 750 GP."}},{"@type":"Question","name":"What is the GE buy limit for Antipoison(3)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Antipoison(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,640,000 GP."}},{"@type":"Question","name":"Is Antipoison(3) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 172 GP, but buying one costs 758 GP plus 145 GP for a nature rune, a loss of 731 GP. It becomes worth alching below 27 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Antipoison(3)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="841" data-target="sell">841 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="758" data-target="sell">758 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="820" data-target="buy">820 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">5 GP (0.61%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-77 GP (-9.39%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-77 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">962</span>
+                    <span class="font-bold text-primary">2,786</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Antipoison(3)</h2>
             <p class="text-secondary italic mb-4">“3 doses of antipoison potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Antipoison(3) was trading on the Grand Exchange at 841 GP (high) and 820 GP (low), with 962 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5 GP per item, or 10,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 807 GP after paying for the nature rune.</p>
+            <p class="mb-4">Antipoison(3) is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 27 February 2002 and weighs 0.03 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Antipoison(3) was trading on the Grand Exchange at 758 GP (high) and 820 GP (low), with 2,786 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 731 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,198,154 GP), Antipoison(3) ranks #1,257 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.03 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">175</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Antipoison(3) price history</h3>
+            <p class="mb-4">Over the last 30 days Antipoison(3) rose sharply (+84%), from about 487 GP to 896 GP, trading between 472 GP and 3,613 GP with a 30-day average of 750 GP. In the past week it fell sharply (-35%). The Wiki's price data logged about 5,669 traded a day. The price has swung by 87% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Antipoison(3)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">820</td>
+                        <td class="col-high">972</td>
+                        <td class="col-volume">3,925</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">811</td>
+                        <td class="col-high">2,466</td>
+                        <td class="col-volume">9,025</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">816</td>
+                        <td class="col-high">3,613</td>
+                        <td class="col-volume">4,823</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">772</td>
+                        <td class="col-high">799</td>
+                        <td class="col-volume">4,073</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">772</td>
+                        <td class="col-high">879</td>
+                        <td class="col-volume">4,309</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">765</td>
+                        <td class="col-high">989</td>
+                        <td class="col-volume">8,227</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">762</td>
+                        <td class="col-high">1,999</td>
+                        <td class="col-volume">2,737</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Antipoison(3) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Antipoison(2) at 210 GP a dose, against 277 GP for Antipoison(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Antipoison(3) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/antipoison-1" class="text-accent hover:underline">Antipoison(1)</a></th>
+                        <td class="col-low">260</td>
+                        <td class="col-high">288</td>
+                        <td class="col-margin">260</td>
+                        <td class="col-volume">40</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/antipoison-2" class="text-accent hover:underline">Antipoison(2)</a></th>
+                        <td class="col-low">420</td>
+                        <td class="col-high">5,996</td>
+                        <td class="col-margin">210</td>
+                        <td class="col-volume">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Antipoison(3)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">820</td>
+                        <td class="col-high">758</td>
+                        <td class="col-margin">273</td>
+                        <td class="col-volume">2,786</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/antipoison-4" class="text-accent hover:underline">Antipoison(4)</a></th>
+                        <td class="col-low">1,108</td>
+                        <td class="col-high">1,200</td>
+                        <td class="col-margin">277</td>
+                        <td class="col-volume">2,042</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Antipoison(3) worth in OSRS?</h4>
+                    <p class="text-secondary">Antipoison(3) last traded at 758 GP (instant buy) and 820 GP (instant sell). Its average over the last 30 days was 750 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Antipoison(3)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Antipoison(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,640,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Antipoison(3) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 172 GP, but buying one costs 758 GP plus 145 GP for a nature rune, a loss of 731 GP. It becomes worth alching below 27 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/antipoison-2" class="text-accent hover:underline">Antipoison(2)</a></li>
@@ -871,6 +1044,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

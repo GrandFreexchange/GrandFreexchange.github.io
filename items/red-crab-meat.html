@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Red crab meat","item":"https://osrs.lol/items/red-crab-meat"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Red Crab Meat OSRS Price & Trends","url":"https://osrs.lol/items/red-crab-meat","description":"Red crab meat OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. This looks tricky to eat.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31689.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Red crab meat worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Red crab meat last traded at 820 GP (instant buy) and 478 GP (instant sell). Its average over the last 30 days was 468 GP."}},{"@type":"Question","name":"Is Red crab meat worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 60 GP, but buying one costs 820 GP plus 145 GP for a nature rune, a loss of 905 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="820" data-target="sell">820 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="457" data-target="buy">457 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="478" data-target="buy">478 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">347 GP (75.93%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">347 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">326 GP (68.20%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">326 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">2,109</span>
+                    <span class="font-bold text-primary">205</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Red crab meat</h2>
             <p class="text-secondary italic mb-4">“This looks tricky to eat.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Red crab meat was trading on the Grand Exchange at 820 GP (high) and 457 GP (low), with 2,109 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 347 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 898 GP after paying for the nature rune.</p>
+            <p class="mb-4">Red crab meat is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Red crab meat was trading on the Grand Exchange at 820 GP (high) and 478 GP (low), with 205 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 326 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 905 GP after paying for the nature rune. By GP traded in the last 24 hours (about 133,045 GP), Red crab meat ranks #2,154 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">31689</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Red crab meat price history</h3>
+            <p class="mb-4">Over the last 30 days Red crab meat held steady (-0.8%), from about 518 GP to 514 GP, trading between 301 GP and 622 GP with a 30-day average of 468 GP. In the past week it rose (+10%). The Wiki's price data logged about 12,952 traded a day. The price has swung by 52% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Red crab meat</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">480</td>
+                        <td class="col-high">547</td>
+                        <td class="col-volume">5,616</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">501</td>
+                        <td class="col-high">542</td>
+                        <td class="col-volume">9,180</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">512</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">10,296</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">533</td>
+                        <td class="col-high">581</td>
+                        <td class="col-volume">6,913</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">492</td>
+                        <td class="col-high">502</td>
+                        <td class="col-volume">16,747</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">479</td>
+                        <td class="col-high">493</td>
+                        <td class="col-volume">15,472</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">459</td>
+                        <td class="col-high">471</td>
+                        <td class="col-volume">11,955</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Red crab meat worth in OSRS?</h4>
+                    <p class="text-secondary">Red crab meat last traded at 820 GP (instant buy) and 478 GP (instant sell). Its average over the last 30 days was 468 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Red crab meat worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 60 GP, but buying one costs 820 GP plus 145 GP for a nature rune, a loss of 905 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/red-crab" class="text-accent hover:underline">Red crab</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

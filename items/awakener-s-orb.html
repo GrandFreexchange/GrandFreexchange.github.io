@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Awakener's orb","item":"https://osrs.lol/items/awakener-s-orb"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Awakener's Orb OSRS Price & Trends","url":"https://osrs.lol/items/awakener-s-orb","description":"Awakener's orb OSRS GE price: live high and low prices, margin after tax, buy limit (50) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/28334.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Awakener's orb worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Awakener's orb last traded at 177,727 GP (instant buy) and 172,302 GP (instant sell). Its average over the last 30 days was 176,899 GP."}},{"@type":"Question","name":"What is the GE buy limit for Awakener's orb?","acceptedAnswer":{"@type":"Answer","text":"You can buy 50 Awakener's orb every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,615,100 GP."}},{"@type":"Question","name":"Is Awakener's orb worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 45,000 GP, but buying one costs 177,727 GP plus 145 GP for a nature rune, a loss of 132,872 GP. It becomes worth alching below 44,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Awakener&#39;s orb</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="180000" data-target="sell">180,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="171125" data-target="buy">171,125 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="177727" data-target="sell">177,727 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="172302" data-target="buy">172,302 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">5,275 GP (3.08%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5,275 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,871 GP (1.09%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,871 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">588</span>
+                    <span class="font-bold text-primary">535</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Awakener&#39;s orb</h2>
             <p class="text-secondary italic mb-4">“A mysterious orb of unknown power. What could it do?”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Awakener&#39;s orb was trading on the Grand Exchange at 180,000 GP (high) and 171,125 GP (low), with 588 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5,275 GP per item, or 263,750 GP for a full buy limit of 50. Buying one at the high price and casting High Level Alchemy on it lost 135,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Awakener&#39;s orb is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 26 July 2023 and weighs 0.4 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Awakener&#39;s orb was trading on the Grand Exchange at 177,727 GP (high) and 172,302 GP (low), with 535 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,871 GP per item, or 93,550 GP for a full buy limit of 50. Buying one at the high price and casting High Level Alchemy on it lost 132,872 GP after paying for the nature rune. By GP traded in the last 24 hours (about 93,632,758 GP), Awakener&#39;s orb ranks #345 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 July 2023</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.4 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">28334</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Awakener&#39;s orb price history</h3>
+            <p class="mb-4">Over the last 30 days Awakener&#39;s orb rose slightly (+7.3%), from about 167,799 GP to 180,075 GP, trading between 160,439 GP and 190,274 GP with a 30-day average of 176,899 GP. In the past week it held steady (-1.6%). The Wiki's price data logged about 5,653 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Awakener&#39;s orb</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">178,072</td>
+                        <td class="col-high">182,078</td>
+                        <td class="col-volume">5,043</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">179,539</td>
+                        <td class="col-high">184,001</td>
+                        <td class="col-volume">5,878</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">173,918</td>
+                        <td class="col-high">177,570</td>
+                        <td class="col-volume">4,995</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">177,271</td>
+                        <td class="col-high">181,092</td>
+                        <td class="col-volume">7,749</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">182,647</td>
+                        <td class="col-high">188,218</td>
+                        <td class="col-volume">8,047</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">185,892</td>
+                        <td class="col-high">190,274</td>
+                        <td class="col-volume">5,669</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">180,823</td>
+                        <td class="col-high">185,369</td>
+                        <td class="col-volume">6,508</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Awakener&#39;s orb worth in OSRS?</h4>
+                    <p class="text-secondary">Awakener&#39;s orb last traded at 177,727 GP (instant buy) and 172,302 GP (instant sell). Its average over the last 30 days was 176,899 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Awakener&#39;s orb?</h4>
+                    <p class="text-secondary">You can buy 50 Awakener&#39;s orb every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,615,100 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Awakener&#39;s orb worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 45,000 GP, but buying one costs 177,727 GP plus 145 GP for a nature rune, a loss of 132,872 GP. It becomes worth alching below 44,855 GP.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/the-whisperer" class="text-accent hover:underline">The Whisperer</a>, <a href="/bosses/duke-sucellus" class="text-accent hover:underline">Duke Sucellus</a>, <a href="/bosses/the-leviathan" class="text-accent hover:underline">The Leviathan</a>, <a href="/bosses/vardorvis" class="text-accent hover:underline">Vardorvis</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/air-orb" class="text-accent hover:underline">Air orb</a></li>
@@ -875,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

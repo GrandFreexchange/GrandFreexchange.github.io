@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dagon'hai hat","item":"https://osrs.lol/items/dagon-hai-hat"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dagon'hai Hat OSRS Price & Trends","url":"https://osrs.lol/items/dagon-hai-hat","description":"Dagon'hai hat OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A hat worn by members of the Dagon'hai.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24288.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dagon'hai hat worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dagon'hai hat last traded at 194,999 GP (instant buy) and 130,200 GP (instant sell). Its average over the last 30 days was 153,315 GP."}},{"@type":"Question","name":"Is Dagon'hai hat worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 10,200 GP, but buying one costs 194,999 GP plus 145 GP for a nature rune, a loss of 184,944 GP. It becomes worth alching below 10,055 GP."}},{"@type":"Question","name":"What do you need to wear Dagon'hai hat?","acceptedAnswer":{"@type":"Answer","text":"Dagon'hai hat needs 70 Magic and 40 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dagon&#39;hai hat</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="127221" data-target="sell">127,221 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="124500" data-target="buy">124,500 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="194999" data-target="sell">194,999 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="130200" data-target="buy">130,200 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">177 GP (0.14%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">177 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">60,900 GP (46.77%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">60,900 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">20</span>
+                    <span class="font-bold text-primary">17</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dagon&#39;hai hat</h2>
             <p class="text-secondary italic mb-4">“A hat worn by members of the Dagon&#39;hai.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dagon&#39;hai hat was trading on the Grand Exchange at 127,221 GP (high) and 124,500 GP (low), with 20 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 177 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 117,159 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dagon&#39;hai hat is a members-only head-slot item that needs 70 Magic and 40 Defence to equip. It was added to the game on 24 October 2019 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dagon&#39;hai hat was trading on the Grand Exchange at 194,999 GP (high) and 130,200 GP (low), with 17 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 60,900 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 184,944 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,764,192 GP), Dagon&#39;hai hat ranks #1,182 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">24 October 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24288</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dagon&#39;hai hat price history</h3>
+            <p class="mb-4">Over the last 30 days Dagon&#39;hai hat fell sharply (-29%), from about 180,160 GP to 128,777 GP, trading between 123,148 GP and 190,731 GP with a 30-day average of 153,315 GP. In the past week it fell (-22%). The Wiki's price data logged about 181 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dagon&#39;hai hat</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">123,148</td>
+                        <td class="col-high">134,406</td>
+                        <td class="col-volume">172</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">130,199</td>
+                        <td class="col-high">150,798</td>
+                        <td class="col-volume">140</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">138,733</td>
+                        <td class="col-high">149,446</td>
+                        <td class="col-volume">178</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">131,068</td>
+                        <td class="col-high">148,052</td>
+                        <td class="col-volume">223</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">147,418</td>
+                        <td class="col-high">153,693</td>
+                        <td class="col-volume">204</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">166,317</td>
+                        <td class="col-high">183,427</td>
+                        <td class="col-volume">205</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">151,625</td>
+                        <td class="col-high">176,485</td>
+                        <td class="col-volume">171</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-profit">+1%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+2</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 70 Magic and 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dagon&#39;hai hat worth in OSRS?</h4>
+                    <p class="text-secondary">Dagon&#39;hai hat last traded at 194,999 GP (instant buy) and 130,200 GP (instant sell). Its average over the last 30 days was 153,315 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dagon&#39;hai hat worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 10,200 GP, but buying one costs 194,999 GP plus 145 GP for a nature rune, a loss of 184,944 GP. It becomes worth alching below 10,055 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Dagon&#39;hai hat?</h4>
+                    <p class="text-secondary">Dagon&#39;hai hat needs 70 Magic and 40 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dagon-hai-robe-bottom" class="text-accent hover:underline">Dagon&#39;hai robe bottom</a></li>
@@ -876,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

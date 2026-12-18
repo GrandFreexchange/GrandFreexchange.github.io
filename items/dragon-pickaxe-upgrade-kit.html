@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragon pickaxe upgrade kit","item":"https://osrs.lol/items/dragon-pickaxe-upgrade-kit"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragon Pickaxe Upgrade Kit OSRS Price & Trends","url":"https://osrs.lol/items/dragon-pickaxe-upgrade-kit","description":"Dragon pickaxe upgrade kit OSRS GE price: live high and low prices, margin after tax, buy limit (50) and high alch value. Makes a dragon pickaxe more beautiful.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12800.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragon pickaxe upgrade kit worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragon pickaxe upgrade kit last traded at 1,017,764 GP (instant buy) and 925,668 GP (instant sell). Its average over the last 30 days was 981,006 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragon pickaxe upgrade kit?","acceptedAnswer":{"@type":"Answer","text":"You can buy 50 Dragon pickaxe upgrade kit every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 46,283,400 GP."}},{"@type":"Question","name":"Is Dragon pickaxe upgrade kit worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 960 GP, but buying one costs 1,017,764 GP plus 145 GP for a nature rune, a loss of 1,016,949 GP. It becomes worth alching below 815 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">10</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragon pickaxe upgrade kit</h2>
             <p class="text-secondary italic mb-4">“Makes a dragon pickaxe more beautiful.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragon pickaxe upgrade kit was trading on the Grand Exchange at 1,017,764 GP (high) and 925,668 GP (low), with 10 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 71,741 GP per item, or 3,587,050 GP for a full buy limit of 50. Buying one at the high price and casting High Level Alchemy on it lost 1,016,942 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragon pickaxe upgrade kit is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 9 October 2014 and weighs 0.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dragon pickaxe upgrade kit was trading on the Grand Exchange at 1,017,764 GP (high) and 925,668 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 71,741 GP per item, or 3,587,050 GP for a full buy limit of 50. Buying one at the high price and casting High Level Alchemy on it lost 1,016,949 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,943,432 GP), Dragon pickaxe upgrade kit ranks #1,302 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">9 October 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12800</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragon pickaxe upgrade kit price history</h3>
+            <p class="mb-4">Over the last 30 days Dragon pickaxe upgrade kit held steady (+1.5%), from about 940,482 GP to 954,560 GP, trading between 788,098 GP and 1,526,739 GP with a 30-day average of 981,006 GP. In the past week it fell slightly (-4.2%). The Wiki's price data logged about 87 traded a day. The price has swung by 48% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragon pickaxe upgrade kit</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">928,249</td>
+                        <td class="col-high">980,871</td>
+                        <td class="col-volume">67</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">913,695</td>
+                        <td class="col-high">964,817</td>
+                        <td class="col-volume">87</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">904,581</td>
+                        <td class="col-high">973,076</td>
+                        <td class="col-volume">76</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">961,771</td>
+                        <td class="col-high">1,000,811</td>
+                        <td class="col-volume">104</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">952,672</td>
+                        <td class="col-high">1,018,708</td>
+                        <td class="col-volume">86</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">977,420</td>
+                        <td class="col-high">1,037,532</td>
+                        <td class="col-volume">108</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">957,170</td>
+                        <td class="col-high">1,035,479</td>
+                        <td class="col-volume">66</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragon pickaxe upgrade kit worth in OSRS?</h4>
+                    <p class="text-secondary">Dragon pickaxe upgrade kit last traded at 1,017,764 GP (instant buy) and 925,668 GP (instant sell). Its average over the last 30 days was 981,006 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragon pickaxe upgrade kit?</h4>
+                    <p class="text-secondary">You can buy 50 Dragon pickaxe upgrade kit every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 46,283,400 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragon pickaxe upgrade kit worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 960 GP, but buying one costs 1,017,764 GP plus 145 GP for a nature rune, a loss of 1,016,949 GP. It becomes worth alching below 815 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragon-pickaxe" class="text-accent hover:underline">Dragon pickaxe</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

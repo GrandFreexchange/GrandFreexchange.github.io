@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Etched elder venator fang","item":"https://osrs.lol/items/etched-elder-venator-fang"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Etched Elder Venator Fang OSRS Price & Trends","url":"https://osrs.lol/items/etched-elder-venator-fang","description":"Etched elder venator fang OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33636.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Etched elder venator fang worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Etched elder venator fang last traded at 96,970,000 GP (instant buy) and 95,500,000 GP (instant sell). Its average over the last 30 days was 92,038,442 GP."}},{"@type":"Question","name":"Is Etched elder venator fang worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120,000 GP, but buying one costs 96,970,000 GP plus 145 GP for a nature rune, a loss of 96,850,145 GP. It becomes worth alching below 119,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Etched elder venator fang</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="98438669" data-target="sell">98,438,669 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="95462325" data-target="buy">95,462,325 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="96970000" data-target="sell">96,970,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="95500000" data-target="buy">95,500,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,007,571 GP (1.06%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,007,571 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-469,400 GP (-0.49%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-469,400 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">17</span>
+                    <span class="font-bold text-primary">9</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Etched elder venator fang</h2>
             <p class="text-secondary italic mb-4">“A still dripping bloody fang from a venator etched with powerful runes.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Etched elder venator fang was trading on the Grand Exchange at 98,438,669 GP (high) and 95,462,325 GP (low), with 17 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,007,571 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 98,318,807 GP after paying for the nature rune.</p>
+            <p class="mb-4">Etched elder venator fang is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Etched elder venator fang was trading on the Grand Exchange at 96,970,000 GP (high) and 95,500,000 GP (low), with 9 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 96,850,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 866,115,000 GP), Etched elder venator fang ranks #82 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">33636</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Etched elder venator fang price history</h3>
+            <p class="mb-4">Over the last 30 days Etched elder venator fang rose slightly (+7.4%), from about 87,050,442 GP to 93,461,873 GP, trading between 85,768,498 GP and 101,059,829 GP with a 30-day average of 92,038,442 GP. In the past week it rose slightly (+3.8%). The Wiki's price data logged about 100 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Etched elder venator fang</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">92,788,930</td>
+                        <td class="col-high">94,134,815</td>
+                        <td class="col-volume">76</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">90,450,538</td>
+                        <td class="col-high">91,423,806</td>
+                        <td class="col-volume">89</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">90,766,526</td>
+                        <td class="col-high">91,763,907</td>
+                        <td class="col-volume">93</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">91,879,756</td>
+                        <td class="col-high">93,084,899</td>
+                        <td class="col-volume">95</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">89,919,723</td>
+                        <td class="col-high">90,857,942</td>
+                        <td class="col-volume">111</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">89,895,491</td>
+                        <td class="col-high">90,604,201</td>
+                        <td class="col-volume">107</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">89,474,978</td>
+                        <td class="col-high">90,599,894</td>
+                        <td class="col-volume">77</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Etched elder venator fang worth in OSRS?</h4>
+                    <p class="text-secondary">Etched elder venator fang last traded at 96,970,000 GP (instant buy) and 95,500,000 GP (instant sell). Its average over the last 30 days was 92,038,442 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Etched elder venator fang worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120,000 GP, but buying one costs 96,970,000 GP plus 145 GP for a nature rune, a loss of 96,850,145 GP. It becomes worth alching below 119,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/etched-araxyte-fang" class="text-accent hover:underline">Etched araxyte fang</a></li>
@@ -872,6 +987,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Red topaz","item":"https://osrs.lol/items/red-topaz"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Red Topaz OSRS Price & Trends","url":"https://osrs.lol/items/red-topaz","description":"Red topaz OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. A semi precious stone.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1613.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Red topaz worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Red topaz last traded at 1,101 GP (instant buy) and 922 GP (instant sell). Its average over the last 30 days was 967 GP."}},{"@type":"Question","name":"What is the GE buy limit for Red topaz?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Red topaz every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,142,000 GP."}},{"@type":"Question","name":"Is Red topaz worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 1,101 GP plus 145 GP for a nature rune, a loss of 1,126 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Red topaz</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1080" data-target="sell">1,080 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="974" data-target="buy">974 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1101" data-target="sell">1,101 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="922" data-target="buy">922 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">85 GP (8.73%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">85 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">157 GP (17.03%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">157 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3,065</span>
+                    <span class="font-bold text-primary">3,451</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Red topaz</h2>
             <p class="text-secondary italic mb-4">“A semi precious stone.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Red topaz was trading on the Grand Exchange at 1,080 GP (high) and 974 GP (low), with 3,065 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 85 GP per item, or 935,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 1,098 GP after paying for the nature rune.</p>
+            <p class="mb-4">Red topaz is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 January 2003 and weighs 0.002 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Red topaz was trading on the Grand Exchange at 1,101 GP (high) and 922 GP (low), with 3,451 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 157 GP per item, or 1,727,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 1,126 GP after paying for the nature rune. By GP traded in the last 24 hours (about 3,490,687 GP), Red topaz ranks #1,111 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 January 2003</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.002 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1613</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Red topaz price history</h3>
+            <p class="mb-4">Over the last 30 days Red topaz rose (+9.4%), from about 903 GP to 988 GP, trading between 881 GP and 1,055 GP with a 30-day average of 967 GP. In the past week it rose slightly (+7.3%). The Wiki's price data logged about 52,044 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Red topaz</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">996</td>
+                        <td class="col-high">980</td>
+                        <td class="col-volume">27,961</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">979</td>
+                        <td class="col-high">1,003</td>
+                        <td class="col-volume">59,691</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">992</td>
+                        <td class="col-high">1,034</td>
+                        <td class="col-volume">49,025</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,008</td>
+                        <td class="col-high">1,034</td>
+                        <td class="col-volume">59,137</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">964</td>
+                        <td class="col-high">993</td>
+                        <td class="col-volume">37,566</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">945</td>
+                        <td class="col-high">994</td>
+                        <td class="col-volume">54,728</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">900</td>
+                        <td class="col-high">941</td>
+                        <td class="col-volume">58,621</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Red topaz worth in OSRS?</h4>
+                    <p class="text-secondary">Red topaz last traded at 1,101 GP (instant buy) and 922 GP (instant sell). Its average over the last 30 days was 967 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Red topaz?</h4>
+                    <p class="text-secondary">You can buy 11,000 Red topaz every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,142,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Red topaz worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 1,101 GP plus 145 GP for a nature rune, a loss of 1,126 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/red-spiky-vambraces" class="text-accent hover:underline">Red spiky vambraces</a></li>
@@ -874,6 +1001,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Imbued heart","item":"https://osrs.lol/items/imbued-heart"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Imbued Heart OSRS Price & Trends","url":"https://osrs.lol/items/imbued-heart","description":"Imbued heart OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. This heart holds a magical power within.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/20724.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Imbued heart worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Imbued heart last traded at 67,683,122 GP (instant buy) and 65,774,429 GP (instant sell). Its average over the last 30 days was 61,447,746 GP."}},{"@type":"Question","name":"What is the GE buy limit for Imbued heart?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Imbued heart every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 526,195,432 GP."}},{"@type":"Question","name":"Is Imbued heart worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300,000 GP, but buying one costs 67,683,122 GP plus 145 GP for a nature rune, a loss of 67,383,267 GP. It becomes worth alching below 299,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Imbued heart</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="67110517" data-target="sell">67,110,517 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="65479169" data-target="buy">65,479,169 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="67683122" data-target="sell">67,683,122 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="65774429" data-target="buy">65,774,429 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">289,138 GP (0.44%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">289,138 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">555,031 GP (0.84%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">555,031 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">17</span>
+                    <span class="font-bold text-primary">8</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Imbued heart</h2>
             <p class="text-secondary italic mb-4">“This heart holds a magical power within.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Imbued heart was trading on the Grand Exchange at 67,110,517 GP (high) and 65,479,169 GP (low), with 17 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 289,138 GP per item, or 2,313,104 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 66,810,655 GP after paying for the nature rune.</p>
+            <p class="mb-4">Imbued heart is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 15 September 2016 and weighs 0.35 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Imbued heart was trading on the Grand Exchange at 67,683,122 GP (high) and 65,774,429 GP (low), with 8 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 555,031 GP per item, or 4,440,248 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 67,383,267 GP after paying for the nature rune. By GP traded in the last 24 hours (about 533,830,204 GP), Imbued heart ranks #122 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">15 September 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.35 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">20724</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Imbued heart price history</h3>
+            <p class="mb-4">Over the last 30 days Imbued heart rose (+11%), from about 59,221,791 GP to 65,613,683 GP, trading between 56,103,540 GP and 67,109,648 GP with a 30-day average of 61,447,746 GP. In the past week it held steady (-0.9%). The Wiki's price data logged about 75 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Imbued heart</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">65,109,858</td>
+                        <td class="col-high">66,117,507</td>
+                        <td class="col-volume">67</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">63,569,869</td>
+                        <td class="col-high">65,052,828</td>
+                        <td class="col-volume">87</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">64,811,413</td>
+                        <td class="col-high">65,387,846</td>
+                        <td class="col-volume">66</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">65,134,275</td>
+                        <td class="col-high">66,338,933</td>
+                        <td class="col-volume">71</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">64,918,086</td>
+                        <td class="col-high">66,077,786</td>
+                        <td class="col-volume">87</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">65,460,907</td>
+                        <td class="col-high">66,518,055</td>
+                        <td class="col-volume">80</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">65,347,224</td>
+                        <td class="col-high">67,066,452</td>
+                        <td class="col-volume">65</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Imbued heart worth in OSRS?</h4>
+                    <p class="text-secondary">Imbued heart last traded at 67,683,122 GP (instant buy) and 65,774,429 GP (instant sell). Its average over the last 30 days was 61,447,746 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Imbued heart?</h4>
+                    <p class="text-secondary">You can buy 8 Imbued heart every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 526,195,432 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Imbued heart worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300,000 GP, but buying one costs 67,683,122 GP plus 145 GP for a nature rune, a loss of 67,383,267 GP. It becomes worth alching below 299,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/saturated-heart" class="text-accent hover:underline">Saturated heart</a></li>
@@ -867,6 +994,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

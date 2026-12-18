@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Gardening boots","item":"https://osrs.lol/items/gardening-boots"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Gardening Boots OSRS Price & Trends","url":"https://osrs.lol/items/gardening-boots","description":"Gardening boots OSRS GE price: live high and low prices, margin after tax, buy limit (150) and high alch value. A pair of gardening boots.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5345.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Gardening boots worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Gardening boots last traded at 10,035 GP (instant buy) and 10,000 GP (instant sell). Its average over the last 30 days was 10,128 GP."}},{"@type":"Question","name":"What is the GE buy limit for Gardening boots?","acceptedAnswer":{"@type":"Answer","text":"You can buy 150 Gardening boots every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,500,000 GP."}},{"@type":"Question","name":"Is Gardening boots worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 10,035 GP plus 145 GP for a nature rune, a loss of 10,165 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Gardening boots</h2>
             <p class="text-secondary italic mb-4">“A pair of gardening boots.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Gardening boots was trading on the Grand Exchange at 10,035 GP (high) and 10,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 10,158 GP after paying for the nature rune.</p>
+            <p class="mb-4">Gardening boots is a members-only feet-slot item with no level requirement to equip. It was added to the game on 6 June 2005 and weighs 0.34 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Gardening boots was trading on the Grand Exchange at 10,035 GP (high) and 10,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 10,165 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 June 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.34 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5345</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Gardening boots price history</h3>
+            <p class="mb-4">Over the last 30 days Gardening boots held steady (-0.1%), from about 10,008 GP to 10,000 GP, trading between 10,000 GP and 15,018 GP with a 30-day average of 10,128 GP. In the past week it held steady (-0.0%). The Wiki's price data logged about 19 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Gardening boots</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">10,035</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">15,018</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">11,696</td>
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">10,027</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">10,006</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">10,006</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Gardening boots gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Gardening boots worth in OSRS?</h4>
+                    <p class="text-secondary">Gardening boots last traded at 10,035 GP (instant buy) and 10,000 GP (instant sell). Its average over the last 30 days was 10,128 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Gardening boots?</h4>
+                    <p class="text-secondary">You can buy 150 Gardening boots every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,500,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Gardening boots worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 10,035 GP plus 145 GP for a nature rune, a loss of 10,165 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/gardening-trowel" class="text-accent hover:underline">Gardening trowel</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

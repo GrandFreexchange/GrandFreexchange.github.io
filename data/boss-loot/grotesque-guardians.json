@@ -1,0 +1,590 @@
+{
+ "name": "Grotesque Guardians",
+ "page": "Grotesque Guardians",
+ "fetched": "2026-12-18",
+ "combat": null,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing the Grotesque Guardians",
+   "kph": 24,
+   "perKill": true,
+   "wikiProfitPerHour": 1273674,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Slayer",
+     "level": "75"
+    },
+    {
+     "skill": "Combat level",
+     "level": "90+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "43+"
+    },
+    {
+     "skill": "Defence",
+     "level": "70+"
+    }
+   ],
+   "quests": [
+    "Priest in Peril"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 10,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Dark crab",
+     "qty": 70,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 800,
+     "perHour": true,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Amethyst dart",
+     "qty": 160,
+     "perHour": true,
+     "ge": true,
+     "value": 183
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Granite maul",
+     "qty": 0.008,
+     "perHour": false,
+     "ge": true,
+     "value": 63767
+    },
+    {
+     "name": "Granite gloves",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 24368
+    },
+    {
+     "name": "Granite ring",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 20793
+    },
+    {
+     "name": "Granite hammer",
+     "qty": 0.0026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 7171815
+    },
+    {
+     "name": "Black tourmaline core",
+     "qty": 0.002,
+     "perHour": false,
+     "ge": true,
+     "value": 317540
+    },
+    {
+     "name": "Mushroom potato",
+     "qty": 0.70422535211268,
+     "perHour": false,
+     "ge": true,
+     "value": 755
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 0.22535211267606,
+     "perHour": false,
+     "ge": true,
+     "value": 5552
+    },
+    {
+     "name": "Magic potion(2)",
+     "qty": 0.084507042253521,
+     "perHour": false,
+     "ge": true,
+     "value": 36
+    },
+    {
+     "name": "Ranging potion(2)",
+     "qty": 0.084507042253521,
+     "perHour": false,
+     "ge": true,
+     "value": 1031
+    },
+    {
+     "name": "Super combat potion(2)",
+     "qty": 0.084507042253521,
+     "perHour": false,
+     "ge": true,
+     "value": 5510
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.084507042253521,
+     "perHour": false,
+     "ge": true,
+     "value": 7856
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.084507042253521,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Rune full helm",
+     "qty": 0.070422535211268,
+     "perHour": false,
+     "ge": true,
+     "value": 20343
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.070422535211268,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 0.056338028169014,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Rune battleaxe",
+     "qty": 0.042253521126761,
+     "perHour": false,
+     "ge": true,
+     "value": 24251
+    },
+    {
+     "name": "Dragon longsword",
+     "qty": 0.014084507042254,
+     "perHour": false,
+     "ge": true,
+     "value": 57790
+    },
+    {
+     "name": "Adamant boots",
+     "qty": 0.014084507042254,
+     "perHour": false,
+     "ge": true,
+     "value": 783
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.014084507042254,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Gold ore",
+     "qty": 4.4366197183099,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 2.7464788732394,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Coal",
+     "qty": 15.140845070423,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold bar",
+     "qty": 3.5915492957746,
+     "perHour": false,
+     "ge": true,
+     "value": 101
+    },
+    {
+     "name": "Mithril bar",
+     "qty": 3.3802816901408,
+     "perHour": false,
+     "ge": true,
+     "value": 830
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.25352112676056,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Runite bar",
+     "qty": 0.16901408450704,
+     "perHour": false,
+     "ge": true,
+     "value": 11867
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 14.084507042254,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 7.7464788732394,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 1.4084507042254,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Diamond bolt tips",
+     "qty": 5.2816901408451,
+     "perHour": false,
+     "ge": true,
+     "value": 167
+    },
+    {
+     "name": "Dragonstone bolt tips",
+     "qty": 0.84507042253521,
+     "perHour": false,
+     "ge": true,
+     "value": 338
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 0.35211267605634,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Dragon arrowtips",
+     "qty": 1.4084507042254,
+     "perHour": false,
+     "ge": true,
+     "value": 2627
+    },
+    {
+     "name": "Soul rune",
+     "qty": 0.42253521126761,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Raw shark",
+     "qty": 0.42253521126761,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 0.84507042253521,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Raw sea turtle",
+     "qty": 0.28169014084507,
+     "perHour": false,
+     "ge": true,
+     "value": 483
+    },
+    {
+     "name": "Coins",
+     "qty": 3873.2394366197,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Crystal key",
+     "qty": 0.070422535211268,
+     "perHour": false,
+     "ge": true,
+     "value": 18651
+    },
+    {
+     "name": "Jar of Stone",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 659215
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Granite dust",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Granite maul",
+   "rate": 0.004,
+   "rolls": 2
+  },
+  {
+   "item": "Granite gloves",
+   "rate": 0.002,
+   "rolls": 2
+  },
+  {
+   "item": "Granite ring",
+   "rate": 0.002,
+   "rolls": 2
+  },
+  {
+   "item": "Granite hammer",
+   "rate": 0.0013333333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Black tourmaline core",
+   "rate": 0.001,
+   "rolls": 2
+  },
+  {
+   "item": "Rune pickaxe",
+   "rate": 0.04225352112676056,
+   "rolls": 2
+  },
+  {
+   "item": "Rune full helm",
+   "rate": 0.035211267605633804,
+   "rolls": 2
+  },
+  {
+   "item": "Rune platelegs",
+   "rate": 0.035211267605633804,
+   "rolls": 2
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.028169014084507043,
+   "rolls": 2
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.02112676056338028,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon longsword",
+   "rate": 0.007042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Adamant boots",
+   "rate": 0.007042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.007042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Mushroom potato",
+   "rate": 0.07042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Saradomin brew(4)",
+   "rate": 0.056338028169014086,
+   "rolls": 2
+  },
+  {
+   "item": "Magic potion(2)",
+   "rate": 0.04225352112676056,
+   "rolls": 2
+  },
+  {
+   "item": "Ranging potion(2)",
+   "rate": 0.04225352112676056,
+   "rolls": 2
+  },
+  {
+   "item": "Super combat potion(2)",
+   "rate": 0.04225352112676056,
+   "rolls": 2
+  },
+  {
+   "item": "Prayer potion(4)",
+   "rate": 0.028169014084507043,
+   "rolls": 2
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.04929577464788732,
+   "rolls": 2
+  },
+  {
+   "item": "Adamantite bar",
+   "rate": 0.04225352112676056,
+   "rolls": 2
+  },
+  {
+   "item": "Gold bar",
+   "rate": 0.04225352112676056,
+   "rolls": 2
+  },
+  {
+   "item": "Mithril bar",
+   "rate": 0.04225352112676056,
+   "rolls": 2
+  },
+  {
+   "item": "Coal",
+   "rate": 0.035211267605633804,
+   "rolls": 2
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.028169014084507043,
+   "rolls": 2
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.02112676056338028,
+   "rolls": 2
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.01056338028169014,
+   "rolls": 2
+  },
+  {
+   "item": "Shark lure",
+   "rate": 0.01056338028169014,
+   "rolls": 2
+  },
+  {
+   "item": "Raw sea turtle",
+   "rate": 0.007042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Coins",
+   "rate": 0.07042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.056338028169014086,
+   "rolls": 2
+  },
+  {
+   "item": "Coins",
+   "rate": 0.035211267605633804,
+   "rolls": 2
+  },
+  {
+   "item": "Crystal key",
+   "rate": 0.035211267605633804,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.035211267605633804,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon dart tip",
+   "rate": 0.035211267605633804,
+   "rolls": 2
+  },
+  {
+   "item": "Diamond bolt tips",
+   "rate": 0.02112676056338028,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone bolt tips",
+   "rate": 0.014084507042253521,
+   "rolls": 2
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.014084507042253521,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon arrowtips",
+   "rate": 0.007042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.007042253521126761,
+   "rolls": 2
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.022727272727272728,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.004347826086956522,
+   "rolls": 1
+  },
+  {
+   "item": "Noon",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Stone",
+   "rate": 0.0002,
+   "rolls": 1
+  }
+ ]
+}

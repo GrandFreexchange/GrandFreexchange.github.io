@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Broken zombie axe","item":"https://osrs.lol/items/broken-zombie-axe"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Broken Zombie Axe OSRS Price & Trends","url":"https://osrs.lol/items/broken-zombie-axe","description":"Broken zombie axe OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/28813.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Broken zombie axe worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Broken zombie axe last traded at 951,846 GP (instant buy) and 950,003 GP (instant sell). Its average over the last 30 days was 1,004,928 GP."}},{"@type":"Question","name":"Is Broken zombie axe worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 96,000 GP, but buying one costs 951,846 GP plus 145 GP for a nature rune, a loss of 855,991 GP. It becomes worth alching below 95,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Broken zombie axe</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="980000" data-target="sell">980,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="950000" data-target="buy">950,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="951846" data-target="sell">951,846 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="950003" data-target="buy">950,003 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">10,400 GP (1.09%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">10,400 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-17,193 GP (-1.81%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-17,193 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">11</span>
+                    <span class="font-bold text-primary">12</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Broken zombie axe</h2>
             <p class="text-secondary italic mb-4">“An old rusty axe. It needs repairing before it can be used.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Broken zombie axe was trading on the Grand Exchange at 980,000 GP (high) and 950,000 GP (low), with 11 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 10,400 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 884,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Broken zombie axe is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 21 February 2024 and weighs 2.721 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Broken zombie axe was trading on the Grand Exchange at 951,846 GP (high) and 950,003 GP (low), with 12 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 855,991 GP after paying for the nature rune. By GP traded in the last 24 hours (about 11,411,094 GP), Broken zombie axe ranks #790 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,89 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">21 February 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.721 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">28813</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Broken zombie axe price history</h3>
+            <p class="mb-4">Over the last 30 days Broken zombie axe rose slightly (+4.3%), from about 928,939 GP to 969,221 GP, trading between 859,979 GP and 1,197,728 GP with a 30-day average of 1,004,928 GP. In the past week it rose (+8.1%). The Wiki's price data logged about 45 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Broken zombie axe</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">964,071</td>
+                        <td class="col-high">974,370</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">985,106</td>
+                        <td class="col-high">998,136</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">954,679</td>
+                        <td class="col-high">963,356</td>
+                        <td class="col-volume">60</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">906,456</td>
+                        <td class="col-high">944,185</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">938,569</td>
+                        <td class="col-high">954,423</td>
+                        <td class="col-volume">59</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">898,690</td>
+                        <td class="col-high">932,500</td>
+                        <td class="col-volume">43</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">880,739</td>
+                        <td class="col-high">912,740</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Broken zombie axe worth in OSRS?</h4>
+                    <p class="text-secondary">Broken zombie axe last traded at 951,846 GP (instant buy) and 950,003 GP (instant sell). Its average over the last 30 days was 1,004,928 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Broken zombie axe worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 96,000 GP, but buying one costs 951,846 GP plus 145 GP for a nature rune, a loss of 855,991 GP. It becomes worth alching below 95,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/broken-dragon-hook" class="text-accent hover:underline">Broken dragon hook</a></li>
@@ -876,6 +999,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

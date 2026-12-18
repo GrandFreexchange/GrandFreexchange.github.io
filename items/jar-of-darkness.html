@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Jar of Darkness","item":"https://osrs.lol/items/jar-of-darkness"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Jar Of Darkness OSRS Price & Trends","url":"https://osrs.lol/items/jar-of-darkness","description":"Jar of Darkness OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19701.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Jar of Darkness worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Jar of Darkness last traded at 396,000 GP (instant buy) and 344,457 GP (instant sell). Its average over the last 30 days was 242,456 GP."}},{"@type":"Question","name":"What is the GE buy limit for Jar of Darkness?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Jar of Darkness every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,377,828 GP."}},{"@type":"Question","name":"Is Jar of Darkness worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 396,000 GP plus 145 GP for a nature rune, a loss of 396,144 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Jar of Darkness</h2>
             <p class="text-secondary italic mb-4">“It smells like it&#39;s been where the sun doesn&#39;t shine.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Jar of Darkness was trading on the Grand Exchange at 396,000 GP (high) and 344,457 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 43,623 GP per item, or 174,492 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 396,137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Jar of Darkness is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 16 June 2016 and weighs 0.04 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Jar of Darkness was trading on the Grand Exchange at 396,000 GP (high) and 344,457 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 43,623 GP per item, or 174,492 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 396,144 GP after paying for the nature rune. By GP traded in the last 24 hours (about 370,229 GP), Jar of Darkness ranks #1,821 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">16 June 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.04 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19701</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Jar of Darkness price history</h3>
+            <p class="mb-4">Over the last 30 days Jar of Darkness rose (+22%), from about 192,633 GP to 234,631 GP, trading between 26,667 GP and 1,871,158 GP with a 30-day average of 242,456 GP. In the past week it rose (+23%). The Wiki's price data logged about 11 traded a day. The price has swung by 99% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Jar of Darkness</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">206,420</td>
+                        <td class="col-high">262,841</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">207,084</td>
+                        <td class="col-high">231,249</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">226,365</td>
+                        <td class="col-high">316,004</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">232,617</td>
+                        <td class="col-high">383,200</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">266,867</td>
+                        <td class="col-high">396,274</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">241,325</td>
+                        <td class="col-high">301,873</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">139,134</td>
+                        <td class="col-high">241,275</td>
+                        <td class="col-volume">20</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Jar of Darkness worth in OSRS?</h4>
+                    <p class="text-secondary">Jar of Darkness last traded at 396,000 GP (instant buy) and 344,457 GP (instant sell). Its average over the last 30 days was 242,456 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Jar of Darkness?</h4>
+                    <p class="text-secondary">You can buy 4 Jar of Darkness every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,377,828 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Jar of Darkness worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 396,000 GP plus 145 GP for a nature rune, a loss of 396,144 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/jar-of-chemicals" class="text-accent hover:underline">Jar of Chemicals</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

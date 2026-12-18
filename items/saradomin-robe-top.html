@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Saradomin robe top","item":"https://osrs.lol/items/saradomin-robe-top"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Saradomin Robe Top OSRS Price & Trends","url":"https://osrs.lol/items/saradomin-robe-top","description":"Saradomin robe top OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Saradomin Vestments.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10458.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Saradomin robe top worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Saradomin robe top last traded at 50,500 GP (instant buy) and 46,823 GP (instant sell). Its average over the last 30 days was 37,850 GP."}},{"@type":"Question","name":"What is the GE buy limit for Saradomin robe top?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Saradomin robe top every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 374,584 GP."}},{"@type":"Question","name":"Is Saradomin robe top worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 4,200 GP, but buying one costs 50,500 GP plus 145 GP for a nature rune, a loss of 46,445 GP. It becomes worth alching below 4,055 GP."}},{"@type":"Question","name":"What do you need to wear Saradomin robe top?","acceptedAnswer":{"@type":"Answer","text":"Saradomin robe top needs 20 Prayer to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Saradomin robe top</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="27797" data-target="sell">27,797 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="34249" data-target="buy">34,249 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="50500" data-target="sell">50,500 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="46823" data-target="buy">46,823 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-7,007 GP (-20.46%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-7,007 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">2,667 GP (5.70%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,667 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">38</span>
+                    <span class="font-bold text-primary">13</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Saradomin robe top</h2>
             <p class="text-secondary italic mb-4">“Saradomin Vestments.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Saradomin robe top was trading on the Grand Exchange at 27,797 GP (high) and 34,249 GP (low), with 38 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 23,735 GP after paying for the nature rune.</p>
+            <p class="mb-4">Saradomin robe top is a members-only body-slot item that needs 20 Prayer to equip. It was added to the game on 5 December 2006 and weighs 1.8 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Saradomin robe top was trading on the Grand Exchange at 50,500 GP (high) and 46,823 GP (low), with 13 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,667 GP per item, or 21,336 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 46,445 GP after paying for the nature rune. By GP traded in the last 24 hours (about 632,600 GP), Saradomin robe top ranks #1,650 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.8 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10458</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Saradomin robe top price history</h3>
+            <p class="mb-4">Over the last 30 days Saradomin robe top rose sharply (+48%), from about 31,592 GP to 46,733 GP, trading between 14,466 GP and 56,346 GP with a 30-day average of 37,850 GP. In the past week it held steady (+0.5%). The Wiki's price data logged about 106 traded a day. The price has swung by 74% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Saradomin robe top</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">44,681</td>
+                        <td class="col-high">48,785</td>
+                        <td class="col-volume">82</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">39,770</td>
+                        <td class="col-high">45,033</td>
+                        <td class="col-volume">78</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">41,043</td>
+                        <td class="col-high">49,748</td>
+                        <td class="col-volume">86</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">34,884</td>
+                        <td class="col-high">48,261</td>
+                        <td class="col-volume">100</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">41,016</td>
+                        <td class="col-high">47,997</td>
+                        <td class="col-volume">91</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">42,500</td>
+                        <td class="col-high">52,687</td>
+                        <td class="col-volume">139</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">43,536</td>
+                        <td class="col-high">49,493</td>
+                        <td class="col-volume">65</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+6</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 20 Prayer.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Saradomin robe top worth in OSRS?</h4>
+                    <p class="text-secondary">Saradomin robe top last traded at 50,500 GP (instant buy) and 46,823 GP (instant sell). Its average over the last 30 days was 37,850 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Saradomin robe top?</h4>
+                    <p class="text-secondary">You can buy 8 Saradomin robe top every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 374,584 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Saradomin robe top worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 4,200 GP, but buying one costs 50,500 GP plus 145 GP for a nature rune, a loss of 46,445 GP. It becomes worth alching below 4,055 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Saradomin robe top?</h4>
+                    <p class="text-secondary">Saradomin robe top needs 20 Prayer to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/saradomin-robe-legs" class="text-accent hover:underline">Saradomin robe legs</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

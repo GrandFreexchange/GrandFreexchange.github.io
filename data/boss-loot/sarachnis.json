@@ -1,0 +1,733 @@
+{
+ "name": "Sarachnis",
+ "page": "Sarachnis",
+ "fetched": "2026-12-18",
+ "combat": 318,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Sarachnis",
+   "kph": 30,
+   "perKill": true,
+   "wikiProfitPerHour": 511755,
+   "intensity": "Moderate",
+   "skills": [
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 15,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Dark crab",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Sarachnis cudgel",
+     "qty": 0.0026041666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 71202
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.0052083333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.18,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Rune med helm",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": true,
+     "value": 11068
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Blood rune",
+     "qty": 4.5,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 9.375,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Cosmic rune",
+     "qty": 6.875,
+     "perHour": false,
+     "ge": true,
+     "value": 111
+    },
+    {
+     "name": "Death rune",
+     "qty": 4.5,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Soul rune",
+     "qty": 4.5,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Mithril bolts",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 18
+    },
+    {
+     "name": "Mithril arrow",
+     "qty": 10.5,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.01,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Rare seed drop table",
+     "qty": 0.04,
+     "perHour": false,
+     "ge": false,
+     "value": 2727.4788135593
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 0.23484848484848,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Grimy cadantine",
+     "qty": 0.20454545454545,
+     "perHour": false,
+     "ge": true,
+     "value": 1729
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 0.18939393939394,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy avantoe",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 1713
+    },
+    {
+     "name": "Grimy lantadyme",
+     "qty": 0.12878787878788,
+     "perHour": false,
+     "ge": true,
+     "value": 1058
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.072727272727273,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.068181818181818,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 0.054545454545455,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 4.5,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Red dragonhide",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 2118
+    },
+    {
+     "name": "Uncut sapphire",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 213
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 1.05,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Uncut emerald",
+     "qty": 0.75,
+     "perHour": false,
+     "ge": true,
+     "value": 450
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 0.18,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.05,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Coins",
+     "qty": 1460,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 0.625,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Egg potato",
+     "qty": 0.325,
+     "perHour": false,
+     "ge": true,
+     "value": 177
+    },
+    {
+     "name": "Weapon poison(++)",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 1429
+    },
+    {
+     "name": "Crystal key",
+     "qty": 0.01,
+     "perHour": false,
+     "ge": true,
+     "value": 18651
+    },
+    {
+     "name": "Spider carcass",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 104
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.01,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    },
+    {
+     "name": "Grubby key",
+     "qty": 0.066666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 33818
+    },
+    {
+     "name": "Giant egg sac(full)",
+     "qty": 0.05,
+     "perHour": false,
+     "ge": false,
+     "value": 14300
+    },
+    {
+     "name": "Jar of Eyes",
+     "qty": 0.0005,
+     "perHour": false,
+     "ge": true,
+     "value": 25217
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Dragon med helm",
+   "rate": 0.005208333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Sarachnis cudgel",
+   "rate": 0.0026041666666666665,
+   "rolls": 1
+  },
+  {
+   "item": "Battlestaff",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platebody",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Rune med helm",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Cosmic rune",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril arrow",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril bolts",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Maple seed",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Papaya tree seed",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Yew seed",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Toadflax seed",
+   "rate": 0.003963535473642489,
+   "rolls": 1
+  },
+  {
+   "item": "Irit seed",
+   "rate": 0.002715915263443781,
+   "rolls": 1
+  },
+  {
+   "item": "Belladonna seed",
+   "rate": 0.002623983206507478,
+   "rolls": 1
+  },
+  {
+   "item": "Poison ivy seed",
+   "rate": 0.00189000189000189,
+   "rolls": 1
+  },
+  {
+   "item": "Avantoe seed",
+   "rate": 0.0018532246108228317,
+   "rolls": 1
+  },
+  {
+   "item": "Cactus seed",
+   "rate": 0.0017614937466971991,
+   "rolls": 1
+  },
+  {
+   "item": "Potato cactus seed",
+   "rate": 0.0012843565373747753,
+   "rolls": 1
+  },
+  {
+   "item": "Kwuarm seed",
+   "rate": 0.0012659830358273199,
+   "rolls": 1
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.0008440243079000676,
+   "rolls": 1
+  },
+  {
+   "item": "Cadantine seed",
+   "rate": 0.0005871645822323998,
+   "rolls": 1
+  },
+  {
+   "item": "Lantadyme seed",
+   "rate": 0.0004220121539500338,
+   "rolls": 1
+  },
+  {
+   "item": "Snape grass seed",
+   "rate": 0.0003669724770642202,
+   "rolls": 1
+  },
+  {
+   "item": "Dwarf weed seed",
+   "rate": 0.00025687790593131084,
+   "rolls": 1
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.00016513640266860427,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy kwuarm",
+   "rate": 0.01875,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy dwarf weed",
+   "rate": 0.015,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy cadantine",
+   "rate": 0.015,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy avantoe",
+   "rate": 0.0125,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy lantadyme",
+   "rate": 0.01125,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy snapdragon",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy ranarr weed",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy torstol",
+   "rate": 0.0075,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril ore",
+   "rate": 0.06,
+   "rolls": 1
+  },
+  {
+   "item": "Red dragonhide",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.03,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.03,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.06,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon bones",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Egg potato",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Weapon poison(++)",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Crystal key",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Spider carcass",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.0025,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.00125,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.000625,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0002343748168946743,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.00015625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.000078125,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.000078125,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.000078125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.0000048828125,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00000244140625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.000001831054698675871,
+   "rolls": 1
+  },
+  {
+   "item": "Tattered moon page",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Tattered sun page",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Tattered temple page",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Giant egg sac(full)",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Grubby key",
+   "rate": 0.06666666666666667,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "rate": 0.025,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.017543859649122806,
+   "rolls": 1
+  },
+  {
+   "item": "Pristine spider silk",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.016666666666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Eyes",
+   "rate": 0.0005,
+   "rolls": 1
+  },
+  {
+   "item": "Sraracha",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

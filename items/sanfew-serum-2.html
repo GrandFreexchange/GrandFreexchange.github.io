@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Sanfew serum(2)","item":"https://osrs.lol/items/sanfew-serum-2"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Sanfew Serum(2) OSRS Price & Trends","url":"https://osrs.lol/items/sanfew-serum-2","description":"Sanfew serum(2) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. A 2 dose Sanfew Serum.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10929.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Sanfew serum(2) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Sanfew serum(2) last traded at 7,551 GP (instant buy) and 7,554 GP (instant sell). Its average over the last 30 days was 7,919 GP."}},{"@type":"Question","name":"What is the GE buy limit for Sanfew serum(2)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Sanfew serum(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 15,108,000 GP."}},{"@type":"Question","name":"Is Sanfew serum(2) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 108 GP, but buying one costs 7,551 GP plus 145 GP for a nature rune, a loss of 7,588 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">10</span>
+                    <span class="font-bold text-primary">34</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Sanfew serum(2)</h2>
             <p class="text-secondary italic mb-4">“A 2 dose Sanfew Serum.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Sanfew serum(2) was trading on the Grand Exchange at 7,551 GP (high) and 7,554 GP (low), with 10 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 7,581 GP after paying for the nature rune.</p>
+            <p class="mb-4">Sanfew serum(2) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 13 March 2007 and weighs 0.025 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Sanfew serum(2) was trading on the Grand Exchange at 7,551 GP (high) and 7,554 GP (low), with 34 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 7,588 GP after paying for the nature rune. By GP traded in the last 24 hours (about 256,785 GP), Sanfew serum(2) ranks #1,918 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">13 March 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.025 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10929</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Sanfew serum(2) price history</h3>
+            <p class="mb-4">Over the last 30 days Sanfew serum(2) fell (-24%), from about 9,533 GP to 7,222 GP, trading between 6,302 GP and 10,195 GP with a 30-day average of 7,919 GP. In the past week it fell slightly (-3.9%). The Wiki's price data logged about 545 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Sanfew serum(2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">7,395</td>
+                        <td class="col-high">7,048</td>
+                        <td class="col-volume">264</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">7,545</td>
+                        <td class="col-high">7,566</td>
+                        <td class="col-volume">373</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">7,558</td>
+                        <td class="col-high">7,569</td>
+                        <td class="col-volume">700</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">7,569</td>
+                        <td class="col-high">7,569</td>
+                        <td class="col-volume">891</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">7,545</td>
+                        <td class="col-high">7,570</td>
+                        <td class="col-volume">339</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">7,558</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">363</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">7,513</td>
+                        <td class="col-high">7,513</td>
+                        <td class="col-volume">325</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Sanfew serum(2) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Sanfew serum(2) at 3,777 GP a dose, against 4,757 GP for Sanfew serum(1). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Sanfew serum(2) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/sanfew-serum-1" class="text-accent hover:underline">Sanfew serum(1)</a></th>
+                        <td class="col-low">4,757</td>
+                        <td class="col-high">5,000</td>
+                        <td class="col-margin">4,757</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Sanfew serum(2)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">7,554</td>
+                        <td class="col-high">7,551</td>
+                        <td class="col-margin">3,777</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/sanfew-serum-3" class="text-accent hover:underline">Sanfew serum(3)</a></th>
+                        <td class="col-low">11,624</td>
+                        <td class="col-high">13,985</td>
+                        <td class="col-margin">3,875</td>
+                        <td class="col-volume">444</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/sanfew-serum-4" class="text-accent hover:underline">Sanfew serum(4)</a></th>
+                        <td class="col-low">15,887</td>
+                        <td class="col-high">16,500</td>
+                        <td class="col-margin">3,972</td>
+                        <td class="col-volume">21,052</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Sanfew serum(2) worth in OSRS?</h4>
+                    <p class="text-secondary">Sanfew serum(2) last traded at 7,551 GP (instant buy) and 7,554 GP (instant sell). Its average over the last 30 days was 7,919 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Sanfew serum(2)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Sanfew serum(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 15,108,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Sanfew serum(2) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 108 GP, but buying one costs 7,551 GP plus 145 GP for a nature rune, a loss of 7,588 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/sanfew-serum-1" class="text-accent hover:underline">Sanfew serum(1)</a></li>
@@ -869,6 +1042,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

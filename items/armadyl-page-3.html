@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Armadyl page 3","item":"https://osrs.lol/items/armadyl-page-3"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Armadyl Page 3 OSRS Price & Trends","url":"https://osrs.lol/items/armadyl-page-3","description":"Armadyl page 3 OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value. This seems to have been torn from a book...","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12619.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Armadyl page 3 worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Armadyl page 3 last traded at 2,401 GP (instant buy) and 2,611 GP (instant sell). Its average over the last 30 days was 1,895 GP."}},{"@type":"Question","name":"What is the GE buy limit for Armadyl page 3?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Armadyl page 3 every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 13,055 GP."}},{"@type":"Question","name":"Is Armadyl page 3 worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 240 GP, but buying one costs 2,401 GP plus 145 GP for a nature rune, a loss of 2,306 GP. It becomes worth alching below 95 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2401" data-target="sell">2,401 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2333" data-target="buy">2,333 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2611" data-target="buy">2,611 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">20 GP (0.86%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">20 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-258 GP (-9.88%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-258 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">45</span>
+                    <span class="font-bold text-primary">11</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Armadyl page 3</h2>
             <p class="text-secondary italic mb-4">“This seems to have been torn from a book...”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Armadyl page 3 was trading on the Grand Exchange at 2,401 GP (high) and 2,333 GP (low), with 45 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 20 GP per item, or 100 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 2,299 GP after paying for the nature rune.</p>
+            <p class="mb-4">Armadyl page 3 is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 3 July 2014.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Armadyl page 3 was trading on the Grand Exchange at 2,401 GP (high) and 2,611 GP (low), with 11 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,306 GP after paying for the nature rune. By GP traded in the last 24 hours (about 27,566 GP), Armadyl page 3 ranks #2,695 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">3 July 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12619</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Armadyl page 3 price history</h3>
+            <p class="mb-4">Over the last 30 days Armadyl page 3 rose (+25%), from about 2,040 GP to 2,540 GP, trading between 1,032 GP and 2,726 GP with a 30-day average of 1,895 GP. In the past week it rose sharply (+46%). The Wiki's price data logged about 293 traded a day. The price has swung by 62% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Armadyl page 3</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,354</td>
+                        <td class="col-high">2,726</td>
+                        <td class="col-volume">348</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,090</td>
+                        <td class="col-high">2,394</td>
+                        <td class="col-volume">344</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,959</td>
+                        <td class="col-high">2,373</td>
+                        <td class="col-volume">307</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,591</td>
+                        <td class="col-high">2,049</td>
+                        <td class="col-volume">334</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,560</td>
+                        <td class="col-high">1,933</td>
+                        <td class="col-volume">355</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,775</td>
+                        <td class="col-high">2,060</td>
+                        <td class="col-volume">372</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,626</td>
+                        <td class="col-high">1,862</td>
+                        <td class="col-volume">367</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Armadyl page 3 comes in 4 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Armadyl page 3 and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/armadyl-page-1" class="text-accent hover:underline">Armadyl page 1</a></th>
+                        <td class="col-low">3,500</td>
+                        <td class="col-high">5,000</td>
+                        
+                        <td class="col-volume">26</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/armadyl-page-2" class="text-accent hover:underline">Armadyl page 2</a></th>
+                        <td class="col-low">3,356</td>
+                        <td class="col-high">9,880</td>
+                        
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Armadyl page 3</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,611</td>
+                        <td class="col-high">2,401</td>
+                        
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/armadyl-page-4" class="text-accent hover:underline">Armadyl page 4</a></th>
+                        <td class="col-low">3,611</td>
+                        <td class="col-high">3,777</td>
+                        
+                        <td class="col-volume">17</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Armadyl page 3 worth in OSRS?</h4>
+                    <p class="text-secondary">Armadyl page 3 last traded at 2,401 GP (instant buy) and 2,611 GP (instant sell). Its average over the last 30 days was 1,895 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Armadyl page 3?</h4>
+                    <p class="text-secondary">You can buy 5 Armadyl page 3 every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 13,055 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Armadyl page 3 worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 240 GP, but buying one costs 2,401 GP plus 145 GP for a nature rune, a loss of 2,306 GP. It becomes worth alching below 95 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/armadyl-page-2" class="text-accent hover:underline">Armadyl page 2</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

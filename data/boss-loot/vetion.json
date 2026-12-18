@@ -1,0 +1,647 @@
+{
+ "name": "Vet'ion",
+ "page": "Vet'ion",
+ "fetched": "2026-12-18",
+ "combat": 454,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Vet'ion",
+   "kph": 37,
+   "perKill": true,
+   "wikiProfitPerHour": 4167018,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Prayer",
+     "level": "43+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Revenant ether",
+     "qty": 36,
+     "perHour": false,
+     "ge": true,
+     "value": 175
+    },
+    {
+     "name": "Revenant cave teleport",
+     "qty": 0.08,
+     "perHour": false,
+     "ge": true,
+     "value": 725
+    },
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 0.08,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Blighted manta ray",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 140
+    },
+    {
+     "name": "Blighted super restore(4)",
+     "qty": 0.45,
+     "perHour": false,
+     "ge": true,
+     "value": 3754
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.04,
+     "perHour": false,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 0.04,
+     "perHour": false,
+     "ge": true,
+     "value": 2836
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Skull of Vet'ion",
+     "qty": 0.0051020408163265,
+     "perHour": false,
+     "ge": true,
+     "value": 47357
+    },
+    {
+     "name": "Dragon 2h sword",
+     "qty": 0.00390625,
+     "perHour": false,
+     "ge": true,
+     "value": 129298
+    },
+    {
+     "name": "Dragon pickaxe",
+     "qty": 0.00390625,
+     "perHour": false,
+     "ge": true,
+     "value": 542753
+    },
+    {
+     "name": "Voidwaker blade",
+     "qty": 0.0027777777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 662945
+    },
+    {
+     "name": "Ring of the gods",
+     "qty": 0.001953125,
+     "perHour": false,
+     "ge": true,
+     "value": 959614
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.31746031746032,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Rune dart",
+     "qty": 3.5714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 322
+    },
+    {
+     "name": "Rune knife",
+     "qty": 3.5714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 78
+    },
+    {
+     "name": "Mystic fire staff",
+     "qty": 0.063492063492063,
+     "perHour": false,
+     "ge": true,
+     "value": 24335
+    },
+    {
+     "name": "Mystic water staff",
+     "qty": 0.063492063492063,
+     "perHour": false,
+     "ge": true,
+     "value": 24384
+    },
+    {
+     "name": "Mystic robe top",
+     "qty": 0.063492063492063,
+     "perHour": false,
+     "ge": true,
+     "value": 69848
+    },
+    {
+     "name": "Mystic robe bottom",
+     "qty": 0.063492063492063,
+     "perHour": false,
+     "ge": true,
+     "value": 46337
+    },
+    {
+     "name": "Rune full helm",
+     "qty": 0.063492063492063,
+     "perHour": false,
+     "ge": true,
+     "value": 20343
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 50,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 38.888888888889,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 27.777777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 17.460317460317,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Gold ore",
+     "qty": 32.142857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Limpwurt root",
+     "qty": 2.3809523809524,
+     "perHour": false,
+     "ge": true,
+     "value": 198
+    },
+    {
+     "name": "Wine of Zamorak",
+     "qty": 3.968253968254,
+     "perHour": false,
+     "ge": true,
+     "value": 1081
+    },
+    {
+     "name": "Magic logs",
+     "qty": 8.9285714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Oak plank",
+     "qty": 15.873015873016,
+     "perHour": false,
+     "ge": true,
+     "value": 440
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 1.5873015873016,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 0.5952380952381,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 3.5714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Uncut dragonstone",
+     "qty": 0.079365079365079,
+     "perHour": false,
+     "ge": true,
+     "value": 12548
+    },
+    {
+     "name": "Mort myre fungus",
+     "qty": 7.1428571428571,
+     "perHour": false,
+     "ge": true,
+     "value": 157
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.79365079365079,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 0.35714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.35714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Grimy toadflax",
+     "qty": 0.35714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 1809
+    },
+    {
+     "name": "Coins",
+     "qty": 3968.253968254,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.3968253968254,
+     "perHour": false,
+     "ge": true,
+     "value": 8356
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 0.79365079365079,
+     "perHour": false,
+     "ge": true,
+     "value": 15783
+    },
+    {
+     "name": "Supercompost",
+     "qty": 7.1428571428571,
+     "perHour": false,
+     "ge": true,
+     "value": 15
+    },
+    {
+     "name": "Dark crab",
+     "qty": 1.984126984127,
+     "perHour": false,
+     "ge": true,
+     "value": 971
+    },
+    {
+     "name": "Wilderness crabs teleport",
+     "qty": 0.095238095238095,
+     "perHour": false,
+     "ge": true,
+     "value": 12845
+    },
+    {
+     "name": "Blighted anglerfish",
+     "qty": 1.0992063492063,
+     "perHour": false,
+     "ge": true,
+     "value": 74
+    },
+    {
+     "name": "Super combat potion(2)",
+     "qty": 0.13888888888889,
+     "perHour": false,
+     "ge": true,
+     "value": 5510
+    },
+    {
+     "name": "Blighted super restore(4)",
+     "qty": 0.19444444444444,
+     "perHour": false,
+     "ge": true,
+     "value": 3679
+    },
+    {
+     "name": "Ranging potion(2)",
+     "qty": 0.13888888888889,
+     "perHour": false,
+     "ge": true,
+     "value": 1031
+    },
+    {
+     "name": "Blighted karambwan",
+     "qty": 0.30555555555556,
+     "perHour": false,
+     "ge": true,
+     "value": 41
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Big bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Skull of Vet'ion",
+   "rate": 0.00510204081632653,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon 2h sword",
+   "rate": 0.00390625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon pickaxe",
+   "rate": 0.00390625,
+   "rolls": 1
+  },
+  {
+   "item": "Voidwaker blade",
+   "rate": 0.002777777777777778,
+   "rolls": 1
+  },
+  {
+   "item": "Ring of the gods",
+   "rate": 0.001953125,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic fire staff",
+   "rate": 0.015873015873015872,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic water staff",
+   "rate": 0.015873015873015872,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe top",
+   "rate": 0.015873015873015872,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe bottom",
+   "rate": 0.015873015873015872,
+   "rolls": 1
+  },
+  {
+   "item": "Rune full helm",
+   "rate": 0.015873015873015872,
+   "rolls": 1
+  },
+  {
+   "item": "Rune pickaxe",
+   "rate": 0.06349206349206349,
+   "rolls": 1
+  },
+  {
+   "item": "Rune dart",
+   "rate": 0.023809523809523808,
+   "rolls": 1
+  },
+  {
+   "item": "Rune knife",
+   "rate": 0.023809523809523808,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.031746031746031744,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.031746031746031744,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.023809523809523808,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut dragonstone",
+   "rate": 0.015873015873015872,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.047619047619047616,
+   "rolls": 1
+  },
+  {
+   "item": "Limpwurt root",
+   "rate": 0.03968253968253968,
+   "rolls": 1
+  },
+  {
+   "item": "Wine of Zamorak",
+   "rate": 0.03968253968253968,
+   "rolls": 1
+  },
+  {
+   "item": "Magic logs",
+   "rate": 0.03968253968253968,
+   "rolls": 1
+  },
+  {
+   "item": "Oak plank",
+   "rate": 0.03968253968253968,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon bones",
+   "rate": 0.023809523809523808,
+   "rolls": 1
+  },
+  {
+   "item": "Mort myre fungus",
+   "rate": 0.015873015873015872,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy ranarr weed",
+   "rate": 0.007936507936507936,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy dwarf weed",
+   "rate": 0.007936507936507936,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy snapdragon",
+   "rate": 0.007936507936507936,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy toadflax",
+   "rate": 0.007936507936507936,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.07936507936507936,
+   "rolls": 1
+  },
+  {
+   "item": "Supercompost",
+   "rate": 0.031746031746031744,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(4)",
+   "rate": 0.03968253968253968,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted anglerfish",
+   "rate": 0.007936507936507936,
+   "rolls": 1
+  },
+  {
+   "item": "Sanfew serum(4)",
+   "rate": 0.03968253968253968,
+   "rolls": 1
+  },
+  {
+   "item": "Dark crab",
+   "rate": 0.03968253968253968,
+   "rolls": 1
+  },
+  {
+   "item": "Wilderness crabs teleport",
+   "rate": 0.023809523809523808,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted anglerfish",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted karambwan",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted super restore(3)",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted super restore(4)",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Ranging potion(2)",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Super combat potion(2)",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Looting bag",
+   "rate": 0.3333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Long bone",
+   "rate": 0.0025,
+   "rolls": 1
+  },
+  {
+   "item": "Vet'ion Jr.",
+   "rate": 0.0006666666666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Skeleton champion scroll",
+   "rate": 0.0002,
+   "rolls": 1
+  },
+  {
+   "item": "Curved bone",
+   "rate": 0.00019950124688279303,
+   "rolls": 1
+  },
+  {
+   "item": "Larran's key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Slayer's enchantment",
+   "rate": 0.03333333333333333,
+   "rolls": 1
+  }
+ ]
+}

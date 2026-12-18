@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Stymphike feather","item":"https://osrs.lol/items/stymphike-feather"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Stymphike Feather OSRS Price & Trends","url":"https://osrs.lol/items/stymphike-feather","description":"Stymphike feather OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. An alien feather from an alien bird.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33651.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Stymphike feather worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Stymphike feather last traded at 42 GP (instant buy) and 41 GP (instant sell). Its average over the last 30 days was 45 GP."}},{"@type":"Question","name":"Is Stymphike feather worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 7 GP, but buying one costs 42 GP plus 145 GP for a nature rune, a loss of 180 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Stymphike feather</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="51" data-target="sell">51 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="42" data-target="sell">42 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="41" data-target="buy">41 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">9 GP (21.95%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1 GP (2.44%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">62,025</span>
+                    <span class="font-bold text-primary">65,478</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Stymphike feather</h2>
             <p class="text-secondary italic mb-4">“An alien feather from an alien bird.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Stymphike feather was trading on the Grand Exchange at 51 GP (high) and 41 GP (low), with 62,025 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 182 GP after paying for the nature rune.</p>
+            <p class="mb-4">Stymphike feather is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Stymphike feather was trading on the Grand Exchange at 42 GP (high) and 41 GP (low), with 65,478 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 180 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,717,337 GP), Stymphike feather ranks #1,189 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">33651</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Stymphike feather price history</h3>
+            <p class="mb-4">Over the last 30 days Stymphike feather rose (+11%), from about 42 GP to 46 GP, trading between 35 GP and 61 GP with a 30-day average of 45 GP. In the past week it fell (-12%). The Wiki's price data logged about 330,072 traded a day. The price has swung by 43% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Stymphike feather</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">42</td>
+                        <td class="col-high">50</td>
+                        <td class="col-volume">582,435</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">43</td>
+                        <td class="col-high">49</td>
+                        <td class="col-volume">407,435</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">47</td>
+                        <td class="col-high">50</td>
+                        <td class="col-volume">473,239</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">49</td>
+                        <td class="col-high">53</td>
+                        <td class="col-volume">218,729</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">50</td>
+                        <td class="col-high">56</td>
+                        <td class="col-volume">229,557</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">50</td>
+                        <td class="col-high">59</td>
+                        <td class="col-volume">320,430</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">50</td>
+                        <td class="col-high">55</td>
+                        <td class="col-volume">316,147</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Stymphike feather worth in OSRS?</h4>
+                    <p class="text-secondary">Stymphike feather last traded at 42 GP (instant buy) and 41 GP (instant sell). Its average over the last 30 days was 45 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Stymphike feather worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 7 GP, but buying one costs 42 GP plus 145 GP for a nature rune, a loss of 180 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/stripy-feather" class="text-accent hover:underline">Stripy feather</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

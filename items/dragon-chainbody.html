@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragon chainbody","item":"https://osrs.lol/items/dragon-chainbody"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragon Chainbody OSRS Price & Trends","url":"https://osrs.lol/items/dragon-chainbody","description":"Dragon chainbody OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. A series of connected metal rings.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/3140.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragon chainbody worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragon chainbody last traded at 179,000 GP (instant buy) and 171,604 GP (instant sell). Its average over the last 30 days was 169,579 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragon chainbody?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Dragon chainbody every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,012,280 GP."}},{"@type":"Question","name":"Is Dragon chainbody worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 150,000 GP, but buying one costs 179,000 GP plus 145 GP for a nature rune, a loss of 29,145 GP. It becomes worth alching below 149,855 GP."}},{"@type":"Question","name":"What do you need to wear Dragon chainbody?","acceptedAnswer":{"@type":"Answer","text":"Dragon chainbody needs 60 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dragon chainbody</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="171603" data-target="sell">171,603 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="165000" data-target="buy">165,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="179000" data-target="sell">179,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="171604" data-target="buy">171,604 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3,171 GP (1.92%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,171 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">3,816 GP (2.22%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,816 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">203</span>
+                    <span class="font-bold text-primary">54</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragon chainbody</h2>
             <p class="text-secondary italic mb-4">“A series of connected metal rings.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragon chainbody was trading on the Grand Exchange at 171,603 GP (high) and 165,000 GP (low), with 203 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,171 GP per item, or 221,970 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 21,741 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragon chainbody is a members-only body-slot item that needs 60 Defence to equip. It was added to the game on 7 September 2004 and weighs 6.803 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dragon chainbody was trading on the Grand Exchange at 179,000 GP (high) and 171,604 GP (low), with 54 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,816 GP per item, or 267,120 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 29,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 9,466,308 GP), Dragon chainbody ranks #847 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 September 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6.803 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">3140</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragon chainbody price history</h3>
+            <p class="mb-4">Over the last 30 days Dragon chainbody held steady (-1.7%), from about 172,366 GP to 169,392 GP, trading between 154,085 GP and 184,423 GP with a 30-day average of 169,579 GP. In the past week it held steady (+1.7%). The Wiki's price data logged about 1,064 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragon chainbody</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">165,836</td>
+                        <td class="col-high">172,948</td>
+                        <td class="col-volume">1,213</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">161,886</td>
+                        <td class="col-high">169,183</td>
+                        <td class="col-volume">826</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">161,838</td>
+                        <td class="col-high">168,681</td>
+                        <td class="col-volume">1,029</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">161,754</td>
+                        <td class="col-high">169,689</td>
+                        <td class="col-volume">1,292</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">163,146</td>
+                        <td class="col-high">172,983</td>
+                        <td class="col-volume">1,426</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">163,036</td>
+                        <td class="col-high">170,122</td>
+                        <td class="col-volume">1,113</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">161,586</td>
+                        <td class="col-high">171,408</td>
+                        <td class="col-volume">1,103</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+81</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+93</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+98</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+82</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 60 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragon chainbody worth in OSRS?</h4>
+                    <p class="text-secondary">Dragon chainbody last traded at 179,000 GP (instant buy) and 171,604 GP (instant sell). Its average over the last 30 days was 169,579 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragon chainbody?</h4>
+                    <p class="text-secondary">You can buy 70 Dragon chainbody every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,012,280 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragon chainbody worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 150,000 GP, but buying one costs 179,000 GP plus 145 GP for a nature rune, a loss of 29,145 GP. It becomes worth alching below 149,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Dragon chainbody?</h4>
+                    <p class="text-secondary">Dragon chainbody needs 60 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragon-cannonball" class="text-accent hover:underline">Dragon cannonball</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

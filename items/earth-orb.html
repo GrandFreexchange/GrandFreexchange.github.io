@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Earth orb","item":"https://osrs.lol/items/earth-orb"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Earth Orb OSRS Price & Trends","url":"https://osrs.lol/items/earth-orb","description":"Earth orb OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. A magic glowing orb.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/575.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Earth orb worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Earth orb last traded at 1,217 GP (instant buy) and 1,172 GP (instant sell). Its average over the last 30 days was 838 GP."}},{"@type":"Question","name":"What is the GE buy limit for Earth orb?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Earth orb every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,892,000 GP."}},{"@type":"Question","name":"Is Earth orb worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 180 GP, but buying one costs 1,217 GP plus 145 GP for a nature rune, a loss of 1,182 GP. It becomes worth alching below 35 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Earth orb</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1172" data-target="sell">1,172 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1141" data-target="buy">1,141 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1217" data-target="sell">1,217 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1172" data-target="buy">1,172 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">8 GP (0.70%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">8 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">21 GP (1.79%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">21 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">129,353</span>
+                    <span class="font-bold text-primary">68,496</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Earth orb</h2>
             <p class="text-secondary italic mb-4">“A magic glowing orb.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Earth orb was trading on the Grand Exchange at 1,172 GP (high) and 1,141 GP (low), with 129,353 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 8 GP per item, or 88,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 1,130 GP after paying for the nature rune.</p>
+            <p class="mb-4">Earth orb is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 18 March 2002 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Earth orb was trading on the Grand Exchange at 1,217 GP (high) and 1,172 GP (low), with 68,496 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 21 GP per item, or 231,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 1,182 GP after paying for the nature rune. By GP traded in the last 24 hours (about 81,818,472 GP), Earth orb ranks #371 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">18 March 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">575</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Earth orb price history</h3>
+            <p class="mb-4">Over the last 30 days Earth orb rose sharply (+38%), from about 815 GP to 1,126 GP, trading between 716 GP and 1,135 GP with a 30-day average of 838 GP. In the past week it rose (+20%). The Wiki's price data logged about 1,002,086 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Earth orb</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,117</td>
+                        <td class="col-high">1,135</td>
+                        <td class="col-volume">925,346</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,044</td>
+                        <td class="col-high">1,073</td>
+                        <td class="col-volume">997,495</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">972</td>
+                        <td class="col-high">992</td>
+                        <td class="col-volume">1,003,673</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">931</td>
+                        <td class="col-high">945</td>
+                        <td class="col-volume">1,096,873</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">932</td>
+                        <td class="col-high">953</td>
+                        <td class="col-volume">1,140,404</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">919</td>
+                        <td class="col-high">939</td>
+                        <td class="col-volume">1,080,906</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">929</td>
+                        <td class="col-high">943</td>
+                        <td class="col-volume">1,032,872</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Earth orb worth in OSRS?</h4>
+                    <p class="text-secondary">Earth orb last traded at 1,217 GP (instant buy) and 1,172 GP (instant sell). Its average over the last 30 days was 838 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Earth orb?</h4>
+                    <p class="text-secondary">You can buy 11,000 Earth orb every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,892,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Earth orb worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 180 GP, but buying one costs 1,217 GP plus 145 GP for a nature rune, a loss of 1,182 GP. It becomes worth alching below 35 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/earth-impling-jar" class="text-accent hover:underline">Earth impling jar</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

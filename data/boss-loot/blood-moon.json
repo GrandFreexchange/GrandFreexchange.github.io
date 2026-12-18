@@ -1,0 +1,151 @@
+{
+ "name": "Blood Moon",
+ "page": "Blood Moon",
+ "fetched": "2026-12-18",
+ "combat": 329,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Blood Moon",
+   "kph": 19,
+   "perKill": true,
+   "wikiProfitPerHour": 1362456,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "75+"
+    },
+    {
+     "skill": "Strength",
+     "level": "75+"
+    },
+    {
+     "skill": "Defence",
+     "level": "75+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    },
+    {
+     "skill": "Hunter",
+     "level": "20+"
+    },
+    {
+     "skill": "Cooking",
+     "level": "30+"
+    },
+    {
+     "skill": "Herblore",
+     "level": "38+"
+    }
+   ],
+   "quests": [
+    "Perilous Moons"
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "Dual macuahuitl",
+     "qty": 0.0044642857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 3803842
+    },
+    {
+     "name": "Blood Moon helm",
+     "qty": 0.0044642857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 788727
+    },
+    {
+     "name": "Blood Moon chestplate",
+     "qty": 0.0044642857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 2845931
+    },
+    {
+     "name": "Blood Moon tassets",
+     "qty": 0.0044642857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 6774320
+    },
+    {
+     "name": "Atlatl dart",
+     "qty": 15.714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 197
+    },
+    {
+     "name": "Wyrmling bones",
+     "qty": 1.5714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 529
+    },
+    {
+     "name": "Swamp tar",
+     "qty": 12.964285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Water orb",
+     "qty": 2.4553571428572,
+     "perHour": false,
+     "ge": true,
+     "value": 1075
+    },
+    {
+     "name": "Supercompost",
+     "qty": 0.88392857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 15
+    },
+    {
+     "name": "Soft clay",
+     "qty": 1.9642857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 82
+    },
+    {
+     "name": "Grimy harralander",
+     "qty": 1.4732142857143,
+     "perHour": false,
+     "ge": true,
+     "value": 235
+    },
+    {
+     "name": "Grimy irit leaf",
+     "qty": 0.49107142857143,
+     "perHour": false,
+     "ge": true,
+     "value": 1262
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.098214285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.032738095238095,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    }
+   ]
+  }
+ ],
+ "drops": []
+}

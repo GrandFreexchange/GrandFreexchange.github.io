@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Orange chunks","item":"https://osrs.lol/items/orange-chunks"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Orange Chunks OSRS Price & Trends","url":"https://osrs.lol/items/orange-chunks","description":"Orange chunks OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. Fresh chunks of orange.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2110.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Orange chunks worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Orange chunks last traded at 65 GP (instant buy) and 1 GP (instant sell). Its average over the last 29 days was 109 GP."}},{"@type":"Question","name":"What is the GE buy limit for Orange chunks?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Orange chunks every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 13,000 GP."}},{"@type":"Question","name":"Is Orange chunks worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 65 GP plus 145 GP for a nature rune, a loss of 209 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Orange chunks</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="49" data-target="sell">49 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="65" data-target="sell">65 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1" data-target="buy">1 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">48 GP (4800.00%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">48 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">63 GP (6300.00%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">63 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">N/A</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Orange chunks</h2>
             <p class="text-secondary italic mb-4">“Fresh chunks of orange.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Orange chunks was trading on the Grand Exchange at 49 GP (high) and 1 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 48 GP per item, or 624,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 186 GP after paying for the nature rune.</p>
+            <p class="mb-4">Orange chunks is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 12 December 2002 and weighs 0.09 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Orange chunks was trading on the Grand Exchange at 65 GP (high) and 1 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 63 GP per item, or 819,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 209 GP after paying for the nature rune. By GP traded in the last 24 hours (about 66 GP), Orange chunks ranks #3,511 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 December 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.09 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2110</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Orange chunks price history</h3>
+            <p class="mb-4">Over the last 29 days Orange chunks fell sharply (-84%), from about 200 GP to 33 GP, trading between 1 GP and 380 GP with a 30-day average of 109 GP. In the past week it fell sharply (-49%). The Wiki's price data logged about 456 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Orange chunks</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">65</td>
+                        <td class="col-volume">203</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">65</td>
+                        <td class="col-volume">89</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">19</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">59</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">64</td>
+                        <td class="col-volume">112</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">65</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">150</td>
+                        <td class="col-high">65</td>
+                        <td class="col-volume">2,648</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Orange chunks worth in OSRS?</h4>
+                    <p class="text-secondary">Orange chunks last traded at 65 GP (instant buy) and 1 GP (instant sell). Its average over the last 29 days was 109 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Orange chunks?</h4>
+                    <p class="text-secondary">You can buy 13,000 Orange chunks every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 13,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Orange chunks worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 65 GP plus 145 GP for a nature rune, a loss of 209 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/orange-cape" class="text-accent hover:underline">Orange cape</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

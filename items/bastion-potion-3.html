@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bastion potion(3)","item":"https://osrs.lol/items/bastion-potion-3"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bastion Potion(3) OSRS Price & Trends","url":"https://osrs.lol/items/bastion-potion-3","description":"Bastion potion(3) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. 3 doses of bastion potion.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/22464.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bastion potion(3) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bastion potion(3) last traded at 9,963 GP (instant buy) and 9,900 GP (instant sell). Its average over the last 30 days was 10,164 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bastion potion(3)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Bastion potion(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 19,800,000 GP."}},{"@type":"Question","name":"Is Bastion potion(3) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 162 GP, but buying one costs 9,963 GP plus 145 GP for a nature rune, a loss of 9,946 GP. It becomes worth alching below 17 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1,572</span>
+                    <span class="font-bold text-primary">13</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bastion potion(3)</h2>
             <p class="text-secondary italic mb-4">“3 doses of bastion potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bastion potion(3) was trading on the Grand Exchange at 9,963 GP (high) and 9,900 GP (low), with 1,572 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 9,939 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bastion potion(3) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 7 June 2018 and weighs 0.03 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Bastion potion(3) was trading on the Grand Exchange at 9,963 GP (high) and 9,900 GP (low), with 13 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 9,946 GP after paying for the nature rune. By GP traded in the last 24 hours (about 129,110 GP), Bastion potion(3) ranks #2,166 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 June 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.03 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">22464</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bastion potion(3) price history</h3>
+            <p class="mb-4">Over the last 30 days Bastion potion(3) held steady (-1.1%), from about 10,048 GP to 9,935 GP, trading between 9,090 GP and 12,120 GP with a 30-day average of 10,164 GP. In the past week it fell slightly (-2.3%). The Wiki's price data logged about 4,157 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bastion potion(3)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">9,905</td>
+                        <td class="col-high">9,964</td>
+                        <td class="col-volume">3,149</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,599</td>
+                        <td class="col-high">9,943</td>
+                        <td class="col-volume">1,092</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">10,156</td>
+                        <td class="col-high">9,917</td>
+                        <td class="col-volume">3,337</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">9,348</td>
+                        <td class="col-high">10,491</td>
+                        <td class="col-volume">5,681</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">9,090</td>
+                        <td class="col-high">9,981</td>
+                        <td class="col-volume">2,476</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">9,699</td>
+                        <td class="col-high">9,588</td>
+                        <td class="col-volume">6,169</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">9,779</td>
+                        <td class="col-high">10,559</td>
+                        <td class="col-volume">5,395</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Bastion potion(3) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Bastion potion(1) at 3,135 GP a dose, against 3,583 GP for Bastion potion(2). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Bastion potion(3) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/bastion-potion-1" class="text-accent hover:underline">Bastion potion(1)</a></th>
+                        <td class="col-low">3,135</td>
+                        <td class="col-high">3,237</td>
+                        <td class="col-margin">3,135</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/bastion-potion-2" class="text-accent hover:underline">Bastion potion(2)</a></th>
+                        <td class="col-low">7,166</td>
+                        <td class="col-high">6,500</td>
+                        <td class="col-margin">3,583</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Bastion potion(3)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">9,900</td>
+                        <td class="col-high">9,963</td>
+                        <td class="col-margin">3,300</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/bastion-potion-4" class="text-accent hover:underline">Bastion potion(4)</a></th>
+                        <td class="col-low">13,313</td>
+                        <td class="col-high">13,789</td>
+                        <td class="col-margin">3,328</td>
+                        <td class="col-volume">5,597</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bastion potion(3) worth in OSRS?</h4>
+                    <p class="text-secondary">Bastion potion(3) last traded at 9,963 GP (instant buy) and 9,900 GP (instant sell). Its average over the last 30 days was 10,164 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bastion potion(3)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Bastion potion(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 19,800,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bastion potion(3) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 162 GP, but buying one costs 9,963 GP plus 145 GP for a nature rune, a loss of 9,946 GP. It becomes worth alching below 17 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bastion-potion-2" class="text-accent hover:underline">Bastion potion(2)</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

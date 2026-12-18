@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Wyrmscraig noble skirt (black)","item":"https://osrs.lol/items/wyrmscraig-noble-skirt-black"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Wyrmscraig Noble Skirt (black) OSRS Price & Trends","url":"https://osrs.lol/items/wyrmscraig-noble-skirt-black","description":"Wyrmscraig noble skirt (black) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A skirt woven from a thick wool.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33872.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Wyrmscraig noble skirt (black) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Wyrmscraig noble skirt (black) last traded at 35,800 GP (instant buy) and 7,000 GP (instant sell). Its average over the last 19 days was 38,079 GP."}},{"@type":"Question","name":"Is Wyrmscraig noble skirt (black) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 24,000 GP, but buying one costs 35,800 GP plus 145 GP for a nature rune, a loss of 11,945 GP. It becomes worth alching below 23,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Wyrmscraig noble skirt (black)</h2>
             <p class="text-secondary italic mb-4">“A skirt woven from a thick wool.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Wyrmscraig noble skirt (black) was trading on the Grand Exchange at 35,800 GP (high) and 7,000 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 28,084 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 11,938 GP after paying for the nature rune.</p>
+            <p class="mb-4">Wyrmscraig noble skirt (black) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Wyrmscraig noble skirt (black) was trading on the Grand Exchange at 35,800 GP (high) and 7,000 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 28,084 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 11,945 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,144 @@
                     <dd class="font-bold text-primary">33872</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Wyrmscraig noble skirt (black) price history</h3>
+            <p class="mb-4">Over the last 19 days Wyrmscraig noble skirt (black) fell sharply (-35%), from about 55,230 GP to 35,800 GP, trading between 1 GP and 96,000 GP with a 30-day average of 38,079 GP. In the past week it fell slightly (-5.0%). The Wiki's price data logged about 2 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Wyrmscraig noble skirt (black)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">35,800</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">96,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">30,578</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">37,684</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">35,800</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">8 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">39,667</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">7 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">39,667</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Wyrmscraig noble skirt (black) comes in 7 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Wyrmscraig noble skirt (black) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Wyrmscraig noble skirt (black)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">7,000</td>
+                        <td class="col-high">35,800</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-noble-skirt-blue" class="text-accent hover:underline">Wyrmscraig noble skirt (blue)</a></th>
+                        <td class="col-low">20,000</td>
+                        <td class="col-high">305,481</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-noble-skirt-green" class="text-accent hover:underline">Wyrmscraig noble skirt (green)</a></th>
+                        <td class="col-low">25,919</td>
+                        <td class="col-high">40,776</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-noble-skirt-pink" class="text-accent hover:underline">Wyrmscraig noble skirt (pink)</a></th>
+                        <td class="col-low">39,579</td>
+                        <td class="col-high">200,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-noble-skirt-red" class="text-accent hover:underline">Wyrmscraig noble skirt (red)</a></th>
+                        <td class="col-low">100,000</td>
+                        <td class="col-high">39,655</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-noble-skirt-white" class="text-accent hover:underline">Wyrmscraig noble skirt (white)</a></th>
+                        <td class="col-low">22,000</td>
+                        <td class="col-high">300,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-noble-skirt-yellow" class="text-accent hover:underline">Wyrmscraig noble skirt (yellow)</a></th>
+                        <td class="col-low">26,000</td>
+                        <td class="col-high">26,106</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Wyrmscraig noble skirt (black) worth in OSRS?</h4>
+                    <p class="text-secondary">Wyrmscraig noble skirt (black) last traded at 35,800 GP (instant buy) and 7,000 GP (instant sell). Its average over the last 19 days was 38,079 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Wyrmscraig noble skirt (black) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 24,000 GP, but buying one costs 35,800 GP plus 145 GP for a nature rune, a loss of 11,945 GP. It becomes worth alching below 23,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/wyrmscraig-goat-fur" class="text-accent hover:underline">Wyrmscraig goat fur</a></li>
@@ -876,6 +1058,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

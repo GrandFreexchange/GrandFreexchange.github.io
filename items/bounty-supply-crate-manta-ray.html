@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bounty supply crate (manta ray)","item":"https://osrs.lol/items/bounty-supply-crate-manta-ray"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bounty Supply Crate (manta Ray) OSRS Price & Trends","url":"https://osrs.lol/items/bounty-supply-crate-manta-ray","description":"Bounty supply crate (manta ray) OSRS GE price: live high and low prices, margin after tax, buy limit (100) and high alch value. A crate full of supplies.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30616.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bounty supply crate (manta ray) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bounty supply crate (manta ray) last traded at 6,500 GP (instant buy) and 6,326 GP (instant sell). Its average over the last 30 days was 5,689 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bounty supply crate (manta ray)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 100 Bounty supply crate (manta ray) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 632,600 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="6500" data-target="sell">6,500 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4050" data-target="buy">4,050 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="6326" data-target="buy">6,326 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">2,320 GP (57.28%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,320 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">44 GP (0.70%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">44 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">630</span>
+                    <span class="font-bold text-primary">402</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bounty supply crate (manta ray)</h2>
             <p class="text-secondary italic mb-4">“A crate full of supplies.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bounty supply crate (manta ray) was trading on the Grand Exchange at 6,500 GP (high) and 4,050 GP (low), with 630 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,320 GP per item, or 232,000 GP for a full buy limit of 100.</p>
+            <p class="mb-4">Bounty supply crate (manta ray) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Bounty supply crate (manta ray) was trading on the Grand Exchange at 6,500 GP (high) and 6,326 GP (low), with 402 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 44 GP per item, or 4,400 GP for a full buy limit of 100. By GP traded in the last 24 hours (about 2,578,026 GP), Bounty supply crate (manta ray) ranks #1,204 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,116 @@
                     <dd class="font-bold text-primary">30616</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bounty supply crate (manta ray) price history</h3>
+            <p class="mb-4">Over the last 30 days Bounty supply crate (manta ray) fell slightly (-6.0%), from about 5,602 GP to 5,265 GP, trading between 3,844 GP and 8,224 GP with a 30-day average of 5,689 GP. In the past week it rose slightly (+3.3%). The Wiki's price data logged about 2,719 traded a day. The price has swung by 53% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bounty supply crate (manta ray)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">4,899</td>
+                        <td class="col-high">5,630</td>
+                        <td class="col-volume">3,215</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">5,024</td>
+                        <td class="col-high">6,258</td>
+                        <td class="col-volume">2,806</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">6,367</td>
+                        <td class="col-high">6,995</td>
+                        <td class="col-volume">2,378</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">6,406</td>
+                        <td class="col-high">6,999</td>
+                        <td class="col-volume">2,715</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">6,291</td>
+                        <td class="col-high">7,155</td>
+                        <td class="col-volume">2,371</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">5,439</td>
+                        <td class="col-high">6,611</td>
+                        <td class="col-volume">2,892</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">4,452</td>
+                        <td class="col-high">5,743</td>
+                        <td class="col-volume">2,074</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Bounty supply crate (manta ray) comes in 3 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Bounty supply crate (manta ray) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/bounty-supply-crate" class="text-accent hover:underline">Bounty supply crate</a></th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">–</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/bounty-supply-crate-anglerfish" class="text-accent hover:underline">Bounty supply crate (anglerfish)</a></th>
+                        <td class="col-low">5,206</td>
+                        <td class="col-high">5,641</td>
+                        
+                        <td class="col-volume">421</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Bounty supply crate (manta ray)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">6,326</td>
+                        <td class="col-high">6,500</td>
+                        
+                        <td class="col-volume">402</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bounty supply crate (manta ray) worth in OSRS?</h4>
+                    <p class="text-secondary">Bounty supply crate (manta ray) last traded at 6,500 GP (instant buy) and 6,326 GP (instant sell). Its average over the last 30 days was 5,689 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bounty supply crate (manta ray)?</h4>
+                    <p class="text-secondary">You can buy 100 Bounty supply crate (manta ray) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 632,600 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bounty-supply-crate-anglerfish" class="text-accent hover:underline">Bounty supply crate (anglerfish)</a></li>
@@ -876,6 +1030,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

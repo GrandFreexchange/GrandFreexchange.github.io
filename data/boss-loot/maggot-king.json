@@ -1,0 +1,651 @@
+{
+ "name": "Maggot King",
+ "page": "Maggot King",
+ "fetched": "2026-12-18",
+ "combat": 741,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing the Maggot King",
+   "kph": 25,
+   "perKill": true,
+   "wikiProfitPerHour": 8263275,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "90+"
+    },
+    {
+     "skill": "Strength",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "95+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    },
+    {
+     "skill": "Crafting",
+     "level": "84"
+    }
+   ],
+   "quests": [
+    "Blood moon rises completed to access Vampyrium"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 1.25,
+     "perHour": true,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Dark crab",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Fire Surge",
+     "qty": 30,
+     "perHour": false,
+     "ge": false,
+     "value": 1175.6
+    },
+    {
+     "name": "Craw's bow",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 175
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Elder venator fang",
+     "qty": 0.0029411764705882,
+     "perHour": false,
+     "ge": false,
+     "value": 91140444
+    },
+    {
+     "name": "Crimson kisten",
+     "qty": 0.0019230769230769,
+     "perHour": false,
+     "ge": true,
+     "value": 39980953
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 1.0796288818736,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Stymphike feather",
+     "qty": 3.911698847368,
+     "perHour": false,
+     "ge": true,
+     "value": 49
+    },
+    {
+     "name": "Mort myre fungus",
+     "qty": 3.942992438147,
+     "perHour": false,
+     "ge": true,
+     "value": 157
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 2.1905513545261,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Letvek",
+     "qty": 1.7837346743998,
+     "perHour": false,
+     "ge": true,
+     "value": 1322
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.42246347551575,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Blood sac",
+     "qty": 0.29728911239997,
+     "perHour": false,
+     "ge": false,
+     "value": 147.56
+    },
+    {
+     "name": "Gold ore",
+     "qty": 0.87622054181044,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 1.2048032449894,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Orikalkum gravel",
+     "qty": 0.1126569268042,
+     "perHour": false,
+     "ge": true,
+     "value": 100099
+    },
+    {
+     "name": "Venator fang",
+     "qty": 1.8212869833346,
+     "perHour": false,
+     "ge": true,
+     "value": 2548
+    },
+    {
+     "name": "Venator tooth",
+     "qty": 2.4847111078482,
+     "perHour": false,
+     "ge": true,
+     "value": 1067
+    },
+    {
+     "name": "Tarnished spear",
+     "qty": 0.075104617869466,
+     "perHour": false,
+     "ge": false,
+     "value": 8350.2
+    },
+    {
+     "name": "Tarnished ring",
+     "qty": 0.037552308934733,
+     "perHour": false,
+     "ge": false,
+     "value": 1044.5
+    },
+    {
+     "name": "Tarnished bracelet",
+     "qty": 0.018776154467367,
+     "perHour": false,
+     "ge": false,
+     "value": 1524.7
+    },
+    {
+     "name": "Tarnished necklace",
+     "qty": 0.018776154467367,
+     "perHour": false,
+     "ge": false,
+     "value": 1376.9
+    },
+    {
+     "name": "Tarnished amulet",
+     "qty": 0.018776154467367,
+     "perHour": false,
+     "ge": false,
+     "value": 927.3
+    },
+    {
+     "name": "Tarnished battleaxe",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 25232.4
+    },
+    {
+     "name": "Tarnished longsword",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 16049.9
+    },
+    {
+     "name": "Tarnished halberd",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 35001.6
+    },
+    {
+     "name": "Tarnished 2h sword",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 20547.3
+    }
+   ]
+  },
+  {
+   "label": "Ranged",
+   "guide": "Killing the Maggot King (Ranged)",
+   "kph": 20,
+   "perKill": true,
+   "wikiProfitPerHour": 6853219,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Strength",
+     "level": "85+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    },
+    {
+     "skill": "Crafting",
+     "level": "84"
+    }
+   ],
+   "quests": [
+    "Blood moon rises completed to access Vampyrium"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Dark crab",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 1.25,
+     "perHour": true,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Ruby dragon bolts (e)",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 2590
+    },
+    {
+     "name": "Craw's bow",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 175
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 1.5,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    },
+    {
+     "name": "Death Charge",
+     "qty": 3,
+     "perHour": false,
+     "ge": false,
+     "value": 1330
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Elder venator fang",
+     "qty": 0.0029411764705882,
+     "perHour": false,
+     "ge": false,
+     "value": 91140444
+    },
+    {
+     "name": "Crimson kisten",
+     "qty": 0.0019230769230769,
+     "perHour": false,
+     "ge": true,
+     "value": 39980953
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 1.0796288818736,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Stymphike feather",
+     "qty": 3.911698847368,
+     "perHour": false,
+     "ge": true,
+     "value": 49
+    },
+    {
+     "name": "Mort myre fungus",
+     "qty": 3.942992438147,
+     "perHour": false,
+     "ge": true,
+     "value": 157
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 2.1905513545261,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Letvek",
+     "qty": 1.7837346743998,
+     "perHour": false,
+     "ge": true,
+     "value": 1322
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.42246347551575,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Blood sac",
+     "qty": 0.29728911239997,
+     "perHour": false,
+     "ge": false,
+     "value": 147.56
+    },
+    {
+     "name": "Gold ore",
+     "qty": 0.87622054181044,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 1.2048032449894,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Orikalkum gravel",
+     "qty": 0.1126569268042,
+     "perHour": false,
+     "ge": true,
+     "value": 100099
+    },
+    {
+     "name": "Venator fang",
+     "qty": 1.8212869833346,
+     "perHour": false,
+     "ge": true,
+     "value": 2548
+    },
+    {
+     "name": "Venator tooth",
+     "qty": 2.4847111078482,
+     "perHour": false,
+     "ge": true,
+     "value": 1067
+    },
+    {
+     "name": "Tarnished spear",
+     "qty": 0.075104617869466,
+     "perHour": false,
+     "ge": false,
+     "value": 8350.2
+    },
+    {
+     "name": "Tarnished ring",
+     "qty": 0.037552308934733,
+     "perHour": false,
+     "ge": false,
+     "value": 1044.5
+    },
+    {
+     "name": "Tarnished bracelet",
+     "qty": 0.018776154467367,
+     "perHour": false,
+     "ge": false,
+     "value": 1524.7
+    },
+    {
+     "name": "Tarnished necklace",
+     "qty": 0.018776154467367,
+     "perHour": false,
+     "ge": false,
+     "value": 1376.9
+    },
+    {
+     "name": "Tarnished amulet",
+     "qty": 0.018776154467367,
+     "perHour": false,
+     "ge": false,
+     "value": 927.3
+    },
+    {
+     "name": "Tarnished battleaxe",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 25232.4
+    },
+    {
+     "name": "Tarnished longsword",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 16049.9
+    },
+    {
+     "name": "Tarnished halberd",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 35001.6
+    },
+    {
+     "name": "Tarnished 2h sword",
+     "qty": 0.012517436311578,
+     "perHour": false,
+     "ge": false,
+     "value": 20547.3
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Elder venator fang",
+   "rate": 0.0029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Crimson kisten",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Stymphike tartare",
+   "rate": 0.2578616352201258,
+   "rolls": 1
+  },
+  {
+   "item": "Dull ancient medal",
+   "rate": 0.2578616352201258,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.09433962264150944,
+   "rolls": 1
+  },
+  {
+   "item": "Stymphike feather",
+   "rate": 0.06289308176100629,
+   "rolls": 1
+  },
+  {
+   "item": "Mort myre fungus",
+   "rate": 0.06289308176100629,
+   "rolls": 1
+  },
+  {
+   "item": "Letvek",
+   "rate": 0.06289308176100629,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.031446540880503145,
+   "rolls": 1
+  },
+  {
+   "item": "Blood sac",
+   "rate": 0.031446540880503145,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.031446540880503145,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril ore",
+   "rate": 0.031446540880503145,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.06289308176100629,
+   "rolls": 1
+  },
+  {
+   "item": "Orikalkum gravel",
+   "rate": 0.025157232704402517,
+   "rolls": 1
+  },
+  {
+   "item": "Venator fang",
+   "rate": 0.012578616352201259,
+   "rolls": 1
+  },
+  {
+   "item": "Venator tooth",
+   "rate": 0.012578616352201259,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished spear",
+   "rate": 0.07547169811320754,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished ring",
+   "rate": 0.03773584905660377,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished bracelet",
+   "rate": 0.018867924528301886,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished necklace",
+   "rate": 0.018867924528301886,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished amulet",
+   "rate": 0.018867924528301886,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished battleaxe",
+   "rate": 0.012578616352201259,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished longsword",
+   "rate": 0.012578616352201259,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished halberd",
+   "rate": 0.012578616352201259,
+   "rolls": 1
+  },
+  {
+   "item": "Tarnished 2h sword",
+   "rate": 0.012578616352201259,
+   "rolls": 1
+  },
+  {
+   "item": "Maggot marquess",
+   "rate": 0.00028571428571428574,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.025,
+   "rolls": 1
+  }
+ ]
+}

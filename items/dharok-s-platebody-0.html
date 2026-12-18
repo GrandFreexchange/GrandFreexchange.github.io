@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dharok's platebody 0","item":"https://osrs.lol/items/dharok-s-platebody-0"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dharok's Platebody 0 OSRS Price & Trends","url":"https://osrs.lol/items/dharok-s-platebody-0","description":"Dharok's platebody 0 OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. Dharok the Wretched's platebody armour.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4896.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dharok's platebody 0 worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dharok's platebody 0 last traded at 634,390 GP (instant buy) and 645,000 GP (instant sell). Its average over the last 30 days was 639,418 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dharok's platebody 0?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Dharok's platebody 0 every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,675,000 GP."}},{"@type":"Question","name":"Is Dharok's platebody 0 worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 168,000 GP, but buying one costs 634,390 GP plus 145 GP for a nature rune, a loss of 466,535 GP. It becomes worth alching below 167,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="634390" data-target="sell">634,390 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="640000" data-target="buy">640,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="645000" data-target="buy">645,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-18,297 GP (-2.86%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-18,297 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-23,297 GP (-3.61%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-23,297 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">66</span>
+                    <span class="font-bold text-primary">42</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dharok&#39;s platebody 0</h2>
             <p class="text-secondary italic mb-4">“Dharok the Wretched&#39;s platebody armour.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dharok&#39;s platebody 0 was trading on the Grand Exchange at 634,390 GP (high) and 640,000 GP (low), with 66 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 466,528 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dharok&#39;s platebody 0 is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 17 May 2005 and weighs 9.979 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dharok&#39;s platebody 0 was trading on the Grand Exchange at 634,390 GP (high) and 645,000 GP (low), with 42 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 466,535 GP after paying for the nature rune. By GP traded in the last 24 hours (about 26,867,190 GP), Dharok&#39;s platebody 0 ranks #584 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">17 May 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.979 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4896</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dharok&#39;s platebody 0 price history</h3>
+            <p class="mb-4">Over the last 30 days Dharok&#39;s platebody 0 fell (-10%), from about 712,738 GP to 640,200 GP, trading between 589,662 GP and 801,688 GP with a 30-day average of 639,418 GP. In the past week it rose slightly (+3.1%). The Wiki's price data logged about 621 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dharok&#39;s platebody 0</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">633,698</td>
+                        <td class="col-high">646,701</td>
+                        <td class="col-volume">701</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">646,263</td>
+                        <td class="col-high">646,949</td>
+                        <td class="col-volume">586</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">622,390</td>
+                        <td class="col-high">631,974</td>
+                        <td class="col-volume">735</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">594,575</td>
+                        <td class="col-high">597,418</td>
+                        <td class="col-volume">771</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">626,186</td>
+                        <td class="col-high">605,693</td>
+                        <td class="col-volume">701</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">620,610</td>
+                        <td class="col-high">604,906</td>
+                        <td class="col-volume">621</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">621,359</td>
+                        <td class="col-high">620,515</td>
+                        <td class="col-volume">669</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Dharok&#39;s platebody 0 comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Dharok&#39;s platebody 0 and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/dharok-s-platebody" class="text-accent hover:underline">Dharok&#39;s platebody</a></th>
+                        <td class="col-low">655,656</td>
+                        <td class="col-high">689,118</td>
+                        
+                        <td class="col-volume">33</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Dharok&#39;s platebody 0</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">645,000</td>
+                        <td class="col-high">634,390</td>
+                        
+                        <td class="col-volume">42</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dharok&#39;s platebody 0 worth in OSRS?</h4>
+                    <p class="text-secondary">Dharok&#39;s platebody 0 last traded at 634,390 GP (instant buy) and 645,000 GP (instant sell). Its average over the last 30 days was 639,418 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dharok&#39;s platebody 0?</h4>
+                    <p class="text-secondary">You can buy 15 Dharok&#39;s platebody 0 every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,675,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dharok&#39;s platebody 0 worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 168,000 GP, but buying one costs 634,390 GP plus 145 GP for a nature rune, a loss of 466,535 GP. It becomes worth alching below 167,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dharok-s-platebody" class="text-accent hover:underline">Dharok&#39;s platebody</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

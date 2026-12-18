@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Amulet of the Damned (full)","item":"https://osrs.lol/items/amulet-of-the-damned-full"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Amulet Of The Damned (full) OSRS Price & Trends","url":"https://osrs.lol/items/amulet-of-the-damned-full","description":"Amulet of the Damned (full) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12851.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Amulet of the Damned (full) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Amulet of the Damned (full) last traded at 34,500 GP (instant buy) and 33,500 GP (instant sell). Its average over the last 30 days was 33,824 GP."}},{"@type":"Question","name":"What is the GE buy limit for Amulet of the Damned (full)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Amulet of the Damned (full) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 268,000 GP."}},{"@type":"Question","name":"Is Amulet of the Damned (full) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 34,800 GP, so buying at 34,500 GP and paying 145 GP for a nature rune leaves 155 GP profit per cast."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="34500" data-target="sell">34,500 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="33622" data-target="buy">33,622 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="33500" data-target="buy">33,500 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">188 GP (0.56%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">188 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">310 GP (0.93%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">310 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">49</span>
+                    <span class="font-bold text-primary">51</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Amulet of the Damned (full)</h2>
             <p class="text-secondary italic mb-4">“Heirloom of an ancient family of Morytania.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Amulet of the Damned (full) was trading on the Grand Exchange at 34,500 GP (high) and 33,622 GP (low), with 49 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 188 GP per item, or 1,504 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it made 162 GP after paying for the nature rune.</p>
+            <p class="mb-4">Amulet of the Damned (full) is a members-only neck-slot item with no level requirement to equip. It was added to the game on 6 November 2014 and weighs 0.1 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Amulet of the Damned (full) was trading on the Grand Exchange at 34,500 GP (high) and 33,500 GP (low), with 51 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 310 GP per item, or 2,480 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it made 155 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,734,000 GP), Amulet of the Damned (full) ranks #1,331 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 November 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12851</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Amulet of the Damned (full) price history</h3>
+            <p class="mb-4">Over the last 30 days Amulet of the Damned (full) fell slightly (-6.8%), from about 34,348 GP to 32,023 GP, trading between 31,729 GP and 35,938 GP with a 30-day average of 33,824 GP. In the past week it fell slightly (-6.5%). The Wiki's price data logged about 748 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Amulet of the Damned (full)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">31,729</td>
+                        <td class="col-high">32,317</td>
+                        <td class="col-volume">1,151</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">32,084</td>
+                        <td class="col-high">29,759</td>
+                        <td class="col-volume">1,451</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">33,666</td>
+                        <td class="col-high">34,090</td>
+                        <td class="col-volume">464</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">33,607</td>
+                        <td class="col-high">34,464</td>
+                        <td class="col-volume">589</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">33,584</td>
+                        <td class="col-high">34,336</td>
+                        <td class="col-volume">544</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">33,606</td>
+                        <td class="col-high">35,374</td>
+                        <td class="col-volume">548</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">33,158</td>
+                        <td class="col-high">35,363</td>
+                        <td class="col-volume">895</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+10</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+6</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+3</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Amulet of the Damned (full) worth in OSRS?</h4>
+                    <p class="text-secondary">Amulet of the Damned (full) last traded at 34,500 GP (instant buy) and 33,500 GP (instant sell). Its average over the last 30 days was 33,824 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Amulet of the Damned (full)?</h4>
+                    <p class="text-secondary">You can buy 8 Amulet of the Damned (full) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 268,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Amulet of the Damned (full) worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 34,800 GP, so buying at 34,500 GP and paying 145 GP for a nature rune leaves 155 GP profit per cast.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/amulet-of-strength" class="text-accent hover:underline">Amulet of strength</a></li>
@@ -872,6 +1032,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

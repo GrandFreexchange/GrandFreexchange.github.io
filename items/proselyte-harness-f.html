@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Proselyte harness f","item":"https://osrs.lol/items/proselyte-harness-f"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Proselyte Harness F OSRS Price & Trends","url":"https://osrs.lol/items/proselyte-harness-f","description":"Proselyte harness f OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. Proselyte level armour pack.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/9670.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Proselyte harness f worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Proselyte harness f last traded at 35,068 GP (instant buy) and 30,295 GP (instant sell). Its average over the last 29 days was 29,046 GP."}},{"@type":"Question","name":"What is the GE buy limit for Proselyte harness f?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Proselyte harness f every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,120,650 GP."}},{"@type":"Question","name":"Is Proselyte harness f worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 15,000 GP, but buying one costs 35,068 GP plus 145 GP for a nature rune, a loss of 20,213 GP. It becomes worth alching below 14,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Proselyte harness f</h2>
             <p class="text-secondary italic mb-4">“Proselyte level armour pack.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Proselyte harness f was trading on the Grand Exchange at 35,068 GP (high) and 30,295 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 4,072 GP per item, or 285,040 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 20,206 GP after paying for the nature rune.</p>
+            <p class="mb-4">Proselyte harness f is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 20 September 2006 and weighs 14.514 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Proselyte harness f was trading on the Grand Exchange at 35,068 GP (high) and 30,295 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 4,072 GP per item, or 285,040 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 20,213 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 September 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">14.514 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">9670</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Proselyte harness f price history</h3>
+            <p class="mb-4">Over the last 29 days Proselyte harness f rose sharply (+32%), from about 30,788 GP to 40,595 GP, trading between 18,205 GP and 40,595 GP with a 30-day average of 29,046 GP. In the past week it rose (+14%). The Wiki's price data logged about 17 traded a day. The price has swung by 55% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Proselyte harness f</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">40,595</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">30,295</td>
+                        <td class="col-high">34,281</td>
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">42,624</td>
+                        <td class="col-high">37,692</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">36,821</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">33,199</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">35,434</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">35,734</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Proselyte harness f worth in OSRS?</h4>
+                    <p class="text-secondary">Proselyte harness f last traded at 35,068 GP (instant buy) and 30,295 GP (instant sell). Its average over the last 29 days was 29,046 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Proselyte harness f?</h4>
+                    <p class="text-secondary">You can buy 70 Proselyte harness f every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,120,650 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Proselyte harness f worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 15,000 GP, but buying one costs 35,068 GP plus 145 GP for a nature rune, a loss of 20,213 GP. It becomes worth alching below 14,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/proselyte-cuisse" class="text-accent hover:underline">Proselyte cuisse</a></li>
@@ -871,6 +998,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

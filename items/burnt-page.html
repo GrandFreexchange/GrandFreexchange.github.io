@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Burnt page","item":"https://osrs.lol/items/burnt-page"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Burnt Page OSRS Price & Trends","url":"https://osrs.lol/items/burnt-page","description":"Burnt page OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. It's still warm to the touch.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/20718.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Burnt page worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Burnt page last traded at 5,103 GP (instant buy) and 4,917 GP (instant sell). Its average over the last 30 days was 4,196 GP."}},{"@type":"Question","name":"What is the GE buy limit for Burnt page?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Burnt page every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 54,087,000 GP."}},{"@type":"Question","name":"Is Burnt page worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 5,103 GP plus 145 GP for a nature rune, a loss of 5,128 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Burnt page</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="4966" data-target="sell">4,966 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4683" data-target="buy">4,683 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5103" data-target="sell">5,103 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4917" data-target="buy">4,917 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">184 GP (3.93%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">184 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">84 GP (1.71%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">84 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">23,478</span>
+                    <span class="font-bold text-primary">38,738</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Burnt page</h2>
             <p class="text-secondary italic mb-4">“It&#39;s still warm to the touch.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Burnt page was trading on the Grand Exchange at 4,966 GP (high) and 4,683 GP (low), with 23,478 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 184 GP per item, or 2,024,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 4,984 GP after paying for the nature rune.</p>
+            <p class="mb-4">Burnt page is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 8 September 2016.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Burnt page was trading on the Grand Exchange at 5,103 GP (high) and 4,917 GP (low), with 38,738 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 84 GP per item, or 924,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 5,128 GP after paying for the nature rune. By GP traded in the last 24 hours (about 194,077,380 GP), Burnt page ranks #243 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">8 September 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">20718</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Burnt page price history</h3>
+            <p class="mb-4">Over the last 30 days Burnt page rose (+20%), from about 4,208 GP to 5,048 GP, trading between 3,768 GP and 5,107 GP with a 30-day average of 4,196 GP. In the past week it rose (+13%). The Wiki's price data logged about 258,125 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Burnt page</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">4,989</td>
+                        <td class="col-high">5,107</td>
+                        <td class="col-volume">260,958</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">4,598</td>
+                        <td class="col-high">4,746</td>
+                        <td class="col-volume">251,308</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,501</td>
+                        <td class="col-high">4,637</td>
+                        <td class="col-volume">238,115</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,786</td>
+                        <td class="col-high">4,910</td>
+                        <td class="col-volume">280,406</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">4,880</td>
+                        <td class="col-high">5,026</td>
+                        <td class="col-volume">322,850</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">4,713</td>
+                        <td class="col-high">4,844</td>
+                        <td class="col-volume">332,162</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">4,393</td>
+                        <td class="col-high">4,514</td>
+                        <td class="col-volume">237,815</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Burnt page worth in OSRS?</h4>
+                    <p class="text-secondary">Burnt page last traded at 5,103 GP (instant buy) and 4,917 GP (instant sell). Its average over the last 30 days was 4,196 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Burnt page?</h4>
+                    <p class="text-secondary">You can buy 11,000 Burnt page every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 54,087,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Burnt page worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 5,103 GP plus 145 GP for a nature rune, a loss of 5,128 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/burnt-bones" class="text-accent hover:underline">Burnt bones</a></li>
@@ -870,6 +997,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

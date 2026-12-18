@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Zamorak brew(4)","item":"https://osrs.lol/items/zamorak-brew-4"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Zamorak Brew(4) OSRS Price & Trends","url":"https://osrs.lol/items/zamorak-brew-4","description":"Zamorak brew(4) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. 4 doses of Zamorak brew.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2450.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Zamorak brew(4) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Zamorak brew(4) last traded at 699 GP (instant buy) and 650 GP (instant sell). Its average over the last 30 days was 638 GP."}},{"@type":"Question","name":"What is the GE buy limit for Zamorak brew(4)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Zamorak brew(4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,300,000 GP."}},{"@type":"Question","name":"Is Zamorak brew(4) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 699 GP plus 145 GP for a nature rune, a loss of 724 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">277</span>
+                    <span class="font-bold text-primary">609</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Zamorak brew(4)</h2>
             <p class="text-secondary italic mb-4">“4 doses of Zamorak brew.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Zamorak brew(4) was trading on the Grand Exchange at 699 GP (high) and 650 GP (low), with 277 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 36 GP per item, or 72,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 717 GP after paying for the nature rune.</p>
+            <p class="mb-4">Zamorak brew(4) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 29 March 2004 and weighs 0.035 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Zamorak brew(4) was trading on the Grand Exchange at 699 GP (high) and 650 GP (low), with 609 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 36 GP per item, or 72,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 724 GP after paying for the nature rune. By GP traded in the last 24 hours (about 410,771 GP), Zamorak brew(4) ranks #1,799 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">29 March 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.035 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2450</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Zamorak brew(4) price history</h3>
+            <p class="mb-4">Over the last 30 days Zamorak brew(4) rose sharply (+30%), from about 533 GP to 693 GP, trading between 505 GP and 839 GP with a 30-day average of 638 GP. In the past week it held steady (-0.4%). The Wiki's price data logged about 9,323 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Zamorak brew(4)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">653</td>
+                        <td class="col-high">732</td>
+                        <td class="col-volume">8,210</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">653</td>
+                        <td class="col-high">794</td>
+                        <td class="col-volume">9,952</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">654</td>
+                        <td class="col-high">695</td>
+                        <td class="col-volume">15,174</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">612</td>
+                        <td class="col-high">641</td>
+                        <td class="col-volume">11,784</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">621</td>
+                        <td class="col-high">696</td>
+                        <td class="col-volume">6,420</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">623</td>
+                        <td class="col-high">738</td>
+                        <td class="col-volume">7,392</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">621</td>
+                        <td class="col-high">770</td>
+                        <td class="col-volume">8,907</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Zamorak brew(4) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Zamorak brew(1) at 78 GP a dose, against 163 GP for Zamorak brew(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Zamorak brew(4) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/zamorak-brew-1" class="text-accent hover:underline">Zamorak brew(1)</a></th>
+                        <td class="col-low">78</td>
+                        <td class="col-high">209</td>
+                        <td class="col-margin">78</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/zamorak-brew-2" class="text-accent hover:underline">Zamorak brew(2)</a></th>
+                        <td class="col-low">230</td>
+                        <td class="col-high">264</td>
+                        <td class="col-margin">115</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/zamorak-brew-3" class="text-accent hover:underline">Zamorak brew(3)</a></th>
+                        <td class="col-low">366</td>
+                        <td class="col-high">385</td>
+                        <td class="col-margin">122</td>
+                        <td class="col-volume">145</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Zamorak brew(4)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">650</td>
+                        <td class="col-high">699</td>
+                        <td class="col-margin">163</td>
+                        <td class="col-volume">609</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Zamorak brew(4) worth in OSRS?</h4>
+                    <p class="text-secondary">Zamorak brew(4) last traded at 699 GP (instant buy) and 650 GP (instant sell). Its average over the last 30 days was 638 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Zamorak brew(4)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Zamorak brew(4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,300,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Zamorak brew(4) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 699 GP plus 145 GP for a nature rune, a loss of 724 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/zamorak-brew-3" class="text-accent hover:underline">Zamorak brew(3)</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

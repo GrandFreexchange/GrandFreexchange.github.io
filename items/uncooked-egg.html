@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Uncooked egg","item":"https://osrs.lol/items/uncooked-egg"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Uncooked Egg OSRS Price & Trends","url":"https://osrs.lol/items/uncooked-egg","description":"Uncooked egg OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. A bowl of uncooked egg.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/7076.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Uncooked egg worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Uncooked egg last traded at 498 GP (instant buy) and 51 GP (instant sell). Its average over the last 7 days was 142 GP."}},{"@type":"Question","name":"What is the GE buy limit for Uncooked egg?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Uncooked egg every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 663,000 GP."}},{"@type":"Question","name":"Is Uncooked egg worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 4 GP, but buying one costs 498 GP plus 145 GP for a nature rune, a loss of 639 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Uncooked egg</h2>
             <p class="text-secondary italic mb-4">“A bowl of uncooked egg.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Uncooked egg was trading on the Grand Exchange at 498 GP (high) and 51 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 438 GP per item, or 5,694,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 632 GP after paying for the nature rune.</p>
+            <p class="mb-4">Uncooked egg is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 30 January 2006 and weighs 0.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Uncooked egg was trading on the Grand Exchange at 498 GP (high) and 51 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 438 GP per item, or 5,694,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 639 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">30 January 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">7076</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Uncooked egg price history</h3>
+            <p class="mb-4">Over the last 7 days Uncooked egg rose sharply (+622%), from about 38 GP to 275 GP, trading between 38 GP and 500 GP with a 30-day average of 142 GP. The Wiki's price data logged about 1,459 traded a day. The price has swung by 92% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Uncooked egg</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">51</td>
+                        <td class="col-high">498</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">51</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1,400</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">500</td>
+                        <td class="col-volume">8,800</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">27 Nov</th>
+                        <td class="col-low">50</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">26 Nov</th>
+                        <td class="col-low">44</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">23 Nov</th>
+                        <td class="col-low">38</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">19 Nov</th>
+                        <td class="col-low">38</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Uncooked egg worth in OSRS?</h4>
+                    <p class="text-secondary">Uncooked egg last traded at 498 GP (instant buy) and 51 GP (instant sell). Its average over the last 7 days was 142 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Uncooked egg?</h4>
+                    <p class="text-secondary">You can buy 13,000 Uncooked egg every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 663,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Uncooked egg worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 4 GP, but buying one costs 498 GP plus 145 GP for a nature rune, a loss of 639 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/uncooked-dragonfruit-pie" class="text-accent hover:underline">Uncooked dragonfruit pie</a></li>
@@ -875,6 +1002,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

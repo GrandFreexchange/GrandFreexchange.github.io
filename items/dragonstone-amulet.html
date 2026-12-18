@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragonstone amulet","item":"https://osrs.lol/items/dragonstone-amulet"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragonstone Amulet OSRS Price & Trends","url":"https://osrs.lol/items/dragonstone-amulet","description":"Dragonstone amulet OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. I wonder if I can get this enchanted.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1702.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragonstone amulet worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragonstone amulet last traded at 10,597 GP (instant buy) and 10,555 GP (instant sell). Its average over the last 30 days was 11,196 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragonstone amulet?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Dragonstone amulet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 105,550,000 GP."}},{"@type":"Question","name":"Is Dragonstone amulet worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 10,575 GP, but buying one costs 10,597 GP plus 145 GP for a nature rune, a loss of 167 GP. It becomes worth alching below 10,430 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dragonstone amulet</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11098" data-target="sell">11,098 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10500" data-target="buy">10,500 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="10597" data-target="sell">10,597 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10555" data-target="buy">10,555 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">377 GP (3.59%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">377 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-169 GP (-1.60%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-169 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">240</span>
+                    <span class="font-bold text-primary">631</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragonstone amulet</h2>
             <p class="text-secondary italic mb-4">“I wonder if I can get this enchanted.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragonstone amulet was trading on the Grand Exchange at 11,098 GP (high) and 10,500 GP (low), with 240 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 377 GP per item, or 3,770,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 661 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragonstone amulet is a members-only neck-slot item with no level requirement to equip. It was added to the game on 27 February 2002 and weighs 0.007 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dragonstone amulet was trading on the Grand Exchange at 10,597 GP (high) and 10,555 GP (low), with 631 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 167 GP after paying for the nature rune. By GP traded in the last 24 hours (about 6,673,456 GP), Dragonstone amulet ranks #937 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,128 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.007 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1702</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragonstone amulet price history</h3>
+            <p class="mb-4">Over the last 30 days Dragonstone amulet fell slightly (-2.5%), from about 11,258 GP to 10,981 GP, trading between 10,549 GP and 14,969 GP with a 30-day average of 11,196 GP. In the past week it fell slightly (-3.9%). The Wiki's price data logged about 9,243 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragonstone amulet</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">10,682</td>
+                        <td class="col-high">11,280</td>
+                        <td class="col-volume">4,762</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,893</td>
+                        <td class="col-high">11,179</td>
+                        <td class="col-volume">11,696</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,137</td>
+                        <td class="col-high">11,314</td>
+                        <td class="col-volume">7,881</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">11,432</td>
+                        <td class="col-high">11,463</td>
+                        <td class="col-volume">6,580</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">11,187</td>
+                        <td class="col-high">11,554</td>
+                        <td class="col-volume">20,246</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">11,111</td>
+                        <td class="col-high">11,286</td>
+                        <td class="col-volume">13,192</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">11,200</td>
+                        <td class="col-high">11,655</td>
+                        <td class="col-volume">3,510</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Dragonstone amulet gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Dragonstone amulet comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Dragonstone amulet and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Dragonstone amulet</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">10,555</td>
+                        <td class="col-high">10,597</td>
+                        
+                        <td class="col-volume">631</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/dragonstone-amulet-u" class="text-accent hover:underline">Dragonstone amulet (u)</a></th>
+                        <td class="col-low">10,500</td>
+                        <td class="col-high">11,400</td>
+                        
+                        <td class="col-volume">2,459</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragonstone amulet worth in OSRS?</h4>
+                    <p class="text-secondary">Dragonstone amulet last traded at 10,597 GP (instant buy) and 10,555 GP (instant sell). Its average over the last 30 days was 11,196 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragonstone amulet?</h4>
+                    <p class="text-secondary">You can buy 10,000 Dragonstone amulet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 105,550,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragonstone amulet worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 10,575 GP, but buying one costs 10,597 GP plus 145 GP for a nature rune, a loss of 167 GP. It becomes worth alching below 10,430 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragonstone" class="text-accent hover:underline">Dragonstone</a></li>
@@ -876,6 +1038,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

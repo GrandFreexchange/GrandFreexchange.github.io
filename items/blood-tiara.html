@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Blood tiara","item":"https://osrs.lol/items/blood-tiara"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Blood Tiara OSRS Price & Trends","url":"https://osrs.lol/items/blood-tiara","description":"Blood tiara OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A tiara infused with the properties of blood.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5549.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Blood tiara worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Blood tiara last traded at 239,074 GP (instant buy) and 110,000 GP (instant sell). Its average over the last 30 days was 170,958 GP."}},{"@type":"Question","name":"Is Blood tiara worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 239,074 GP plus 145 GP for a nature rune, a loss of 238,919 GP. It becomes worth alching below 155 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Blood tiara</h2>
             <p class="text-secondary italic mb-4">“A tiara infused with the properties of blood.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Blood tiara was trading on the Grand Exchange at 239,074 GP (high) and 110,000 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 124,293 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 238,912 GP after paying for the nature rune.</p>
+            <p class="mb-4">Blood tiara is a members-only head-slot item with no level requirement to equip. It was added to the game on 23 March 2022 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Blood tiara was trading on the Grand Exchange at 239,074 GP (high) and 110,000 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 124,293 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 238,919 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,92 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">23 March 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5549</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Blood tiara price history</h3>
+            <p class="mb-4">Over the last 30 days Blood tiara rose sharply (+28%), from about 128,885 GP to 165,231 GP, trading between 105,000 GP and 482,032 GP with a 30-day average of 170,958 GP. In the past week it rose (+19%). The Wiki's price data logged about 12 traded a day. The price has swung by 78% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Blood tiara</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">108,500</td>
+                        <td class="col-high">221,961</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">105,000</td>
+                        <td class="col-high">213,934</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">105,000</td>
+                        <td class="col-high">159,653</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">112,875</td>
+                        <td class="col-high">186,215</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">110,250</td>
+                        <td class="col-high">191,667</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">112,500</td>
+                        <td class="col-high">182,848</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">105,000</td>
+                        <td class="col-high">172,953</td>
+                        <td class="col-volume">12</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Blood tiara gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Blood tiara worth in OSRS?</h4>
+                    <p class="text-secondary">Blood tiara last traded at 239,074 GP (instant buy) and 110,000 GP (instant sell). Its average over the last 30 days was 170,958 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Blood tiara worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 239,074 GP plus 145 GP for a nature rune, a loss of 238,919 GP. It becomes worth alching below 155 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/blood-talisman" class="text-accent hover:underline">Blood talisman</a></li>
@@ -876,6 +1002,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

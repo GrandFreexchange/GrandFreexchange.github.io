@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Adamant pickaxe","item":"https://osrs.lol/items/adamant-pickaxe"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Adamant Pickaxe OSRS Price & Trends","url":"https://osrs.lol/items/adamant-pickaxe","description":"Adamant pickaxe OSRS GE price: live high and low prices, margin after tax, buy limit (40) and high alch value. Used for mining.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1271.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Adamant pickaxe worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Adamant pickaxe last traded at 1,793 GP (instant buy) and 1,685 GP (instant sell). Its average over the last 30 days was 1,627 GP."}},{"@type":"Question","name":"What is the GE buy limit for Adamant pickaxe?","acceptedAnswer":{"@type":"Answer","text":"You can buy 40 Adamant pickaxe every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 67,400 GP."}},{"@type":"Question","name":"Is Adamant pickaxe worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,920 GP, but buying one costs 1,793 GP plus 145 GP for a nature rune, a loss of 18 GP. It becomes worth alching below 1,775 GP."}},{"@type":"Question","name":"What do you need to wear Adamant pickaxe?","acceptedAnswer":{"@type":"Answer","text":"Adamant pickaxe needs 31 Mining and 30 Attack to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Adamant pickaxe</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1750" data-target="sell">1,750 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1730" data-target="buy">1,730 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1793" data-target="sell">1,793 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1685" data-target="buy">1,685 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-15 GP (-0.87%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-15 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">73 GP (4.33%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">73 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">237</span>
+                    <span class="font-bold text-primary">175</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Adamant pickaxe</h2>
             <p class="text-secondary italic mb-4">“Used for mining.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Adamant pickaxe was trading on the Grand Exchange at 1,750 GP (high) and 1,730 GP (low), with 237 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 32 GP after paying for the nature rune.</p>
+            <p class="mb-4">Adamant pickaxe is a free-to-play one-handed weapon (pickaxe) that needs 31 Mining and 30 Attack to equip. It was added to the game on 27 May 2003 and weighs 2.721 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Adamant pickaxe was trading on the Grand Exchange at 1,793 GP (high) and 1,685 GP (low), with 175 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 73 GP per item, or 2,920 GP for a full buy limit of 40. Buying one at the high price and casting High Level Alchemy on it lost 18 GP after paying for the nature rune. By GP traded in the last 24 hours (about 304,325 GP), Adamant pickaxe ranks #1,875 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 May 2003</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.721 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1271</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Adamant pickaxe price history</h3>
+            <p class="mb-4">Over the last 30 days Adamant pickaxe fell slightly (-2.4%), from about 1,614 GP to 1,576 GP, trading between 1,389 GP and 1,735 GP with a 30-day average of 1,627 GP. In the past week it held steady (-1.6%). The Wiki's price data logged about 1,858 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Adamant pickaxe</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,504</td>
+                        <td class="col-high">1,647</td>
+                        <td class="col-volume">1,485</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,512</td>
+                        <td class="col-high">1,663</td>
+                        <td class="col-volume">1,712</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,505</td>
+                        <td class="col-high">1,672</td>
+                        <td class="col-volume">1,759</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,464</td>
+                        <td class="col-high">1,667</td>
+                        <td class="col-volume">1,844</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,494</td>
+                        <td class="col-high">1,665</td>
+                        <td class="col-volume">2,340</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,556</td>
+                        <td class="col-high">1,712</td>
+                        <td class="col-volume">2,327</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,538</td>
+                        <td class="col-high">1,663</td>
+                        <td class="col-volume">2,284</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+17</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-2</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+19</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). Requirements: 31 Mining and 30 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Adamant pickaxe worth in OSRS?</h4>
+                    <p class="text-secondary">Adamant pickaxe last traded at 1,793 GP (instant buy) and 1,685 GP (instant sell). Its average over the last 30 days was 1,627 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Adamant pickaxe?</h4>
+                    <p class="text-secondary">You can buy 40 Adamant pickaxe every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 67,400 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Adamant pickaxe worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,920 GP, but buying one costs 1,793 GP plus 145 GP for a nature rune, a loss of 18 GP. It becomes worth alching below 1,775 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Adamant pickaxe?</h4>
+                    <p class="text-secondary">Adamant pickaxe needs 31 Mining and 30 Attack to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/adamant-med-helm" class="text-accent hover:underline">Adamant med helm</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

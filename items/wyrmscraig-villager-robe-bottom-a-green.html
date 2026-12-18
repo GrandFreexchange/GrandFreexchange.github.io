@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Wyrmscraig villager robe bottom (A, green)","item":"https://osrs.lol/items/wyrmscraig-villager-robe-bottom-a-green"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Wyrmscraig Villager Robe Bottom (a, Green) OSRS Price & Trends","url":"https://osrs.lol/items/wyrmscraig-villager-robe-bottom-a-green","description":"Wyrmscraig villager robe bottom (A, green) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33908.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Wyrmscraig villager robe bottom (A, green) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Wyrmscraig villager robe bottom (A, green) last traded at 402 GP (instant buy) and 5,000 GP (instant sell). Its average over the last 13 days was 7,149 GP."}},{"@type":"Question","name":"Is Wyrmscraig villager robe bottom (A, green) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 240 GP, but buying one costs 402 GP plus 145 GP for a nature rune, a loss of 307 GP. It becomes worth alching below 95 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Wyrmscraig villager robe bottom (A, green)</h2>
             <p class="text-secondary italic mb-4">“A plain and simple robe bottom.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Wyrmscraig villager robe bottom (A, green) was trading on the Grand Exchange at 402 GP (high) and 5,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 300 GP after paying for the nature rune.</p>
+            <p class="mb-4">Wyrmscraig villager robe bottom (A, green) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Wyrmscraig villager robe bottom (A, green) was trading on the Grand Exchange at 402 GP (high) and 5,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 307 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,193 @@
                     <dd class="font-bold text-primary">33908</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Wyrmscraig villager robe bottom (A, green) price history</h3>
+            <p class="mb-4">Over the last 13 days Wyrmscraig villager robe bottom (A, green) rose sharply (+1147%), from about 401 GP to 5,000 GP, trading between 276 GP and 34,571 GP with a 30-day average of 7,149 GP. In the past week it fell sharply (-80%). The Wiki's price data logged about 2 traded a day. The price has swung by 99% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Wyrmscraig villager robe bottom (A, green)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">5,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">325</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">402</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">402</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">401</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">25,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">34,571</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Wyrmscraig villager robe bottom (A, green) comes in 14 versions that trade separately on the GE. 10 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Wyrmscraig villager robe bottom (A, green) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-a-black" class="text-accent hover:underline">Wyrmscraig villager robe bottom (A, black)</a></th>
+                        <td class="col-low">433</td>
+                        <td class="col-high">355</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-a-blue" class="text-accent hover:underline">Wyrmscraig villager robe bottom (A, blue)</a></th>
+                        <td class="col-low">656</td>
+                        <td class="col-high">59</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Wyrmscraig villager robe bottom (A, green)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">5,000</td>
+                        <td class="col-high">402</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-a-pink" class="text-accent hover:underline">Wyrmscraig villager robe bottom (A, pink)</a></th>
+                        <td class="col-low">396</td>
+                        <td class="col-high">377</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-a-red" class="text-accent hover:underline">Wyrmscraig villager robe bottom (A, red)</a></th>
+                        <td class="col-low">670</td>
+                        <td class="col-high">397</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-a-white" class="text-accent hover:underline">Wyrmscraig villager robe bottom (A, white)</a></th>
+                        <td class="col-low">49,614</td>
+                        <td class="col-high">345</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-a-yellow" class="text-accent hover:underline">Wyrmscraig villager robe bottom (A, yellow)</a></th>
+                        <td class="col-low">518</td>
+                        <td class="col-high">388</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-b-black" class="text-accent hover:underline">Wyrmscraig villager robe bottom (B, black)</a></th>
+                        <td class="col-low">401</td>
+                        <td class="col-high">401</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-b-blue" class="text-accent hover:underline">Wyrmscraig villager robe bottom (B, blue)</a></th>
+                        <td class="col-low">19,230</td>
+                        <td class="col-high">8,850</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-b-green" class="text-accent hover:underline">Wyrmscraig villager robe bottom (B, green)</a></th>
+                        <td class="col-low">20,000</td>
+                        <td class="col-high">406</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-b-pink" class="text-accent hover:underline">Wyrmscraig villager robe bottom (B, pink)</a></th>
+                        <td class="col-low">450</td>
+                        <td class="col-high">2,676</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-b-red" class="text-accent hover:underline">Wyrmscraig villager robe bottom (B, red)</a></th>
+                        <td class="col-low">812</td>
+                        <td class="col-high">416</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-b-white" class="text-accent hover:underline">Wyrmscraig villager robe bottom (B, white)</a></th>
+                        <td class="col-low">707</td>
+                        <td class="col-high">379</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/wyrmscraig-villager-robe-bottom-b-yellow" class="text-accent hover:underline">Wyrmscraig villager robe bottom (B, yellow)</a></th>
+                        <td class="col-low">1,624</td>
+                        <td class="col-high">400</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Wyrmscraig villager robe bottom (A, green) worth in OSRS?</h4>
+                    <p class="text-secondary">Wyrmscraig villager robe bottom (A, green) last traded at 402 GP (instant buy) and 5,000 GP (instant sell). Its average over the last 13 days was 7,149 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Wyrmscraig villager robe bottom (A, green) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 240 GP, but buying one costs 402 GP plus 145 GP for a nature rune, a loss of 307 GP. It becomes worth alching below 95 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/wyrmscraig-villager-robe-bottom-a-blue" class="text-accent hover:underline">Wyrmscraig villager robe bottom (A, blue)</a></li>
@@ -876,6 +1107,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

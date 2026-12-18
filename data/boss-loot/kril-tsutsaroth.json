@@ -1,0 +1,526 @@
+{
+ "name": "K'ril Tsutsaroth",
+ "page": "K'ril Tsutsaroth",
+ "fetched": "2026-12-18",
+ "combat": 650,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing K'ril Tsutsaroth",
+   "kph": 26,
+   "perKill": true,
+   "wikiProfitPerHour": 1373081,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Hitpoints",
+     "level": "70+"
+    },
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Defence",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "75+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    }
+   ],
+   "quests": [
+    "Partial completion of Troll Stronghold - must have defeated Dad"
+   ],
+   "inputs": [
+    {
+     "name": "Dark crab",
+     "qty": 25,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 12,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 4,
+     "perHour": true,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Dragon arrow",
+     "qty": 120,
+     "perHour": true,
+     "ge": true,
+     "value": 2570
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Staff of the Dead",
+     "qty": 0.0019685039370079,
+     "perHour": false,
+     "ge": true,
+     "value": 4805965
+    },
+    {
+     "name": "Zamorakian spear",
+     "qty": 0.0084320168640337,
+     "perHour": false,
+     "ge": true,
+     "value": 671275
+    },
+    {
+     "name": "Zamorak hilt",
+     "qty": 0.0019685039370079,
+     "perHour": false,
+     "ge": true,
+     "value": 13904183
+    },
+    {
+     "name": "Steam battlestaff",
+     "qty": 0.0078740157480315,
+     "perHour": false,
+     "ge": true,
+     "value": 26641
+    },
+    {
+     "name": "Godsword shard 1",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 147023
+    },
+    {
+     "name": "Godsword shard 2",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 148444
+    },
+    {
+     "name": "Godsword shard 3",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 150070
+    },
+    {
+     "name": "Dragon dagger(p++)",
+     "qty": 0.015748031496063,
+     "perHour": false,
+     "ge": true,
+     "value": 16955
+    },
+    {
+     "name": "Death rune",
+     "qty": 9.1338582677165,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 6.6141732283465,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Grimy lantadyme",
+     "qty": 0.62992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 1058
+    },
+    {
+     "name": "Lantadyme seed",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 165
+    },
+    {
+     "name": "Super attack(3)",
+     "qty": 0.23622047244094,
+     "perHour": false,
+     "ge": true,
+     "value": 1151
+    },
+    {
+     "name": "Super strength(3)",
+     "qty": 0.23622047244094,
+     "perHour": false,
+     "ge": true,
+     "value": 2066
+    },
+    {
+     "name": "Super restore(3)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 6097
+    },
+    {
+     "name": "Zamorak brew(3)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 397
+    },
+    {
+     "name": "Adamant arrow(p++)",
+     "qty": 18.740157480315,
+     "perHour": false,
+     "ge": true,
+     "value": 18
+    },
+    {
+     "name": "Rune scimitar",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 14799
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Steel dart",
+     "qty": 18.425196850394,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Steel arrow",
+     "qty": 16.122047244094,
+     "perHour": false,
+     "ge": true,
+     "value": 7
+    },
+    {
+     "name": "Shark",
+     "qty": 0.56692913385827,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Tuna potato",
+     "qty": 0.37795275590551,
+     "perHour": false,
+     "ge": true,
+     "value": 1092
+    },
+    {
+     "name": "Wine of Zamorak",
+     "qty": 1.4173228346457,
+     "perHour": false,
+     "ge": true,
+     "value": 1081
+    },
+    {
+     "name": "Coins",
+     "qty": 7867.0616591233,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "GWD rare drop table",
+     "qty": 0.078740157480315,
+     "perHour": false,
+     "ge": false,
+     "value": 5771.3306008948
+    },
+    {
+     "name": "Infernal ashes",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 3630
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Infernal ashes",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Frozen key piece (Zamorak)",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Steam battlestaff",
+   "rate": 0.007874015748031496,
+   "rolls": 1
+  },
+  {
+   "item": "Zamorakian spear",
+   "rate": 0.007874015748031496,
+   "rolls": 1
+  },
+  {
+   "item": "Staff of the Dead",
+   "rate": 0.001968503937007874,
+   "rolls": 1
+  },
+  {
+   "item": "Zamorak hilt",
+   "rate": 0.001968503937007874,
+   "rolls": 1
+  },
+  {
+   "item": "Godsword shard 1",
+   "rate": 0.0013123359580052493,
+   "rolls": 1
+  },
+  {
+   "item": "Godsword shard 2",
+   "rate": 0.0013123359580052493,
+   "rolls": 1
+  },
+  {
+   "item": "Godsword shard 3",
+   "rate": 0.0013123359580052493,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant arrow(p++)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Rune scimitar",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant platebody",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platelegs",
+   "rate": 0.05511811023622047,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon dagger(p++)",
+   "rate": 0.015748031496062992,
+   "rolls": 1
+  },
+  {
+   "item": "Super attack(3)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Super strength(3)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(3)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Zamorak brew(3)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.28897637795275594,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy lantadyme",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Lantadyme seed",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.010534077741493732,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.01004217714400482,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.006397543343356151,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0031987716716780756,
+   "rolls": 1
+  },
+  {
+   "item": "Rune shortsword",
+   "rate": 0.0024606299212598425,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0015994114165986915,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.001476385218431193,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.001476385218431193,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.001476385218431193,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos talisman",
+   "rate": 0.0005997792812245094,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.0004921259842519685,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.0004921259842519685,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.0004738640294553881,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.0003998528541496729,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00023693201472769405,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.00019992602736987314,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00017769880053309641,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.004,
+   "rolls": 1
+  },
+  {
+   "item": "Pet K'ril Tsutsaroth",
+   "rate": 0.0002,
+   "rolls": 1
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "name": "Commander Zilyana",
+ "page": "Commander Zilyana",
+ "fetched": "2026-12-18",
+ "combat": 596,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Commander Zilyana",
+   "kph": 27,
+   "perKill": true,
+   "wikiProfitPerHour": 2827108,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Combat level",
+     "level": "100+"
+    },
+    {
+     "skill": "Agility",
+     "level": "70"
+    },
+    {
+     "skill": "Ranged",
+     "level": "80+"
+    },
+    {
+     "skill": "Defence",
+     "level": "80+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "70+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "44+"
+    }
+   ],
+   "quests": [
+    "Partial completion of Troll Stronghold"
+   ],
+   "inputs": [
+    {
+     "name": "Teleport to house (tablet)",
+     "qty": 2,
+     "perHour": true,
+     "ge": true,
+     "value": 767
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 6,
+     "perHour": true,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 2,
+     "perHour": true,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 11,
+     "perHour": true,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 5,
+     "perHour": true,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Amethyst dart",
+     "qty": 50,
+     "perHour": true,
+     "ge": true,
+     "value": 183
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 167,
+     "perHour": true,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 70,
+     "perHour": true,
+     "ge": true,
+     "value": 2972
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Armadyl crossbow",
+     "qty": 0.0019685039370079,
+     "perHour": false,
+     "ge": true,
+     "value": 25308602
+    },
+    {
+     "name": "Godsword shard 1",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 147023
+    },
+    {
+     "name": "Godsword shard 2",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 148444
+    },
+    {
+     "name": "Godsword shard 3",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 150070
+    },
+    {
+     "name": "Saradomin hilt",
+     "qty": 0.0019685039370079,
+     "perHour": false,
+     "ge": true,
+     "value": 19949855
+    },
+    {
+     "name": "Saradomin sword",
+     "qty": 0.0084320514623172,
+     "perHour": false,
+     "ge": true,
+     "value": 89768
+    },
+    {
+     "name": "Saradomin's light",
+     "qty": 0.0039370078740157,
+     "perHour": false,
+     "ge": true,
+     "value": 30566
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 7856
+    },
+    {
+     "name": "Super defence(3)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 2187
+    },
+    {
+     "name": "Magic potion(3)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 44
+    },
+    {
+     "name": "Saradomin brew(3)",
+     "qty": 0.14173228346457,
+     "perHour": false,
+     "ge": true,
+     "value": 4104
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.14173228346457,
+     "perHour": false,
+     "ge": true,
+     "value": 8356
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.50393700787402,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.1259842519685,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0078740157480315,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Rune dart",
+     "qty": 2.3622047244094,
+     "perHour": false,
+     "ge": true,
+     "value": 322
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Rune plateskirt",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 37185
+    },
+    {
+     "name": "Coins",
+     "qty": 6886.4940479881,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Diamond",
+     "qty": 0.37795275590551,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Law rune",
+     "qty": 7.5590551181102,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Steel arrow",
+     "qty": 18.425196850394,
+     "perHour": false,
+     "ge": true,
+     "value": 7
+    },
+    {
+     "name": "Steel dart",
+     "qty": 18.425196850394,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Monkfish",
+     "qty": 0.56692913385827,
+     "perHour": false,
+     "ge": true,
+     "value": 132
+    },
+    {
+     "name": "Summer pie",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 2072
+    },
+    {
+     "name": "Snape grass",
+     "qty": 0.82677165354331,
+     "perHour": false,
+     "ge": true,
+     "value": 643
+    },
+    {
+     "name": "Unicorn horn",
+     "qty": 1.1338582677165,
+     "perHour": false,
+     "ge": true,
+     "value": 1719
+    },
+    {
+     "name": "GWD rare drop table",
+     "qty": 0.078740157480315,
+     "perHour": false,
+     "ge": false,
+     "value": 5771.3306008948
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Frozen key piece (Saradomin)",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Saradomin sword",
+   "rate": 0.007874015748031496,
+   "rolls": 1
+  },
+  {
+   "item": "Saradomin's light",
+   "rate": 0.003937007874015748,
+   "rolls": 1
+  },
+  {
+   "item": "Armadyl crossbow",
+   "rate": 0.001968503937007874,
+   "rolls": 1
+  },
+  {
+   "item": "Saradomin hilt",
+   "rate": 0.001968503937007874,
+   "rolls": 1
+  },
+  {
+   "item": "Godsword shard 1",
+   "rate": 0.0013123359580052493,
+   "rolls": 1
+  },
+  {
+   "item": "Godsword shard 2",
+   "rate": 0.0013123359580052493,
+   "rolls": 1
+  },
+  {
+   "item": "Godsword shard 3",
+   "rate": 0.0013123359580052493,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant platebody",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Rune dart",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Rune plateskirt",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(4)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Saradomin brew(3)",
+   "rate": 0.047244094488188976,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(4)",
+   "rate": 0.047244094488188976,
+   "rolls": 1
+  },
+  {
+   "item": "Super defence(3)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Magic potion(3)",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.24566929133858267,
+   "rolls": 1
+  },
+  {
+   "item": "Diamond",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy ranarr weed",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.06299212598425197,
+   "rolls": 1
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.007874015748031496,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.010534077741493732,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.01004217714400482,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.006397543343356151,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0031987716716780756,
+   "rolls": 1
+  },
+  {
+   "item": "Rune shortsword",
+   "rate": 0.0024606299212598425,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0015994114165986915,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.001476385218431193,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.001476385218431193,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.001476385218431193,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.000984251968503937,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos talisman",
+   "rate": 0.0005997792812245094,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.0004921259842519685,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.0004921259842519685,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.0004738640294553881,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.0003998528541496729,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00023693201472769405,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.00019992602736987314,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00017769880053309641,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.004,
+   "rolls": 1
+  },
+  {
+   "item": "Pet Zilyana",
+   "rate": 0.0002,
+   "rolls": 1
+  }
+ ]
+}

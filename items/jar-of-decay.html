@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Jar of Decay","item":"https://osrs.lol/items/jar-of-decay"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Jar Of Decay OSRS Price & Trends","url":"https://osrs.lol/items/jar-of-decay","description":"Jar of Decay OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. Very healthy.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/22106.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Jar of Decay worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Jar of Decay last traded at 80,000 GP (instant buy) and 65,000 GP (instant sell). Its average over the last 30 days was 46,675 GP."}},{"@type":"Question","name":"What is the GE buy limit for Jar of Decay?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Jar of Decay every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 260,000 GP."}},{"@type":"Question","name":"Is Jar of Decay worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 80,000 GP plus 145 GP for a nature rune, a loss of 80,144 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Jar of Decay</h2>
             <p class="text-secondary italic mb-4">“Very healthy.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Jar of Decay was trading on the Grand Exchange at 80,000 GP (high) and 65,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 13,400 GP per item, or 53,600 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 80,137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Jar of Decay is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 4 January 2018 and weighs 0.04 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Jar of Decay was trading on the Grand Exchange at 80,000 GP (high) and 65,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 13,400 GP per item, or 53,600 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 80,144 GP after paying for the nature rune. By GP traded in the last 24 hours (about 72,500 GP), Jar of Decay ranks #2,370 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.04 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">22106</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Jar of Decay price history</h3>
+            <p class="mb-4">Over the last 30 days Jar of Decay rose (+11%), from about 49,367 GP to 54,776 GP, trading between 25,666 GP and 80,000 GP with a 30-day average of 46,675 GP. In the past week it rose sharply (+45%). The Wiki's price data logged about 20 traded a day. The price has swung by 68% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Jar of Decay</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">45,111</td>
+                        <td class="col-high">64,441</td>
+                        <td class="col-volume">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">40,000</td>
+                        <td class="col-high">71,035</td>
+                        <td class="col-volume">20</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">38,834</td>
+                        <td class="col-high">65,982</td>
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">48,038</td>
+                        <td class="col-high">80,000</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">41,464</td>
+                        <td class="col-high">65,587</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">37,008</td>
+                        <td class="col-high">52,023</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">32,000</td>
+                        <td class="col-high">43,476</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Jar of Decay worth in OSRS?</h4>
+                    <p class="text-secondary">Jar of Decay last traded at 80,000 GP (instant buy) and 65,000 GP (instant sell). Its average over the last 30 days was 46,675 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Jar of Decay?</h4>
+                    <p class="text-secondary">You can buy 4 Jar of Decay every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 260,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Jar of Decay worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 80,000 GP plus 145 GP for a nature rune, a loss of 80,144 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/vorkath" class="text-accent hover:underline">Vorkath</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/jar-of-darkness" class="text-accent hover:underline">Jar of Darkness</a></li>
@@ -872,6 +1000,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

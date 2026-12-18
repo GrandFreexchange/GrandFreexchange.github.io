@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Saradomin brew(2)","item":"https://osrs.lol/items/saradomin-brew-2"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Saradomin Brew(2) OSRS Price & Trends","url":"https://osrs.lol/items/saradomin-brew-2","description":"Saradomin brew(2) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. 2 doses of Saradomin brew.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/6689.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Saradomin brew(2) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Saradomin brew(2) last traded at 2,602 GP (instant buy) and 2,615 GP (instant sell). Its average over the last 30 days was 2,596 GP."}},{"@type":"Question","name":"What is the GE buy limit for Saradomin brew(2)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Saradomin brew(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,230,000 GP."}},{"@type":"Question","name":"Is Saradomin brew(2) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 90 GP, but buying one costs 2,602 GP plus 145 GP for a nature rune, a loss of 2,657 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2602" data-target="sell">2,602 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2614" data-target="buy">2,614 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2615" data-target="buy">2,615 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-64 GP (-2.45%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-64 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-65 GP (-2.49%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-65 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">654</span>
+                    <span class="font-bold text-primary">162</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Saradomin brew(2)</h2>
             <p class="text-secondary italic mb-4">“2 doses of Saradomin brew.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Saradomin brew(2) was trading on the Grand Exchange at 2,602 GP (high) and 2,614 GP (low), with 654 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,650 GP after paying for the nature rune.</p>
+            <p class="mb-4">Saradomin brew(2) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 24 October 2005 and weighs 0.025 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Saradomin brew(2) was trading on the Grand Exchange at 2,602 GP (high) and 2,615 GP (low), with 162 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,657 GP after paying for the nature rune. By GP traded in the last 24 hours (about 422,577 GP), Saradomin brew(2) ranks #1,791 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">24 October 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.025 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">6689</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Saradomin brew(2) price history</h3>
+            <p class="mb-4">Over the last 30 days Saradomin brew(2) rose (+8.6%), from about 2,533 GP to 2,751 GP, trading between 2,326 GP and 3,536 GP with a 30-day average of 2,596 GP. In the past week it fell (-11%). The Wiki's price data logged about 3,232 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Saradomin brew(2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,751</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2,582</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,661</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">3,901</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,693</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">4,274</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,452</td>
+                        <td class="col-high">2,493</td>
+                        <td class="col-volume">6,921</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,326</td>
+                        <td class="col-high">2,421</td>
+                        <td class="col-volume">2,681</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,604</td>
+                        <td class="col-high">2,630</td>
+                        <td class="col-volume">2,913</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,661</td>
+                        <td class="col-high">3,536</td>
+                        <td class="col-volume">1,910</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Saradomin brew(2) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Saradomin brew(1) at 1,300 GP a dose, against 1,416 GP for Saradomin brew(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Saradomin brew(2) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/saradomin-brew-1" class="text-accent hover:underline">Saradomin brew(1)</a></th>
+                        <td class="col-low">1,300</td>
+                        <td class="col-high">1,655</td>
+                        <td class="col-margin">1,300</td>
+                        <td class="col-volume">122</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Saradomin brew(2)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,615</td>
+                        <td class="col-high">2,602</td>
+                        <td class="col-margin">1,308</td>
+                        <td class="col-volume">162</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/saradomin-brew-3" class="text-accent hover:underline">Saradomin brew(3)</a></th>
+                        <td class="col-low">4,164</td>
+                        <td class="col-high">4,187</td>
+                        <td class="col-margin">1,388</td>
+                        <td class="col-volume">6,239</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/saradomin-brew-4" class="text-accent hover:underline">Saradomin brew(4)</a></th>
+                        <td class="col-low">5,665</td>
+                        <td class="col-high">5,779</td>
+                        <td class="col-margin">1,416</td>
+                        <td class="col-volume">70,714</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Saradomin brew(2) worth in OSRS?</h4>
+                    <p class="text-secondary">Saradomin brew(2) last traded at 2,602 GP (instant buy) and 2,615 GP (instant sell). Its average over the last 30 days was 2,596 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Saradomin brew(2)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Saradomin brew(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,230,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Saradomin brew(2) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 90 GP, but buying one costs 2,602 GP plus 145 GP for a nature rune, a loss of 2,657 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/saradomin-brew-1" class="text-accent hover:underline">Saradomin brew(1)</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

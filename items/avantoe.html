@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Avantoe","item":"https://osrs.lol/items/avantoe"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Avantoe OSRS Price & Trends","url":"https://osrs.lol/items/avantoe","description":"Avantoe OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. A useful herb.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/261.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Avantoe worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Avantoe last traded at 1,930 GP (instant buy) and 1,905 GP (instant sell). Its average over the last 30 days was 1,801 GP."}},{"@type":"Question","name":"What is the GE buy limit for Avantoe?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Avantoe every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 24,765,000 GP."}},{"@type":"Question","name":"Is Avantoe worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 28 GP, but buying one costs 1,930 GP plus 145 GP for a nature rune, a loss of 2,047 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Avantoe</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1946" data-target="sell">1,946 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1911" data-target="buy">1,911 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1930" data-target="sell">1,930 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1905" data-target="buy">1,905 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-3 GP (-0.16%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-3 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-13 GP (-0.68%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-13 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">72,316</span>
+                    <span class="font-bold text-primary">45,065</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Avantoe</h2>
             <p class="text-secondary italic mb-4">“A useful herb.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Avantoe was trading on the Grand Exchange at 1,946 GP (high) and 1,911 GP (low), with 72,316 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,056 GP after paying for the nature rune.</p>
+            <p class="mb-4">Avantoe is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 February 2002 and weighs 0.007 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Avantoe was trading on the Grand Exchange at 1,930 GP (high) and 1,905 GP (low), with 45,065 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,047 GP after paying for the nature rune. By GP traded in the last 24 hours (about 86,412,138 GP), Avantoe ranks #359 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.007 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">261</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Avantoe price history</h3>
+            <p class="mb-4">Over the last 30 days Avantoe rose (+21%), from about 1,593 GP to 1,923 GP, trading between 1,572 GP and 1,941 GP with a 30-day average of 1,801 GP. In the past week it rose slightly (+2.2%). The Wiki's price data logged about 534,010 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Avantoe</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,905</td>
+                        <td class="col-high">1,941</td>
+                        <td class="col-volume">709,125</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,851</td>
+                        <td class="col-high">1,872</td>
+                        <td class="col-volume">589,125</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,891</td>
+                        <td class="col-high">1,923</td>
+                        <td class="col-volume">664,402</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,892</td>
+                        <td class="col-high">1,922</td>
+                        <td class="col-volume">662,070</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,842</td>
+                        <td class="col-high">1,875</td>
+                        <td class="col-volume">555,899</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,837</td>
+                        <td class="col-high">1,875</td>
+                        <td class="col-volume">487,597</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,867</td>
+                        <td class="col-high">1,897</td>
+                        <td class="col-volume">608,930</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Avantoe worth in OSRS?</h4>
+                    <p class="text-secondary">Avantoe last traded at 1,930 GP (instant buy) and 1,905 GP (instant sell). Its average over the last 30 days was 1,801 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Avantoe?</h4>
+                    <p class="text-secondary">You can buy 13,000 Avantoe every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 24,765,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Avantoe worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 28 GP, but buying one costs 1,930 GP plus 145 GP for a nature rune, a loss of 2,047 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/avantoe-potion-unf" class="text-accent hover:underline">Avantoe potion (unf)</a></li>
@@ -868,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

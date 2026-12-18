@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Inquisitor's hauberk","item":"https://osrs.lol/items/inquisitor-s-hauberk"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Inquisitor's Hauberk OSRS Price & Trends","url":"https://osrs.lol/items/inquisitor-s-hauberk","description":"Inquisitor's hauberk OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. The hauberk of the turncloak justiciar.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24420.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Inquisitor's hauberk worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Inquisitor's hauberk last traded at 115,185,716 GP (instant buy) and 113,565,250 GP (instant sell). Its average over the last 30 days was 128,048,100 GP."}},{"@type":"Question","name":"What is the GE buy limit for Inquisitor's hauberk?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Inquisitor's hauberk every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 908,522,000 GP."}},{"@type":"Question","name":"Is Inquisitor's hauberk worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 600,000 GP, but buying one costs 115,185,716 GP plus 145 GP for a nature rune, a loss of 114,585,861 GP. It becomes worth alching below 599,855 GP."}},{"@type":"Question","name":"What do you need to wear Inquisitor's hauberk?","acceptedAnswer":{"@type":"Answer","text":"Inquisitor's hauberk needs 70 Strength and 30 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Inquisitor&#39;s hauberk</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="117000000" data-target="sell">117,000,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="114400000" data-target="buy">114,400,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="115185716" data-target="sell">115,185,716 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="113565250" data-target="buy">113,565,250 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">260,000 GP (0.23%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">260,000 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-683,248 GP (-0.60%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-683,248 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">16</span>
+                    <span class="font-bold text-primary">12</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Inquisitor&#39;s hauberk</h2>
             <p class="text-secondary italic mb-4">“The hauberk of the turncloak justiciar.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Inquisitor&#39;s hauberk was trading on the Grand Exchange at 117,000,000 GP (high) and 114,400,000 GP (low), with 16 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 260,000 GP per item, or 2,080,000 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 116,400,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Inquisitor&#39;s hauberk is a members-only body-slot item that needs 70 Strength and 30 Defence to equip. It was added to the game on 6 February 2020 and weighs 9.979 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Inquisitor&#39;s hauberk was trading on the Grand Exchange at 115,185,716 GP (high) and 113,565,250 GP (low), with 12 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 114,585,861 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,372,505,796 GP), Inquisitor&#39;s hauberk ranks #58 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 February 2020</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.979 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24420</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Inquisitor&#39;s hauberk price history</h3>
+            <p class="mb-4">Over the last 30 days Inquisitor&#39;s hauberk fell (-12%), from about 131,255,496 GP to 116,125,566 GP, trading between 113,901,832 GP and 143,586,679 GP with a 30-day average of 128,048,100 GP. In the past week it fell slightly (-2.3%). The Wiki's price data logged about 158 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Inquisitor&#39;s hauberk</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">115,279,746</td>
+                        <td class="col-high">116,971,385</td>
+                        <td class="col-volume">155</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">114,726,041</td>
+                        <td class="col-high">116,326,033</td>
+                        <td class="col-volume">160</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">114,222,464</td>
+                        <td class="col-high">116,071,261</td>
+                        <td class="col-volume">130</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">117,020,200</td>
+                        <td class="col-high">118,782,703</td>
+                        <td class="col-volume">151</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">117,117,244</td>
+                        <td class="col-high">119,199,078</td>
+                        <td class="col-volume">180</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">116,830,381</td>
+                        <td class="col-high">118,982,710</td>
+                        <td class="col-volume">174</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">117,794,909</td>
+                        <td class="col-high">119,942,487</td>
+                        <td class="col-volume">168</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+12</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-11</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-10</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+67</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+55</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+71</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+35</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+2</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 70 Strength and 30 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Inquisitor&#39;s hauberk worth in OSRS?</h4>
+                    <p class="text-secondary">Inquisitor&#39;s hauberk last traded at 115,185,716 GP (instant buy) and 113,565,250 GP (instant sell). Its average over the last 30 days was 128,048,100 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Inquisitor&#39;s hauberk?</h4>
+                    <p class="text-secondary">You can buy 8 Inquisitor&#39;s hauberk every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 908,522,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Inquisitor&#39;s hauberk worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 600,000 GP, but buying one costs 115,185,716 GP plus 145 GP for a nature rune, a loss of 114,585,861 GP. It becomes worth alching below 599,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Inquisitor&#39;s hauberk?</h4>
+                    <p class="text-secondary">Inquisitor&#39;s hauberk needs 70 Strength and 30 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/inquisitor-s-great-helm" class="text-accent hover:underline">Inquisitor&#39;s great helm</a></li>
@@ -872,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

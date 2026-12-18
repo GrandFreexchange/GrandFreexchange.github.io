@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Gilded d'hide body","item":"https://osrs.lol/items/gilded-d-hide-body"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Gilded D'hide Body OSRS Price & Trends","url":"https://osrs.lol/items/gilded-d-hide-body","description":"Gilded d'hide body OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Made with 100% golden dragonhide.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23264.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Gilded d'hide body worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Gilded d'hide body last traded at 1,690,000 GP (instant buy) and 1,618,214 GP (instant sell). Its average over the last 30 days was 1,736,069 GP."}},{"@type":"Question","name":"What is the GE buy limit for Gilded d'hide body?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Gilded d'hide body every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,945,712 GP."}},{"@type":"Question","name":"Is Gilded d'hide body worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 1,690,000 GP plus 145 GP for a nature rune, a loss of 1,660,145 GP. It becomes worth alching below 29,855 GP."}},{"@type":"Question","name":"What do you need to wear Gilded d'hide body?","acceptedAnswer":{"@type":"Answer","text":"Gilded d'hide body needs 40 Ranged and 40 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Gilded d&#39;hide body</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1865418" data-target="sell">1,865,418 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1713131" data-target="buy">1,713,131 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1690000" data-target="sell">1,690,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1618214" data-target="buy">1,618,214 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">114,979 GP (6.71%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">114,979 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">37,986 GP (2.35%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">37,986 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4</span>
+                    <span class="font-bold text-primary">3</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Gilded d&#39;hide body</h2>
             <p class="text-secondary italic mb-4">“Made with 100% golden dragonhide.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Gilded d&#39;hide body was trading on the Grand Exchange at 1,865,418 GP (high) and 1,713,131 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 114,979 GP per item, or 919,832 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 1,835,556 GP after paying for the nature rune.</p>
+            <p class="mb-4">Gilded d&#39;hide body is a free-to-play body-slot item that needs 40 Ranged and 40 Defence to equip. It was added to the game on 11 April 2019 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Gilded d&#39;hide body was trading on the Grand Exchange at 1,690,000 GP (high) and 1,618,214 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 37,986 GP per item, or 303,888 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 1,660,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 4,962,321 GP), Gilded d&#39;hide body ranks #1,023 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 April 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23264</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Gilded d&#39;hide body price history</h3>
+            <p class="mb-4">Over the last 30 days Gilded d&#39;hide body held steady (+1.7%), from about 1,766,368 GP to 1,796,849 GP, trading between 1,563,421 GP and 2,005,706 GP with a 30-day average of 1,736,069 GP. In the past week it held steady (+1.3%). The Wiki's price data logged about 32 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Gilded d&#39;hide body</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,739,668</td>
+                        <td class="col-high">1,854,030</td>
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,866,884</td>
+                        <td class="col-high">2,005,706</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,779,782</td>
+                        <td class="col-high">1,855,677</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,754,779</td>
+                        <td class="col-high">1,891,369</td>
+                        <td class="col-volume">48</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,747,177</td>
+                        <td class="col-high">1,845,618</td>
+                        <td class="col-volume">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,727,770</td>
+                        <td class="col-high">1,843,521</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,669,246</td>
+                        <td class="col-high">1,877,503</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+15</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+40</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+32</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+45</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+20</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+40</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Ranged and 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Gilded d&#39;hide body worth in OSRS?</h4>
+                    <p class="text-secondary">Gilded d&#39;hide body last traded at 1,690,000 GP (instant buy) and 1,618,214 GP (instant sell). Its average over the last 30 days was 1,736,069 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Gilded d&#39;hide body?</h4>
+                    <p class="text-secondary">You can buy 8 Gilded d&#39;hide body every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,945,712 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Gilded d&#39;hide body worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 1,690,000 GP plus 145 GP for a nature rune, a loss of 1,660,145 GP. It becomes worth alching below 29,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Gilded d&#39;hide body?</h4>
+                    <p class="text-secondary">Gilded d&#39;hide body needs 40 Ranged and 40 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/gilded-coif" class="text-accent hover:underline">Gilded coif</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

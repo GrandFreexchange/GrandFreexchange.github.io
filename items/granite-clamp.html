@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Granite clamp","item":"https://osrs.lol/items/granite-clamp"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Granite Clamp OSRS Price & Trends","url":"https://osrs.lol/items/granite-clamp","description":"Granite clamp OSRS GE price: live high and low prices, margin after tax, buy limit (50) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12849.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Granite clamp worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Granite clamp last traded at 1,648,756 GP (instant buy) and 1,277,037 GP (instant sell). Its average over the last 30 days was 1,684,665 GP."}},{"@type":"Question","name":"What is the GE buy limit for Granite clamp?","acceptedAnswer":{"@type":"Answer","text":"You can buy 50 Granite clamp every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 63,851,850 GP."}},{"@type":"Question","name":"Is Granite clamp worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 1,648,756 GP plus 145 GP for a nature rune, a loss of 1,645,901 GP. It becomes worth alching below 2,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Granite clamp</h2>
             <p class="text-secondary italic mb-4">“A strong clamp, used for hardening granite maul blocks.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Granite clamp was trading on the Grand Exchange at 1,648,756 GP (high) and 1,277,037 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 338,744 GP per item, or 16,937,200 GP for a full buy limit of 50. Buying one at the high price and casting High Level Alchemy on it lost 1,645,894 GP after paying for the nature rune.</p>
+            <p class="mb-4">Granite clamp is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 6 November 2014 and weighs 0.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Granite clamp was trading on the Grand Exchange at 1,648,756 GP (high) and 1,277,037 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 338,744 GP per item, or 16,937,200 GP for a full buy limit of 50. Buying one at the high price and casting High Level Alchemy on it lost 1,645,901 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 November 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12849</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Granite clamp price history</h3>
+            <p class="mb-4">Over the last 30 days Granite clamp rose sharply (+92%), from about 1,260,420 GP to 2,418,522 GP, trading between 908,880 GP and 3,311,007 GP with a 30-day average of 1,684,665 GP. In the past week it rose sharply (+52%). The Wiki's price data logged about 13 traded a day. The price has swung by 73% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Granite clamp</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,762,666</td>
+                        <td class="col-high">3,074,378</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,505,509</td>
+                        <td class="col-high">3,311,007</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,138,501</td>
+                        <td class="col-high">1,611,545</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,127,261</td>
+                        <td class="col-high">1,615,581</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,312,820</td>
+                        <td class="col-high">1,648,747</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,543,351</td>
+                        <td class="col-high">1,649,687</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,517,000</td>
+                        <td class="col-high">1,666,607</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Granite clamp worth in OSRS?</h4>
+                    <p class="text-secondary">Granite clamp last traded at 1,648,756 GP (instant buy) and 1,277,037 GP (instant sell). Its average over the last 30 days was 1,684,665 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Granite clamp?</h4>
+                    <p class="text-secondary">You can buy 50 Granite clamp every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 63,851,850 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Granite clamp worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 1,648,756 GP plus 145 GP for a nature rune, a loss of 1,645,901 GP. It becomes worth alching below 2,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/granite-boots" class="text-accent hover:underline">Granite boots</a></li>
@@ -872,6 +999,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rabbit snare","item":"https://osrs.lol/items/rabbit-snare"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rabbit Snare OSRS Price & Trends","url":"https://osrs.lol/items/rabbit-snare","description":"Rabbit snare OSRS GE price: live high and low prices, margin after tax, buy limit (250) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10031.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rabbit snare worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rabbit snare last traded at 50 GP (instant buy) and 19 GP (instant sell). Its average over the last 30 days was 37 GP."}},{"@type":"Question","name":"What is the GE buy limit for Rabbit snare?","acceptedAnswer":{"@type":"Answer","text":"You can buy 250 Rabbit snare every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 4,750 GP."}},{"@type":"Question","name":"Is Rabbit snare worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 9 GP, but buying one costs 50 GP plus 145 GP for a nature rune, a loss of 186 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rabbit snare</h2>
             <p class="text-secondary italic mb-4">“The snare will tighten around animals passing through.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rabbit snare was trading on the Grand Exchange at 50 GP (high) and 19 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 30 GP per item, or 7,500 GP for a full buy limit of 250. Buying one at the high price and casting High Level Alchemy on it lost 179 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rabbit snare is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 21 November 2006 and weighs 0.02 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Rabbit snare was trading on the Grand Exchange at 50 GP (high) and 19 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 30 GP per item, or 7,500 GP for a full buy limit of 250. Buying one at the high price and casting High Level Alchemy on it lost 186 GP after paying for the nature rune. By GP traded in the last 24 hours (about 35 GP), Rabbit snare ranks #3,518 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">21 November 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.02 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10031</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rabbit snare price history</h3>
+            <p class="mb-4">Over the last 30 days Rabbit snare fell sharply (-42%), from about 51 GP to 30 GP, trading between 2 GP and 485 GP with a 30-day average of 37 GP. In the past week it rose (+13%). The Wiki's price data logged about 1,354 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rabbit snare</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">19</td>
+                        <td class="col-high">40</td>
+                        <td class="col-volume">756</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">29</td>
+                        <td class="col-high">40</td>
+                        <td class="col-volume">63</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">19</td>
+                        <td class="col-high">40</td>
+                        <td class="col-volume">159</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">30</td>
+                        <td class="col-high">40</td>
+                        <td class="col-volume">557</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">14</td>
+                        <td class="col-high">40</td>
+                        <td class="col-volume">830</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">19</td>
+                        <td class="col-high">40</td>
+                        <td class="col-volume">717</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">12</td>
+                        <td class="col-high">40</td>
+                        <td class="col-volume">688</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rabbit snare worth in OSRS?</h4>
+                    <p class="text-secondary">Rabbit snare last traded at 50 GP (instant buy) and 19 GP (instant sell). Its average over the last 30 days was 37 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Rabbit snare?</h4>
+                    <p class="text-secondary">You can buy 250 Rabbit snare every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 4,750 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rabbit snare worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 9 GP, but buying one costs 50 GP plus 145 GP for a nature rune, a loss of 186 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rabbit-foot" class="text-accent hover:underline">Rabbit foot</a></li>
@@ -868,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

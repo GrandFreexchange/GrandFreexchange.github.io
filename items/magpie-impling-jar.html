@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Magpie impling jar","item":"https://osrs.lol/items/magpie-impling-jar"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Magpie Impling Jar OSRS Price & Trends","url":"https://osrs.lol/items/magpie-impling-jar","description":"Magpie impling jar OSRS GE price: live high and low prices, margin after tax, buy limit (18,000) and high alch value. Magpie impling in a jar.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11252.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Magpie impling jar worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Magpie impling jar last traded at 25,500 GP (instant buy) and 24,000 GP (instant sell). Its average over the last 30 days was 23,758 GP."}},{"@type":"Question","name":"What is the GE buy limit for Magpie impling jar?","acceptedAnswer":{"@type":"Answer","text":"You can buy 18,000 Magpie impling jar every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 432,000,000 GP."}},{"@type":"Question","name":"Is Magpie impling jar worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30 GP, but buying one costs 25,500 GP plus 145 GP for a nature rune, a loss of 25,615 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Magpie impling jar</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="25886" data-target="sell">25,886 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="25500" data-target="sell">25,500 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="24000" data-target="buy">24,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,369 GP (5.70%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,369 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">990 GP (4.13%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">990 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">7,330</span>
+                    <span class="font-bold text-primary">6,051</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Magpie impling jar</h2>
             <p class="text-secondary italic mb-4">“Magpie impling in a jar.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Magpie impling jar was trading on the Grand Exchange at 25,886 GP (high) and 24,000 GP (low), with 7,330 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,369 GP per item, or 24,642,000 GP for a full buy limit of 18,000. Buying one at the high price and casting High Level Alchemy on it lost 25,994 GP after paying for the nature rune.</p>
+            <p class="mb-4">Magpie impling jar is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 June 2007 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Magpie impling jar was trading on the Grand Exchange at 25,500 GP (high) and 24,000 GP (low), with 6,051 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 990 GP per item, or 17,820,000 GP for a full buy limit of 18,000. Buying one at the high price and casting High Level Alchemy on it lost 25,615 GP after paying for the nature rune. By GP traded in the last 24 hours (about 149,762,250 GP), Magpie impling jar ranks #278 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 June 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11252</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Magpie impling jar price history</h3>
+            <p class="mb-4">Over the last 30 days Magpie impling jar held steady (-1.1%), from about 24,202 GP to 23,935 GP, trading between 22,887 GP and 24,896 GP with a 30-day average of 23,758 GP. In the past week it held steady (-0.9%). The Wiki's price data logged about 44,160 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Magpie impling jar</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">23,753</td>
+                        <td class="col-high">24,117</td>
+                        <td class="col-volume">57,868</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">23,536</td>
+                        <td class="col-high">23,914</td>
+                        <td class="col-volume">43,213</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">23,712</td>
+                        <td class="col-high">23,956</td>
+                        <td class="col-volume">51,743</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">23,614</td>
+                        <td class="col-high">24,156</td>
+                        <td class="col-volume">47,070</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">23,733</td>
+                        <td class="col-high">24,386</td>
+                        <td class="col-volume">41,352</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">24,208</td>
+                        <td class="col-high">24,896</td>
+                        <td class="col-volume">47,145</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">23,804</td>
+                        <td class="col-high">24,522</td>
+                        <td class="col-volume">45,088</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Magpie impling jar worth in OSRS?</h4>
+                    <p class="text-secondary">Magpie impling jar last traded at 25,500 GP (instant buy) and 24,000 GP (instant sell). Its average over the last 30 days was 23,758 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Magpie impling jar?</h4>
+                    <p class="text-secondary">You can buy 18,000 Magpie impling jar every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 432,000,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Magpie impling jar worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30 GP, but buying one costs 25,500 GP plus 145 GP for a nature rune, a loss of 25,615 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/impling-jar" class="text-accent hover:underline">Impling jar</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

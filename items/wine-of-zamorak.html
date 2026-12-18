@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Wine of Zamorak","item":"https://osrs.lol/items/wine-of-zamorak"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Wine Of Zamorak OSRS Price & Trends","url":"https://osrs.lol/items/wine-of-zamorak","description":"Wine of Zamorak OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. An evil wine for an evil god.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/245.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Wine of Zamorak worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Wine of Zamorak last traded at 1,159 GP (instant buy) and 1,115 GP (instant sell). Its average over the last 30 days was 1,025 GP."}},{"@type":"Question","name":"What is the GE buy limit for Wine of Zamorak?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Wine of Zamorak every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,265,000 GP."}},{"@type":"Question","name":"Is Wine of Zamorak worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 1,159 GP plus 145 GP for a nature rune, a loss of 1,303 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Wine of Zamorak</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1134" data-target="sell">1,134 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1075" data-target="buy">1,075 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1159" data-target="sell">1,159 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1115" data-target="buy">1,115 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">37 GP (3.44%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">37 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">21 GP (1.88%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">21 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">83,943</span>
+                    <span class="font-bold text-primary">56,363</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Wine of Zamorak</h2>
             <p class="text-secondary italic mb-4">“An evil wine for an evil god.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Wine of Zamorak was trading on the Grand Exchange at 1,134 GP (high) and 1,075 GP (low), with 83,943 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 37 GP per item, or 407,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 1,271 GP after paying for the nature rune.</p>
+            <p class="mb-4">Wine of Zamorak is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 27 February 2002 and weighs 0.085 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Wine of Zamorak was trading on the Grand Exchange at 1,159 GP (high) and 1,115 GP (low), with 56,363 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 21 GP per item, or 231,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 1,303 GP after paying for the nature rune. By GP traded in the last 24 hours (about 64,084,731 GP), Wine of Zamorak ranks #410 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.085 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">245</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Wine of Zamorak price history</h3>
+            <p class="mb-4">Over the last 30 days Wine of Zamorak rose slightly (+5.9%), from about 1,003 GP to 1,062 GP, trading between 962 GP and 1,176 GP with a 30-day average of 1,025 GP. In the past week it rose slightly (+7.1%). The Wiki's price data logged about 744,322 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Wine of Zamorak</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,048</td>
+                        <td class="col-high">1,075</td>
+                        <td class="col-volume">774,711</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,042</td>
+                        <td class="col-high">1,074</td>
+                        <td class="col-volume">747,390</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,043</td>
+                        <td class="col-high">1,069</td>
+                        <td class="col-volume">746,402</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,031</td>
+                        <td class="col-high">1,056</td>
+                        <td class="col-volume">834,784</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,002</td>
+                        <td class="col-high">1,027</td>
+                        <td class="col-volume">904,957</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">979</td>
+                        <td class="col-high">1,001</td>
+                        <td class="col-volume">829,336</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">981</td>
+                        <td class="col-high">1,002</td>
+                        <td class="col-volume">724,406</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Wine of Zamorak worth in OSRS?</h4>
+                    <p class="text-secondary">Wine of Zamorak last traded at 1,159 GP (instant buy) and 1,115 GP (instant sell). Its average over the last 30 days was 1,025 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Wine of Zamorak?</h4>
+                    <p class="text-secondary">You can buy 11,000 Wine of Zamorak every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,265,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Wine of Zamorak worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 1,159 GP plus 145 GP for a nature rune, a loss of 1,303 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/cerberus" class="text-accent hover:underline">Cerberus</a>. See what each kill is worth.</p>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/willow-stock" rel="prev" class="text-accent hover:underline">← Willow stock</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

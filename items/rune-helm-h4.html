@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rune helm (h4)","item":"https://osrs.lol/items/rune-helm-h4"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rune Helm (h4) OSRS Price & Trends","url":"https://osrs.lol/items/rune-helm-h4","description":"Rune helm (h4) OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. A rune helmet with a heraldic design.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10292.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rune helm (h4) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rune helm (h4) last traded at 25,000 GP (instant buy) and 23,148 GP (instant sell). Its average over the last 30 days was 21,838 GP."}},{"@type":"Question","name":"What is the GE buy limit for Rune helm (h4)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Rune helm (h4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,620,360 GP."}},{"@type":"Question","name":"Is Rune helm (h4) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 21,120 GP, but buying one costs 25,000 GP plus 145 GP for a nature rune, a loss of 4,025 GP. It becomes worth alching below 20,975 GP."}},{"@type":"Question","name":"What do you need to wear Rune helm (h4)?","acceptedAnswer":{"@type":"Answer","text":"Rune helm (h4) needs 40 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="25000" data-target="sell">25,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="20120" data-target="buy">20,120 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="23148" data-target="buy">23,148 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">4,380 GP (21.77%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4,380 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,352 GP (5.84%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,352 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">7</span>
+                    <span class="font-bold text-primary">6</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rune helm (h4)</h2>
             <p class="text-secondary italic mb-4">“A rune helmet with a heraldic design.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rune helm (h4) was trading on the Grand Exchange at 25,000 GP (high) and 20,120 GP (low), with 7 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,380 GP per item, or 306,600 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 4,018 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rune helm (h4) is a free-to-play head-slot item that needs 40 Defence to equip. It was added to the game on 5 December 2006 and weighs 2.721 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Rune helm (h4) was trading on the Grand Exchange at 25,000 GP (high) and 23,148 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,352 GP per item, or 94,640 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 4,025 GP after paying for the nature rune. By GP traded in the last 24 hours (about 144,444 GP), Rune helm (h4) ranks #2,126 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,183 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.721 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10292</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rune helm (h4) price history</h3>
+            <p class="mb-4">Over the last 30 days Rune helm (h4) held steady (+1.9%), from about 21,026 GP to 21,429 GP, trading between 20,120 GP and 28,000 GP with a 30-day average of 21,838 GP. In the past week it held steady (+0.4%). The Wiki's price data logged about 66 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rune helm (h4)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">20,120</td>
+                        <td class="col-high">22,738</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">20,155</td>
+                        <td class="col-high">21,712</td>
+                        <td class="col-volume">78</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">20,120</td>
+                        <td class="col-high">22,733</td>
+                        <td class="col-volume">48</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">20,404</td>
+                        <td class="col-high">23,027</td>
+                        <td class="col-volume">52</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">20,121</td>
+                        <td class="col-high">22,854</td>
+                        <td class="col-volume">112</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">20,120</td>
+                        <td class="col-high">21,501</td>
+                        <td class="col-volume">48</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">20,120</td>
+                        <td class="col-high">22,581</td>
+                        <td class="col-volume">61</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+30</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+32</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+27</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+30</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Rune helm (h4) comes in 5 versions that trade separately on the GE. 2 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Rune helm (h4) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-helm-h1" class="text-accent hover:underline">Rune helm (h1)</a></th>
+                        <td class="col-low">31,000</td>
+                        <td class="col-high">35,461</td>
+                        
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-helm-h2" class="text-accent hover:underline">Rune helm (h2)</a></th>
+                        <td class="col-low">20,629</td>
+                        <td class="col-high">25,570</td>
+                        
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-helm-h3" class="text-accent hover:underline">Rune helm (h3)</a></th>
+                        <td class="col-low">20,000</td>
+                        <td class="col-high">21,500</td>
+                        
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Rune helm (h4)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">23,148</td>
+                        <td class="col-high">25,000</td>
+                        
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-helm-h5" class="text-accent hover:underline">Rune helm (h5)</a></th>
+                        <td class="col-low">24,624</td>
+                        <td class="col-high">45,125</td>
+                        
+                        <td class="col-volume">10</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rune helm (h4) worth in OSRS?</h4>
+                    <p class="text-secondary">Rune helm (h4) last traded at 25,000 GP (instant buy) and 23,148 GP (instant sell). Its average over the last 30 days was 21,838 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Rune helm (h4)?</h4>
+                    <p class="text-secondary">You can buy 70 Rune helm (h4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,620,360 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rune helm (h4) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 21,120 GP, but buying one costs 25,000 GP plus 145 GP for a nature rune, a loss of 4,025 GP. It becomes worth alching below 20,975 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Rune helm (h4)?</h4>
+                    <p class="text-secondary">Rune helm (h4) needs 40 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rune-helm-h3" class="text-accent hover:underline">Rune helm (h3)</a></li>
@@ -876,6 +1093,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

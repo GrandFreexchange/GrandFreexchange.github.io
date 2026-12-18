@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Raw kyatt","item":"https://osrs.lol/items/raw-kyatt"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Raw Kyatt OSRS Price & Trends","url":"https://osrs.lol/items/raw-kyatt","description":"Raw kyatt OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. I should probably cook this first.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29125.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Raw kyatt worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Raw kyatt last traded at 813 GP (instant buy) and 911 GP (instant sell). Its average over the last 30 days was 859 GP."}},{"@type":"Question","name":"What is the GE buy limit for Raw kyatt?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Raw kyatt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,843,000 GP."}},{"@type":"Question","name":"Is Raw kyatt worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 813 GP plus 145 GP for a nature rune, a loss of 957 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Raw kyatt</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="827" data-target="sell">827 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="800" data-target="buy">800 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="813" data-target="sell">813 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="911" data-target="buy">911 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">11 GP (1.38%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">11 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-114 GP (-12.51%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-114 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4,353</span>
+                    <span class="font-bold text-primary">1,046</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Raw kyatt</h2>
             <p class="text-secondary italic mb-4">“I should probably cook this first.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Raw kyatt was trading on the Grand Exchange at 827 GP (high) and 800 GP (low), with 4,353 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 11 GP per item, or 143,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 964 GP after paying for the nature rune.</p>
+            <p class="mb-4">Raw kyatt is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 20 March 2024 and weighs 0.34 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Raw kyatt was trading on the Grand Exchange at 813 GP (high) and 911 GP (low), with 1,046 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 957 GP after paying for the nature rune. By GP traded in the last 24 hours (about 901,652 GP), Raw kyatt ranks #1,545 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 March 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.34 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29125</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Raw kyatt price history</h3>
+            <p class="mb-4">Over the last 30 days Raw kyatt fell slightly (-3.0%), from about 869 GP to 843 GP, trading between 763 GP and 901 GP with a 30-day average of 859 GP. In the past week it held steady (+1.1%). The Wiki's price data logged about 73,922 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Raw kyatt</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">830</td>
+                        <td class="col-high">855</td>
+                        <td class="col-volume">58,338</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">763</td>
+                        <td class="col-high">864</td>
+                        <td class="col-volume">72,987</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">832</td>
+                        <td class="col-high">882</td>
+                        <td class="col-volume">53,475</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">840</td>
+                        <td class="col-high">877</td>
+                        <td class="col-volume">55,605</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">814</td>
+                        <td class="col-high">901</td>
+                        <td class="col-volume">59,345</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">829</td>
+                        <td class="col-high">892</td>
+                        <td class="col-volume">102,403</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">800</td>
+                        <td class="col-high">866</td>
+                        <td class="col-volume">66,928</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Raw kyatt worth in OSRS?</h4>
+                    <p class="text-secondary">Raw kyatt last traded at 813 GP (instant buy) and 911 GP (instant sell). Its average over the last 30 days was 859 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Raw kyatt?</h4>
+                    <p class="text-secondary">You can buy 13,000 Raw kyatt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,843,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Raw kyatt worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 813 GP plus 145 GP for a nature rune, a loss of 957 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/raw-karambwan" class="text-accent hover:underline">Raw karambwan</a></li>
@@ -873,6 +1000,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

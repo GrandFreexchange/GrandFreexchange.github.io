@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Extended anti-venom+(2)","item":"https://osrs.lol/items/extended-anti-venom-plus-2"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Extended Anti-venom+(2) OSRS Price & Trends","url":"https://osrs.lol/items/extended-anti-venom-plus-2","description":"Extended anti-venom+(2) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29830.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Extended anti-venom+(2) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Extended anti-venom+(2) last traded at 9,000 GP (instant buy) and 8,028 GP (instant sell). Its average over the last 30 days was 7,675 GP."}},{"@type":"Question","name":"What is the GE buy limit for Extended anti-venom+(2)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Extended anti-venom+(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 16,056,000 GP."}},{"@type":"Question","name":"Is Extended anti-venom+(2) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 133 GP, but buying one costs 9,000 GP plus 145 GP for a nature rune, a loss of 9,012 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">59</span>
+                    <span class="font-bold text-primary">158</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Extended anti-venom+(2)</h2>
             <p class="text-secondary italic mb-4">“2 doses of extended super antivenom potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Extended anti-venom+(2) was trading on the Grand Exchange at 9,000 GP (high) and 8,028 GP (low), with 59 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 792 GP per item, or 1,584,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 9,005 GP after paying for the nature rune.</p>
+            <p class="mb-4">Extended anti-venom+(2) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 28 August 2024 and weighs 0.035 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Extended anti-venom+(2) was trading on the Grand Exchange at 9,000 GP (high) and 8,028 GP (low), with 158 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 792 GP per item, or 1,584,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 9,012 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,345,212 GP), Extended anti-venom+(2) ranks #1,412 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">28 August 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.035 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29830</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Extended anti-venom+(2) price history</h3>
+            <p class="mb-4">Over the last 30 days Extended anti-venom+(2) rose slightly (+2.8%), from about 8,116 GP to 8,341 GP, trading between 5,449 GP and 8,999 GP with a 30-day average of 7,675 GP. In the past week it rose slightly (+3.0%). The Wiki's price data logged about 893 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Extended anti-venom+(2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">7,889</td>
+                        <td class="col-high">8,793</td>
+                        <td class="col-volume">520</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">6,856</td>
+                        <td class="col-high">8,865</td>
+                        <td class="col-volume">815</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">7,075</td>
+                        <td class="col-high">8,928</td>
+                        <td class="col-volume">492</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">8,596</td>
+                        <td class="col-high">8,811</td>
+                        <td class="col-volume">507</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">8,588</td>
+                        <td class="col-high">8,730</td>
+                        <td class="col-volume">658</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">7,145</td>
+                        <td class="col-high">7,585</td>
+                        <td class="col-volume">655</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">7,571</td>
+                        <td class="col-high">8,627</td>
+                        <td class="col-volume">753</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Extended anti-venom+(2) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Extended anti-venom+(1) at 3,923 GP a dose, against 4,335 GP for Extended anti-venom+(3). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Extended anti-venom+(2) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/extended-anti-venom-plus-1" class="text-accent hover:underline">Extended anti-venom+(1)</a></th>
+                        <td class="col-low">3,923</td>
+                        <td class="col-high">4,461</td>
+                        <td class="col-margin">3,923</td>
+                        <td class="col-volume">305</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Extended anti-venom+(2)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">8,028</td>
+                        <td class="col-high">9,000</td>
+                        <td class="col-margin">4,014</td>
+                        <td class="col-volume">158</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/extended-anti-venom-plus-3" class="text-accent hover:underline">Extended anti-venom+(3)</a></th>
+                        <td class="col-low">13,006</td>
+                        <td class="col-high">15,119</td>
+                        <td class="col-margin">4,335</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/extended-anti-venom-plus-4" class="text-accent hover:underline">Extended anti-venom+(4)</a></th>
+                        <td class="col-low">15,700</td>
+                        <td class="col-high">16,200</td>
+                        <td class="col-margin">3,925</td>
+                        <td class="col-volume">6,105</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Extended anti-venom+(2) worth in OSRS?</h4>
+                    <p class="text-secondary">Extended anti-venom+(2) last traded at 9,000 GP (instant buy) and 8,028 GP (instant sell). Its average over the last 30 days was 7,675 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Extended anti-venom+(2)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Extended anti-venom+(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 16,056,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Extended anti-venom+(2) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 133 GP, but buying one costs 9,000 GP plus 145 GP for a nature rune, a loss of 9,012 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/extended-anti-venom-plus-1" class="text-accent hover:underline">Extended anti-venom+(1)</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

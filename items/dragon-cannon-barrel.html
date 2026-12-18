@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragon cannon barrel","item":"https://osrs.lol/items/dragon-cannon-barrel"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragon Cannon Barrel OSRS Price & Trends","url":"https://osrs.lol/items/dragon-cannon-barrel","description":"Dragon cannon barrel OSRS GE price: live high and low prices, margin after tax, buy limit (100) and high alch value. An old part of a dragon cannon.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/32115.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragon cannon barrel worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragon cannon barrel last traded at 294,229 GP (instant buy) and 291,287 GP (instant sell). Its average over the last 30 days was 288,962 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragon cannon barrel?","acceptedAnswer":{"@type":"Answer","text":"You can buy 100 Dragon cannon barrel every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 29,128,700 GP."}},{"@type":"Question","name":"Is Dragon cannon barrel worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 294,229 GP plus 145 GP for a nature rune, a loss of 264,374 GP. It becomes worth alching below 29,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dragon cannon barrel</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="279518" data-target="sell">279,518 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="270000" data-target="buy">270,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="294229" data-target="sell">294,229 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="291287" data-target="buy">291,287 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3,928 GP (1.45%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,928 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-2,942 GP (-1.01%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2,942 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">48</span>
+                    <span class="font-bold text-primary">16</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragon cannon barrel</h2>
             <p class="text-secondary italic mb-4">“An old part of a dragon cannon.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragon cannon barrel was trading on the Grand Exchange at 279,518 GP (high) and 270,000 GP (low), with 48 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,928 GP per item, or 392,800 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 249,656 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragon cannon barrel is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dragon cannon barrel was trading on the Grand Exchange at 294,229 GP (high) and 291,287 GP (low), with 16 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 264,374 GP after paying for the nature rune. By GP traded in the last 24 hours (about 4,684,128 GP), Dragon cannon barrel ranks #1,037 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">32115</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragon cannon barrel price history</h3>
+            <p class="mb-4">Over the last 30 days Dragon cannon barrel rose slightly (+7.0%), from about 277,448 GP to 296,878 GP, trading between 259,274 GP and 345,780 GP with a 30-day average of 288,962 GP. In the past week it fell slightly (-6.6%). The Wiki's price data logged about 292 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragon cannon barrel</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">291,270</td>
+                        <td class="col-high">302,485</td>
+                        <td class="col-volume">147</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">301,202</td>
+                        <td class="col-high">309,209</td>
+                        <td class="col-volume">271</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">301,091</td>
+                        <td class="col-high">308,565</td>
+                        <td class="col-volume">178</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">302,186</td>
+                        <td class="col-high">322,890</td>
+                        <td class="col-volume">206</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">301,604</td>
+                        <td class="col-high">322,814</td>
+                        <td class="col-volume">527</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">301,251</td>
+                        <td class="col-high">311,148</td>
+                        <td class="col-volume">232</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">305,137</td>
+                        <td class="col-high">330,410</td>
+                        <td class="col-volume">195</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragon cannon barrel worth in OSRS?</h4>
+                    <p class="text-secondary">Dragon cannon barrel last traded at 294,229 GP (instant buy) and 291,287 GP (instant sell). Its average over the last 30 days was 288,962 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragon cannon barrel?</h4>
+                    <p class="text-secondary">You can buy 100 Dragon cannon barrel every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 29,128,700 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragon cannon barrel worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 294,229 GP plus 145 GP for a nature rune, a loss of 264,374 GP. It becomes worth alching below 29,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragon-cane" class="text-accent hover:underline">Dragon cane</a></li>
@@ -876,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

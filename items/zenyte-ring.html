@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Zenyte ring","item":"https://osrs.lol/items/zenyte-ring"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Zenyte Ring OSRS Price & Trends","url":"https://osrs.lol/items/zenyte-ring","description":"Zenyte ring OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. A fiery glow emanates from this ring.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19538.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Zenyte ring worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Zenyte ring last traded at 17,498,000 GP (instant buy) and 16,404,505 GP (instant sell). Its average over the last 24 days was 16,287,120 GP."}},{"@type":"Question","name":"What is the GE buy limit for Zenyte ring?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Zenyte ring every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 131,236,040 GP."}},{"@type":"Question","name":"Is Zenyte ring worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120,600 GP, but buying one costs 17,498,000 GP plus 145 GP for a nature rune, a loss of 17,377,545 GP. It becomes worth alching below 120,455 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Zenyte ring</h2>
             <p class="text-secondary italic mb-4">“A fiery glow emanates from this ring.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Zenyte ring was trading on the Grand Exchange at 17,498,000 GP (high) and 16,404,505 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 743,535 GP per item, or 5,948,280 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 17,377,538 GP after paying for the nature rune.</p>
+            <p class="mb-4">Zenyte ring is a members-only ring-slot item with no level requirement to equip. It was added to the game on 6 May 2016 and weighs 0.006 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Zenyte ring was trading on the Grand Exchange at 17,498,000 GP (high) and 16,404,505 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 743,535 GP per item, or 5,948,280 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 17,377,545 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.006 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19538</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Zenyte ring price history</h3>
+            <p class="mb-4">Over the last 24 days Zenyte ring rose (+19%), from about 14,330,527 GP to 17,002,253 GP, trading between 10,500,000 GP and 20,000,000 GP with a 30-day average of 16,287,120 GP. In the past week it fell slightly (-5.3%). The Wiki's price data logged about 3 traded a day. The price has swung by 48% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Zenyte ring</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">16,404,505</td>
+                        <td class="col-high">17,600,000</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">16,222,200</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">16,110,220</td>
+                        <td class="col-high">18,681,373</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">16,158,960</td>
+                        <td class="col-high">16,993,994</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">17,958,668</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">20,000,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">17,564,984</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Zenyte ring gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Zenyte ring worth in OSRS?</h4>
+                    <p class="text-secondary">Zenyte ring last traded at 17,498,000 GP (instant buy) and 16,404,505 GP (instant sell). Its average over the last 24 days was 16,287,120 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Zenyte ring?</h4>
+                    <p class="text-secondary">You can buy 8 Zenyte ring every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 131,236,040 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Zenyte ring worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120,600 GP, but buying one costs 17,498,000 GP plus 145 GP for a nature rune, a loss of 17,377,545 GP. It becomes worth alching below 120,455 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/zenyte-necklace" class="text-accent hover:underline">Zenyte necklace</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

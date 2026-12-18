@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Adamantite nails","item":"https://osrs.lol/items/adamantite-nails"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Adamantite Nails OSRS Price & Trends","url":"https://osrs.lol/items/adamantite-nails","description":"Adamantite nails OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. Keeps things in place fairly permanently.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4823.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Adamantite nails worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Adamantite nails last traded at 133 GP (instant buy) and 121 GP (instant sell). Its average over the last 30 days was 117 GP."}},{"@type":"Question","name":"What is the GE buy limit for Adamantite nails?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Adamantite nails every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,573,000 GP."}},{"@type":"Question","name":"Is Adamantite nails worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 27 GP, but buying one costs 133 GP plus 145 GP for a nature rune, a loss of 251 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Adamantite nails</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="135" data-target="sell">135 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="124" data-target="buy">124 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="133" data-target="sell">133 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="121" data-target="buy">121 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">9 GP (7.26%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">10 GP (8.26%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">10 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">93,538</span>
+                    <span class="font-bold text-primary">76,006</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Adamantite nails</h2>
             <p class="text-secondary italic mb-4">“Keeps things in place fairly permanently.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Adamantite nails was trading on the Grand Exchange at 135 GP (high) and 124 GP (low), with 93,538 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9 GP per item, or 117,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 246 GP after paying for the nature rune.</p>
+            <p class="mb-4">Adamantite nails is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 17 May 2005.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Adamantite nails was trading on the Grand Exchange at 133 GP (high) and 121 GP (low), with 76,006 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 10 GP per item, or 130,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 251 GP after paying for the nature rune. By GP traded in the last 24 hours (about 9,652,762 GP), Adamantite nails ranks #839 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">17 May 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4823</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Adamantite nails price history</h3>
+            <p class="mb-4">Over the last 30 days Adamantite nails fell slightly (-7.7%), from about 124 GP to 115 GP, trading between 99 GP and 144 GP with a 30-day average of 117 GP. In the past week it fell slightly (-2.6%). The Wiki's price data logged about 951,286 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Adamantite nails</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">113</td>
+                        <td class="col-high">116</td>
+                        <td class="col-volume">822,164</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">111</td>
+                        <td class="col-high">114</td>
+                        <td class="col-volume">799,657</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">111</td>
+                        <td class="col-high">114</td>
+                        <td class="col-volume">857,306</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">112</td>
+                        <td class="col-high">115</td>
+                        <td class="col-volume">1,066,712</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">144</td>
+                        <td class="col-high">144</td>
+                        <td class="col-volume">1,235,343</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">119</td>
+                        <td class="col-high">125</td>
+                        <td class="col-volume">864,440</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">116</td>
+                        <td class="col-high">119</td>
+                        <td class="col-volume">961,414</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Adamantite nails worth in OSRS?</h4>
+                    <p class="text-secondary">Adamantite nails last traded at 133 GP (instant buy) and 121 GP (instant sell). Its average over the last 30 days was 117 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Adamantite nails?</h4>
+                    <p class="text-secondary">You can buy 13,000 Adamantite nails every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,573,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Adamantite nails worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 27 GP, but buying one costs 133 GP plus 145 GP for a nature rune, a loss of 251 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/adamantite-limbs" class="text-accent hover:underline">Adamantite limbs</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

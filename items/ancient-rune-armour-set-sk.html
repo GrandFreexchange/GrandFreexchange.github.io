@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ancient rune armour set (sk)","item":"https://osrs.lol/items/ancient-rune-armour-set-sk"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ancient Rune Armour Set (sk) OSRS Price & Trends","url":"https://osrs.lol/items/ancient-rune-armour-set-sk","description":"Ancient rune armour set (sk) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13062.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ancient rune armour set (sk) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ancient rune armour set (sk) last traded at 224,779 GP (instant buy) and 160,999 GP (instant sell). Its average over the last 30 days was 193,810 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ancient rune armour set (sk)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Ancient rune armour set (sk) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,287,992 GP."}},{"@type":"Question","name":"Is Ancient rune armour set (sk) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 224,779 GP plus 145 GP for a nature rune, a loss of 176,924 GP. It becomes worth alching below 47,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">15</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ancient rune armour set (sk)</h2>
             <p class="text-secondary italic mb-4">“A set containing a full helm, platebody, skirt and kiteshield.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ancient rune armour set (sk) was trading on the Grand Exchange at 224,779 GP (high) and 160,999 GP (low), with 15 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 59,285 GP per item, or 474,280 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 176,917 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ancient rune armour set (sk) is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 26 February 2015 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Ancient rune armour set (sk) was trading on the Grand Exchange at 224,779 GP (high) and 160,999 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 59,285 GP per item, or 474,280 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 176,924 GP after paying for the nature rune. By GP traded in the last 24 hours (about 385,778 GP), Ancient rune armour set (sk) ranks #1,812 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 February 2015</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13062</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ancient rune armour set (sk) price history</h3>
+            <p class="mb-4">Over the last 30 days Ancient rune armour set (sk) rose slightly (+7.7%), from about 180,697 GP to 194,622 GP, trading between 155,347 GP and 275,000 GP with a 30-day average of 193,810 GP. In the past week it rose slightly (+5.8%). The Wiki's price data logged about 22 traded a day. The price has swung by 44% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ancient rune armour set (sk)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">183,555</td>
+                        <td class="col-high">205,688</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">182,372</td>
+                        <td class="col-high">228,619</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">174,844</td>
+                        <td class="col-high">217,057</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">176,317</td>
+                        <td class="col-high">211,260</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">175,609</td>
+                        <td class="col-high">208,745</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">174,284</td>
+                        <td class="col-high">211,818</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">167,708</td>
+                        <td class="col-high">200,222</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Ancient rune armour set (sk) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Ancient rune armour set (sk) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/ancient-rune-armour-set-lg" class="text-accent hover:underline">Ancient rune armour set (lg)</a></th>
+                        <td class="col-low">179,834</td>
+                        <td class="col-high">185,229</td>
+                        
+                        <td class="col-volume">30</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Ancient rune armour set (sk)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">160,999</td>
+                        <td class="col-high">224,779</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ancient rune armour set (sk) worth in OSRS?</h4>
+                    <p class="text-secondary">Ancient rune armour set (sk) last traded at 224,779 GP (instant buy) and 160,999 GP (instant sell). Its average over the last 30 days was 193,810 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ancient rune armour set (sk)?</h4>
+                    <p class="text-secondary">You can buy 8 Ancient rune armour set (sk) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,287,992 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ancient rune armour set (sk) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 224,779 GP plus 145 GP for a nature rune, a loss of 176,924 GP. It becomes worth alching below 47,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ancient-rune-armour-set-lg" class="text-accent hover:underline">Ancient rune armour set (lg)</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

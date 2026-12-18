@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragon metal sheet","item":"https://osrs.lol/items/dragon-metal-sheet"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragon Metal Sheet OSRS Price & Trends","url":"https://osrs.lol/items/dragon-metal-sheet","description":"Dragon metal sheet OSRS GE price: live high and low prices, margin after tax, buy limit (64) and high alch value. A very old sheet of dragon metal.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31996.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragon metal sheet worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragon metal sheet last traded at 121,599 GP (instant buy) and 120,000 GP (instant sell). Its average over the last 30 days was 102,454 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragon metal sheet?","acceptedAnswer":{"@type":"Answer","text":"You can buy 64 Dragon metal sheet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 7,680,000 GP."}},{"@type":"Question","name":"Is Dragon metal sheet worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 121,599 GP plus 145 GP for a nature rune, a loss of 91,744 GP. It becomes worth alching below 29,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dragon metal sheet</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="122488" data-target="sell">122,488 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="120277" data-target="buy">120,277 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="121599" data-target="sell">121,599 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="120000" data-target="buy">120,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-238 GP (-0.20%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-238 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-832 GP (-0.69%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-832 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1,058</span>
+                    <span class="font-bold text-primary">615</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragon metal sheet</h2>
             <p class="text-secondary italic mb-4">“A very old sheet of dragon metal.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragon metal sheet was trading on the Grand Exchange at 122,488 GP (high) and 120,277 GP (low), with 1,058 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 92,626 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragon metal sheet is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Dragon metal sheet was trading on the Grand Exchange at 121,599 GP (high) and 120,000 GP (low), with 615 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 91,744 GP after paying for the nature rune. By GP traded in the last 24 hours (about 74,291,693 GP), Dragon metal sheet ranks #391 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">31996</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragon metal sheet price history</h3>
+            <p class="mb-4">Over the last 30 days Dragon metal sheet rose sharply (+41%), from about 84,288 GP to 118,579 GP, trading between 82,868 GP and 121,962 GP with a 30-day average of 102,454 GP. In the past week it held steady (-0.9%). The Wiki's price data logged about 7,433 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragon metal sheet</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">117,556</td>
+                        <td class="col-high">119,602</td>
+                        <td class="col-volume">6,705</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">117,853</td>
+                        <td class="col-high">119,568</td>
+                        <td class="col-volume">7,208</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">119,044</td>
+                        <td class="col-high">121,099</td>
+                        <td class="col-volume">7,245</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">119,485</td>
+                        <td class="col-high">121,951</td>
+                        <td class="col-volume">7,226</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">118,832</td>
+                        <td class="col-high">120,653</td>
+                        <td class="col-volume">7,885</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">120,230</td>
+                        <td class="col-high">121,962</td>
+                        <td class="col-volume">7,132</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">118,431</td>
+                        <td class="col-high">120,884</td>
+                        <td class="col-volume">7,282</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragon metal sheet worth in OSRS?</h4>
+                    <p class="text-secondary">Dragon metal sheet last traded at 121,599 GP (instant buy) and 120,000 GP (instant sell). Its average over the last 30 days was 102,454 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragon metal sheet?</h4>
+                    <p class="text-secondary">You can buy 64 Dragon metal sheet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 7,680,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragon metal sheet worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 121,599 GP plus 145 GP for a nature rune, a loss of 91,744 GP. It becomes worth alching below 29,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragon-metal-shard" class="text-accent hover:underline">Dragon metal shard</a></li>
@@ -872,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

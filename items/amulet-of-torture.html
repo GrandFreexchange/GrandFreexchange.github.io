@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Amulet of torture","item":"https://osrs.lol/items/amulet-of-torture"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Amulet Of Torture OSRS Price & Trends","url":"https://osrs.lol/items/amulet-of-torture","description":"Amulet of torture OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19553.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Amulet of torture worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Amulet of torture last traded at 17,148,497 GP (instant buy) and 17,076,655 GP (instant sell). Its average over the last 30 days was 16,379,182 GP."}},{"@type":"Question","name":"What is the GE buy limit for Amulet of torture?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Amulet of torture every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 136,613,240 GP."}},{"@type":"Question","name":"Is Amulet of torture worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 121,200 GP, but buying one costs 17,148,497 GP plus 145 GP for a nature rune, a loss of 17,027,442 GP. It becomes worth alching below 121,055 GP."}},{"@type":"Question","name":"What do you need to wear Amulet of torture?","acceptedAnswer":{"@type":"Answer","text":"Amulet of torture needs 75 Hitpoints to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Amulet of torture</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="17454996" data-target="sell">17,454,996 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="17300000" data-target="buy">17,300,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="17148497" data-target="sell">17,148,497 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="17076655" data-target="buy">17,076,655 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-194,103 GP (-1.12%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-194,103 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-271,127 GP (-1.59%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-271,127 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">118</span>
+                    <span class="font-bold text-primary">93</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Amulet of torture</h2>
             <p class="text-secondary italic mb-4">“A deep sense of torture burns within this powerful amulet.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Amulet of torture was trading on the Grand Exchange at 17,454,996 GP (high) and 17,300,000 GP (low), with 118 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 17,333,934 GP after paying for the nature rune.</p>
+            <p class="mb-4">Amulet of torture is a members-only neck-slot item that needs 75 Hitpoints to equip. It was added to the game on 6 May 2016 and weighs 0.01 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Amulet of torture was trading on the Grand Exchange at 17,148,497 GP (high) and 17,076,655 GP (low), with 93 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 17,027,442 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,591,469,568 GP), Amulet of torture ranks #48 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.01 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19553</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Amulet of torture price history</h3>
+            <p class="mb-4">Over the last 30 days Amulet of torture rose (+14%), from about 15,064,655 GP to 17,127,323 GP, trading between 14,719,189 GP and 17,541,559 GP with a 30-day average of 16,379,182 GP. In the past week it held steady (+0.4%). The Wiki's price data logged about 992 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Amulet of torture</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">16,986,736</td>
+                        <td class="col-high">17,267,910</td>
+                        <td class="col-volume">916</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">16,985,742</td>
+                        <td class="col-high">17,273,647</td>
+                        <td class="col-volume">876</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">17,001,074</td>
+                        <td class="col-high">17,307,956</td>
+                        <td class="col-volume">945</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">17,014,816</td>
+                        <td class="col-high">17,309,440</td>
+                        <td class="col-volume">935</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">17,002,449</td>
+                        <td class="col-high">17,307,316</td>
+                        <td class="col-volume">1,190</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">16,918,713</td>
+                        <td class="col-high">17,212,244</td>
+                        <td class="col-volume">1,102</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">16,921,700</td>
+                        <td class="col-high">17,206,781</td>
+                        <td class="col-volume">912</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+2</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 75 Hitpoints.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Amulet of torture worth in OSRS?</h4>
+                    <p class="text-secondary">Amulet of torture last traded at 17,148,497 GP (instant buy) and 17,076,655 GP (instant sell). Its average over the last 30 days was 16,379,182 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Amulet of torture?</h4>
+                    <p class="text-secondary">You can buy 8 Amulet of torture every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 136,613,240 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Amulet of torture worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 121,200 GP, but buying one costs 17,148,497 GP plus 145 GP for a nature rune, a loss of 17,027,442 GP. It becomes worth alching below 121,055 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Amulet of torture?</h4>
+                    <p class="text-secondary">Amulet of torture needs 75 Hitpoints to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/amulet-of-the-damned-full" class="text-accent hover:underline">Amulet of the Damned (full)</a></li>
@@ -872,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -1,0 +1,1882 @@
+{
+ "name": "Vorkath",
+ "page": "Vorkath",
+ "fetched": "2026-12-18",
+ "combat": 732,
+ "methods": [
+  {
+   "label": "Dragon hunter lance",
+   "guide": "Killing Vorkath (Dragon hunter lance)",
+   "kph": 30,
+   "perKill": true,
+   "wikiProfitPerHour": 4026574,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "85+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    }
+   ],
+   "quests": [
+    "Dragon Slayer II"
+   ],
+   "inputs": [
+    {
+     "name": "Dark crab",
+     "qty": 100,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 16,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Extended super antifire(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 18928
+    },
+    {
+     "name": "Crumble Undead",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": false,
+     "value": 118
+    },
+    {
+     "name": "Teleport to House",
+     "qty": 4,
+     "perHour": true,
+     "ge": false,
+     "value": 125
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Superior dragon bones",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 20091
+    },
+    {
+     "name": "Rune longsword",
+     "qty": 0.16666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 18579
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.16666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Dragon battleaxe",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 116937
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Dragon plateskirt",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 157681
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.53333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Dragonbone necklace",
+     "qty": 0.001,
+     "perHour": false,
+     "ge": true,
+     "value": 76639
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 24,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 20,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Wrath rune",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 316
+    },
+    {
+     "name": "Green dragonhide",
+     "qty": 2.5666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 1334
+    },
+    {
+     "name": "Blue dragonhide",
+     "qty": 4.9333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 1597
+    },
+    {
+     "name": "Red dragonhide",
+     "qty": 2.1,
+     "perHour": false,
+     "ge": true,
+     "value": 2118
+    },
+    {
+     "name": "Black dragonhide",
+     "qty": 1.8666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 3397
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 0.54864864864865,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Rune dart tip",
+     "qty": 3.5,
+     "perHour": false,
+     "ge": true,
+     "value": 1070
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 2.4,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Dragon arrowtips",
+     "qty": 1.5,
+     "perHour": false,
+     "ge": true,
+     "value": 2627
+    },
+    {
+     "name": "Dragonstone bolt tips",
+     "qty": 1.4972972972973,
+     "perHour": false,
+     "ge": true,
+     "value": 338
+    },
+    {
+     "name": "Diamond bolt tips",
+     "qty": 0.4954954954955,
+     "perHour": false,
+     "ge": true,
+     "value": 167
+    },
+    {
+     "name": "Emerald bolt tips",
+     "qty": 0.3963963963964,
+     "perHour": false,
+     "ge": true,
+     "value": 59
+    },
+    {
+     "name": "Ruby bolt tips",
+     "qty": 0.3963963963964,
+     "perHour": false,
+     "ge": true,
+     "value": 96
+    },
+    {
+     "name": "Sapphire bolt tips",
+     "qty": 0.099099099099099,
+     "perHour": false,
+     "ge": true,
+     "value": 8
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 1.8666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Diamond",
+     "qty": 0.8,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Grapes",
+     "qty": 18.333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Magic logs",
+     "qty": 3.3333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Dragonstone",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 10359
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 8,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.017813333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.0048,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.016853333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.0504,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Willow seed",
+     "qty": 0.0032,
+     "perHour": false,
+     "ge": true,
+     "value": 38
+    },
+    {
+     "name": "Mahogany seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 88
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Teak seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 47
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.00224,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.0016,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0019212295869356,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Dragonfruit tree seed",
+     "qty": 0.00096015362457993,
+     "perHour": false,
+     "ge": true,
+     "value": 147742
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.00064020486555698,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Redwood tree seed",
+     "qty": 0.00064020486555698,
+     "perHour": false,
+     "ge": true,
+     "value": 11821
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.001280409731114,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Manta ray",
+     "qty": 0.6,
+     "perHour": false,
+     "ge": true,
+     "value": 1255
+    },
+    {
+     "name": "Raw shark",
+     "qty": 0.9,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 0.93333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Scaly blue dragonhide",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 305
+    },
+    {
+     "name": "Jar of Decay",
+     "qty": 0.00033333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 40281
+    },
+    {
+     "name": "Draconic visage",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 2615843
+    },
+    {
+     "name": "Skeletal visage",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 10223820
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.033333333333333,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Coins",
+     "qty": 3400,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "Dragon hunter crossbow",
+   "guide": "Killing Vorkath (Dragon hunter crossbow)",
+   "kph": 30,
+   "perKill": true,
+   "wikiProfitPerHour": 3643592,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    }
+   ],
+   "quests": [
+    "Dragon Slayer II"
+   ],
+   "inputs": [
+    {
+     "name": "Ruby dragon bolts (e)",
+     "qty": 100,
+     "perHour": true,
+     "ge": true,
+     "value": 2590
+    },
+    {
+     "name": "Diamond dragon bolts (e)",
+     "qty": 60,
+     "perHour": true,
+     "ge": true,
+     "value": 2592
+    },
+    {
+     "name": "Dark crab",
+     "qty": 100,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 15,
+     "perHour": true,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Extended super antifire(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 18928
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Superior dragon bones",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 20091
+    },
+    {
+     "name": "Rune longsword",
+     "qty": 0.16666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 18579
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.16666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Dragon battleaxe",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 116937
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Dragon plateskirt",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 157681
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.53333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Dragonbone necklace",
+     "qty": 0.001,
+     "perHour": false,
+     "ge": true,
+     "value": 76639
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 24,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 20,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Wrath rune",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 316
+    },
+    {
+     "name": "Green dragonhide",
+     "qty": 2.5666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 1334
+    },
+    {
+     "name": "Blue dragonhide",
+     "qty": 4.9333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 1597
+    },
+    {
+     "name": "Red dragonhide",
+     "qty": 2.1,
+     "perHour": false,
+     "ge": true,
+     "value": 2118
+    },
+    {
+     "name": "Black dragonhide",
+     "qty": 1.8666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 3397
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 0.54864864864865,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Rune dart tip",
+     "qty": 3.5,
+     "perHour": false,
+     "ge": true,
+     "value": 1070
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 2.4,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Dragon arrowtips",
+     "qty": 1.5,
+     "perHour": false,
+     "ge": true,
+     "value": 2627
+    },
+    {
+     "name": "Dragonstone bolt tips",
+     "qty": 1.4972972972973,
+     "perHour": false,
+     "ge": true,
+     "value": 338
+    },
+    {
+     "name": "Diamond bolt tips",
+     "qty": 0.4954954954955,
+     "perHour": false,
+     "ge": true,
+     "value": 167
+    },
+    {
+     "name": "Emerald bolt tips",
+     "qty": 0.3963963963964,
+     "perHour": false,
+     "ge": true,
+     "value": 59
+    },
+    {
+     "name": "Ruby bolt tips",
+     "qty": 0.3963963963964,
+     "perHour": false,
+     "ge": true,
+     "value": 96
+    },
+    {
+     "name": "Sapphire bolt tips",
+     "qty": 0.099099099099099,
+     "perHour": false,
+     "ge": true,
+     "value": 8
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 1.8666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Diamond",
+     "qty": 0.8,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Grapes",
+     "qty": 18.333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Magic logs",
+     "qty": 3.3333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Dragonstone",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 10359
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 8,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.017813333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.0048,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.016853333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.0504,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Willow seed",
+     "qty": 0.0032,
+     "perHour": false,
+     "ge": true,
+     "value": 38
+    },
+    {
+     "name": "Mahogany seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 88
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Teak seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 47
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.00224,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.0016,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0019212295869356,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Dragonfruit tree seed",
+     "qty": 0.00096015362457993,
+     "perHour": false,
+     "ge": true,
+     "value": 147742
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.00064020486555698,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Redwood tree seed",
+     "qty": 0.00064020486555698,
+     "perHour": false,
+     "ge": true,
+     "value": 11821
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.001280409731114,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Manta ray",
+     "qty": 0.6,
+     "perHour": false,
+     "ge": true,
+     "value": 1255
+    },
+    {
+     "name": "Raw shark",
+     "qty": 0.9,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 0.93333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Scaly blue dragonhide",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 305
+    },
+    {
+     "name": "Jar of Decay",
+     "qty": 0.00033333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 40281
+    },
+    {
+     "name": "Draconic visage",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 2615843
+    },
+    {
+     "name": "Skeletal visage",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 10223820
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.033333333333333,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Coins",
+     "qty": 3400,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "Toxic blowpipe",
+   "guide": "Killing Vorkath (Toxic blowpipe)",
+   "kph": 22,
+   "perKill": true,
+   "wikiProfitPerHour": 2527276,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    }
+   ],
+   "quests": [
+    "Dragon Slayer II"
+   ],
+   "inputs": [
+    {
+     "name": "Zulrah's scales",
+     "qty": 1750,
+     "perHour": true,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Amethyst dart",
+     "qty": 500,
+     "perHour": true,
+     "ge": true,
+     "value": 183
+    },
+    {
+     "name": "Dark crab",
+     "qty": 100,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Extended super antifire(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 18928
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 15,
+     "perHour": true,
+     "ge": true,
+     "value": 8526
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Superior dragon bones",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 20091
+    },
+    {
+     "name": "Rune longsword",
+     "qty": 0.16666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 18579
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.16666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Dragon battleaxe",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 116937
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Dragon plateskirt",
+     "qty": 0.026666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 157681
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.53333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Dragonbone necklace",
+     "qty": 0.001,
+     "perHour": false,
+     "ge": true,
+     "value": 76639
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 24,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 20,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Wrath rune",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 316
+    },
+    {
+     "name": "Green dragonhide",
+     "qty": 2.5666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 1334
+    },
+    {
+     "name": "Blue dragonhide",
+     "qty": 4.9333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 1597
+    },
+    {
+     "name": "Red dragonhide",
+     "qty": 2.1,
+     "perHour": false,
+     "ge": true,
+     "value": 2118
+    },
+    {
+     "name": "Black dragonhide",
+     "qty": 1.8666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 3397
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 0.54864864864865,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Rune dart tip",
+     "qty": 3.5,
+     "perHour": false,
+     "ge": true,
+     "value": 1070
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 2.4,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Dragon arrowtips",
+     "qty": 1.5,
+     "perHour": false,
+     "ge": true,
+     "value": 2627
+    },
+    {
+     "name": "Dragonstone bolt tips",
+     "qty": 1.4972972972973,
+     "perHour": false,
+     "ge": true,
+     "value": 338
+    },
+    {
+     "name": "Diamond bolt tips",
+     "qty": 0.4954954954955,
+     "perHour": false,
+     "ge": true,
+     "value": 167
+    },
+    {
+     "name": "Emerald bolt tips",
+     "qty": 0.3963963963964,
+     "perHour": false,
+     "ge": true,
+     "value": 59
+    },
+    {
+     "name": "Ruby bolt tips",
+     "qty": 0.3963963963964,
+     "perHour": false,
+     "ge": true,
+     "value": 96
+    },
+    {
+     "name": "Sapphire bolt tips",
+     "qty": 0.099099099099099,
+     "perHour": false,
+     "ge": true,
+     "value": 8
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 1.8666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Diamond",
+     "qty": 0.8,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Grapes",
+     "qty": 18.333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Magic logs",
+     "qty": 3.3333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Dragonstone",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 10359
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 8,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.017813333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.0048,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.016853333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.0504,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Willow seed",
+     "qty": 0.0032,
+     "perHour": false,
+     "ge": true,
+     "value": 38
+    },
+    {
+     "name": "Mahogany seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 88
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Teak seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 47
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.00224,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.0016,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.00288,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0019212295869356,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Dragonfruit tree seed",
+     "qty": 0.00096015362457993,
+     "perHour": false,
+     "ge": true,
+     "value": 147742
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.00064020486555698,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Redwood tree seed",
+     "qty": 0.00064020486555698,
+     "perHour": false,
+     "ge": true,
+     "value": 11821
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.001280409731114,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Manta ray",
+     "qty": 0.6,
+     "perHour": false,
+     "ge": true,
+     "value": 1255
+    },
+    {
+     "name": "Raw shark",
+     "qty": 0.9,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 0.93333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Scaly blue dragonhide",
+     "qty": 0.1,
+     "perHour": false,
+     "ge": true,
+     "value": 305
+    },
+    {
+     "name": "Jar of Decay",
+     "qty": 0.00033333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 40281
+    },
+    {
+     "name": "Draconic visage",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 2615843
+    },
+    {
+     "name": "Skeletal visage",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 10223820
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.033333333333333,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Coins",
+     "qty": 3400,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Superior dragon bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Blue dragonhide",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Rune longsword",
+   "rate": 0.03333333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.03333333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Battlestaff",
+   "rate": 0.02666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon battleaxe",
+   "rate": 0.013333333333333334,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon longsword",
+   "rate": 0.013333333333333334,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon platelegs",
+   "rate": 0.013333333333333334,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon plateskirt",
+   "rate": 0.013333333333333334,
+   "rolls": 2
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.04,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.04,
+   "rolls": 2
+  },
+  {
+   "item": "Wrath rune",
+   "rate": 0.02,
+   "rolls": 2
+  },
+  {
+   "item": "Blue dragonhide",
+   "rate": 0.05333333333333334,
+   "rolls": 2
+  },
+  {
+   "item": "Green dragonhide",
+   "rate": 0.04666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Red dragonhide",
+   "rate": 0.04666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Black dragonhide",
+   "rate": 0.04666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon bolts (unf)",
+   "rate": 0.05333333333333334,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone bolt tips",
+   "rate": 0.03333333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.02666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Rune dart tip",
+   "rate": 0.02,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon dart tip",
+   "rate": 0.04,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon arrowtips",
+   "rate": 0.02,
+   "rolls": 2
+  },
+  {
+   "item": "Diamond bolt tips",
+   "rate": 0.009157509157509158,
+   "rolls": 2
+  },
+  {
+   "item": "Emerald bolt tips",
+   "rate": 0.007326007326007326,
+   "rolls": 2
+  },
+  {
+   "item": "Ruby bolt tips",
+   "rate": 0.007326007326007326,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone bolt tips",
+   "rate": 0.005128205128205128,
+   "rolls": 2
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.002564102564102564,
+   "rolls": 2
+  },
+  {
+   "item": "Sapphire bolt tips",
+   "rate": 0.0018315018315018315,
+   "rolls": 2
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.0023998080153587713,
+   "rolls": 2
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.008904719501335707,
+   "rolls": 2
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.008424599831508003,
+   "rolls": 2
+  },
+  {
+   "item": "Watermelon seed",
+   "rate": 0.0016801075268817202,
+   "rolls": 2
+  },
+  {
+   "item": "Willow seed",
+   "rate": 0.0016,
+   "rolls": 2
+  },
+  {
+   "item": "Mahogany seed",
+   "rate": 0.0014400921658986176,
+   "rolls": 2
+  },
+  {
+   "item": "Maple seed",
+   "rate": 0.0014400921658986176,
+   "rolls": 2
+  },
+  {
+   "item": "Teak seed",
+   "rate": 0.0014400921658986176,
+   "rolls": 2
+  },
+  {
+   "item": "Yew seed",
+   "rate": 0.0014400921658986176,
+   "rolls": 2
+  },
+  {
+   "item": "Papaya tree seed",
+   "rate": 0.0011199462425803561,
+   "rolls": 2
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.0008799718409010911,
+   "rolls": 2
+  },
+  {
+   "item": "Palm tree seed",
+   "rate": 0.0008,
+   "rolls": 2
+  },
+  {
+   "item": "Spirit seed",
+   "rate": 0.00064,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonfruit tree seed",
+   "rate": 0.0004800076801228819,
+   "rolls": 2
+  },
+  {
+   "item": "Celastrus seed",
+   "rate": 0.00032,
+   "rolls": 2
+  },
+  {
+   "item": "Redwood tree seed",
+   "rate": 0.00032,
+   "rolls": 2
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.01,
+   "rolls": 2
+  },
+  {
+   "item": "Shark lure",
+   "rate": 0.01,
+   "rolls": 2
+  },
+  {
+   "item": "Manta ray",
+   "rate": 0.006666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.04666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Coins",
+   "rate": 0.03333333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Grapes",
+   "rate": 0.03333333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Magic logs",
+   "rate": 0.03333333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon bones",
+   "rate": 0.02666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Diamond",
+   "rate": 0.02666666666666667,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.02,
+   "rolls": 2
+  },
+  {
+   "item": "Wrath talisman",
+   "rate": 0.02,
+   "rolls": 2
+  },
+  {
+   "item": "Coins",
+   "rate": 0.005468664552116372,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.0013020833333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.005249068290378458,
+   "rolls": 2
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.005249068290378458,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0006510416666666666,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0003255208333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.0013020833333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.00078125,
+   "rolls": 2
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.00078125,
+   "rolls": 2
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.00078125,
+   "rolls": 2
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0005208333333333333,
+   "rolls": 2
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0001220703125,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.00008138020833333333,
+   "rolls": 2
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00026041666666666666,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00026041666666666666,
+   "rolls": 2
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00024668395098883264,
+   "rolls": 2
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.000040690104166666664,
+   "rolls": 2
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00012334182336217476,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00009250642457118647,
+   "rolls": 2
+  },
+  {
+   "item": "Blue dragon bone",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Scaly blue dragonhide",
+   "rate": 0.1,
+   "rolls": 1
+  },
+  {
+   "item": "Vorkath's head",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonbone necklace",
+   "rate": 0.001,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Decay",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Vorki",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Draconic visage",
+   "rate": 0.0002,
+   "rolls": 1
+  },
+  {
+   "item": "Skeletal visage",
+   "rate": 0.0002,
+   "rolls": 1
+  }
+ ]
+}

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Saradomin godsword","item":"https://osrs.lol/items/saradomin-godsword"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Saradomin Godsword OSRS Price & Trends","url":"https://osrs.lol/items/saradomin-godsword","description":"Saradomin godsword OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. A gracious, heavy sword.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11806.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Saradomin godsword worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Saradomin godsword last traded at 22,992,884 GP (instant buy) and 22,450,962 GP (instant sell). Its average over the last 30 days was 21,579,067 GP."}},{"@type":"Question","name":"What is the GE buy limit for Saradomin godsword?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Saradomin godsword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 179,607,696 GP."}},{"@type":"Question","name":"Is Saradomin godsword worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 750,000 GP, but buying one costs 22,992,884 GP plus 145 GP for a nature rune, a loss of 22,243,029 GP. It becomes worth alching below 749,855 GP."}},{"@type":"Question","name":"What do you need to wear Saradomin godsword?","acceptedAnswer":{"@type":"Answer","text":"Saradomin godsword needs 75 Attack to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Saradomin godsword</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="23000520" data-target="sell">23,000,520 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="22271480" data-target="buy">22,271,480 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="22992884" data-target="sell">22,992,884 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="22450962" data-target="buy">22,450,962 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">269,030 GP (1.21%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">269,030 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">82,065 GP (0.37%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">82,065 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">62</span>
+                    <span class="font-bold text-primary">38</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Saradomin godsword</h2>
             <p class="text-secondary italic mb-4">“A gracious, heavy sword.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Saradomin godsword was trading on the Grand Exchange at 23,000,520 GP (high) and 22,271,480 GP (low), with 62 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 269,030 GP per item, or 2,152,240 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 22,250,658 GP after paying for the nature rune.</p>
+            <p class="mb-4">Saradomin godsword is a members-only two-handed weapon (2h sword) that needs 75 Attack to equip. It was added to the game on 17 October 2013 and weighs 10 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Saradomin godsword was trading on the Grand Exchange at 22,992,884 GP (high) and 22,450,962 GP (low), with 38 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 82,065 GP per item, or 656,520 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 22,243,029 GP after paying for the nature rune. By GP traded in the last 24 hours (about 863,433,074 GP), Saradomin godsword ranks #83 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">17 October 2013</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">10 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11806</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Saradomin godsword price history</h3>
+            <p class="mb-4">Over the last 30 days Saradomin godsword rose (+14%), from about 20,472,560 GP to 23,313,923 GP, trading between 19,711,052 GP and 24,575,971 GP with a 30-day average of 21,579,067 GP. In the past week it held steady (-0.9%). The Wiki's price data logged about 494 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Saradomin godsword</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">23,082,020</td>
+                        <td class="col-high">23,545,826</td>
+                        <td class="col-volume">450</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">23,616,321</td>
+                        <td class="col-high">24,130,982</td>
+                        <td class="col-volume">508</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">24,040,660</td>
+                        <td class="col-high">24,510,141</td>
+                        <td class="col-volume">440</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">24,095,288</td>
+                        <td class="col-high">24,575,971</td>
+                        <td class="col-volume">538</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">23,249,101</td>
+                        <td class="col-high">23,714,856</td>
+                        <td class="col-volume">605</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">23,426,684</td>
+                        <td class="col-high">23,880,775</td>
+                        <td class="col-volume">554</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">23,330,317</td>
+                        <td class="col-high">23,743,031</td>
+                        <td class="col-volume">454</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+132</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+80</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+132</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+8</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 6 ticks (3.6 seconds per hit). Requirements: 75 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Saradomin godsword worth in OSRS?</h4>
+                    <p class="text-secondary">Saradomin godsword last traded at 22,992,884 GP (instant buy) and 22,450,962 GP (instant sell). Its average over the last 30 days was 21,579,067 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Saradomin godsword?</h4>
+                    <p class="text-secondary">You can buy 8 Saradomin godsword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 179,607,696 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Saradomin godsword worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 750,000 GP, but buying one costs 22,992,884 GP plus 145 GP for a nature rune, a loss of 22,243,029 GP. It becomes worth alching below 749,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Saradomin godsword?</h4>
+                    <p class="text-secondary">Saradomin godsword needs 75 Attack to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/saradomin-full-helm" class="text-accent hover:underline">Saradomin full helm</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

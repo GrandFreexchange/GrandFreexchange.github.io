@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -816,6 +858,7 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Trinket of vengeance (1)</h2>
             <p class="text-secondary italic mb-4">“A magic rock! This one casts the Vengeance spell and has one charge remaining.”</p>
+            <p class="mb-4">Trinket of vengeance (1) is a members-only item that can be bought and sold on the Grand Exchange.</p>
             <p class="mb-4">The OSRS Wiki has no recent Grand Exchange trades recorded for Trinket of vengeance (1), so there is no current margin. The tool above shows any trades as soon as they happen.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
@@ -843,6 +886,45 @@
                     <dd class="font-bold text-primary">33431</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Trinket of vengeance (1) comes in 3 versions that trade separately on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Trinket of vengeance (1) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/trinket-of-vengeance" class="text-accent hover:underline">Trinket of vengeance</a></th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">–</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Trinket of vengeance (1)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">–</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/trinket-of-vengeance-2" class="text-accent hover:underline">Trinket of vengeance (2)</a></th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">–</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/trinket-of-vengeance" class="text-accent hover:underline">Trinket of vengeance</a></li>
@@ -866,6 +948,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

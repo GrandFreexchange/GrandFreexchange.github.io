@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mithril full helm (g)","item":"https://osrs.lol/items/mithril-full-helm-g"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mithril Full Helm (g) OSRS Price & Trends","url":"https://osrs.lol/items/mithril-full-helm-g","description":"Mithril full helm (g) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Mithril full helm with gold trim.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12283.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mithril full helm (g) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mithril full helm (g) last traded at 9,407 GP (instant buy) and 2,250 GP (instant sell). Its average over the last 30 days was 11,182 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mithril full helm (g)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Mithril full helm (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 18,000 GP."}},{"@type":"Question","name":"Is Mithril full helm (g) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 858 GP, but buying one costs 9,407 GP plus 145 GP for a nature rune, a loss of 8,694 GP. It becomes worth alching below 713 GP."}},{"@type":"Question","name":"What do you need to wear Mithril full helm (g)?","acceptedAnswer":{"@type":"Answer","text":"Mithril full helm (g) needs 20 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Mithril full helm (g)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="9902" data-target="sell">9,902 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="8697" data-target="buy">8,697 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="9407" data-target="sell">9,407 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2250" data-target="buy">2,250 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,007 GP (11.58%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,007 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">6,969 GP (309.73%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">6,969 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">16</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mithril full helm (g)</h2>
             <p class="text-secondary italic mb-4">“Mithril full helm with gold trim.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mithril full helm (g) was trading on the Grand Exchange at 9,902 GP (high) and 8,697 GP (low), with 16 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,007 GP per item, or 8,056 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 9,182 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mithril full helm (g) is a free-to-play head-slot item that needs 20 Defence to equip. It was added to the game on 12 June 2014 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Mithril full helm (g) was trading on the Grand Exchange at 9,407 GP (high) and 2,250 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 6,969 GP per item, or 55,752 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 8,694 GP after paying for the nature rune. By GP traded in the last 24 hours (about 5,829 GP), Mithril full helm (g) ranks #3,109 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,169 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12283</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mithril full helm (g) price history</h3>
+            <p class="mb-4">Over the last 30 days Mithril full helm (g) rose slightly (+5.9%), from about 9,380 GP to 9,936 GP, trading between 6,778 GP and 17,708 GP with a 30-day average of 11,182 GP. In the past week it fell (-25%). The Wiki's price data logged about 78 traded a day. The price has swung by 62% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mithril full helm (g)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">8,842</td>
+                        <td class="col-high">11,030</td>
+                        <td class="col-volume">63</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,672</td>
+                        <td class="col-high">12,999</td>
+                        <td class="col-volume">53</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,313</td>
+                        <td class="col-high">11,344</td>
+                        <td class="col-volume">90</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">10,997</td>
+                        <td class="col-high">13,816</td>
+                        <td class="col-volume">98</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">11,117</td>
+                        <td class="col-high">13,327</td>
+                        <td class="col-volume">83</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">10,889</td>
+                        <td class="col-high">17,708</td>
+                        <td class="col-volume">83</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">10,956</td>
+                        <td class="col-high">15,382</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+13</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+14</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+11</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+13</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 20 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Mithril full helm (g) comes in 3 versions that trade separately on the GE. 1 of the others is cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Mithril full helm (g) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/mithril-full-helm" class="text-accent hover:underline">Mithril full helm</a></th>
+                        <td class="col-low">640</td>
+                        <td class="col-high">660</td>
+                        
+                        <td class="col-volume">3,485</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Mithril full helm (g)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,250</td>
+                        <td class="col-high">9,407</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/mithril-full-helm-t" class="text-accent hover:underline">Mithril full helm (t)</a></th>
+                        <td class="col-low">4,293</td>
+                        <td class="col-high">5,400</td>
+                        
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mithril full helm (g) worth in OSRS?</h4>
+                    <p class="text-secondary">Mithril full helm (g) last traded at 9,407 GP (instant buy) and 2,250 GP (instant sell). Its average over the last 30 days was 11,182 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mithril full helm (g)?</h4>
+                    <p class="text-secondary">You can buy 8 Mithril full helm (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 18,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mithril full helm (g) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 858 GP, but buying one costs 9,407 GP plus 145 GP for a nature rune, a loss of 8,694 GP. It becomes worth alching below 713 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Mithril full helm (g)?</h4>
+                    <p class="text-secondary">Mithril full helm (g) needs 20 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mithril-full-helm" class="text-accent hover:underline">Mithril full helm</a></li>
@@ -876,6 +1079,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

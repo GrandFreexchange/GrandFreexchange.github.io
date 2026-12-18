@@ -1,0 +1,552 @@
+{
+ "name": "Vardorvis",
+ "page": "Vardorvis",
+ "fetched": "2026-12-18",
+ "combat": 784,
+ "methods": [
+  {
+   "label": "Normal kills",
+   "guide": "Killing Vardorvis",
+   "kph": 32,
+   "perKill": true,
+   "wikiProfitPerHour": 6750334,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Strength",
+     "level": "90+"
+    },
+    {
+     "skill": "Attack",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "90+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    }
+   ],
+   "quests": [
+    "Desert Treasure II"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 16,
+     "perHour": true,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Dark crab",
+     "qty": 150,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Resurrect Greater Zombie",
+     "qty": 45,
+     "perHour": true,
+     "ge": false,
+     "value": 1643
+    },
+    {
+     "name": "Death Charge",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 837
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Ultor ring",
+     "qty": 0.00091911764705882,
+     "perHour": false,
+     "ge": false,
+     "value": 92993729
+    },
+    {
+     "name": "Executioner's axe head",
+     "qty": 0.00091911764705882,
+     "perHour": false,
+     "ge": false,
+     "value": 76274293.75
+    },
+    {
+     "name": "Chromium ingot",
+     "qty": 0.0027624309392265,
+     "perHour": false,
+     "ge": true,
+     "value": 42728
+    },
+    {
+     "name": "Virtus mask",
+     "qty": 0.00030637254901961,
+     "perHour": false,
+     "ge": true,
+     "value": 4520664
+    },
+    {
+     "name": "Virtus robe top",
+     "qty": 0.00030637254901961,
+     "perHour": false,
+     "ge": true,
+     "value": 27666017
+    },
+    {
+     "name": "Virtus robe bottom",
+     "qty": 0.00030637254901961,
+     "perHour": false,
+     "ge": true,
+     "value": 18223980
+    },
+    {
+     "name": "Awakener's orb",
+     "qty": 0.012406947890819,
+     "perHour": false,
+     "ge": true,
+     "value": 169949
+    },
+    {
+     "name": "Blood quartz",
+     "qty": 0.005,
+     "perHour": false,
+     "ge": false,
+     "value": 149149.2
+    },
+    {
+     "name": "Tuna potato",
+     "qty": 0.66037735849057,
+     "perHour": false,
+     "ge": true,
+     "value": 1092
+    },
+    {
+     "name": "Prayer potion(3)",
+     "qty": 0.18867924528302,
+     "perHour": false,
+     "ge": true,
+     "value": 5705
+    },
+    {
+     "name": "Super combat potion(2)",
+     "qty": 0.18867924528302,
+     "perHour": false,
+     "ge": true,
+     "value": 5510
+    },
+    {
+     "name": "Coal",
+     "qty": 15.6,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 5.36,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Rune javelin tips",
+     "qty": 4.32,
+     "perHour": false,
+     "ge": true,
+     "value": 539
+    },
+    {
+     "name": "Dragon javelin tips",
+     "qty": 4.32,
+     "perHour": false,
+     "ge": true,
+     "value": 854
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 1.85,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 1.85,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.54,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Pure essence",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Iron ore",
+     "qty": 0.57,
+     "perHour": false,
+     "ge": true,
+     "value": 61
+    },
+    {
+     "name": "Silver ore",
+     "qty": 0.57,
+     "perHour": false,
+     "ge": true,
+     "value": 52
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 0.57,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Sapphire",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 223
+    },
+    {
+     "name": "Emerald",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 418
+    },
+    {
+     "name": "Ruby",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 799
+    },
+    {
+     "name": "Raw shark",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Blood rune",
+     "qty": 24,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Soul rune",
+     "qty": 12,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Lava rune",
+     "qty": 24,
+     "perHour": false,
+     "ge": true,
+     "value": 42
+    },
+    {
+     "name": "Bronze javelin",
+     "qty": 0.63,
+     "perHour": false,
+     "ge": true,
+     "value": 10
+    },
+    {
+     "name": "Mithril javelin",
+     "qty": 0.63,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Adamant javelin",
+     "qty": 0.63,
+     "perHour": false,
+     "ge": true,
+     "value": 38
+    },
+    {
+     "name": "Onyx bolts (e)",
+     "qty": 0.9,
+     "perHour": false,
+     "ge": true,
+     "value": 8389
+    },
+    {
+     "name": "Mind rune",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Fire rune",
+     "qty": 1.8,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Gold ring",
+     "qty": 0.0018382352941176,
+     "perHour": false,
+     "ge": true,
+     "value": 119
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Ultor vestige",
+   "rate": 0.0009191176470588235,
+   "rolls": 1
+  },
+  {
+   "item": "Chromium ingot",
+   "rate": 0.0027573529411764708,
+   "rolls": 1
+  },
+  {
+   "item": "Executioner's axe head",
+   "rate": 0.0009191176470588235,
+   "rolls": 1
+  },
+  {
+   "item": "Virtus mask",
+   "rate": 0.00030637254901960784,
+   "rolls": 1
+  },
+  {
+   "item": "Virtus robe top",
+   "rate": 0.00030637254901960784,
+   "rolls": 1
+  },
+  {
+   "item": "Virtus robe bottom",
+   "rate": 0.00030637254901960784,
+   "rolls": 1
+  },
+  {
+   "item": "Strangled tablet",
+   "rate": 0.0392156862745098,
+   "rolls": 1
+  },
+  {
+   "item": "Awakener's orb",
+   "rate": 0.01240694789081886,
+   "rolls": 1
+  },
+  {
+   "item": "Blood quartz",
+   "rate": 0.004901960784313725,
+   "rolls": 1
+  },
+  {
+   "item": "Tuna potato",
+   "rate": 0.18867924528301888,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(3)",
+   "rate": 0.18867924528301888,
+   "rolls": 1
+  },
+  {
+   "item": "Super combat potion(2)",
+   "rate": 0.18867924528301888,
+   "rolls": 1
+  },
+  {
+   "item": "Pure essence",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Iron ore",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril ore",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Sapphire",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Emerald",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Ruby",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin tips",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon javelin tips",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon dart tip",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Bronze javelin",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril javelin",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolts (e)",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Mind rune",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Fire rune",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Lava rune",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (easy)",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (medium)",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Butch",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

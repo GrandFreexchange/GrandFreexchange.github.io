@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Eclipse Moon tassets","item":"https://osrs.lol/items/eclipse-moon-tassets"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Eclipse Moon Tassets OSRS Price & Trends","url":"https://osrs.lol/items/eclipse-moon-tassets","description":"Eclipse Moon tassets OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. The tassets of the Eclipse Moon.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29007.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Eclipse Moon tassets worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Eclipse Moon tassets last traded at 2,316,913 GP (instant buy) and 2,275,000 GP (instant sell). Its average over the last 30 days was 2,239,350 GP."}},{"@type":"Question","name":"What is the GE buy limit for Eclipse Moon tassets?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Eclipse Moon tassets every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 34,125,000 GP."}},{"@type":"Question","name":"Is Eclipse Moon tassets worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 173,946 GP, but buying one costs 2,316,913 GP plus 145 GP for a nature rune, a loss of 2,143,112 GP. It becomes worth alching below 173,801 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Eclipse Moon tassets</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2342937" data-target="sell">2,342,937 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2256109" data-target="buy">2,256,109 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2316913" data-target="sell">2,316,913 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2275000" data-target="buy">2,275,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">39,970 GP (1.77%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">39,970 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-4,425 GP (-0.19%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-4,425 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">66</span>
+                    <span class="font-bold text-primary">31</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Eclipse Moon tassets</h2>
             <p class="text-secondary italic mb-4">“The tassets of the Eclipse Moon.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Eclipse Moon tassets was trading on the Grand Exchange at 2,342,937 GP (high) and 2,256,109 GP (low), with 66 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 39,970 GP per item, or 599,550 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 2,169,129 GP after paying for the nature rune.</p>
+            <p class="mb-4">Eclipse Moon tassets is a members-only legs-slot item with no level requirement to equip. It was added to the game on 20 March 2024 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Eclipse Moon tassets was trading on the Grand Exchange at 2,316,913 GP (high) and 2,275,000 GP (low), with 31 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,143,112 GP after paying for the nature rune. By GP traded in the last 24 hours (about 71,174,652 GP), Eclipse Moon tassets ranks #395 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 March 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29007</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Eclipse Moon tassets price history</h3>
+            <p class="mb-4">Over the last 30 days Eclipse Moon tassets rose (+14%), from about 1,985,979 GP to 2,260,689 GP, trading between 1,959,309 GP and 2,424,544 GP with a 30-day average of 2,239,350 GP. In the past week it fell slightly (-3.6%). The Wiki's price data logged about 389 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Eclipse Moon tassets</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,232,122</td>
+                        <td class="col-high">2,289,255</td>
+                        <td class="col-volume">323</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,309,447</td>
+                        <td class="col-high">2,374,355</td>
+                        <td class="col-volume">361</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,341,721</td>
+                        <td class="col-high">2,403,720</td>
+                        <td class="col-volume">356</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,371,436</td>
+                        <td class="col-high">2,424,544</td>
+                        <td class="col-volume">389</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,339,395</td>
+                        <td class="col-high">2,392,428</td>
+                        <td class="col-volume">424</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,342,446</td>
+                        <td class="col-high">2,399,039</td>
+                        <td class="col-volume">424</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,317,822</td>
+                        <td class="col-high">2,372,160</td>
+                        <td class="col-volume">389</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+17</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+9</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+13</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+37</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+31</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+17</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Eclipse Moon tassets comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Eclipse Moon tassets and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Eclipse Moon tassets</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,275,000</td>
+                        <td class="col-high">2,316,913</td>
+                        
+                        <td class="col-volume">31</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/eclipse-moon-tassets-broken" class="text-accent hover:underline">Eclipse Moon tassets (broken)</a></th>
+                        <td class="col-low">1,500,000</td>
+                        <td class="col-high">1,486,580</td>
+                        
+                        <td class="col-volume">27</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Eclipse Moon tassets worth in OSRS?</h4>
+                    <p class="text-secondary">Eclipse Moon tassets last traded at 2,316,913 GP (instant buy) and 2,275,000 GP (instant sell). Its average over the last 30 days was 2,239,350 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Eclipse Moon tassets?</h4>
+                    <p class="text-secondary">You can buy 15 Eclipse Moon tassets every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 34,125,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Eclipse Moon tassets worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 173,946 GP, but buying one costs 2,316,913 GP plus 145 GP for a nature rune, a loss of 2,143,112 GP. It becomes worth alching below 173,801 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/eclipse-moon-helm-broken" class="text-accent hover:underline">Eclipse Moon helm (broken)</a></li>
@@ -876,6 +1068,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

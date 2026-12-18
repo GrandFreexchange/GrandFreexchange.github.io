@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Black 2h sword","item":"https://osrs.lol/items/black-2h-sword"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Black 2h Sword OSRS Price & Trends","url":"https://osrs.lol/items/black-2h-sword","description":"Black 2h sword OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. A two handed sword.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1313.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Black 2h sword worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Black 2h sword last traded at 1,047 GP (instant buy) and 682 GP (instant sell). Its average over the last 30 days was 881 GP."}},{"@type":"Question","name":"What is the GE buy limit for Black 2h sword?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Black 2h sword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 85,250 GP."}},{"@type":"Question","name":"Is Black 2h sword worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,152 GP, but buying one costs 1,047 GP plus 145 GP for a nature rune, a loss of 40 GP. It becomes worth alching below 1,007 GP."}},{"@type":"Question","name":"What do you need to wear Black 2h sword?","acceptedAnswer":{"@type":"Answer","text":"Black 2h sword needs 10 Attack to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Black 2h sword</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1499" data-target="sell">1,499 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="690" data-target="buy">690 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1047" data-target="sell">1,047 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="682" data-target="buy">682 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">780 GP (113.04%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">780 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">345 GP (50.59%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">345 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">102</span>
+                    <span class="font-bold text-primary">135</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Black 2h sword</h2>
             <p class="text-secondary italic mb-4">“A two handed sword.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Black 2h sword was trading on the Grand Exchange at 1,499 GP (high) and 690 GP (low), with 102 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 780 GP per item, or 97,500 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 485 GP after paying for the nature rune.</p>
+            <p class="mb-4">Black 2h sword is a free-to-play two-handed weapon (2h sword) that needs 10 Attack to equip. It was added to the game on 27 February 2002 and weighs 3.628 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Black 2h sword was trading on the Grand Exchange at 1,047 GP (high) and 682 GP (low), with 135 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 345 GP per item, or 43,125 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 40 GP after paying for the nature rune. By GP traded in the last 24 hours (about 116,708 GP), Black 2h sword ranks #2,190 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3.628 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1313</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Black 2h sword price history</h3>
+            <p class="mb-4">Over the last 30 days Black 2h sword fell (-24%), from about 930 GP to 708 GP, trading between 648 GP and 1,854 GP with a 30-day average of 881 GP. In the past week it fell (-14%). The Wiki's price data logged about 524 traded a day. The price has swung by 65% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Black 2h sword</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">695</td>
+                        <td class="col-high">720</td>
+                        <td class="col-volume">611</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">660</td>
+                        <td class="col-high">683</td>
+                        <td class="col-volume">606</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">697</td>
+                        <td class="col-high">715</td>
+                        <td class="col-volume">409</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">683</td>
+                        <td class="col-high">714</td>
+                        <td class="col-volume">683</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">732</td>
+                        <td class="col-high">959</td>
+                        <td class="col-volume">359</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">648</td>
+                        <td class="col-high">745</td>
+                        <td class="col-volume">602</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">801</td>
+                        <td class="col-high">838</td>
+                        <td class="col-volume">520</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+27</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+21</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-1</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+26</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 7 ticks (4.2 seconds per hit). Requirements: 10 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Black 2h sword worth in OSRS?</h4>
+                    <p class="text-secondary">Black 2h sword last traded at 1,047 GP (instant buy) and 682 GP (instant sell). Its average over the last 30 days was 881 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Black 2h sword?</h4>
+                    <p class="text-secondary">You can buy 125 Black 2h sword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 85,250 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Black 2h sword worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,152 GP, but buying one costs 1,047 GP plus 145 GP for a nature rune, a loss of 40 GP. It becomes worth alching below 1,007 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Black 2h sword?</h4>
+                    <p class="text-secondary">Black 2h sword needs 10 Attack to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/black-axe" class="text-accent hover:underline">Black axe</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

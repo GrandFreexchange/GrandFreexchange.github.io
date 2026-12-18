@@ -1,0 +1,406 @@
+{
+ "name": "Theatre of Blood",
+ "page": null,
+ "fetched": "2026-12-18",
+ "combat": null,
+ "methods": [
+  {
+   "label": "Trio",
+   "guide": "Theatre of Blood",
+   "kph": 3,
+   "perKill": true,
+   "wikiProfitPerHour": 7748541,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "95+"
+    },
+    {
+     "skill": "Strength",
+     "level": "99"
+    },
+    {
+     "skill": "Defence",
+     "level": "95+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "95+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "99"
+    },
+    {
+     "skill": "Magic",
+     "level": "94+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Priest in Peril completed to access Morytania",
+    "Desert Treasure I to use Ancient Magicks",
+    "Hard Western Provinces diary to use Elite Void Knight equipment and the Crystal halberd"
+   ],
+   "inputs": [
+    {
+     "name": "Super combat potion(4)",
+     "qty": 1.5,
+     "perHour": false,
+     "ge": true,
+     "value": 10836
+    },
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 27,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Dragon dart",
+     "qty": 8,
+     "perHour": false,
+     "ge": true,
+     "value": 944
+    },
+    {
+     "name": "Black chinchompa",
+     "qty": 7,
+     "perHour": false,
+     "ge": true,
+     "value": 3971
+    },
+    {
+     "name": "Ice Barrage",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 1464
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 2013
+    },
+    {
+     "name": "Spellbook Swap",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 778
+    },
+    {
+     "name": "Vengeance",
+     "qty": 15,
+     "perHour": false,
+     "ge": false,
+     "value": 1436
+    },
+    {
+     "name": "Scythe of Vitur",
+     "qty": 220,
+     "perHour": false,
+     "ge": false,
+     "value": 665.78
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 8,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Scythe of Vitur (uncharged)",
+     "qty": 0.0019278966647388,
+     "perHour": false,
+     "ge": true,
+     "value": 977496392
+    },
+    {
+     "name": "Avernic defender hilt",
+     "qty": 0.01542317331791,
+     "perHour": false,
+     "ge": true,
+     "value": 28202944
+    },
+    {
+     "name": "Ghrazi rapier",
+     "qty": 0.0038557933294775,
+     "perHour": false,
+     "ge": true,
+     "value": 17263580
+    },
+    {
+     "name": "Sanguinesti staff (uncharged)",
+     "qty": 0.0038557933294775,
+     "perHour": false,
+     "ge": true,
+     "value": 13960483
+    },
+    {
+     "name": "Justiciar faceguard",
+     "qty": 0.0038557933294775,
+     "perHour": false,
+     "ge": true,
+     "value": 8673614
+    },
+    {
+     "name": "Justiciar chestguard",
+     "qty": 0.0038557933294775,
+     "perHour": false,
+     "ge": true,
+     "value": 9067000
+    },
+    {
+     "name": "Justiciar legguards",
+     "qty": 0.0038557933294775,
+     "perHour": false,
+     "ge": true,
+     "value": 8187269
+    },
+    {
+     "name": "Runite ore",
+     "qty": 6.3558,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Rune battleaxe",
+     "qty": 0.3852,
+     "perHour": false,
+     "ge": true,
+     "value": 24251
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.3852,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.3852,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.2889,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.2889,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.2889,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Mahogany seed",
+     "qty": 1.0593,
+     "perHour": false,
+     "ge": true,
+     "value": 88
+    },
+    {
+     "name": "Molten glass",
+     "qty": 21.186,
+     "perHour": false,
+     "ge": true,
+     "value": 128
+    },
+    {
+     "name": "Vial of blood",
+     "qty": 10.1115,
+     "perHour": false,
+     "ge": true,
+     "value": 7231
+    },
+    {
+     "name": "Death rune",
+     "qty": 52.965,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 52.965,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Swamp tar",
+     "qty": 52.965,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Potato cactus",
+     "qty": 5.2965,
+     "perHour": false,
+     "ge": true,
+     "value": 49
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 1.58895,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 13.7709,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Wine of Zamorak",
+     "qty": 5.2965,
+     "perHour": false,
+     "ge": true,
+     "value": 1081
+    },
+    {
+     "name": "Coal",
+     "qty": 52.965,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold ore",
+     "qty": 31.779,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 3.1779,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Grimy toadflax",
+     "qty": 3.90015,
+     "perHour": false,
+     "ge": true,
+     "value": 1809
+    },
+    {
+     "name": "Grimy irit leaf",
+     "qty": 3.5631,
+     "perHour": false,
+     "ge": true,
+     "value": 1262
+    },
+    {
+     "name": "Grimy avantoe",
+     "qty": 4.2372,
+     "perHour": false,
+     "ge": true,
+     "value": 1713
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 3.80385,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 2.5038,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 2.84085,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Grimy cadantine",
+     "qty": 5.2965,
+     "perHour": false,
+     "ge": true,
+     "value": 1729
+    },
+    {
+     "name": "Grimy lantadyme",
+     "qty": 2.74455,
+     "perHour": false,
+     "ge": true,
+     "value": 1058
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 2.1186,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    }
+   ]
+  }
+ ],
+ "drops": []
+}

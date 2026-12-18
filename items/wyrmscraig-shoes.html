@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Wyrmscraig shoes","item":"https://osrs.lol/items/wyrmscraig-shoes"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Wyrmscraig Shoes OSRS Price & Trends","url":"https://osrs.lol/items/wyrmscraig-shoes","description":"Wyrmscraig shoes OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. Soft leather shoes.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33878.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Wyrmscraig shoes worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Wyrmscraig shoes last traded at 867,556 GP (instant buy) and 26,975 GP (instant sell). Its average over the last 22 days was 39,531 GP."}},{"@type":"Question","name":"Is Wyrmscraig shoes worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 6,000 GP, but buying one costs 867,556 GP plus 145 GP for a nature rune, a loss of 861,701 GP. It becomes worth alching below 5,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="867556" data-target="sell">867,556 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="25000" data-target="buy">25,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="26975" data-target="buy">26,975 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">825,205 GP (3300.82%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">825,205 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">823,230 GP (3051.83%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">823,230 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">N/A</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Wyrmscraig shoes</h2>
             <p class="text-secondary italic mb-4">“Soft leather shoes.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Wyrmscraig shoes was trading on the Grand Exchange at 867,556 GP (high) and 25,000 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 825,205 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 861,694 GP after paying for the nature rune.</p>
+            <p class="mb-4">Wyrmscraig shoes is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Wyrmscraig shoes was trading on the Grand Exchange at 867,556 GP (high) and 26,975 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 823,230 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 861,701 GP after paying for the nature rune. By GP traded in the last 24 hours (about 447,266 GP), Wyrmscraig shoes ranks #1,765 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">33878</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Wyrmscraig shoes price history</h3>
+            <p class="mb-4">Over the last 22 days Wyrmscraig shoes rose sharply (+818%), from about 25,000 GP to 229,514 GP, trading between 12 GP and 434,028 GP with a 30-day average of 39,531 GP. In the past week it rose sharply (+1912517%). The Wiki's price data logged about 4 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Wyrmscraig shoes</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">25,000</td>
+                        <td class="col-high">434,028</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">12,832</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">9,209</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">8,042</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">12</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">8 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">12,223</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">6 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">13,590</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Wyrmscraig shoes worth in OSRS?</h4>
+                    <p class="text-secondary">Wyrmscraig shoes last traded at 867,556 GP (instant buy) and 26,975 GP (instant sell). Its average over the last 22 days was 39,531 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Wyrmscraig shoes worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 6,000 GP, but buying one costs 867,556 GP plus 145 GP for a nature rune, a loss of 861,701 GP. It becomes worth alching below 5,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/wyrmscraig-noble-skirt-yellow" class="text-accent hover:underline">Wyrmscraig noble skirt (yellow)</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

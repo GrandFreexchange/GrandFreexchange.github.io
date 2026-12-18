@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Berserker necklace","item":"https://osrs.lol/items/berserker-necklace"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Berserker Necklace OSRS Price & Trends","url":"https://osrs.lol/items/berserker-necklace","description":"Berserker necklace OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. Makes obsidian weapons even stronger!","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11128.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Berserker necklace worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Berserker necklace last traded at 2,226,372 GP (instant buy) and 2,180,308 GP (instant sell). Its average over the last 30 days was 2,101,501 GP."}},{"@type":"Question","name":"What is the GE buy limit for Berserker necklace?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Berserker necklace every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 152,621,560 GP."}},{"@type":"Question","name":"Is Berserker necklace worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 121,200 GP, but buying one costs 2,226,372 GP plus 145 GP for a nature rune, a loss of 2,105,317 GP. It becomes worth alching below 121,055 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Berserker necklace</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2206769" data-target="sell">2,206,769 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2165537" data-target="buy">2,165,537 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2226372" data-target="sell">2,226,372 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2180308" data-target="buy">2,180,308 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-2,903 GP (-0.13%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2,903 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,537 GP (0.07%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,537 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">60</span>
+                    <span class="font-bold text-primary">47</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Berserker necklace</h2>
             <p class="text-secondary italic mb-4">“Makes obsidian weapons even stronger!”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Berserker necklace was trading on the Grand Exchange at 2,206,769 GP (high) and 2,165,537 GP (low), with 60 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,085,707 GP after paying for the nature rune.</p>
+            <p class="mb-4">Berserker necklace is a members-only neck-slot item with no level requirement to equip. It was added to the game on 30 April 2007 and weighs 0.01 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Berserker necklace was trading on the Grand Exchange at 2,226,372 GP (high) and 2,180,308 GP (low), with 47 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,537 GP per item, or 107,590 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 2,105,317 GP after paying for the nature rune. By GP traded in the last 24 hours (about 103,556,980 GP), Berserker necklace ranks #328 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">30 April 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.01 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11128</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Berserker necklace price history</h3>
+            <p class="mb-4">Over the last 30 days Berserker necklace rose (+16%), from about 1,894,719 GP to 2,200,271 GP, trading between 1,868,668 GP and 2,285,383 GP with a 30-day average of 2,101,501 GP. In the past week it held steady (+0.7%). The Wiki's price data logged about 453 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Berserker necklace</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,171,343</td>
+                        <td class="col-high">2,229,199</td>
+                        <td class="col-volume">394</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,210,393</td>
+                        <td class="col-high">2,274,200</td>
+                        <td class="col-volume">449</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,157,287</td>
+                        <td class="col-high">2,217,070</td>
+                        <td class="col-volume">405</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,171,275</td>
+                        <td class="col-high">2,222,907</td>
+                        <td class="col-volume">420</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,124,739</td>
+                        <td class="col-high">2,178,718</td>
+                        <td class="col-volume">468</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,128,104</td>
+                        <td class="col-high">2,187,882</td>
+                        <td class="col-volume">478</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,156,251</td>
+                        <td class="col-high">2,214,487</td>
+                        <td class="col-volume">454</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-loss">-20</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-20</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-loss">-20</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-20</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-20</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+3</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Berserker necklace worth in OSRS?</h4>
+                    <p class="text-secondary">Berserker necklace last traded at 2,226,372 GP (instant buy) and 2,180,308 GP (instant sell). Its average over the last 30 days was 2,101,501 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Berserker necklace?</h4>
+                    <p class="text-secondary">You can buy 70 Berserker necklace every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 152,621,560 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Berserker necklace worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 121,200 GP, but buying one costs 2,226,372 GP plus 145 GP for a nature rune, a loss of 2,105,317 GP. It becomes worth alching below 121,055 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/berserker-icon" class="text-accent hover:underline">Berserker icon</a></li>
@@ -876,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

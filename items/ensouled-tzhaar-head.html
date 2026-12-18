@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ensouled tzhaar head","item":"https://osrs.lol/items/ensouled-tzhaar-head"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ensouled Tzhaar Head OSRS Price & Trends","url":"https://osrs.lol/items/ensouled-tzhaar-head","description":"Ensouled tzhaar head OSRS GE price: live high and low prices, margin after tax, buy limit (3,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13499.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ensouled tzhaar head worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ensouled tzhaar head last traded at 2,223 GP (instant buy) and 430 GP (instant sell). Its average over the last 30 days was 2,505 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ensouled tzhaar head?","acceptedAnswer":{"@type":"Answer","text":"You can buy 3,000 Ensouled tzhaar head every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,290,000 GP."}},{"@type":"Question","name":"Is Ensouled tzhaar head worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 304 GP, but buying one costs 2,223 GP plus 145 GP for a nature rune, a loss of 2,064 GP. It becomes worth alching below 159 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">11</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ensouled tzhaar head</h2>
             <p class="text-secondary italic mb-4">“The creature&#39;s soul is still in here. I could reanimate it with Expert Reanimation.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ensouled tzhaar head was trading on the Grand Exchange at 2,223 GP (high) and 430 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,749 GP per item, or 5,247,000 GP for a full buy limit of 3,000. Buying one at the high price and casting High Level Alchemy on it lost 2,057 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ensouled tzhaar head is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 7 January 2016 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Ensouled tzhaar head was trading on the Grand Exchange at 2,223 GP (high) and 430 GP (low), with 11 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,749 GP per item, or 5,247,000 GP for a full buy limit of 3,000. Buying one at the high price and casting High Level Alchemy on it lost 2,064 GP after paying for the nature rune. By GP traded in the last 24 hours (about 14,592 GP), Ensouled tzhaar head ranks #2,883 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 January 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13499</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ensouled tzhaar head price history</h3>
+            <p class="mb-4">Over the last 30 days Ensouled tzhaar head rose (+20%), from about 1,903 GP to 2,290 GP, trading between 763 GP and 5,000 GP with a 30-day average of 2,505 GP. In the past week it fell (-24%). The Wiki's price data logged about 512 traded a day. The price has swung by 85% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ensouled tzhaar head</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,190</td>
+                        <td class="col-high">2,389</td>
+                        <td class="col-volume">282</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,977</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">550</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">3,298</td>
+                        <td class="col-high">2,958</td>
+                        <td class="col-volume">351</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">3,017</td>
+                        <td class="col-high">3,021</td>
+                        <td class="col-volume">213</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">3,080</td>
+                        <td class="col-high">3,043</td>
+                        <td class="col-volume">664</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,031</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">933</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,008</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">289</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ensouled tzhaar head worth in OSRS?</h4>
+                    <p class="text-secondary">Ensouled tzhaar head last traded at 2,223 GP (instant buy) and 430 GP (instant sell). Its average over the last 30 days was 2,505 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ensouled tzhaar head?</h4>
+                    <p class="text-secondary">You can buy 3,000 Ensouled tzhaar head every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,290,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ensouled tzhaar head worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 304 GP, but buying one costs 2,223 GP plus 145 GP for a nature rune, a loss of 2,064 GP. It becomes worth alching below 159 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ensouled-troll-head" class="text-accent hover:underline">Ensouled troll head</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

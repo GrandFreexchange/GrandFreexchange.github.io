@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Kitchen table (flatpack)","item":"https://osrs.lol/items/kitchen-table-flatpack"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Kitchen Table (flatpack) OSRS Price & Trends","url":"https://osrs.lol/items/kitchen-table-flatpack","description":"Kitchen table (flatpack) OSRS GE price: live high and low prices, margin after tax, buy limit (500) and high alch value. How does it all fit in there?","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/8528.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Kitchen table (flatpack) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Kitchen table (flatpack) last traded at 5 GP (instant buy) and 3 GP (instant sell). Its average over the last 11 days was 87 GP."}},{"@type":"Question","name":"What is the GE buy limit for Kitchen table (flatpack)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 500 Kitchen table (flatpack) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,500 GP."}},{"@type":"Question","name":"Is Kitchen table (flatpack) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 6 GP, but buying one costs 5 GP plus 145 GP for a nature rune, a loss of 144 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Kitchen table (flatpack)</h2>
             <p class="text-secondary italic mb-4">“How does it all fit in there?”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Kitchen table (flatpack) was trading on the Grand Exchange at 5 GP (high) and 3 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2 GP per item, or 1,000 GP for a full buy limit of 500. Buying one at the high price and casting High Level Alchemy on it lost 137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Kitchen table (flatpack) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 31 May 2006 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Kitchen table (flatpack) was trading on the Grand Exchange at 5 GP (high) and 3 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2 GP per item, or 1,000 GP for a full buy limit of 500. Buying one at the high price and casting High Level Alchemy on it lost 144 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">31 May 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">8528</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Kitchen table (flatpack) price history</h3>
+            <p class="mb-4">Over the last 11 days Kitchen table (flatpack) fell sharply (-67%), from about 15 GP to 5 GP, trading between 3 GP and 885 GP with a 30-day average of 87 GP. In the past week it rose sharply (+67%). The Wiki's price data logged about 7 traded a day. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Kitchen table (flatpack)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">5</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">3</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">8 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">4</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">5</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">27 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">5</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">24 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">5</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Kitchen table (flatpack) worth in OSRS?</h4>
+                    <p class="text-secondary">Kitchen table (flatpack) last traded at 5 GP (instant buy) and 3 GP (instant sell). Its average over the last 11 days was 87 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Kitchen table (flatpack)?</h4>
+                    <p class="text-secondary">You can buy 500 Kitchen table (flatpack) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,500 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Kitchen table (flatpack) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 6 GP, but buying one costs 5 GP plus 145 GP for a nature rune, a loss of 144 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/kitchen-knife" class="text-accent hover:underline">Kitchen knife</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Gourmet impling jar","item":"https://osrs.lol/items/gourmet-impling-jar"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Gourmet Impling Jar OSRS Price & Trends","url":"https://osrs.lol/items/gourmet-impling-jar","description":"Gourmet impling jar OSRS GE price: live high and low prices, margin after tax, buy limit (18,000) and high alch value. A gourmet impling in a jar.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11242.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Gourmet impling jar worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Gourmet impling jar last traded at 5,107 GP (instant buy) and 4,950 GP (instant sell). Its average over the last 30 days was 5,015 GP."}},{"@type":"Question","name":"What is the GE buy limit for Gourmet impling jar?","acceptedAnswer":{"@type":"Answer","text":"You can buy 18,000 Gourmet impling jar every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 89,100,000 GP."}},{"@type":"Question","name":"Is Gourmet impling jar worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30 GP, but buying one costs 5,107 GP plus 145 GP for a nature rune, a loss of 5,222 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Gourmet impling jar</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5000" data-target="sell">5,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4900" data-target="buy">4,900 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5107" data-target="sell">5,107 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4950" data-target="buy">4,950 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">0 GP (0.00%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">0 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">55 GP (1.11%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">55 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">17,681</span>
+                    <span class="font-bold text-primary">12,475</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Gourmet impling jar</h2>
             <p class="text-secondary italic mb-4">“A gourmet impling in a jar.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Gourmet impling jar was trading on the Grand Exchange at 5,000 GP (high) and 4,900 GP (low), with 17,681 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 5,108 GP after paying for the nature rune.</p>
+            <p class="mb-4">Gourmet impling jar is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 June 2007 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 13:04 UTC, Gourmet impling jar was trading on the Grand Exchange at 5,107 GP (high) and 4,950 GP (low), with 12,475 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 55 GP per item, or 990,000 GP for a full buy limit of 18,000. Buying one at the high price and casting High Level Alchemy on it lost 5,222 GP after paying for the nature rune. By GP traded in the last 24 hours (about 62,730,538 GP), Gourmet impling jar ranks #413 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 June 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11242</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Gourmet impling jar price history</h3>
+            <p class="mb-4">Over the last 30 days Gourmet impling jar rose slightly (+6.9%), from about 4,562 GP to 4,875 GP, trading between 4,388 GP and 5,927 GP with a 30-day average of 5,015 GP. In the past week it fell slightly (-3.7%). The Wiki's price data logged about 194,269 traded a day.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Gourmet impling jar</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">4,834</td>
+                        <td class="col-high">4,916</td>
+                        <td class="col-volume">171,782</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">4,843</td>
+                        <td class="col-high">4,913</td>
+                        <td class="col-volume">223,349</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,884</td>
+                        <td class="col-high">5,046</td>
+                        <td class="col-volume">212,502</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,935</td>
+                        <td class="col-high">5,042</td>
+                        <td class="col-volume">179,873</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">5,048</td>
+                        <td class="col-high">5,214</td>
+                        <td class="col-volume">209,489</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">5,091</td>
+                        <td class="col-high">5,211</td>
+                        <td class="col-volume">204,395</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">5,001</td>
+                        <td class="col-high">5,122</td>
+                        <td class="col-volume">154,526</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Gourmet impling jar worth in OSRS?</h4>
+                    <p class="text-secondary">Gourmet impling jar last traded at 5,107 GP (instant buy) and 4,950 GP (instant sell). Its average over the last 30 days was 5,015 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Gourmet impling jar?</h4>
+                    <p class="text-secondary">You can buy 18,000 Gourmet impling jar every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 89,100,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Gourmet impling jar worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30 GP, but buying one costs 5,107 GP plus 145 GP for a nature rune, a loss of 5,222 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/essence-impling-jar" class="text-accent hover:underline">Essence impling jar</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>
