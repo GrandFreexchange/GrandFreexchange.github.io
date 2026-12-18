@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 const { buildBossPages, bossPagePaths } = require('./build-boss-loot.js');
+const itemContent = require('./item-content');
 
 // Read the dashboard template
 const dashboardTemplatePath = path.join(__dirname, 'dev.html');
@@ -270,12 +271,15 @@ function renderItemDetails(item, latestPrice, volume, context) {
         summary = `The OSRS Wiki has no recent Grand Exchange trades recorded for ${name}, so there is no current margin. The tool above shows any trades as soon as they happen.`;
     }
 
+    const extras = itemContent.itemExtras(item, latestPrice, context);
+
     const facts = [
         ['Buy limit', item.limit ? `${item.limit.toLocaleString('en-US')} every 4 hours` : 'Unknown'],
         ['High alch', item.highalch ? formatGp(item.highalch) : 'N/A'],
         ['Low alch', item.lowalch ? formatGp(item.lowalch) : 'N/A'],
         ['Store value', item.value ? formatGp(item.value) : 'N/A'],
         ['Members', item.members ? 'Yes' : 'No'],
+        ...extras.facts,
         ['Item ID', item.id]
     ].map(([label, value]) => `
                 <div>
@@ -309,15 +313,16 @@ ${related.map(other => `                <li><a href="/items/${nameToSlug(other.n
                 ${next ? `<a href="/items/${nameToSlug(next.name)}" rel="next" class="text-accent hover:underline">${escapeHtml(next.name)} →</a>` : '<span></span>'}
             </nav>`;
 
-    return `
+    return { faqSchema: extras.faqSchema, html: `
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About ${name}</h2>
             ${item.examine ? `<p class="text-secondary italic mb-4">“${escapeHtml(item.examine)}”</p>` : ''}
-            <p class="mb-4">${summary}</p>
+            <p class="mb-4">${extras.intro}</p>
+            <p class="mb-4">${summary}${extras.rank ? ` ${extras.rank}` : ''}</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">${facts}
-            </dl>${guideLink}${bossLinks}${relatedList}${browse}
+            </dl>${extras.sections}${guideLink}${bossLinks}${relatedList}${browse}
         </section>
-`;
+` };
 }
 
 // Generate HTML template for item page
@@ -421,7 +426,8 @@ function generateItemHTML(item, latestPrice, volume, context) {
 
     // 7. Visible item facts, related items and previous/next links below the dashboard
     const details = renderItemDetails(item, latestPrice, volume, context);
-    html = replaceOnce(html, '<!-- item-page:details -->', details, 'details marker');
+    html = replaceOnce(html, '<!-- item-page:details -->', details.html, 'details marker');
+    if (details.faqSchema) html = replaceOnce(html, '</head>', `    <script type="application/ld+json">${inlineJSON(details.faqSchema)}</script>\n</head>`, '</head>');
 
     return html;
 }
@@ -490,12 +496,23 @@ async function build() {
         const volumesResponse = await fetchJSON('https://prices.runescape.wiki/api/v1/osrs/volumes');
         const volumes = volumesResponse.data;
 
+        // Extra per-item content: 30 days of daily prices (one bulk request per day), item facts and versions
+        console.log('📈 Fetching 30 days of daily prices...');
+        const history = await itemContent.fetchDailyHistory(fetchJSON);
+        const variationGroups = await itemContent.loadVariationGroups(fetchJSON);
+
         const now = new Date();
         const context = {
             today: now.toISOString().split('T')[0],
             snapshotTime: now.toISOString().replace('T', ' ').slice(0, 16),
             natureRunePrice: latest[561] ? latest[561].high : 0,
-            index: buildItemIndex(mapping)
+            index: buildItemIndex(mapping),
+            latest,
+            volumes,
+            history,
+            itemInfo: itemContent.loadItemInfo(),
+            variations: itemContent.variationIndex(variationGroups, new Map(mapping.map(item => [item.id, item])), nameToSlug),
+            ranks: itemContent.marketRanks(mapping, latest, volumes)
         };
 
         // Boss loot pages under /bosses/, priced with the same snapshot. Item pages link to them.

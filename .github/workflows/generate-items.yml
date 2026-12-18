@@ -9,6 +9,9 @@ on:
       - 'build.js'
       - 'build-boss-loot.js'
       - 'data/boss-loot/**'
+      - 'item-content.js'
+      - 'data/item-info.json'
+      - 'data/item-variations.json'
       - 'package.json'
       - '.github/workflows/generate-items.yml'
   schedule:
