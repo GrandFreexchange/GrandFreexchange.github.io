@@ -1,0 +1,893 @@
+{
+ "page": "Phantom Muspah",
+ "fetched": "2026-12-18",
+ "source": "https://oldschool.runescape.wiki/w/Phantom_Muspah",
+ "combat": 741,
+ "hitpoints": 850,
+ "slayer": null,
+ "unpriced": [],
+ "drops": [
+  {
+   "item": "Ancient essence",
+   "quantity": "540–599",
+   "low": 540,
+   "high": 599,
+   "rarity": "60/100",
+   "rate": 0.6,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient essence",
+   "quantity": "885–995",
+   "low": 885,
+   "high": 995,
+   "rarity": "23/100",
+   "rate": 0.23,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient essence",
+   "quantity": "1970–2060",
+   "low": 1970,
+   "high": 2060,
+   "rarity": "10/100",
+   "rate": 0.1,
+   "rolls": 1
+  },
+  {
+   "item": "Frozen cache",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "4/100",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient icon",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "2/100",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Venator shard",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "quantity": "4–6",
+   "low": 4,
+   "high": 6,
+   "rarity": "1/9",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Summer pie",
+   "quantity": "4–6",
+   "low": 4,
+   "high": 6,
+   "rarity": "1/9",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient brew(3)",
+   "quantity": "1–2",
+   "low": 1,
+   "high": 2,
+   "rarity": "1/9",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Ranging potion(3)",
+   "quantity": "1–3",
+   "low": 1,
+   "high": 3,
+   "rarity": "1/9",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(3)",
+   "quantity": "2–3",
+   "low": 2,
+   "high": 3,
+   "rarity": "1/9",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(3)",
+   "quantity": "2–3",
+   "low": 2,
+   "high": 3,
+   "rarity": "1/9",
+   "rate": 0.1111111111111111,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "quantity": "3 (noted)",
+   "low": 3,
+   "high": 3,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon plateskirt",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Rune platelegs",
+   "quantity": "3 (noted)",
+   "low": 3,
+   "high": 3,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Black d'hide body",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon platelegs",
+   "quantity": "2",
+   "low": 2,
+   "high": 2,
+   "rarity": "4/235",
+   "rate": 0.01702127659574468,
+   "rolls": 2
+  },
+  {
+   "item": "Rune shortsword",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/235",
+   "rate": 0.00425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Law rune",
+   "quantity": "146",
+   "low": 146,
+   "high": 146,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Soul rune",
+   "quantity": "380",
+   "low": 380,
+   "high": 380,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "quantity": "428",
+   "low": 428,
+   "high": 428,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Smoke rune",
+   "quantity": "314",
+   "low": 314,
+   "high": 314,
+   "rarity": "15/235",
+   "rate": 0.06382978723404255,
+   "rolls": 2
+  },
+  {
+   "item": "Chaos rune",
+   "quantity": "480",
+   "low": 480,
+   "high": 480,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Fire rune",
+   "quantity": "1964",
+   "low": 1964,
+   "high": 1964,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Steel cannonball",
+   "quantity": "670",
+   "low": 670,
+   "high": 670,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy toadflax",
+   "quantity": "40 (noted)",
+   "low": 40,
+   "high": 40,
+   "rarity": "3/235",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy kwuarm",
+   "quantity": "6 (noted)",
+   "low": 6,
+   "high": 6,
+   "rarity": "5/752",
+   "rate": 0.006648936170212766,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy dwarf weed",
+   "quantity": "6 (noted)",
+   "low": 6,
+   "high": 6,
+   "rarity": "4/752",
+   "rate": 0.005319148936170213,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy cadantine",
+   "quantity": "6 (noted)",
+   "low": 6,
+   "high": 6,
+   "rarity": "4/752",
+   "rate": 0.005319148936170213,
+   "rolls": 2
+  },
+  {
+   "item": "Grimy lantadyme",
+   "quantity": "6 (noted)",
+   "low": 6,
+   "high": 6,
+   "rarity": "3/752",
+   "rate": 0.003989361702127659,
+   "rolls": 2
+  },
+  {
+   "item": "Yew seed",
+   "quantity": "2",
+   "low": 2,
+   "high": 2,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Torstol seed",
+   "quantity": "2",
+   "low": 2,
+   "high": 2,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Palm tree seed",
+   "quantity": "2",
+   "low": 2,
+   "high": 2,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Ranarr seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Snapdragon seed",
+   "quantity": "5",
+   "low": 5,
+   "high": 5,
+   "rarity": "4/235",
+   "rate": 0.01702127659574468,
+   "rolls": 2
+  },
+  {
+   "item": "Ranarr seed",
+   "quantity": "5",
+   "low": 5,
+   "high": 5,
+   "rarity": "3/235",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Spirit seed",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "2/235",
+   "rate": 0.00851063829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Ranarr seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/391.7",
+   "rate": 0.002552974214960429,
+   "rolls": 2
+  },
+  {
+   "item": "Snapdragon seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/419.6",
+   "rate": 0.002383222116301239,
+   "rolls": 2
+  },
+  {
+   "item": "Torstol seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/534.1",
+   "rate": 0.0018723085564501028,
+   "rolls": 2
+  },
+  {
+   "item": "Watermelon seed",
+   "quantity": "49",
+   "low": 49,
+   "high": 49,
+   "rarity": "1/559.5",
+   "rate": 0.0017873100983020554,
+   "rolls": 2
+  },
+  {
+   "item": "Willow seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/587.5",
+   "rate": 0.001702127659574468,
+   "rolls": 2
+  },
+  {
+   "item": "Mahogany seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/652.8",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Maple seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/652.8",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Teak seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/652.8",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Yew seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/652.8",
+   "rate": 0.0015318627450980394,
+   "rolls": 2
+  },
+  {
+   "item": "Papaya tree seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/839.3",
+   "rate": 0.0011914690813773384,
+   "rolls": 2
+  },
+  {
+   "item": "Magic seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/1,068.2",
+   "rate": 0.0009361542782250514,
+   "rolls": 2
+  },
+  {
+   "item": "Palm tree seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/1,175",
+   "rate": 0.000851063829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Spirit seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/1,468.8",
+   "rate": 0.0006808278867102397,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonfruit tree seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/1,958.3",
+   "rate": 0.0005106469897359955,
+   "rolls": 2
+  },
+  {
+   "item": "Celastrus seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/2,937.5",
+   "rate": 0.00034042553191489364,
+   "rolls": 2
+  },
+  {
+   "item": "Redwood tree seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "1/2,937.5",
+   "rate": 0.00034042553191489364,
+   "rolls": 2
+  },
+  {
+   "item": "Adamantite ore",
+   "quantity": "22 (noted)",
+   "low": 22,
+   "high": 22,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Gold ore",
+   "quantity": "180 (noted)",
+   "low": 180,
+   "high": 180,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Teak plank",
+   "quantity": "22 (noted)",
+   "low": 22,
+   "high": 22,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Molten glass",
+   "quantity": "89 (noted)",
+   "low": 89,
+   "high": 89,
+   "rarity": "15/235",
+   "rate": 0.06382978723404255,
+   "rolls": 2
+  },
+  {
+   "item": "Pure essence",
+   "quantity": "2314 (noted)",
+   "low": 2314,
+   "high": 2314,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Coal",
+   "quantity": "163 (noted)",
+   "low": 163,
+   "high": 163,
+   "rarity": "5/235",
+   "rate": 0.02127659574468085,
+   "rolls": 2
+  },
+  {
+   "item": "Runite ore",
+   "quantity": "18 (noted)",
+   "low": 18,
+   "high": 18,
+   "rarity": "3/235",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Silver ore",
+   "quantity": "101 (noted)",
+   "low": 101,
+   "high": 101,
+   "rarity": "2/235",
+   "rate": 0.00851063829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Water orb",
+   "quantity": "21 (noted)",
+   "low": 21,
+   "high": 21,
+   "rarity": "15/235",
+   "rate": 0.06382978723404255,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon bolts (unf)",
+   "quantity": "89",
+   "low": 89,
+   "high": 89,
+   "rarity": "10/235",
+   "rate": 0.0425531914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Limpwurt root",
+   "quantity": "21 (noted)",
+   "low": 21,
+   "high": 21,
+   "rarity": "3/235",
+   "rate": 0.01276595744680851,
+   "rolls": 2
+  },
+  {
+   "item": "Raw shark",
+   "quantity": "28 (noted)",
+   "low": 28,
+   "high": 28,
+   "rarity": "3.75/235",
+   "rate": 0.015957446808510637,
+   "rolls": 2
+  },
+  {
+   "item": "Shark lure",
+   "quantity": "56",
+   "low": 56,
+   "high": 56,
+   "rarity": "3.75/235",
+   "rate": 0.015957446808510637,
+   "rolls": 2
+  },
+  {
+   "item": "Manta ray",
+   "quantity": "28 (noted)",
+   "low": 28,
+   "high": 28,
+   "rarity": "2.5/235",
+   "rate": 0.010638297872340425,
+   "rolls": 2
+  },
+  {
+   "item": "Coins",
+   "quantity": "3000",
+   "low": 3000,
+   "high": 3000,
+   "rarity": "1/286.48",
+   "rate": 0.0034906450712091593,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut sapphire",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,203.2",
+   "rate": 0.0008311170212765958,
+   "rolls": 2
+  },
+  {
+   "item": "Loop half of key",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/298.47",
+   "rate": 0.0033504204777699597,
+   "rolls": 2
+  },
+  {
+   "item": "Tooth half of key",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/298.47",
+   "rate": 0.0033504204777699597,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut emerald",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,406.4",
+   "rate": 0.0004155585106382979,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut ruby",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/4,812.8",
+   "rate": 0.00020777925531914894,
+   "rolls": 2
+  },
+  {
+   "item": "Runite bar",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,203.2",
+   "rate": 0.0008311170212765958,
+   "rolls": 2
+  },
+  {
+   "item": "Nature rune",
+   "quantity": "67",
+   "low": 67,
+   "high": 67,
+   "rarity": "1/2,005.33",
+   "rate": 0.0004986710416739389,
+   "rolls": 2
+  },
+  {
+   "item": "Rune 2h sword",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,005.33",
+   "rate": 0.0004986710416739389,
+   "rolls": 2
+  },
+  {
+   "item": "Rune battleaxe",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,005.33",
+   "rate": 0.0004986710416739389,
+   "rolls": 2
+  },
+  {
+   "item": "Law rune",
+   "quantity": "45",
+   "low": 45,
+   "high": 45,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "quantity": "45",
+   "low": 45,
+   "high": 45,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Steel arrow",
+   "quantity": "150",
+   "low": 150,
+   "high": 150,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Rune arrow",
+   "quantity": "42",
+   "low": 42,
+   "high": 42,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Adamant javelin",
+   "quantity": "20",
+   "low": 20,
+   "high": 20,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Rune sq shield",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Dragonstone",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Silver ore",
+   "quantity": "100 (noted)",
+   "low": 100,
+   "high": 100,
+   "rarity": "1/3,008",
+   "rate": 0.0003324468085106383,
+   "rolls": 2
+  },
+  {
+   "item": "Nature talisman",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/12,834.13",
+   "rate": 0.00007791724098166373,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut diamond",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/19,251.2",
+   "rate": 0.000051944813829787234,
+   "rolls": 2
+  },
+  {
+   "item": "Rune kiteshield",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/6,016",
+   "rate": 0.00016622340425531914,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon med helm",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/6,016",
+   "rate": 0.00016622340425531914,
+   "rolls": 2
+  },
+  {
+   "item": "Rune spear",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/6,350.91",
+   "rate": 0.00015745775014919123,
+   "rolls": 2
+  },
+  {
+   "item": "Rune javelin",
+   "quantity": "5",
+   "low": 5,
+   "high": 5,
+   "rarity": "1/38,502.4",
+   "rate": 0.000025972406914893617,
+   "rolls": 2
+  },
+  {
+   "item": "Shield left half",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/12,701.82",
+   "rate": 0.00007872887507459561,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon spear",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/16,935.76",
+   "rate": 0.00005904665630594671,
+   "rolls": 2
+  },
+  {
+   "item": "Brimstone key",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/50",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/30",
+   "rate": 0.03333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/45",
+   "rate": 0.022222222222222223,
+   "rolls": 1
+  },
+  {
+   "item": "Charged ice",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "Always",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Muphin",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,500",
+   "rate": 0.0004,
+   "rolls": 1
+  }
+ ]
+}
