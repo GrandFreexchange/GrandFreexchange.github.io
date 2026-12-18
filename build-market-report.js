@@ -34,9 +34,9 @@ const NATURE_RUNE = 561;
 
 // Which items count as "actively traded" for the risers and fallers. Both weeks need all of these,
 // so a handful of odd trades on a quiet item can't put it at the top of the list.
-const MIN_WEEK_VOLUME = 25;          // items traded in the week
-const MIN_WEEK_VALUE = 20_000_000;   // GP traded in the week (average price x volume)
-const MIN_DAYS_TRADED = 4;           // days of the week with at least one trade
+const MIN_WEEK_VOLUME = 100;         // items traded in the week
+const MIN_WEEK_VALUE = 25_000_000;   // GP traded in the week (average price x volume)
+const MIN_DAYS_TRADED = 5;           // days of the week with at least one trade
 const MIN_PRICE = 20;                // GP
 const LIST_SIZE = 10;
 
@@ -196,6 +196,7 @@ async function dayData(dayStart) {
     try {
         const res = await getJSON(`${API}/24h?timestamp=${dayStart}`);
         if (res && res.timestamp === dayStart && res.data && Object.keys(res.data).length > 0) data = res.data;
+        else if (!FIXTURES) console.warn(`⚠️ Daily data for ${isoDate(dayStart)} came back for ${res && res.timestamp}, adding up the hours instead`);
     } catch (err) {
         console.warn(`⚠️ Daily data for ${isoDate(dayStart)} failed (${err.message}), trying hourly`);
     }
@@ -233,6 +234,13 @@ function dayPoint(x) {
     return { price, value, volume };
 }
 
+const median = list => {
+    if (!list.length) return 0;
+    const s = [...list].sort((a, b) => a - b);
+    const mid = Math.floor(s.length / 2);
+    return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
+};
+
 // Seven days of trading per item: average price over the week (weighted by trades), volume, GP traded,
 // days with a trade, and each day's average price
 async function weekStats(weekStart) {
@@ -243,14 +251,22 @@ async function weekStats(weekStart) {
         for (const [id, x] of Object.entries(data)) {
             const p = dayPoint(x);
             let s = stats.get(id);
-            if (!s) stats.set(id, s = { value: 0, volume: 0, daysTraded: 0, daily: Array(7).fill(null) });
+            if (!s) stats.set(id, s = { value: 0, volume: 0, daysTraded: 0, daily: Array(7).fill(null), dailyVolume: Array(7).fill(0) });
             s.value += p.value;
             s.volume += p.volume;
             if (p.volume) s.daysTraded++;
             s.daily[i] = p.price;
+            s.dailyVolume[i] = p.volume;
         }
     });
-    for (const s of stats.values()) s.price = s.volume ? s.value / s.volume : null;
+    // The week's price is the median of its daily averages, so one day of odd trades can't drag it far.
+    // Days with only a sliver of the week's trades don't count (a single odd sale on a quiet day).
+    for (const s of stats.values()) {
+        const floor = Math.max(1, s.volume * 0.03);
+        s.daily = s.daily.map((price, i) => (price && s.dailyVolume[i] >= floor ? price : null));
+        const days = s.daily.filter(Boolean);
+        s.price = days.length ? median(days) : s.volume ? s.value / s.volume : null;
+    }
     return stats;
 }
 
@@ -287,13 +303,6 @@ async function weekNews(weekStart) {
 
 // ---------- Building one week's data ----------
 
-const median = list => {
-    if (!list.length) return 0;
-    const s = [...list].sort((a, b) => a - b);
-    const mid = Math.floor(s.length / 2);
-    return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
-};
-
 function eligible(s) {
     return s && s.price >= MIN_PRICE && s.volume >= MIN_WEEK_VOLUME && s.value >= MIN_WEEK_VALUE && s.daysTraded >= MIN_DAYS_TRADED;
 }
@@ -310,9 +319,9 @@ function autoNotes(row, ctx) {
         const beyond = past.filter(x => (up ? x.price >= row.price : x.price <= row.price));
         const last = beyond.length ? beyond[beyond.length - 1].t : null;
         const covered = ctx.weekStart - past[0].t;
-        if (!last && covered >= 330 * DAY) notes.push(`${up ? 'Highest' : 'Lowest'} weekly average in at least a year.`);
+        if (!last && covered >= 330 * DAY) notes.push(`${up ? 'Highest' : 'Lowest'} price in at least a year.`);
         else if (!last && covered >= 60 * DAY) notes.push(`${up ? 'Highest' : 'Lowest'} price since the Wiki's records for it began in ${monthYear(past[0].t)}.`);
-        else if (last && ctx.weekStart - last >= 60 * DAY) notes.push(`${up ? 'Highest' : 'Lowest'} weekly average since ${monthYear(last)}.`);
+        else if (last && ctx.weekStart - last >= 60 * DAY) notes.push(`${up ? 'Highest' : 'Lowest'} price since ${monthYear(last)}.`);
     }
 
     // Was it one big day or a steady slide?
@@ -404,10 +413,15 @@ async function buildWeek(weekStart) {
     const surges = active.filter(r => r.prevVolume && r.volume / r.prevVolume >= 2.5 && r.value >= 50_000_000)
         .sort((a, b) => b.volume / b.prevVolume - a.volume / a.prevVolume).slice(0, 8);
     const mostTraded = ids.filter(id => thisWeek.get(id).value > 0).map(row).sort((a, b) => b.value - a.value).slice(0, LIST_SIZE);
-    // Traded at least 20 times this week after three weeks with no trades at all: new to the GE
+    // New to the GE: traded at least 20 times this week after three weeks with no trades at all, and
+    // numbered like a new item (new items get the highest item IDs; this skips old items that just woke up)
+    let newestOldId = 0;
+    for (const w of [lastWeek, weekBefore, threeAgo]) {
+        for (const [id, s] of w) if (s.volume && Number(id) > newestOldId) newestOldId = Number(id);
+    }
     const newItems = ids.filter(id => {
         const s = thisWeek.get(id);
-        return s.volume >= 20 && s.price && [lastWeek, weekBefore, threeAgo].every(w => !w.get(id) || !w.get(id).volume);
+        return Number(id) > newestOldId - 100 && s.volume >= 20 && s.price && [lastWeek, weekBefore, threeAgo].every(w => !w.get(id) || !w.get(id).volume);
     }).map(row).sort((a, b) => b.value - a.value).slice(0, 12);
 
     // Notes and small charts for the movers
@@ -702,7 +716,7 @@ ${r.news.map(n => `                    <li><time datetime="${n.date}">${escapeHt
             <section class="card report-section" aria-labelledby="method">
                 <h2 id="method" class="report-h2">How this report works</h2>
                 <div class="report-method">
-                    <p>Prices are weekly averages from the <a href="https://prices.runescape.wiki/" class="link">OSRS Wiki</a>'s real-time Grand Exchange data, Monday 00:00 to Sunday 23:59 UTC, weighted by how many of each item traded. Comparing averages rather than single trades means one odd sale can't top the list.</p>
+                    <p>Prices come from the <a href="https://prices.runescape.wiki/" class="link">OSRS Wiki</a>'s real-time Grand Exchange data, Monday 00:00 to Sunday 23:59 UTC. Each item's price for the week is the middle (median) of its seven daily average prices, so one odd sale or one strange day can't put it at the top of the list.</p>
                     <p>An item only counts for the risers and fallers if, in both weeks, it traded on at least ${MIN_DAYS_TRADED} days, at least ${MIN_WEEK_VOLUME} times, and for at least ${gp(MIN_WEEK_VALUE)} GP in total. The notes under each item are worked out from its price history: how long since the price was this high or low, which day the move happened, and how volume changed. They describe what happened, not why.</p>
                     <p>Volumes count the trades the Wiki records, which are a large sample of the Grand Exchange rather than every trade. For live prices and charts, open any item, or use the <a href="/" class="link">flipping tool</a>.</p>
                 </div>
@@ -779,7 +793,7 @@ ${weekNav}
 
 const FAQ = [
     ['What is the OSRS GE market report?', 'A weekly round-up of the Old School RuneScape Grand Exchange: the items whose prices rose and fell the most, the most expensive items, volume spikes, the most traded items and anything new on the GE. A new report comes out every Monday for the week before.'],
-    ['Where do the prices come from?', 'From the OSRS Wiki\'s real-time prices, which record trades made by players using RuneLite. The report compares weekly averages weighted by volume, Monday to Sunday UTC.'],
+    ['Where do the prices come from?', 'From the OSRS Wiki\'s real-time prices, which record Grand Exchange trades made by players using RuneLite. Each week runs Monday to Sunday UTC, and an item\'s weekly price is the median of its daily average prices.'],
     ['Why isn\'t an item that crashed on the list?', 'Only items that traded steadily in both weeks are ranked, so rarely traded items with one or two odd sales are left out. Check the item\'s own page for its full price chart.'],
     ['Do the notes explain why an item moved?', 'The automatic notes describe what happened: which day the move came, how unusual the new price is and how volume changed. Where we know the reason, such as a game update, it is written in by hand.']
 ];
