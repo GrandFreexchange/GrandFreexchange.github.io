@@ -1,0 +1,439 @@
+{
+ "name": "The Hueycoatl",
+ "page": "The Hueycoatl",
+ "fetched": "2026-12-18",
+ "combat": 642,
+ "methods": [
+  {
+   "label": "Solo",
+   "guide": "Killing Hueycoatl (Solo)",
+   "kph": 7,
+   "perKill": true,
+   "wikiProfitPerHour": 2035171,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Strength",
+     "level": "90+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    },
+    {
+     "skill": "Magic",
+     "level": "76+"
+    }
+   ],
+   "quests": [
+    "Completion of Children of the Sun for access to Varlamore"
+   ],
+   "inputs": [
+    {
+     "name": "Prayer potion(4)",
+     "qty": 3.75,
+     "perHour": false,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Dark crab",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 8,
+     "perHour": false,
+     "ge": false,
+     "value": 1643
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Big bones",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 286
+    },
+    {
+     "name": "Hueycoatl hide",
+     "qty": 0.1047619047619,
+     "perHour": false,
+     "ge": true,
+     "value": 394857
+    },
+    {
+     "name": "Tome of Earth (empty)",
+     "qty": 0.011111111111111,
+     "perHour": false,
+     "ge": true,
+     "value": 924481
+    },
+    {
+     "name": "Dragon hunter wand",
+     "qty": 0.0095238095238095,
+     "perHour": false,
+     "ge": true,
+     "value": 12310888
+    },
+    {
+     "name": "Rune mace",
+     "qty": 1.1470588235294,
+     "perHour": false,
+     "ge": true,
+     "value": 8228
+    },
+    {
+     "name": "Rune scimitar",
+     "qty": 0.88235294117647,
+     "perHour": false,
+     "ge": true,
+     "value": 14799
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 1.3235294117647,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Rune plateskirt",
+     "qty": 0.58823529411765,
+     "perHour": false,
+     "ge": true,
+     "value": 37185
+    },
+    {
+     "name": "Death rune",
+     "qty": 19.852941176471,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Earth rune",
+     "qty": 88.235294117647,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Cosmic rune",
+     "qty": 11.764705882353,
+     "perHour": false,
+     "ge": true,
+     "value": 111
+    },
+    {
+     "name": "Nature rune",
+     "qty": 11.764705882353,
+     "perHour": false,
+     "ge": true,
+     "value": 138
+    },
+    {
+     "name": "Avantoe seed",
+     "qty": 0.88235294117647,
+     "perHour": false,
+     "ge": true,
+     "value": 222
+    },
+    {
+     "name": "Kwuarm seed",
+     "qty": 0.88235294117647,
+     "perHour": false,
+     "ge": true,
+     "value": 700
+    },
+    {
+     "name": "Lantadyme seed",
+     "qty": 1.7647058823529,
+     "perHour": false,
+     "ge": true,
+     "value": 165
+    },
+    {
+     "name": "Huasca seed",
+     "qty": 0.58823529411765,
+     "perHour": false,
+     "ge": true,
+     "value": 52924
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 1.1764705882353,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.58823529411765,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.58823529411765,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Soiled page",
+     "qty": 5.8823529411765,
+     "perHour": false,
+     "ge": true,
+     "value": 2853
+    },
+    {
+     "name": "Adamant bolts(unf)",
+     "qty": 13.235294117647,
+     "perHour": false,
+     "ge": true,
+     "value": 143
+    },
+    {
+     "name": "Air orb",
+     "qty": 3.5294117647059,
+     "perHour": false,
+     "ge": true,
+     "value": 1839
+    },
+    {
+     "name": "Raw shark",
+     "qty": 7.9411764705882,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Sunfire splinters",
+     "qty": 15.441176470588,
+     "perHour": false,
+     "ge": true,
+     "value": 224
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 1.7647058823529,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 52.941176470588,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 3.5294117647059,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Rune dart tip",
+     "qty": 3.5294117647059,
+     "perHour": false,
+     "ge": true,
+     "value": 1070
+    },
+    {
+     "name": "Limpwurt root",
+     "qty": 5.8823529411765,
+     "perHour": false,
+     "ge": true,
+     "value": 198
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Big bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon hunter wand",
+   "rate": 0.009523809523809525,
+   "rolls": 1
+  },
+  {
+   "item": "Hueycoatl hide",
+   "rate": 0.03492063492063492,
+   "rolls": 1
+  },
+  {
+   "item": "Tome of Earth (empty)",
+   "rate": 0.011111111111111112,
+   "rolls": 1
+  },
+  {
+   "item": "Rune mace",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Rune scimitar",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Rune plateskirt",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant platebody",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Earth rune",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Cosmic rune",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Lantadyme seed",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Huasca seed",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Toadflax seed",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Avantoe seed",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Kwuarm seed",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Soiled page",
+   "rate": 0.07352941176470588,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant bolts(unf)",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Air orb",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Sunfire splinters",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Sun-kissed bones",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon bones",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.04411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Rune dart tip",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Limpwurt root",
+   "rate": 0.029411764705882353,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key (moon key)",
+   "rate": 0.013333333333333334,
+   "rolls": 1
+  },
+  {
+   "item": "Huberte",
+   "rate": 0.0025,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "rate": 0.02,
+   "rolls": 1
+  }
+ ]
+}

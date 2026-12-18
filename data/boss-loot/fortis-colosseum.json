@@ -1,0 +1,320 @@
+{
+ "name": "Fortis Colosseum",
+ "page": null,
+ "fetched": "2026-12-18",
+ "combat": null,
+ "methods": [
+  {
+   "label": "Wave 12",
+   "guide": "Completing the Fortis Colosseum (Wave 12)",
+   "kph": 2.5,
+   "perKill": true,
+   "wikiProfitPerHour": 9816608,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "95+"
+    },
+    {
+     "skill": "Strength",
+     "level": "95+"
+    },
+    {
+     "skill": "Defence",
+     "level": "90+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "95+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "94+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Completion of Children of the Sun"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 1.25,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 1.25,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Blood shard",
+     "qty": 0.022,
+     "perHour": false,
+     "ge": true,
+     "value": 8250131
+    },
+    {
+     "name": "Death Charge",
+     "qty": 15,
+     "perHour": false,
+     "ge": false,
+     "value": 1330
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 15,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    },
+    {
+     "name": "Scythe of Vitur",
+     "qty": 200,
+     "perHour": false,
+     "ge": false,
+     "value": 665.78
+    },
+    {
+     "name": "Dragon arrow",
+     "qty": 11,
+     "perHour": false,
+     "ge": true,
+     "value": 2570
+    },
+    {
+     "name": "Ancient essence",
+     "qty": 11,
+     "perHour": false,
+     "ge": false,
+     "value": 12
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 11,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dizana's quiver",
+     "qty": 1,
+     "perHour": false,
+     "ge": false,
+     "value": 912000
+    },
+    {
+     "name": "Sunfire splinters",
+     "qty": 2014.6242309351,
+     "perHour": false,
+     "ge": true,
+     "value": 224
+    },
+    {
+     "name": "Echo crystal",
+     "qty": 0.095575619946659,
+     "perHour": false,
+     "ge": true,
+     "value": 1106760
+    },
+    {
+     "name": "Sunfire fanatic helm",
+     "qty": 0.041554617368112,
+     "perHour": false,
+     "ge": true,
+     "value": 735898
+    },
+    {
+     "name": "Sunfire fanatic cuirass",
+     "qty": 0.041554617368112,
+     "perHour": false,
+     "ge": true,
+     "value": 1109343
+    },
+    {
+     "name": "Sunfire fanatic chausses",
+     "qty": 0.041554617368112,
+     "perHour": false,
+     "ge": true,
+     "value": 2027254
+    },
+    {
+     "name": "Tonalztics of Ralos (uncharged)",
+     "qty": 0.012013399663597,
+     "perHour": false,
+     "ge": true,
+     "value": 100584309
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.39896313364055,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Death rune",
+     "qty": 207.37931566038,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 59.844470046083,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 79.993973768167,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 2.4092103776995,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.39896313364055,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Onyx bolts",
+     "qty": 61.594375124087,
+     "perHour": false,
+     "ge": true,
+     "value": 8055
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.56506786696511,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 2.0220306623397,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Earth orb",
+     "qty": 45.205429357209,
+     "perHour": false,
+     "ge": true,
+     "value": 1165
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 1.3363857339302,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Gold ore",
+     "qty": 84.760180044767,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 32.737127371274,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.65474254742547,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Dragon arrowtips",
+     "qty": 79.091307066917,
+     "perHour": false,
+     "ge": true,
+     "value": 2627
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 16.368563685637,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Runite ore",
+     "qty": 2.7541421568627,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Rune warhammer",
+     "qty": 2.4395327635328,
+     "perHour": false,
+     "ge": true,
+     "value": 24042
+    },
+    {
+     "name": "Dragon plateskirt",
+     "qty": 0.23477564102564,
+     "perHour": false,
+     "ge": true,
+     "value": 157681
+    },
+    {
+     "name": "Uncut onyx",
+     "qty": 0.022916666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 2104901
+    }
+   ]
+  }
+ ],
+ "drops": []
+}

@@ -1,0 +1,473 @@
+{
+ "name": "Corrupted Gauntlet",
+ "page": null,
+ "fetched": "2026-12-18",
+ "combat": null,
+ "methods": [
+  {
+   "label": "Corrupted",
+   "guide": "Completing The Corrupted Gauntlet",
+   "kph": 6,
+   "perKill": true,
+   "wikiProfitPerHour": 3664950,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Strength",
+     "level": "85+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "85+"
+    },
+    {
+     "skill": "Magic",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Song of the Elves"
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "Crystal shard",
+     "qty": 9.5,
+     "perHour": false,
+     "ge": false,
+     "value": 14932.5
+    },
+    {
+     "name": "Enhanced crystal weapon seed",
+     "qty": 0.0025,
+     "perHour": false,
+     "ge": true,
+     "value": 76813625
+    },
+    {
+     "name": "Crystal armour seed",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": true,
+     "value": 4720893
+    },
+    {
+     "name": "Crystal weapon seed",
+     "qty": 0.02,
+     "perHour": false,
+     "ge": true,
+     "value": 324976
+    },
+    {
+     "name": "Rune full helm",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 20343
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Rune plateskirt",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 37185
+    },
+    {
+     "name": "Rune halberd",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 36785
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Dragon halberd",
+     "qty": 0.1875,
+     "perHour": false,
+     "ge": true,
+     "value": 146033
+    },
+    {
+     "name": "Cosmic rune",
+     "qty": 26.5625,
+     "perHour": false,
+     "ge": true,
+     "value": 111
+    },
+    {
+     "name": "Nature rune",
+     "qty": 17.1875,
+     "perHour": false,
+     "ge": true,
+     "value": 138
+    },
+    {
+     "name": "Law rune",
+     "qty": 15.625,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 34.375,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 18.75,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 15.625,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Mithril arrow",
+     "qty": 156.25,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Adamant arrow",
+     "qty": 78.125,
+     "perHour": false,
+     "ge": true,
+     "value": 20
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 43.75,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Dragon arrow",
+     "qty": 9.375,
+     "perHour": false,
+     "ge": true,
+     "value": 2519
+    },
+    {
+     "name": "Uncut sapphire",
+     "qty": 5.625,
+     "perHour": false,
+     "ge": true,
+     "value": 213
+    },
+    {
+     "name": "Uncut emerald",
+     "qty": 4.6875,
+     "perHour": false,
+     "ge": true,
+     "value": 450
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 3.125,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 1.25,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 1.25,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Coins",
+     "qty": 14062.5,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "Normal",
+   "guide": "Completing The Gauntlet",
+   "kph": 7,
+   "perKill": true,
+   "wikiProfitPerHour": 1850336,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Strength",
+     "level": "85+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "85+"
+    },
+    {
+     "skill": "Magic",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Song of the Elves"
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "Crystal shard",
+     "qty": 7,
+     "perHour": false,
+     "ge": false,
+     "value": 14932.5
+    },
+    {
+     "name": "Enhanced crystal weapon seed",
+     "qty": 0.0005,
+     "perHour": false,
+     "ge": true,
+     "value": 76813625
+    },
+    {
+     "name": "Crystal armour seed",
+     "qty": 0.0083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 4720893
+    },
+    {
+     "name": "Crystal weapon seed",
+     "qty": 0.0083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 324976
+    },
+    {
+     "name": "Rune full helm",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 20343
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Rune plateskirt",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 37185
+    },
+    {
+     "name": "Rune halberd",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 36785
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Dragon halberd",
+     "qty": 0.083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 146033
+    },
+    {
+     "name": "Cosmic rune",
+     "qty": 16.666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 111
+    },
+    {
+     "name": "Nature rune",
+     "qty": 10,
+     "perHour": false,
+     "ge": true,
+     "value": 138
+    },
+    {
+     "name": "Law rune",
+     "qty": 9.1666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 20,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 10.833333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 9.1666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Mithril arrow",
+     "qty": 83.333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Adamant arrow",
+     "qty": 41.666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 20
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 20.833333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Dragon arrow",
+     "qty": 4.7916666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 2519
+    },
+    {
+     "name": "Uncut sapphire",
+     "qty": 3.3333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 213
+    },
+    {
+     "name": "Uncut emerald",
+     "qty": 2.5,
+     "perHour": false,
+     "ge": true,
+     "value": 450
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 1.4583333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 0.41666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Coins",
+     "qty": 4166.6666666667,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "drops": []
+}

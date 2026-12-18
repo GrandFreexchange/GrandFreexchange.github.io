@@ -1,0 +1,561 @@
+{
+ "name": "Corporeal Beast",
+ "page": "Corporeal Beast",
+ "fetched": "2026-12-18",
+ "combat": 785,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing the Corporeal Beast",
+   "kph": 10,
+   "perKill": true,
+   "wikiProfitPerHour": 3046611,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Prayer",
+     "level": "37+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Games necklace(8)",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 809
+    },
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 0.3,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 5,
+     "perHour": false,
+     "ge": false,
+     "value": 1643
+    },
+    {
+     "name": "Cooked karambwan",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 309
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Elysian sigil",
+     "qty": 0.00024420024420024,
+     "perHour": false,
+     "ge": true,
+     "value": 408611674
+    },
+    {
+     "name": "Arcane sigil",
+     "qty": 0.00073260073260073,
+     "perHour": false,
+     "ge": true,
+     "value": 112849129
+    },
+    {
+     "name": "Spectral sigil",
+     "qty": 0.00073260073260073,
+     "perHour": false,
+     "ge": true,
+     "value": 15149682
+    },
+    {
+     "name": "Jar of Spirits",
+     "qty": 0.001,
+     "perHour": false,
+     "ge": true,
+     "value": 89941
+    },
+    {
+     "name": "Mystic robe top",
+     "qty": 0.03515625,
+     "perHour": false,
+     "ge": true,
+     "value": 69848
+    },
+    {
+     "name": "Mystic robe bottom",
+     "qty": 0.03515625,
+     "perHour": false,
+     "ge": true,
+     "value": 46337
+    },
+    {
+     "name": "Mystic air staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24422
+    },
+    {
+     "name": "Mystic water staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24384
+    },
+    {
+     "name": "Mystic earth staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24334
+    },
+    {
+     "name": "Mystic fire staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24335
+    },
+    {
+     "name": "Soul rune",
+     "qty": 15.625,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Runite bolts",
+     "qty": 11.71875,
+     "perHour": false,
+     "ge": true,
+     "value": 61
+    },
+    {
+     "name": "Death rune",
+     "qty": 12.890625,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Onyx bolts (e)",
+     "qty": 6.8359375,
+     "perHour": false,
+     "ge": true,
+     "value": 8389
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 66.40625,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Adamant arrow",
+     "qty": 24.90234375,
+     "perHour": false,
+     "ge": true,
+     "value": 20
+    },
+    {
+     "name": "Law rune",
+     "qty": 8.30078125,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Cosmic rune",
+     "qty": 16.6015625,
+     "perHour": false,
+     "ge": true,
+     "value": 111
+    },
+    {
+     "name": "Raw shark",
+     "qty": 2.87109375,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Pure essence",
+     "qty": 102.5390625,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 1.23046875,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Green dragonhide",
+     "qty": 3.515625,
+     "perHour": false,
+     "ge": true,
+     "value": 1334
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 4.150390625,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.46875,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Teak plank",
+     "qty": 2.34375,
+     "perHour": false,
+     "ge": true,
+     "value": 833
+    },
+    {
+     "name": "Mahogany logs",
+     "qty": 3.515625,
+     "perHour": false,
+     "ge": true,
+     "value": 62
+    },
+    {
+     "name": "Magic logs",
+     "qty": 1.7578125,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Tuna potato",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 1092
+    },
+    {
+     "name": "White berries",
+     "qty": 3.984375,
+     "perHour": false,
+     "ge": true,
+     "value": 767
+    },
+    {
+     "name": "Goat horn",
+     "qty": 3.984375,
+     "perHour": false,
+     "ge": true,
+     "value": 56
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.703125,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Coins",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": false,
+     "value": 35000
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 8511
+    },
+    {
+     "name": "Spirit shield",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 82807
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.09765625,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Holy elixir",
+     "qty": 0.005859375,
+     "perHour": false,
+     "ge": true,
+     "value": 758913
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.234375,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Spectral sigil",
+   "rate": 0.0007326007326007326,
+   "rolls": 1
+  },
+  {
+   "item": "Arcane sigil",
+   "rate": 0.0007326007326007326,
+   "rolls": 1
+  },
+  {
+   "item": "Elysian sigil",
+   "rate": 0.0002442002442002442,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe top",
+   "rate": 0.03515625,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe bottom",
+   "rate": 0.03515625,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic air staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic water staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic earth staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic fire staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Spirit shield",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bolts",
+   "rate": 0.046875,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.04296875,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolts (e)",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.033203125,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant arrow",
+   "rate": 0.033203125,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.033203125,
+   "rolls": 1
+  },
+  {
+   "item": "Cosmic rune",
+   "rate": 0.033203125,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.041015625,
+   "rolls": 1
+  },
+  {
+   "item": "Pure essence",
+   "rate": 0.041015625,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite bar",
+   "rate": 0.03515625,
+   "rolls": 1
+  },
+  {
+   "item": "Green dragonhide",
+   "rate": 0.03515625,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.033203125,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Teak plank",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mahogany logs",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Magic logs",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Tuna potato",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "White berries",
+   "rate": 0.033203125,
+   "rolls": 1
+  },
+  {
+   "item": "Goat horn",
+   "rate": 0.033203125,
+   "rolls": 1
+  },
+  {
+   "item": "Watermelon seed",
+   "rate": 0.029296875,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Antidote++(4)",
+   "rate": 0.01953125,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Holy elixir",
+   "rate": 0.005859375,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.005859260561317162,
+   "rolls": 10
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0029297161105088917,
+   "rolls": 10
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0014648365974775516,
+   "rolls": 10
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0005493177473577816,
+   "rolls": 10
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.0003662104904657099,
+   "rolls": 10
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.00018310558050877717,
+   "rolls": 10
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.00018310558050877717,
+   "rolls": 10
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.00018310558050877717,
+   "rolls": 10
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.000011444092233432473,
+   "rolls": 10
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.000005722045789298137,
+   "rolls": 10
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.000004291534403364494,
+   "rolls": 10
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.005,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Spirits",
+   "rate": 0.001,
+   "rolls": 1
+  },
+  {
+   "item": "Pet dark core",
+   "rate": 0.0002,
+   "rolls": 1
+  }
+ ]
+}

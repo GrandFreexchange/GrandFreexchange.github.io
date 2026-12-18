@@ -1,0 +1,988 @@
+{
+ "name": "Chambers of Xeric",
+ "page": null,
+ "fetched": "2026-12-18",
+ "combat": null,
+ "methods": [
+  {
+   "label": "Normal mode",
+   "guide": "Chambers of Xeric (Normal Mode)",
+   "kph": 3,
+   "perKill": true,
+   "wikiProfitPerHour": 7880884,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "90+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    },
+    {
+     "skill": "Farming",
+     "level": "55+"
+    },
+    {
+     "skill": "Herblore",
+     "level": "78+"
+    },
+    {
+     "skill": "Construction",
+     "level": "30+"
+    },
+    {
+     "skill": "Woodcutting",
+     "level": "70+"
+    },
+    {
+     "skill": "Mining",
+     "level": "70+"
+    }
+   ],
+   "quests": [
+    "King's Ransom for Piety"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 75,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 13.2,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Blood rune",
+     "qty": 270,
+     "perHour": false,
+     "ge": true,
+     "value": 296
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dexterous prayer scroll",
+     "qty": 0.0088760806916427,
+     "perHour": false,
+     "ge": true,
+     "value": 12643802
+    },
+    {
+     "name": "Arcane prayer scroll",
+     "qty": 0.0088760806916427,
+     "perHour": false,
+     "ge": true,
+     "value": 2712592
+    },
+    {
+     "name": "Twisted buckler",
+     "qty": 0.002536023054755,
+     "perHour": false,
+     "ge": true,
+     "value": 7945152
+    },
+    {
+     "name": "Dragon hunter crossbow",
+     "qty": 0.002536023054755,
+     "perHour": false,
+     "ge": true,
+     "value": 30359861
+    },
+    {
+     "name": "Dinh's bulwark",
+     "qty": 0.0019020172910663,
+     "perHour": false,
+     "ge": true,
+     "value": 9518148
+    },
+    {
+     "name": "Ancestral hat",
+     "qty": 0.002536023054755,
+     "perHour": false,
+     "ge": true,
+     "value": 35394848
+    },
+    {
+     "name": "Ancestral robe top",
+     "qty": 0.002536023054755,
+     "perHour": false,
+     "ge": true,
+     "value": 87941111
+    },
+    {
+     "name": "Ancestral robe bottom",
+     "qty": 0.002536023054755,
+     "perHour": false,
+     "ge": true,
+     "value": 57078411
+    },
+    {
+     "name": "Dragon claws",
+     "qty": 0.0019020172910663,
+     "perHour": false,
+     "ge": true,
+     "value": 29077444
+    },
+    {
+     "name": "Elder maul",
+     "qty": 0.0012680115273775,
+     "perHour": false,
+     "ge": true,
+     "value": 76996042
+    },
+    {
+     "name": "Kodai insignia",
+     "qty": 0.0012680115273775,
+     "perHour": false,
+     "ge": true,
+     "value": 40592073
+    },
+    {
+     "name": "Twisted bow",
+     "qty": 0.0012680115273775,
+     "perHour": false,
+     "ge": true,
+     "value": 1381681395
+    },
+    {
+     "name": "Death rune",
+     "qty": 53.442203009926,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 60.122478386167,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Soul rune",
+     "qty": 96.195965417867,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 137.42280773981,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Dragon arrow",
+     "qty": 9.52435301167,
+     "perHour": false,
+     "ge": true,
+     "value": 2519
+    },
+    {
+     "name": "Grimy toadflax",
+     "qty": 2.0554693465356,
+     "perHour": false,
+     "ge": true,
+     "value": 1809
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 1.3558275605055,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Grimy irit leaf",
+     "qty": 6.611406557929,
+     "perHour": false,
+     "ge": true,
+     "value": 1262
+    },
+    {
+     "name": "Grimy avantoe",
+     "qty": 3.2972053270906,
+     "perHour": false,
+     "ge": true,
+     "value": 1713
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 2.8251384851062,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.82218773861425,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Grimy cadantine",
+     "qty": 3.238921394541,
+     "perHour": false,
+     "ge": true,
+     "value": 1729
+    },
+    {
+     "name": "Grimy lantadyme",
+     "qty": 4.318561859388,
+     "perHour": false,
+     "ge": true,
+     "value": 1058
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 5.3442203009926,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 1.3195605681463,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.12846683415848,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.096844825750395,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Irit seed",
+     "qty": 0.41321290987056,
+     "perHour": false,
+     "ge": true,
+     "value": 48
+    },
+    {
+     "name": "Avantoe seed",
+     "qty": 0.20607533294316,
+     "perHour": false,
+     "ge": true,
+     "value": 222
+    },
+    {
+     "name": "Kwuarm seed",
+     "qty": 0.17657115531914,
+     "perHour": false,
+     "ge": true,
+     "value": 700
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.058727695615303,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Cadantine seed",
+     "qty": 0.20243258715881,
+     "perHour": false,
+     "ge": true,
+     "value": 1721
+    },
+    {
+     "name": "Lantadyme seed",
+     "qty": 0.26991011621175,
+     "perHour": false,
+     "ge": true,
+     "value": 165
+    },
+    {
+     "name": "Dwarf weed seed",
+     "qty": 0.33401376881204,
+     "perHour": false,
+     "ge": true,
+     "value": 446
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.094254326296166,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Silver ore",
+     "qty": 96.195965417867,
+     "perHour": false,
+     "ge": true,
+     "value": 52
+    },
+    {
+     "name": "Coal",
+     "qty": 96.195965417867,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold ore",
+     "qty": 43.725438826303,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 60.122478386167,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 11.58987535155,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.96195965417867,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Uncut sapphire",
+     "qty": 10.233613342326,
+     "perHour": false,
+     "ge": true,
+     "value": 213
+    },
+    {
+     "name": "Uncut emerald",
+     "qty": 13.548727523643,
+     "perHour": false,
+     "ge": true,
+     "value": 450
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 7.9500797866006,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 3.7872427329869,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Lizardman fang",
+     "qty": 68.711403869905,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Pure essence",
+     "qty": 961.95965417867,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Saltpetre",
+     "qty": 68.711403869905,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Teak plank",
+     "qty": 20.040826128722,
+     "perHour": false,
+     "ge": true,
+     "value": 833
+    },
+    {
+     "name": "Mahogany plank",
+     "qty": 8.08369457293,
+     "perHour": false,
+     "ge": true,
+     "value": 1793
+    },
+    {
+     "name": "Dynamite",
+     "qty": 35.628135339951,
+     "perHour": false,
+     "ge": true,
+     "value": 113
+    },
+    {
+     "name": "Torn prayer scroll",
+     "qty": 0.058300585101738,
+     "perHour": false,
+     "ge": true,
+     "value": 45807
+    },
+    {
+     "name": "Onyx",
+     "qty": 0.0022222222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 2113605
+    }
+   ]
+  },
+  {
+   "label": "Challenge mode",
+   "guide": "Chambers of Xeric (Challenge Mode)",
+   "kph": 1.7,
+   "perKill": true,
+   "wikiProfitPerHour": 9387769,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "95+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "85+"
+    },
+    {
+     "skill": "Farming",
+     "level": "55+"
+    },
+    {
+     "skill": "Herblore",
+     "level": "78+"
+    },
+    {
+     "skill": "Construction",
+     "level": "30+"
+    },
+    {
+     "skill": "Woodcutting",
+     "level": "84+"
+    },
+    {
+     "skill": "Mining",
+     "level": "80+"
+    }
+   ],
+   "quests": [
+    "King's Ransom for Piety"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 0.425,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 1.7,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 13.2,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Scythe of Vitur",
+     "qty": 125,
+     "perHour": false,
+     "ge": false,
+     "value": 665.78
+    },
+    {
+     "name": "Tumeken's shadow",
+     "qty": 125,
+     "perHour": false,
+     "ge": false,
+     "value": 1156
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 8684
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dexterous prayer scroll",
+     "qty": 0.015313532222636,
+     "perHour": false,
+     "ge": true,
+     "value": 12643802
+    },
+    {
+     "name": "Arcane prayer scroll",
+     "qty": 0.015313532222636,
+     "perHour": false,
+     "ge": true,
+     "value": 2712592
+    },
+    {
+     "name": "Twisted buckler",
+     "qty": 0.0051045107408786,
+     "perHour": false,
+     "ge": true,
+     "value": 7945152
+    },
+    {
+     "name": "Dragon hunter crossbow",
+     "qty": 0.0051045107408786,
+     "perHour": false,
+     "ge": true,
+     "value": 30359861
+    },
+    {
+     "name": "Dinh's bulwark",
+     "qty": 0.0038283830556589,
+     "perHour": false,
+     "ge": true,
+     "value": 9518148
+    },
+    {
+     "name": "Ancestral hat",
+     "qty": 0.0051045107408786,
+     "perHour": false,
+     "ge": true,
+     "value": 35394848
+    },
+    {
+     "name": "Ancestral robe top",
+     "qty": 0.0051045107408786,
+     "perHour": false,
+     "ge": true,
+     "value": 87941111
+    },
+    {
+     "name": "Ancestral robe bottom",
+     "qty": 0.0051045107408786,
+     "perHour": false,
+     "ge": true,
+     "value": 57078411
+    },
+    {
+     "name": "Dragon claws",
+     "qty": 0.0038283830556589,
+     "perHour": false,
+     "ge": true,
+     "value": 29077444
+    },
+    {
+     "name": "Elder maul",
+     "qty": 0.0025522553704393,
+     "perHour": false,
+     "ge": true,
+     "value": 76996042
+    },
+    {
+     "name": "Kodai insignia",
+     "qty": 0.0025522553704393,
+     "perHour": false,
+     "ge": true,
+     "value": 40592073
+    },
+    {
+     "name": "Twisted bow",
+     "qty": 0.0025522553704393,
+     "perHour": false,
+     "ge": true,
+     "value": 1381681395
+    },
+    {
+     "name": "Death rune",
+     "qty": 96.917987671578,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 109.03273613053,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Soul rune",
+     "qty": 174.45237780884,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 249.21768258406,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Dragon arrow",
+     "qty": 17.272512654341,
+     "perHour": false,
+     "ge": true,
+     "value": 2519
+    },
+    {
+     "name": "Grimy toadflax",
+     "qty": 3.7276149104453,
+     "perHour": false,
+     "ge": true,
+     "value": 1809
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 2.4588072982219,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Grimy irit leaf",
+     "qty": 11.989854144937,
+     "perHour": false,
+     "ge": true,
+     "value": 1262
+    },
+    {
+     "name": "Grimy avantoe",
+     "qty": 5.9795159488891,
+     "perHour": false,
+     "ge": true,
+     "value": 1713
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 5.1234178504799,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 1.4910459641781,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Grimy cadantine",
+     "qty": 5.8738174346411,
+     "perHour": false,
+     "ge": true,
+     "value": 1729
+    },
+    {
+     "name": "Grimy lantadyme",
+     "qty": 7.8317565795215,
+     "perHour": false,
+     "ge": true,
+     "value": 1058
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 9.6917987671578,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 2.3930367326316,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.23297593190283,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.17562909273013,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Irit seed",
+     "qty": 0.74936588405859,
+     "perHour": false,
+     "ge": true,
+     "value": 48
+    },
+    {
+     "name": "Avantoe seed",
+     "qty": 0.37371974680557,
+     "perHour": false,
+     "ge": true,
+     "value": 222
+    },
+    {
+     "name": "Kwuarm seed",
+     "qty": 0.32021361565499,
+     "perHour": false,
+     "ge": true,
+     "value": 700
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.10650328315558,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Cadantine seed",
+     "qty": 0.36711358966507,
+     "perHour": false,
+     "ge": true,
+     "value": 1721
+    },
+    {
+     "name": "Lantadyme seed",
+     "qty": 0.48948478622009,
+     "perHour": false,
+     "ge": true,
+     "value": 165
+    },
+    {
+     "name": "Dwarf weed seed",
+     "qty": 0.60573742294736,
+     "perHour": false,
+     "ge": true,
+     "value": 446
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.17093119518797,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Silver ore",
+     "qty": 174.45237780884,
+     "perHour": false,
+     "ge": true,
+     "value": 52
+    },
+    {
+     "name": "Coal",
+     "qty": 174.45237780884,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold ore",
+     "qty": 79.296535367655,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 109.03273613053,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 21.018358772149,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Runite ore",
+     "qty": 1.7445237780884,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Uncut sapphire",
+     "qty": 18.558763596685,
+     "perHour": false,
+     "ge": true,
+     "value": 213
+    },
+    {
+     "name": "Uncut emerald",
+     "qty": 24.570757437865,
+     "perHour": false,
+     "ge": true,
+     "value": 450
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 14.417551885028,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 6.8682038507418,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Lizardman fang",
+     "qty": 124.60884129203,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Pure essence",
+     "qty": 1744.5237780884,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Saltpetre",
+     "qty": 124.60884129203,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Teak plank",
+     "qty": 36.344245376842,
+     "perHour": false,
+     "ge": true,
+     "value": 833
+    },
+    {
+     "name": "Mahogany plank",
+     "qty": 14.659863681415,
+     "perHour": false,
+     "ge": true,
+     "value": 1793
+    },
+    {
+     "name": "Dynamite",
+     "qty": 64.611991781052,
+     "perHour": false,
+     "ge": true,
+     "value": 113
+    },
+    {
+     "name": "Torn prayer scroll",
+     "qty": 0.056274960583497,
+     "perHour": false,
+     "ge": true,
+     "value": 45807
+    },
+    {
+     "name": "Onyx",
+     "qty": 0.0022222222222222,
+     "perHour": false,
+     "ge": true,
+     "value": 2113605
+    }
+   ]
+  }
+ ],
+ "drops": []
+}

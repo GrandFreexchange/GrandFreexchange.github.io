@@ -1,0 +1,662 @@
+{
+ "name": "Chaos Elemental",
+ "page": "Chaos Elemental",
+ "fetched": "2026-12-18",
+ "combat": 305,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Chaos Elemental",
+   "kph": 60,
+   "perKill": true,
+   "wikiProfitPerHour": 1601615,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Hitpoints",
+     "level": "60+ Recommended"
+    },
+    {
+     "skill": "Ranged",
+     "level": "75+ Recommended"
+    },
+    {
+     "skill": "Prayer",
+     "level": "43"
+    }
+   ],
+   "quests": [
+    "Monkey Madness II for Royal seed pod if you choose not to use an amulet of glory."
+   ],
+   "inputs": [
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Blighted super restore(4)",
+     "qty": 20,
+     "perHour": true,
+     "ge": true,
+     "value": 3754
+    },
+    {
+     "name": "Blighted manta ray",
+     "qty": 60,
+     "perHour": true,
+     "ge": true,
+     "value": 140
+    },
+    {
+     "name": "Blighted karambwan",
+     "qty": 60,
+     "perHour": true,
+     "ge": true,
+     "value": 41
+    },
+    {
+     "name": "Revenant ether",
+     "qty": 1500,
+     "perHour": true,
+     "ge": true,
+     "value": 175
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dragon pickaxe",
+     "qty": 0.00390625,
+     "perHour": false,
+     "ge": true,
+     "value": 542753
+    },
+    {
+     "name": "Rune dart",
+     "qty": 3.90625,
+     "perHour": false,
+     "ge": true,
+     "value": 322
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Rune plateskirt",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 37185
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Rune battleaxe",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24251
+    },
+    {
+     "name": "Rune full helm",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 20343
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Mystic air staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24422
+    },
+    {
+     "name": "Mystic water staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24384
+    },
+    {
+     "name": "Mystic earth staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24334
+    },
+    {
+     "name": "Mystic fire staff",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 24335
+    },
+    {
+     "name": "Dragon dagger",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 16807
+    },
+    {
+     "name": "Dragon 2h sword",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 129298
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Dragon plateskirt",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 157681
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 25,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Blood rune",
+     "qty": 10.9375,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 5.859375,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.203125,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.203125,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Grimy avantoe",
+     "qty": 0.15234375,
+     "perHour": false,
+     "ge": true,
+     "value": 1713
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 0.15234375,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Coal",
+     "qty": 4.39453125,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Mahogany plank",
+     "qty": 0.46875,
+     "perHour": false,
+     "ge": true,
+     "value": 1793
+    },
+    {
+     "name": "Runite bar",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 11867
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 0.3125,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Coins",
+     "qty": 1367.1875,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Blighted ancient ice sack",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 511
+    },
+    {
+     "name": "Blighted karambwan",
+     "qty": 0.625,
+     "perHour": false,
+     "ge": true,
+     "value": 41
+    },
+    {
+     "name": "Blighted anglerfish",
+     "qty": 0.390625,
+     "perHour": false,
+     "ge": true,
+     "value": 74
+    },
+    {
+     "name": "Wilderness crabs teleport",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 12845
+    },
+    {
+     "name": "Weapon poison(++)",
+     "qty": 0.078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1429
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.0625,
+     "perHour": false,
+     "ge": false,
+     "value": 5771.3306008948
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Blighted anglerfish",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted karambwan",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted super restore(4)",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon bones",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Super combat potion(1)",
+   "rate": 0.2,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon pickaxe",
+   "rate": 0.00390625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune dart",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platelegs",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune plateskirt",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Rune full helm",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic air staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic water staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic earth staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic fire staff",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon dagger",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon 2h sword",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon platelegs",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon plateskirt",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy ranarr weed",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy snapdragon",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy avantoe",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy kwuarm",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Mahogany plank",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite bar",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted ancient ice sack",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted karambwan",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted anglerfish",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Wilderness crabs teleport",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.010254306808859722,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.00244140625,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.009841551028442082,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.009841551028442082,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.001220703125,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0006103515625,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.00244140625,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0002288816613146505,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.000152587890625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00048828125,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00048828125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00046253255072825747,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.0000762939453125,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00023126627536412873,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00017344940567561146,
+   "rolls": 1
+  },
+  {
+   "item": "Weapon poison(++)",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Looting bag",
+   "rate": 0.3333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.01694915254237288,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.005,
+   "rolls": 1
+  },
+  {
+   "item": "Pet chaos elemental",
+   "rate": 0.0033333333333333335,
+   "rolls": 1
+  },
+  {
+   "item": "Larran's key",
+   "rate": 0.017241379310344827,
+   "rolls": 1
+  },
+  {
+   "item": "Slayer's enchantment",
+   "rate": 0.03333333333333333,
+   "rolls": 1
+  }
+ ]
+}

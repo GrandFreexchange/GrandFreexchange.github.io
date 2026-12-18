@@ -1,0 +1,926 @@
+{
+ "name": "Araxxor",
+ "page": "Araxxor",
+ "fetched": "2026-12-18",
+ "combat": 890,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Araxxor",
+   "kph": 43,
+   "perKill": true,
+   "wikiProfitPerHour": 4684626,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Strength",
+     "level": "90+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "86+"
+    },
+    {
+     "skill": "Magic",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    },
+    {
+     "skill": "Slayer",
+     "level": "92+"
+    },
+    {
+     "skill": "Smithing",
+     "level": "72"
+    },
+    {
+     "skill": "Crafting",
+     "level": "86"
+    }
+   ],
+   "quests": [
+    "Completion of Priest in Peril for access to Morytania"
+   ],
+   "inputs": [
+    {
+     "name": "Obligator",
+     "qty": 20,
+     "perHour": false,
+     "ge": false,
+     "value": 741.66666666667
+    },
+    {
+     "name": "Dark crab",
+     "qty": 1.0833333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 0.083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 0.083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Surge potion(4)",
+     "qty": 0.083333333333333,
+     "perHour": false,
+     "ge": false,
+     "value": 5041.3333333332
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 0.0625,
+     "perHour": false,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.5,
+     "perHour": false,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Dragon javelin",
+     "qty": 1.33,
+     "perHour": false,
+     "ge": true,
+     "value": 606
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 45,
+     "perHour": true,
+     "ge": false,
+     "value": 1643
+    },
+    {
+     "name": "Death Charge",
+     "qty": 1.4166666666667,
+     "perHour": false,
+     "ge": false,
+     "value": 837
+    },
+    {
+     "name": "Spider cave teleport",
+     "qty": 0.083333333333333,
+     "perHour": false,
+     "ge": true,
+     "value": 31845
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Araxyte fang",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": false,
+     "value": 27921099
+    },
+    {
+     "name": "Noxious blade",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": false,
+     "value": 10102358.666667
+    },
+    {
+     "name": "Noxious point",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": false,
+     "value": 10102358.666667
+    },
+    {
+     "name": "Noxious pommel",
+     "qty": 0.0016666666666667,
+     "perHour": false,
+     "ge": false,
+     "value": 10102358.666667
+    },
+    {
+     "name": "Araxyte venom sac",
+     "qty": 0.5320652173913,
+     "perHour": false,
+     "ge": true,
+     "value": 914
+    },
+    {
+     "name": "Spider cave teleport",
+     "qty": 0.20869565217391,
+     "perHour": false,
+     "ge": true,
+     "value": 31209
+    },
+    {
+     "name": "Super combat potion(1)",
+     "qty": 0.0625,
+     "perHour": false,
+     "ge": true,
+     "value": 2782
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 7856
+    },
+    {
+     "name": "Shark",
+     "qty": 0.15625,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Wild pie",
+     "qty": 0.15625,
+     "perHour": false,
+     "ge": true,
+     "value": 648
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.13913043478261,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.13913043478261,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Dragon mace",
+     "qty": 0.10434782608696,
+     "perHour": false,
+     "ge": true,
+     "value": 28615
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 0.043478260869565,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.017391304347826,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Death rune",
+     "qty": 10.869565217391,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Nature rune",
+     "qty": 1.3913043478261,
+     "perHour": false,
+     "ge": true,
+     "value": 138
+    },
+    {
+     "name": "Mud rune",
+     "qty": 0.8695652173913,
+     "perHour": false,
+     "ge": true,
+     "value": 98
+    },
+    {
+     "name": "Blood rune",
+     "qty": 1.5652173913043,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.035408695652174,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.10434782608696,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.029217391304348,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.029008695652174,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.017773913043478,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.00076521739130435,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.01095652173913,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Willow seed",
+     "qty": 0.00069565217391304,
+     "perHour": false,
+     "ge": true,
+     "value": 38
+    },
+    {
+     "name": "Mahogany seed",
+     "qty": 0.00062608695652174,
+     "perHour": false,
+     "ge": true,
+     "value": 88
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.00062608695652174,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Teak seed",
+     "qty": 0.00062608695652174,
+     "perHour": false,
+     "ge": true,
+     "value": 47
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.00048695652173913,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.00034782608695652,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Dragonfruit tree seed",
+     "qty": 0.00020869565217391,
+     "perHour": false,
+     "ge": true,
+     "value": 147742
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.00013913043478261,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Redwood tree seed",
+     "qty": 0.00013913043478261,
+     "perHour": false,
+     "ge": true,
+     "value": 11821
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.00027826086956522,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Earth orb",
+     "qty": 2.3478260869565,
+     "perHour": false,
+     "ge": true,
+     "value": 1165
+    },
+    {
+     "name": "Coal",
+     "qty": 4.1739130434783,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 2.9565217391304,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Raw shark",
+     "qty": 1.6,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Mort myre fungus",
+     "qty": 0.83478260869565,
+     "perHour": false,
+     "ge": true,
+     "value": 157
+    },
+    {
+     "name": "Yew logs",
+     "qty": 1.8260869565217,
+     "perHour": false,
+     "ge": true,
+     "value": 87
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.20869565217391,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Red spiders' eggs",
+     "qty": 0.69565217391304,
+     "perHour": false,
+     "ge": true,
+     "value": 141
+    },
+    {
+     "name": "Raw monkfish",
+     "qty": 1.0434782608696,
+     "perHour": false,
+     "ge": true,
+     "value": 81
+    },
+    {
+     "name": "Pure essence",
+     "qty": 10.434782608696,
+     "perHour": false,
+     "ge": true,
+     "value": 2
+    },
+    {
+     "name": "Antidote++(3)",
+     "qty": 0.20869565217391,
+     "perHour": false,
+     "ge": true,
+     "value": 6018
+    },
+    {
+     "name": "Wine of Zamorak",
+     "qty": 0.20869565217391,
+     "perHour": false,
+     "ge": true,
+     "value": 1081
+    },
+    {
+     "name": "Bark",
+     "qty": 0.1304347826087,
+     "perHour": false,
+     "ge": true,
+     "value": 36
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.008695652173913,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Noxious pommel",
+   "rate": 0.005,
+   "rolls": 1
+  },
+  {
+   "item": "Noxious point",
+   "rate": 0.005,
+   "rolls": 1
+  },
+  {
+   "item": "Noxious blade",
+   "rate": 0.005,
+   "rolls": 1
+  },
+  {
+   "item": "Araxyte fang",
+   "rate": 0.0016666666666666668,
+   "rolls": 1
+  },
+  {
+   "item": "Araxyte venom sac",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Super combat potion(1)",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(4)",
+   "rate": 0.125,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Wild pie",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.06956521739130435,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platelegs",
+   "rate": 0.06956521739130435,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon mace",
+   "rate": 0.05217391304347826,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon platelegs",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.043478260869565216,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.017391304347826087,
+   "rolls": 1
+  },
+  {
+   "item": "Mud rune",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Yew seed",
+   "rate": 0.034782608695652174,
+   "rolls": 1
+  },
+  {
+   "item": "Toadflax seed",
+   "rate": 0.02608695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.0010435145570280705,
+   "rolls": 1
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.0009738994935722634,
+   "rolls": 1
+  },
+  {
+   "item": "Torstol seed",
+   "rate": 0.0007652280379553107,
+   "rolls": 1
+  },
+  {
+   "item": "Watermelon seed",
+   "rate": 0.0007304601899196494,
+   "rolls": 1
+  },
+  {
+   "item": "Willow seed",
+   "rate": 0.0006956521739130435,
+   "rolls": 1
+  },
+  {
+   "item": "Mahogany seed",
+   "rate": 0.0006260956674179815,
+   "rolls": 1
+  },
+  {
+   "item": "Maple seed",
+   "rate": 0.0006260956674179815,
+   "rolls": 1
+  },
+  {
+   "item": "Teak seed",
+   "rate": 0.0006260956674179815,
+   "rolls": 1
+  },
+  {
+   "item": "Yew seed",
+   "rate": 0.0006260956674179815,
+   "rolls": 1
+  },
+  {
+   "item": "Papaya tree seed",
+   "rate": 0.0004869497467861317,
+   "rolls": 1
+  },
+  {
+   "item": "Magic seed",
+   "rate": 0.00038261401897765536,
+   "rolls": 1
+  },
+  {
+   "item": "Palm tree seed",
+   "rate": 0.00034782608695652176,
+   "rolls": 1
+  },
+  {
+   "item": "Spirit seed",
+   "rate": 0.0002782569981635038,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonfruit tree seed",
+   "rate": 0.00020869420038817122,
+   "rolls": 1
+  },
+  {
+   "item": "Celastrus seed",
+   "rate": 0.00013913043478260868,
+   "rolls": 1
+  },
+  {
+   "item": "Redwood tree seed",
+   "rate": 0.00013913043478260868,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "rate": 0.034782608695652174,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.034782608695652174,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.034782608695652174,
+   "rolls": 1
+  },
+  {
+   "item": "Yew logs",
+   "rate": 0.02608695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.017391304347826087,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Raw monkfish",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Pure essence",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Spider cave teleport",
+   "rate": 0.06956521739130435,
+   "rolls": 1
+  },
+  {
+   "item": "Earth orb",
+   "rate": 0.05217391304347826,
+   "rolls": 1
+  },
+  {
+   "item": "Araxyte venom sac",
+   "rate": 0.043478260869565216,
+   "rolls": 1
+  },
+  {
+   "item": "Mort myre fungus",
+   "rate": 0.034782608695652174,
+   "rolls": 1
+  },
+  {
+   "item": "Antidote++(3)",
+   "rate": 0.034782608695652174,
+   "rolls": 1
+  },
+  {
+   "item": "Wine of Zamorak",
+   "rate": 0.02608695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Red spiders' eggs",
+   "rate": 0.017391304347826087,
+   "rolls": 1
+  },
+  {
+   "item": "Araxyte venom sac",
+   "rate": 0.017391304347826087,
+   "rolls": 1
+  },
+  {
+   "item": "Bark",
+   "rate": 0.008695652173913044,
+   "rolls": 1
+  },
+  {
+   "item": "Araxyte head",
+   "rate": 0.004,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Venom",
+   "rate": 0.0006666666666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.0014266352806904913,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.00033967391304347825,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.0013693190376425804,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.0013693190376425804,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.00016983695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.00008491847826086956,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.00033967391304347825,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.00020380420937214037,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.00020380420937214037,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.00020380420937214037,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0001358695652173913,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.00003184442596760085,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.00002122961956521739,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00006793478260869565,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00006793478260869565,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00006435230053039167,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.000010614809782608695,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.0000321761399121527,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.000024132106875309647,
+   "rolls": 1
+  },
+  {
+   "item": "Coagulated venom",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.025,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Nid",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

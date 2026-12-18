@@ -1,819 +1,937 @@
 {
+ "name": "Alchemical Hydra",
  "page": "Alchemical Hydra",
  "fetched": "2026-12-18",
- "source": "https://oldschool.runescape.wiki/w/Alchemical_Hydra",
  "combat": 426,
- "hitpoints": 1100,
- "slayer": 95,
- "unpriced": [],
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing the Alchemical Hydra",
+   "kph": 25,
+   "perKill": true,
+   "wikiProfitPerHour": 3814085,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Slayer",
+     "level": "95"
+    },
+    {
+     "skill": "Ranged",
+     "level": "75+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "85+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.83333333,
+     "perHour": false,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Dark crab",
+     "qty": 2.0833333333,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Amethyst dart",
+     "qty": 16.66666667,
+     "perHour": false,
+     "ge": true,
+     "value": 183
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 83.33333333,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Hydra bones",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 7443
+    },
+    {
+     "name": "Hydra tail",
+     "qty": 0.001949221190918,
+     "perHour": false,
+     "ge": true,
+     "value": 61390
+    },
+    {
+     "name": "Hydra leather",
+     "qty": 0.0019454141182795,
+     "perHour": false,
+     "ge": true,
+     "value": 8188621
+    },
+    {
+     "name": "Hydra's claw",
+     "qty": 0.00099900025,
+     "perHour": false,
+     "ge": true,
+     "value": 41062619
+    },
+    {
+     "name": "Dragon thrownaxe",
+     "qty": 0.375,
+     "perHour": false,
+     "ge": true,
+     "value": 360
+    },
+    {
+     "name": "Dragon knife",
+     "qty": 0.3748125,
+     "perHour": false,
+     "ge": true,
+     "value": 2811
+    },
+    {
+     "name": "Mystic fire staff",
+     "qty": 0.15751158811217,
+     "perHour": false,
+     "ge": true,
+     "value": 24335
+    },
+    {
+     "name": "Mystic water staff",
+     "qty": 0.15751158811217,
+     "perHour": false,
+     "ge": true,
+     "value": 24384
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.059066845542062,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.98444742570104,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Black d'hide body",
+     "qty": 0.098444742570104,
+     "perHour": false,
+     "ge": true,
+     "value": 7184
+    },
+    {
+     "name": "Dragon longsword",
+     "qty": 0.059066845542062,
+     "perHour": false,
+     "ge": true,
+     "value": 57790
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.059066845542062,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.029533422771031,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Rune plateskirt",
+     "qty": 0.029533422771031,
+     "perHour": false,
+     "ge": true,
+     "value": 37185
+    },
+    {
+     "name": "Dragon battleaxe",
+     "qty": 0.039377897028042,
+     "perHour": false,
+     "ge": true,
+     "value": 116937
+    },
+    {
+     "name": "Mystic robe top (light)",
+     "qty": 0.019688948514021,
+     "perHour": false,
+     "ge": true,
+     "value": 70909
+    },
+    {
+     "name": "Mystic robe bottom (light)",
+     "qty": 0.019688948514021,
+     "perHour": false,
+     "ge": true,
+     "value": 47144
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 26.580080493928,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 26.580080493928,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 26.580080493928,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Astral rune",
+     "qty": 26.580080493928,
+     "perHour": false,
+     "ge": true,
+     "value": 143
+    },
+    {
+     "name": "Dragonstone bolts (e)",
+     "qty": 4.3315686730846,
+     "perHour": false,
+     "ge": true,
+     "value": 348
+    },
+    {
+     "name": "Onyx bolts (e)",
+     "qty": 0.83678031184588,
+     "perHour": false,
+     "ge": true,
+     "value": 8389
+    },
+    {
+     "name": "Grimy avantoe",
+     "qty": 0.38454977566447,
+     "perHour": false,
+     "ge": true,
+     "value": 1713
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 0.84600950646183,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.30763982053157,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.30763982053157,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Grimy cadantine",
+     "qty": 0.67680760516946,
+     "perHour": false,
+     "ge": true,
+     "value": 1729
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 0.67680760516946,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy lantadyme",
+     "qty": 0.5076057038771,
+     "perHour": false,
+     "ge": true,
+     "value": 1058
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 0.23072986539868,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.011813369108412,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.011025811167852,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Torstol seed",
+     "qty": 0.0086631373461692,
+     "perHour": false,
+     "ge": true,
+     "value": 13596
+    },
+    {
+     "name": "Watermelon seed",
+     "qty": 0.12404037563833,
+     "perHour": false,
+     "ge": true,
+     "value": 105
+    },
+    {
+     "name": "Willow seed",
+     "qty": 0.0078755794056083,
+     "perHour": false,
+     "ge": true,
+     "value": 38
+    },
+    {
+     "name": "Mahogany seed",
+     "qty": 0.0070880214650475,
+     "perHour": false,
+     "ge": true,
+     "value": 88
+    },
+    {
+     "name": "Maple seed",
+     "qty": 0.0070880214650475,
+     "perHour": false,
+     "ge": true,
+     "value": 1805
+    },
+    {
+     "name": "Teak seed",
+     "qty": 0.0070880214650475,
+     "perHour": false,
+     "ge": true,
+     "value": 47
+    },
+    {
+     "name": "Yew seed",
+     "qty": 0.0070880214650475,
+     "perHour": false,
+     "ge": true,
+     "value": 10238
+    },
+    {
+     "name": "Papaya tree seed",
+     "qty": 0.0055129055839258,
+     "perHour": false,
+     "ge": true,
+     "value": 983
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0043315686730846,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Palm tree seed",
+     "qty": 0.0039377897028042,
+     "perHour": false,
+     "ge": true,
+     "value": 14753
+    },
+    {
+     "name": "Dragonfruit tree seed",
+     "qty": 0.0023626738216825,
+     "perHour": false,
+     "ge": true,
+     "value": 147742
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.0015751158811217,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Redwood tree seed",
+     "qty": 0.0015751158811217,
+     "perHour": false,
+     "ge": true,
+     "value": 11821
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.0031502317622433,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Shark",
+     "qty": 0.41346791879444,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Ranging potion(3)",
+     "qty": 0.13782263959815,
+     "perHour": false,
+     "ge": true,
+     "value": 1599
+    },
+    {
+     "name": "Super restore(3)",
+     "qty": 0.27564527919629,
+     "perHour": false,
+     "ge": true,
+     "value": 6097
+    },
+    {
+     "name": "Dragon bones",
+     "qty": 3.5440107325237,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Crystal key",
+     "qty": 0.019688948514021,
+     "perHour": false,
+     "ge": true,
+     "value": 18651
+    },
+    {
+     "name": "Coins",
+     "qty": 9505.3321188564,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.039377897028042,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Brimstone key",
+     "qty": 0.025,
+     "perHour": false,
+     "ge": false,
+     "value": 91542.154
+    },
+    {
+     "name": "Jar of Chemicals",
+     "qty": 0.0005,
+     "perHour": false,
+     "ge": true,
+     "value": 38871
+    },
+    {
+     "name": "Brimstone ring",
+     "qty": 0.0018409381748904,
+     "perHour": false,
+     "ge": true,
+     "value": 1305811
+    }
+   ]
+  }
+ ],
  "drops": [
   {
    "item": "Hydra bones",
-   "quantity": "2",
-   "low": 2,
-   "high": 2,
-   "rarity": "Always",
    "rate": 1,
    "rolls": 1
   },
   {
    "item": "Hydra's eye",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/181.1",
    "rate": 0.005521811154058531,
    "rolls": 1
   },
   {
    "item": "Hydra's fang",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/181.1",
    "rate": 0.005521811154058531,
    "rolls": 1
   },
   {
    "item": "Hydra's heart",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/181.1",
    "rate": 0.005521811154058531,
    "rolls": 1
   },
   {
    "item": "Hydra tail",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/513",
    "rate": 0.001949317738791423,
    "rolls": 1
   },
   {
    "item": "Hydra leather",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/514",
    "rate": 0.0019455252918287938,
    "rolls": 1
   },
   {
    "item": "Hydra's claw",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/1,001",
    "rate": 0.000999000999000999,
    "rolls": 1
   },
   {
    "item": "Dragon thrownaxe",
-   "quantity": "500–1000",
-   "low": 500,
-   "high": 1000,
-   "rarity": "1/2,000",
    "rate": 0.0005,
    "rolls": 1
   },
   {
    "item": "Dragon knife",
-   "quantity": "500–1000",
-   "low": 500,
-   "high": 1000,
-   "rarity": "1/2,001",
    "rate": 0.0004997501249375312,
    "rolls": 1
   },
   {
    "item": "Mystic fire staff",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "8/101",
    "rate": 0.07920792079207921,
    "rolls": 2
   },
   {
    "item": "Mystic water staff",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "8/101",
    "rate": 0.07920792079207921,
    "rolls": 2
   },
   {
    "item": "Battlestaff",
-   "quantity": "8–12 (noted)",
-   "low": 8,
-   "high": 12,
-   "rarity": "5/101",
    "rate": 0.04950495049504951,
    "rolls": 2
   },
   {
    "item": "Black d'hide body",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "5/101",
    "rate": 0.04950495049504951,
    "rolls": 2
   },
   {
    "item": "Dragon longsword",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "3/101",
    "rate": 0.0297029702970297,
    "rolls": 2
   },
   {
    "item": "Dragon med helm",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "3/101",
    "rate": 0.0297029702970297,
    "rolls": 2
   },
   {
    "item": "Rune platebody",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "3/101",
    "rate": 0.0297029702970297,
    "rolls": 2
   },
   {
    "item": "Dragon battleaxe",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "2/101",
    "rate": 0.019801980198019802,
    "rolls": 2
   },
   {
    "item": "Rune platelegs",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1.5/101",
    "rate": 0.01485148514851485,
    "rolls": 2
   },
   {
    "item": "Rune plateskirt",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1.5/101",
    "rate": 0.01485148514851485,
    "rolls": 2
   },
   {
    "item": "Mystic robe top (light)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/101",
    "rate": 0.009900990099009901,
    "rolls": 2
   },
   {
    "item": "Mystic robe bottom (light)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/101",
    "rate": 0.009900990099009901,
    "rolls": 2
   },
   {
    "item": "Chaos rune",
-   "quantity": "150–300",
-   "low": 150,
-   "high": 300,
-   "rarity": "6/101",
    "rate": 0.0594059405940594,
    "rolls": 2
   },
   {
    "item": "Death rune",
-   "quantity": "150–300",
-   "low": 150,
-   "high": 300,
-   "rarity": "6/101",
    "rate": 0.0594059405940594,
    "rolls": 2
   },
   {
    "item": "Blood rune",
-   "quantity": "150–300",
-   "low": 150,
-   "high": 300,
-   "rarity": "6/101",
    "rate": 0.0594059405940594,
    "rolls": 2
   },
   {
    "item": "Astral rune",
-   "quantity": "150–300",
-   "low": 150,
-   "high": 300,
-   "rarity": "6/101",
    "rate": 0.0594059405940594,
    "rolls": 2
   },
   {
    "item": "Dragonstone bolts (e)",
-   "quantity": "100–120",
-   "low": 100,
-   "high": 120,
-   "rarity": "2/101",
    "rate": 0.019801980198019802,
    "rolls": 2
   },
   {
    "item": "Onyx bolts (e)",
-   "quantity": "35–50",
-   "low": 35,
-   "high": 50,
-   "rarity": "1/101",
    "rate": 0.009900990099009901,
    "rolls": 2
   },
   {
    "item": "Grimy avantoe",
-   "quantity": "10–15 (noted)",
-   "low": 10,
-   "high": 15,
-   "rarity": "1/64.6",
    "rate": 0.015479876160990714,
    "rolls": 2
   },
   {
    "item": "Grimy kwuarm",
-   "quantity": "25–30 (noted)",
-   "low": 25,
-   "high": 30,
-   "rarity": "1/64.6",
    "rate": 0.015479876160990714,
    "rolls": 2
   },
   {
    "item": "Grimy ranarr weed",
-   "quantity": "10–15 (noted)",
-   "low": 10,
-   "high": 15,
-   "rarity": "1/80.8",
    "rate": 0.012376237623762377,
    "rolls": 2
   },
   {
    "item": "Grimy snapdragon",
-   "quantity": "10–15 (noted)",
-   "low": 10,
-   "high": 15,
-   "rarity": "1/80.8",
    "rate": 0.012376237623762377,
    "rolls": 2
   },
   {
    "item": "Grimy cadantine",
-   "quantity": "25–30 (noted)",
-   "low": 25,
-   "high": 30,
-   "rarity": "1/80.8",
    "rate": 0.012376237623762377,
    "rolls": 2
   },
   {
    "item": "Grimy dwarf weed",
-   "quantity": "25–30 (noted)",
-   "low": 25,
-   "high": 30,
-   "rarity": "1/80.8",
    "rate": 0.012376237623762377,
    "rolls": 2
   },
   {
    "item": "Grimy lantadyme",
-   "quantity": "25–30 (noted)",
-   "low": 25,
-   "high": 30,
-   "rarity": "1/107.7",
    "rate": 0.009285051067780872,
    "rolls": 2
   },
   {
    "item": "Grimy torstol",
-   "quantity": "10–15 (noted)",
-   "low": 10,
-   "high": 15,
-   "rarity": "1/107.7",
    "rate": 0.009285051067780872,
    "rolls": 2
   },
   {
    "item": "Ranarr seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/420.8",
    "rate": 0.002376425855513308,
    "rolls": 2
   },
   {
    "item": "Snapdragon seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/450.9",
    "rate": 0.0022177866489243737,
    "rolls": 2
   },
   {
    "item": "Torstol seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/573.9",
    "rate": 0.0017424638438752397,
    "rolls": 2
   },
   {
    "item": "Watermelon seed",
-   "quantity": "30–45",
-   "low": 30,
-   "high": 45,
-   "rarity": "1/601.2",
    "rate": 0.00166333998669328,
    "rolls": 2
   },
   {
    "item": "Willow seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/631.3",
    "rate": 0.0015840329478853162,
    "rolls": 2
   },
   {
    "item": "Mahogany seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/701.4",
    "rate": 0.00142571998859424,
    "rolls": 2
   },
   {
    "item": "Maple seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/701.4",
    "rate": 0.00142571998859424,
    "rolls": 2
   },
   {
    "item": "Teak seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/701.4",
    "rate": 0.00142571998859424,
    "rolls": 2
   },
   {
    "item": "Yew seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/701.4",
    "rate": 0.00142571998859424,
    "rolls": 2
   },
   {
    "item": "Papaya tree seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/901.8",
    "rate": 0.0011088933244621868,
    "rolls": 2
   },
   {
    "item": "Magic seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/1,147.7",
    "rate": 0.0008713078330574191,
    "rolls": 2
   },
   {
    "item": "Palm tree seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/1,262.5",
    "rate": 0.0007920792079207921,
    "rolls": 2
   },
   {
    "item": "Spirit seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/1,578.1",
    "rate": 0.0006336734047272036,
    "rolls": 2
   },
   {
    "item": "Dragonfruit tree seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/2,104.2",
    "rate": 0.00047523999619808005,
    "rolls": 2
   },
   {
    "item": "Celastrus seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/3,156.3",
    "rate": 0.0003168266641320533,
    "rolls": 2
   },
   {
    "item": "Redwood tree seed",
-   "quantity": "2–3",
-   "low": 2,
-   "high": 3,
-   "rarity": "1/3,156.3",
    "rate": 0.0003168266641320533,
    "rolls": 2
   },
   {
    "item": "Coins",
-   "quantity": "5550–25550",
-   "low": 5550,
-   "high": 25550,
-   "rarity": "0.5/101",
    "rate": 0.0049504950495049506,
    "rolls": 2
   },
   {
    "item": "Coins",
-   "quantity": "40000–60000",
-   "low": 40000,
-   "high": 60000,
-   "rarity": "9.5/101",
    "rate": 0.09405940594059406,
    "rolls": 2
   },
   {
    "item": "Shark",
-   "quantity": "2–4",
-   "low": 2,
-   "high": 4,
-   "rarity": "7/101",
    "rate": 0.06930693069306931,
    "rolls": 2
   },
   {
    "item": "Ranging potion(3)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "7/101",
    "rate": 0.06930693069306931,
    "rolls": 2
   },
   {
    "item": "Super restore(3)",
-   "quantity": "2",
-   "low": 2,
-   "high": 2,
-   "rarity": "7/101",
    "rate": 0.06930693069306931,
    "rolls": 2
   },
   {
    "item": "Dragon bones",
-   "quantity": "30 (noted)",
-   "low": 30,
-   "high": 30,
-   "rarity": "6/101",
    "rate": 0.0594059405940594,
    "rolls": 2
   },
   {
    "item": "Crystal key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/101",
    "rate": 0.009900990099009901,
    "rolls": 2
   },
   {
    "item": "Coins",
-   "quantity": "3000",
-   "low": 3000,
-   "high": 3000,
-   "rarity": "1/615.62",
    "rate": 0.0016243786751567524,
    "rolls": 2
   },
   {
    "item": "Uncut sapphire",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,585.6",
    "rate": 0.0003867574257425743,
    "rolls": 2
   },
   {
    "item": "Loop half of key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/641.39",
    "rate": 0.0015591137997162414,
    "rolls": 2
   },
   {
    "item": "Tooth half of key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/641.39",
    "rate": 0.0015591137997162414,
    "rolls": 2
   },
   {
    "item": "Uncut emerald",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/5,171.2",
    "rate": 0.00019337871287128714,
    "rolls": 2
   },
   {
    "item": "Uncut ruby",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/10,342.4",
    "rate": 0.00009668935643564357,
    "rolls": 2
   },
   {
    "item": "Runite bar",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,585.6",
    "rate": 0.0003867574257425743,
    "rolls": 2
   },
   {
    "item": "Nature rune",
-   "quantity": "67",
-   "low": 67,
-   "high": 67,
-   "rarity": "1/4,309.33",
    "rate": 0.00023205463494325104,
    "rolls": 2
   },
   {
    "item": "Rune 2h sword",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/4,309.33",
    "rate": 0.00023205463494325104,
    "rolls": 2
   },
   {
    "item": "Rune battleaxe",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/4,309.33",
    "rate": 0.00023205463494325104,
    "rolls": 2
   },
   {
    "item": "Law rune",
-   "quantity": "45",
-   "low": 45,
-   "high": 45,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Death rune",
-   "quantity": "45",
-   "low": 45,
-   "high": 45,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Steel arrow",
-   "quantity": "150",
-   "low": 150,
-   "high": 150,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Rune arrow",
-   "quantity": "42",
-   "low": 42,
-   "high": 42,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Adamant javelin",
-   "quantity": "20",
-   "low": 20,
-   "high": 20,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Rune sq shield",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Dragonstone",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Silver ore",
-   "quantity": "100 (noted)",
-   "low": 100,
-   "high": 100,
-   "rarity": "1/6,464",
    "rate": 0.0001547029702970297,
    "rolls": 2
   },
   {
    "item": "Nature talisman",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/27,579.73",
    "rate": 0.0000362585130456317,
    "rolls": 2
   },
   {
    "item": "Uncut diamond",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/41,369.6",
    "rate": 0.000024172339108910892,
    "rolls": 2
   },
   {
    "item": "Rune kiteshield",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/12,928",
    "rate": 0.00007735148514851485,
    "rolls": 2
   },
   {
    "item": "Dragon med helm",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/12,928",
    "rate": 0.00007735148514851485,
    "rolls": 2
   },
   {
    "item": "Rune spear",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/13,647.7",
    "rate": 0.00007327241952856525,
    "rolls": 2
   },
   {
    "item": "Rune javelin",
-   "quantity": "5",
-   "low": 5,
-   "high": 5,
-   "rarity": "1/82,739.2",
    "rate": 0.000012086169554455446,
    "rolls": 2
   },
   {
    "item": "Shield left half",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/27,295.41",
    "rate": 0.00003663619634216888,
    "rolls": 2
   },
   {
    "item": "Dragon spear",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/36,393.87",
    "rate": 0.00002747715480656495,
    "rolls": 2
   },
   {
    "item": "Brimstone key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/40",
    "rate": 0.025,
    "rolls": 1
   },
   {
    "item": "Clue scroll (hard)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Alchemical hydra heads",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/256",
    "rate": 0.00390625,
    "rolls": 1
   },
   {
    "item": "Clue scroll (elite)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/256",
    "rate": 0.00390625,
    "rolls": 1
   },
   {
    "item": "Jar of Chemicals",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,000",
    "rate": 0.0005,
    "rolls": 1
   },
   {
    "item": "Ikkle Hydra",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/3,000",
    "rate": 0.0003333333333333333,
    "rolls": 1
   }

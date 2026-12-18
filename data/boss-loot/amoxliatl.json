@@ -1,0 +1,420 @@
+{
+ "name": "Amoxliatl",
+ "page": "Amoxliatl",
+ "fetched": "2026-12-18",
+ "combat": 263,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Amoxliatl",
+   "kph": 40,
+   "perKill": true,
+   "wikiProfitPerHour": 578284,
+   "intensity": "Moderate",
+   "skills": [
+    {
+     "skill": "Slayer",
+     "level": "48"
+    },
+    {
+     "skill": "Attack",
+     "level": "60+"
+    },
+    {
+     "skill": "Strength",
+     "level": "60+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "37+"
+    }
+   ],
+   "quests": [
+    "The Heart of Darkness"
+   ],
+   "inputs": [
+    {
+     "name": "Super attack(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 1697
+    },
+    {
+     "name": "Super strength(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 2939
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 12,
+     "perHour": true,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Dark crab",
+     "qty": 20,
+     "perHour": true,
+     "ge": true,
+     "value": 990
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Glacial temotli",
+     "qty": 0.01,
+     "perHour": false,
+     "ge": true,
+     "value": 50768
+    },
+    {
+     "name": "Pendant of Ates (inert)",
+     "qty": 0.04,
+     "perHour": false,
+     "ge": false,
+     "value": 21100
+    },
+    {
+     "name": "Frozen tear",
+     "qty": 5.55,
+     "perHour": false,
+     "ge": true,
+     "value": 207
+    },
+    {
+     "name": "Rune mace",
+     "qty": 0.068965517241379,
+     "perHour": false,
+     "ge": true,
+     "value": 8228
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.068965517241379,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Rune platebody",
+     "qty": 0.03448275862069,
+     "perHour": false,
+     "ge": true,
+     "value": 37711
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.03448275862069,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Water rune",
+     "qty": 51.724137931034,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 6.2068965517241,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Death rune",
+     "qty": 4.1379310344828,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 3.1034482758621,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Soul rune",
+     "qty": 5.1724137931034,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Nature rune",
+     "qty": 4.6551724137931,
+     "perHour": false,
+     "ge": true,
+     "value": 138
+    },
+    {
+     "name": "Coal",
+     "qty": 4.3103448275862,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold ore",
+     "qty": 4.3103448275862,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 1.0344827586207,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Prayer potion(3)",
+     "qty": 0.068965517241379,
+     "perHour": false,
+     "ge": true,
+     "value": 5705
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.068965517241379,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Water orb",
+     "qty": 1.0344827586207,
+     "perHour": false,
+     "ge": true,
+     "value": 1075
+    },
+    {
+     "name": "Water talisman",
+     "qty": 0.068965517241379,
+     "perHour": false,
+     "ge": true,
+     "value": 341
+    },
+    {
+     "name": "Huasca seed",
+     "qty": 0.03448275862069,
+     "perHour": false,
+     "ge": true,
+     "value": 52924
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.03448275862069,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Frozen tear",
+   "rate": 0.6,
+   "rolls": 1
+  },
+  {
+   "item": "Frozen tear",
+   "rate": 0.3,
+   "rolls": 1
+  },
+  {
+   "item": "Frozen tear",
+   "rate": 0.1,
+   "rolls": 1
+  },
+  {
+   "item": "Rune mace",
+   "rate": 0.034482758620689655,
+   "rolls": 2
+  },
+  {
+   "item": "Rune pickaxe",
+   "rate": 0.034482758620689655,
+   "rolls": 2
+  },
+  {
+   "item": "Rune platebody",
+   "rate": 0.017241379310344827,
+   "rolls": 2
+  },
+  {
+   "item": "Rune platelegs",
+   "rate": 0.017241379310344827,
+   "rolls": 2
+  },
+  {
+   "item": "Water rune",
+   "rate": 0.08620689655172414,
+   "rolls": 2
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.06896551724137931,
+   "rolls": 2
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.06896551724137931,
+   "rolls": 2
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.06896551724137931,
+   "rolls": 2
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.06896551724137931,
+   "rolls": 2
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.06896551724137931,
+   "rolls": 2
+  },
+  {
+   "item": "Coal",
+   "rate": 0.08620689655172414,
+   "rolls": 2
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.08620689655172414,
+   "rolls": 2
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.06896551724137931,
+   "rolls": 2
+  },
+  {
+   "item": "Prayer potion(3)",
+   "rate": 0.034482758620689655,
+   "rolls": 2
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.034482758620689655,
+   "rolls": 2
+  },
+  {
+   "item": "Blessed bone shards",
+   "rate": 0.034482758620689655,
+   "rolls": 2
+  },
+  {
+   "item": "Water orb",
+   "rate": 0.034482758620689655,
+   "rolls": 2
+  },
+  {
+   "item": "Water talisman",
+   "rate": 0.034482758620689655,
+   "rolls": 2
+  },
+  {
+   "item": "Huasca seed",
+   "rate": 0.017241379310344827,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.008620689655172414,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.004310344827586207,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0021551724137931034,
+   "rolls": 2
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0008081918324133417,
+   "rolls": 2
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.0005387931034482759,
+   "rolls": 2
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.00026939655172413793,
+   "rolls": 2
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.00026939655172413793,
+   "rolls": 2
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.00026939655172413793,
+   "rolls": 2
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.00001683728448275862,
+   "rolls": 2
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.00000841864224137931,
+   "rolls": 2
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.000006313981548146603,
+   "rolls": 2
+  },
+  {
+   "item": "Pendant of Ates#Inert",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Glacial temotli",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key (moon key)",
+   "rate": 0.008,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.005,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.018518518518518517,
+   "rolls": 1
+  },
+  {
+   "item": "Moxi",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

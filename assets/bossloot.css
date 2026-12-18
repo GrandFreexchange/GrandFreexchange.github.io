@@ -167,10 +167,37 @@
 .loot-table td:nth-child(2) { white-space: normal; min-width: 6.5rem; }
 .loot-table.is-collapsed tr.is-more { display: none; }
 
-.loot-table td:nth-child(2),
-.loot-table td:nth-child(3) { color: var(--text-secondary); }
+.market-table .col-loss { color: var(--accent-red); }
 
-.hub-table td:nth-child(3) { color: var(--text-secondary); }
+.loot-table td:nth-child(2),
+.supply-table td:nth-child(2) { color: var(--text-secondary); }
+.supply-table td:nth-child(2) { white-space: normal; }
+
+.hub-table td:nth-child(3),
+.hub-table td:nth-child(5) { color: var(--text-secondary); }
+
+.hub-table tbody th small {
+    display: block;
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+}
+
+/* Method picker: the chart's Daily / 5-Day / 30-Day buttons */
+.method-pick {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin-bottom: 1.5rem;
+}
+
+.method-pick > span {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    font-weight: 500;
+}
+
+.method-pick .segmented { flex-wrap: wrap; }
 
 .hub-table tbody th a {
     display: inline-flex;

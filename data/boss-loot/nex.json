@@ -1,0 +1,690 @@
+{
+ "name": "Nex",
+ "page": "Nex",
+ "fetched": "2026-12-18",
+ "combat": 1001,
+ "methods": [
+  {
+   "label": "Duo",
+   "guide": "Killing Nex (Duo)",
+   "kph": 6.5,
+   "perKill": true,
+   "wikiProfitPerHour": 10055537,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "90+"
+    },
+    {
+     "skill": "Strength",
+     "level": "95+"
+    },
+    {
+     "skill": "Defence",
+     "level": "90+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "95+"
+    },
+    {
+     "skill": "Magic",
+     "level": "90+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "84+"
+    }
+   ],
+   "quests": [
+    "Partial completion of Troll Stronghold (must have defeated Dad) or completion of easy Combat Achievements",
+    "The Frozen Door miniquest"
+   ],
+   "inputs": [
+    {
+     "name": "Anglerfish",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Super combat potion(4)",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 10836
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 8,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Coins",
+     "qty": 21619.5,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 15,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Ruby dragon bolts (e)",
+     "qty": 10,
+     "perHour": false,
+     "ge": true,
+     "value": 2590
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 1643
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Zaryte vambraces",
+     "qty": 0.0030523255813953,
+     "perHour": false,
+     "ge": true,
+     "value": 89514142
+    },
+    {
+     "name": "Nihil horn",
+     "qty": 0.0020348837209302,
+     "perHour": false,
+     "ge": true,
+     "value": 273940711
+    },
+    {
+     "name": "Torva full helm (damaged)",
+     "qty": 0.0020348837209302,
+     "perHour": false,
+     "ge": true,
+     "value": 160713942
+    },
+    {
+     "name": "Torva platebody (damaged)",
+     "qty": 0.0020348837209302,
+     "perHour": false,
+     "ge": true,
+     "value": 126207733
+    },
+    {
+     "name": "Torva platelegs (damaged)",
+     "qty": 0.0020348837209302,
+     "perHour": false,
+     "ge": true,
+     "value": 76609270
+    },
+    {
+     "name": "Ancient hilt",
+     "qty": 0.0010174418604651,
+     "perHour": false,
+     "ge": true,
+     "value": 24532435
+    },
+    {
+     "name": "Blood rune",
+     "qty": 30.662863636364,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Death rune",
+     "qty": 24.058554545455,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Soul rune",
+     "qty": 29.530696363636,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 9.6234218181818,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 32.078072727273,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Air rune",
+     "qty": 140.38874181818,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Fire rune",
+     "qty": 175.95766363636,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Water rune",
+     "qty": 169.07031272727,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Onyx bolts (e)",
+     "qty": 3.7738909090909,
+     "perHour": false,
+     "ge": true,
+     "value": 8389
+    },
+    {
+     "name": "Air orb",
+     "qty": 2.4530290909091,
+     "perHour": false,
+     "ge": true,
+     "value": 1839
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 2.7360709090909,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 1.8869454545455,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Wine of Zamorak",
+     "qty": 1.6982509090909,
+     "perHour": false,
+     "ge": true,
+     "value": 1081
+    },
+    {
+     "name": "Coal",
+     "qty": 11.132978181818,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Runite ore",
+     "qty": 2.8304181818182,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Nihil shard",
+     "qty": 4.2736996090559,
+     "perHour": false,
+     "ge": true,
+     "value": 3224
+    },
+    {
+     "name": "Blood essence",
+     "qty": 0.18869454545455,
+     "perHour": false,
+     "ge": true,
+     "value": 69370
+    },
+    {
+     "name": "Coins",
+     "qty": 3329.2322127273,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Rune shortsword",
+     "qty": 0.094347272727273,
+     "perHour": false,
+     "ge": true,
+     "value": 11927
+    },
+    {
+     "name": "Ancient ceremonial mask",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 29008
+    },
+    {
+     "name": "Ancient ceremonial top",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 58898
+    },
+    {
+     "name": "Ancient ceremonial legs",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 47018
+    },
+    {
+     "name": "Ancient ceremonial gloves",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 22544
+    },
+    {
+     "name": "Ancient ceremonial boots",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 23197
+    }
+   ]
+  },
+  {
+   "label": "Team",
+   "guide": "Killing Nex (Team)",
+   "kph": 10,
+   "perKill": true,
+   "wikiProfitPerHour": 5879551,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "85+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    }
+   ],
+   "quests": [
+    "Partial completion of Troll Stronghold (must have defeated Dad) or completion of easy Combat Achievements",
+    "The Frozen Door miniquest"
+   ],
+   "inputs": [
+    {
+     "name": "Anglerfish",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 0.75,
+     "perHour": false,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 2.5,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Ruby dragon bolts (e)",
+     "qty": 12.2,
+     "perHour": false,
+     "ge": true,
+     "value": 2590
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 45,
+     "perHour": true,
+     "ge": false,
+     "value": 1643
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Zaryte vambraces",
+     "qty": 0.0011860465116279,
+     "perHour": false,
+     "ge": true,
+     "value": 89514142
+    },
+    {
+     "name": "Nihil horn",
+     "qty": 0.0007906976744186,
+     "perHour": false,
+     "ge": true,
+     "value": 273940711
+    },
+    {
+     "name": "Torva full helm (damaged)",
+     "qty": 0.0007906976744186,
+     "perHour": false,
+     "ge": true,
+     "value": 160713942
+    },
+    {
+     "name": "Torva platebody (damaged)",
+     "qty": 0.0007906976744186,
+     "perHour": false,
+     "ge": true,
+     "value": 126207733
+    },
+    {
+     "name": "Torva platelegs (damaged)",
+     "qty": 0.0007906976744186,
+     "perHour": false,
+     "ge": true,
+     "value": 76609270
+    },
+    {
+     "name": "Ancient hilt",
+     "qty": 0.0003953488372093,
+     "perHour": false,
+     "ge": true,
+     "value": 24532435
+    },
+    {
+     "name": "Blood rune",
+     "qty": 11.773674545455,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Death rune",
+     "qty": 9.2378061818182,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Soul rune",
+     "qty": 11.320840909091,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 3.7132358181818,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 12.317074909091,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Air rune",
+     "qty": 53.887202727273,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Fire rune",
+     "qty": 67.562778545455,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Water rune",
+     "qty": 64.936343454545,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Onyx bolts (e)",
+     "qty": 1.4490676363636,
+     "perHour": false,
+     "ge": true,
+     "value": 8389
+    },
+    {
+     "name": "Air orb",
+     "qty": 0.90566727272727,
+     "perHour": false,
+     "ge": true,
+     "value": 1839
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 1.0868007272727,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 0.72453381818182,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Wine of Zamorak",
+     "qty": 0.63396709090909,
+     "perHour": false,
+     "ge": true,
+     "value": 1081
+    },
+    {
+     "name": "Coal",
+     "qty": 4.2566361818182,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Runite ore",
+     "qty": 1.0868007272727,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Nihil shard",
+     "qty": 1.7230290798576,
+     "perHour": false,
+     "ge": true,
+     "value": 3224
+    },
+    {
+     "name": "Blood essence",
+     "qty": 0.090566727272727,
+     "perHour": false,
+     "ge": true,
+     "value": 69370
+    },
+    {
+     "name": "Coins",
+     "qty": 1278.3493554545,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Rune shortsword",
+     "qty": 0.090566727272727,
+     "perHour": false,
+     "ge": true,
+     "value": 11927
+    },
+    {
+     "name": "Ancient ceremonial mask",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 29008
+    },
+    {
+     "name": "Ancient ceremonial top",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 58898
+    },
+    {
+     "name": "Ancient ceremonial legs",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 47018
+    },
+    {
+     "name": "Ancient ceremonial gloves",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 22544
+    },
+    {
+     "name": "Ancient ceremonial boots",
+     "qty": 0.004,
+     "perHour": false,
+     "ge": true,
+     "value": 23197
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Big bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient hilt",
+   "rate": 0.001937984496124031,
+   "rolls": 1
+  },
+  {
+   "item": "Nihil horn",
+   "rate": 0.003875968992248062,
+   "rolls": 1
+  },
+  {
+   "item": "Torva full helm (damaged)",
+   "rate": 0.003875968992248062,
+   "rolls": 1
+  },
+  {
+   "item": "Torva platebody (damaged)",
+   "rate": 0.003875968992248062,
+   "rolls": 1
+  },
+  {
+   "item": "Torva platelegs (damaged)",
+   "rate": 0.003875968992248062,
+   "rolls": 1
+  },
+  {
+   "item": "Zaryte vambraces",
+   "rate": 0.005813953488372093,
+   "rolls": 1
+  },
+  {
+   "item": "Blood essence",
+   "rate": 0.012195121951219513,
+   "rolls": 1
+  },
+  {
+   "item": "Rune shortsword",
+   "rate": 0.004784688995215311,
+   "rolls": 1
+  },
+  {
+   "item": "Nihil shard",
+   "rate": 0.06097560975609756,
+   "rolls": 1
+  },
+  {
+   "item": "Nihil shard",
+   "rate": 0.03827751196172249,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.020833333333333332,
+   "rolls": 1
+  },
+  {
+   "item": "Nexling",
+   "rate": 0.002,
+   "rolls": 1
+  }
+ ]
+}

@@ -1,396 +1,539 @@
 {
+ "name": "The Leviathan",
  "page": "The Leviathan",
  "fetched": "2026-12-18",
- "source": "https://oldschool.runescape.wiki/w/The_Leviathan",
  "combat": 798,
- "hitpoints": 900,
- "slayer": null,
- "unpriced": [],
+ "methods": [
+  {
+   "label": "Normal kills",
+   "guide": "Killing The Leviathan",
+   "kph": 24,
+   "perKill": true,
+   "wikiProfitPerHour": 6118702,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "70+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    }
+   ],
+   "quests": [
+    "Desert Treasure II"
+   ],
+   "inputs": [
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 0.16666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.66666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Dark crab",
+     "qty": 4.1666666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Shadow Rush",
+     "qty": 5,
+     "perHour": false,
+     "ge": false,
+     "value": 968
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Venator ring",
+     "qty": 0.0013020833333333,
+     "perHour": false,
+     "ge": false,
+     "value": 57684591
+    },
+    {
+     "name": "Leviathan's lure",
+     "qty": 0.0013020833333333,
+     "perHour": false,
+     "ge": false,
+     "value": 76274293.75
+    },
+    {
+     "name": "Chromium ingot",
+     "qty": 0.00390625,
+     "perHour": false,
+     "ge": true,
+     "value": 42728
+    },
+    {
+     "name": "Virtus mask",
+     "qty": 0.00043402777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 4520664
+    },
+    {
+     "name": "Virtus robe top",
+     "qty": 0.00043402777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 27666017
+    },
+    {
+     "name": "Virtus robe bottom",
+     "qty": 0.00043402777777778,
+     "perHour": false,
+     "ge": true,
+     "value": 18223980
+    },
+    {
+     "name": "Awakener's orb",
+     "qty": 0.01865671641791,
+     "perHour": false,
+     "ge": true,
+     "value": 169949
+    },
+    {
+     "name": "Smoke quartz",
+     "qty": 0.0048543689320388,
+     "perHour": false,
+     "ge": false,
+     "value": 95020
+    },
+    {
+     "name": "Prayer potion(3)",
+     "qty": 0.18518518518519,
+     "perHour": false,
+     "ge": true,
+     "value": 5705
+    },
+    {
+     "name": "Ranging potion(2)",
+     "qty": 0.18518518518519,
+     "perHour": false,
+     "ge": true,
+     "value": 1031
+    },
+    {
+     "name": "Sea turtle",
+     "qty": 0.64814814814815,
+     "perHour": false,
+     "ge": true,
+     "value": 814
+    },
+    {
+     "name": "Coal",
+     "qty": 23.36,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold ore",
+     "qty": 8.08,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Dragon javelin tips",
+     "qty": 6.48,
+     "perHour": false,
+     "ge": true,
+     "value": 854
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 0.48,
+     "perHour": false,
+     "ge": true,
+     "value": 1334
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 2.8,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 2.8,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.8,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Dragon bolts (unf)",
+     "qty": 4.5,
+     "perHour": false,
+     "ge": true,
+     "value": 2205
+    },
+    {
+     "name": "Aether catalyst",
+     "qty": 22.5,
+     "perHour": false,
+     "ge": true,
+     "value": 381
+    },
+    {
+     "name": "Iron ore",
+     "qty": 0.85,
+     "perHour": false,
+     "ge": true,
+     "value": 61
+    },
+    {
+     "name": "Silver ore",
+     "qty": 0.85,
+     "perHour": false,
+     "ge": true,
+     "value": 52
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 0.85,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Sapphire",
+     "qty": 0.38,
+     "perHour": false,
+     "ge": true,
+     "value": 223
+    },
+    {
+     "name": "Emerald",
+     "qty": 0.38,
+     "perHour": false,
+     "ge": true,
+     "value": 418
+    },
+    {
+     "name": "Ruby",
+     "qty": 0.38,
+     "perHour": false,
+     "ge": true,
+     "value": 799
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 1.35,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Raw manta ray",
+     "qty": 2.7,
+     "perHour": false,
+     "ge": true,
+     "value": 823
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 6.48,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Smoke rune",
+     "qty": 36,
+     "perHour": false,
+     "ge": true,
+     "value": 54
+    },
+    {
+     "name": "Soul rune",
+     "qty": 18,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Bronze arrow",
+     "qty": 0.94,
+     "perHour": false,
+     "ge": true,
+     "value": 4
+    },
+    {
+     "name": "Mithril arrow",
+     "qty": 0.94,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Adamant arrow",
+     "qty": 0.94,
+     "perHour": false,
+     "ge": true,
+     "value": 20
+    },
+    {
+     "name": "Body rune",
+     "qty": 2.7,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Earth rune",
+     "qty": 2.7,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Gold ring",
+     "qty": 0.0026041666666667,
+     "perHour": false,
+     "ge": true,
+     "value": 119
+    }
+   ]
+  }
+ ],
  "drops": [
   {
    "item": "Venator vestige",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/768",
    "rate": 0.0013020833333333333,
    "rolls": 1
   },
   {
    "item": "Chromium ingot",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "3/768",
    "rate": 0.00390625,
    "rolls": 1
   },
   {
    "item": "Leviathan's lure",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/768",
    "rate": 0.0013020833333333333,
    "rolls": 1
   },
   {
    "item": "Virtus mask",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,304",
    "rate": 0.00043402777777777775,
    "rolls": 1
   },
   {
    "item": "Virtus robe top",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,304",
    "rate": 0.00043402777777777775,
    "rolls": 1
   },
   {
    "item": "Virtus robe bottom",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,304",
    "rate": 0.00043402777777777775,
    "rolls": 1
   },
   {
    "item": "Scarred tablet",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/25.8",
    "rate": 0.03875968992248062,
    "rolls": 1
   },
   {
    "item": "Awakener's orb",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/53.6",
    "rate": 0.018656716417910446,
    "rolls": 1
   },
   {
    "item": "Smoke quartz",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/206",
    "rate": 0.0048543689320388345,
    "rolls": 1
   },
   {
    "item": "Prayer potion(3)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/5.4",
    "rate": 0.18518518518518517,
    "rolls": 1
   },
   {
    "item": "Ranging potion(2)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/5.4",
    "rate": 0.18518518518518517,
    "rolls": 1
   },
   {
    "item": "Sea turtle",
-   "quantity": "3–4",
-   "low": 3,
-   "high": 4,
-   "rarity": "1/5.4",
    "rate": 0.18518518518518517,
    "rolls": 1
   },
   {
    "item": "Aether catalyst",
-   "quantity": "1500, 2250",
-   "low": 1500,
-   "high": 2250,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Iron ore",
-   "quantity": "57, 85 (noted)",
-   "low": 57,
-   "high": 85,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Silver ore",
-   "quantity": "57, 85 (noted)",
-   "low": 57,
-   "high": 85,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Coal",
-   "quantity": "195, 292 (noted)",
-   "low": 195,
-   "high": 292,
-   "rarity": "8/100",
    "rate": 0.08,
    "rolls": 1
   },
   {
    "item": "Gold ore",
-   "quantity": "67, 101 (noted)",
-   "low": 67,
-   "high": 101,
-   "rarity": "8/100",
    "rate": 0.08,
    "rolls": 1
   },
   {
    "item": "Adamantite ore",
-   "quantity": "57, 85 (noted)",
-   "low": 57,
-   "high": 85,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Runite ore",
-   "quantity": "27, 40 (noted)",
-   "low": 27,
-   "high": 40,
-   "rarity": "2/100",
    "rate": 0.02,
    "rolls": 1
   },
   {
    "item": "Sapphire",
-   "quantity": "25, 38 (noted)",
-   "low": 25,
-   "high": 38,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Emerald",
-   "quantity": "25, 38 (noted)",
-   "low": 25,
-   "high": 38,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Ruby",
-   "quantity": "25, 38 (noted)",
-   "low": 25,
-   "high": 38,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Uncut ruby",
-   "quantity": "37, 56 (noted)",
-   "low": 37,
-   "high": 56,
-   "rarity": "5/100",
    "rate": 0.05,
    "rolls": 1
   },
   {
    "item": "Uncut diamond",
-   "quantity": "37, 56 (noted)",
-   "low": 37,
-   "high": 56,
-   "rarity": "5/100",
    "rate": 0.05,
    "rolls": 1
   },
   {
    "item": "Dragon javelin tips",
-   "quantity": "54, 81",
-   "low": 54,
-   "high": 81,
-   "rarity": "8/100",
    "rate": 0.08,
    "rolls": 1
   },
   {
    "item": "Dragon bolts (unf)",
-   "quantity": "150, 225",
-   "low": 150,
-   "high": 225,
-   "rarity": "2/100",
    "rate": 0.02,
    "rolls": 1
   },
   {
    "item": "Onyx bolt tips",
-   "quantity": "90, 135",
-   "low": 90,
-   "high": 135,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Raw manta ray",
-   "quantity": "180, 270 (noted)",
-   "low": 180,
-   "high": 270,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Anglerfish",
-   "quantity": "4, 6",
-   "low": 4,
-   "high": 6,
-   "rarity": "8/100",
    "rate": 0.08,
    "rolls": 1
   },
   {
    "item": "Bronze arrow",
-   "quantity": "63, 94",
-   "low": 63,
-   "high": 94,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Mithril arrow",
-   "quantity": "63, 94",
-   "low": 63,
-   "high": 94,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Adamant arrow",
-   "quantity": "63, 94",
-   "low": 63,
-   "high": 94,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Rune arrow",
-   "quantity": "54, 81",
-   "low": 54,
-   "high": 81,
-   "rarity": "8/100",
    "rate": 0.08,
    "rolls": 1
   },
   {
    "item": "Body rune",
-   "quantity": "180, 270",
-   "low": 180,
-   "high": 270,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Earth rune",
-   "quantity": "180, 270",
-   "low": 180,
-   "high": 270,
-   "rarity": "1/100",
    "rate": 0.01,
    "rolls": 1
   },
   {
    "item": "Smoke rune",
-   "quantity": "300, 450",
-   "low": 300,
-   "high": 450,
-   "rarity": "8/100",
    "rate": 0.08,
    "rolls": 1
   },
   {
    "item": "Soul rune",
-   "quantity": "600, 900",
-   "low": 600,
-   "high": 900,
-   "rarity": "2/100",
    "rate": 0.02,
    "rolls": 1
   },
   {
    "item": "Brimstone key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/50",
    "rate": 0.02,
    "rolls": 1
   },
   {
    "item": "Clue scroll (easy)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/160",
    "rate": 0.00625,
    "rolls": 1
   },
   {
    "item": "Clue scroll (medium)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/160",
    "rate": 0.00625,
    "rolls": 1
   },
   {
    "item": "Clue scroll (hard)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/160",
    "rate": 0.00625,
    "rolls": 1
   },
   {
    "item": "Clue scroll (elite)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/160",
    "rate": 0.00625,
    "rolls": 1
   },
   {
    "item": "Lil'viathan",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,500",
    "rate": 0.0004,
    "rolls": 1
   }
