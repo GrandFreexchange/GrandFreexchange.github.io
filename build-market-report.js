@@ -295,7 +295,14 @@ async function weekNews(weekStart) {
                 url: `https://oldschool.runescape.wiki/w/${encodeURIComponent(m.title.replace(/ /g, '_')).replace(/%3A/g, ':')}`,
                 t: Math.floor(Date.parse(m.timestamp) / 1000)
             }))
-            .filter(n => n.t >= weekStart && n.t < weekStart + 7 * DAY);
+            .filter(n => n.t >= weekStart && n.t < weekStart + 7 * DAY)
+            // A page filed late (e.g. "Old School Roadmap (27 October 2026)") isn't this week's news
+            .filter(n => {
+                const m = n.title.match(/\((\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})\)/);
+                if (!m) return true;
+                const t = Date.UTC(Number(m[3]), MONTHS.indexOf(m[2]), Number(m[1])) / 1000;
+                return t >= weekStart - DAY && t < weekStart + 7 * DAY;
+            });
     } catch (err) {
         console.warn(`⚠️ Couldn't read the week's game updates from the Wiki: ${err.message}`);
         return null;
@@ -333,7 +340,9 @@ function autoNotes(row, ctx) {
     }
     const total = steps.reduce((sum, s) => sum + Math.log(1 + s.change), 0);
     const biggest = steps.reduce((best, s) => (!best || Math.abs(s.change) > Math.abs(best.change) ? s : best), null);
-    if (biggest && Math.abs(biggest.change) >= 0.05 && Math.sign(biggest.change) === Math.sign(row.change) && Math.abs(Math.log(1 + biggest.change)) >= 0.6 * Math.abs(total)) {
+    const oneDay = biggest && Math.abs(Math.log(1 + biggest.change));
+    if (biggest && Math.abs(biggest.change) >= 0.05 && Math.sign(biggest.change) === Math.sign(row.change)
+        && oneDay >= 0.6 * Math.abs(total) && oneDay >= 0.5 * Math.abs(Math.log(1 + row.change))) {
         const news = (ctx.news || []).filter(n => n.t >= biggest.day && n.t < biggest.day + DAY);
         let text = `Most of the move came on ${weekday(biggest.day)} ${dayMonth(biggest.day)} (${pct(biggest.change)} that day)`;
         if (news.length) text += `, the day of the “${news[0].title}” game update`;
