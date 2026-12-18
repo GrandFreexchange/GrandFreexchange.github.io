@@ -362,7 +362,8 @@ function autoNotes(row, ctx) {
     // High Alchemy floor
     if (!up && ctx.item.highalch && ctx.naturePrice) {
         const floor = ctx.item.highalch - ctx.naturePrice;
-        if (floor > 0 && row.price <= floor * 1.08) notes.push(`Now close to its High Alchemy floor: an alch returns about ${gp(floor)} after the nature rune, which tends to stop the fall there.`);
+        if (floor > 0 && row.price < floor * 0.92) notes.push(`Now trades below its High Alchemy value: an alch returns about ${gp(floor)} after the nature rune, so alchers buy up to the buy limit.`);
+        else if (floor > 0 && row.price <= floor * 1.08) notes.push(`Now close to its High Alchemy floor: an alch returns about ${gp(floor)} after the nature rune, which tends to stop the fall there.`);
     }
 
     // Undoing last week's move
