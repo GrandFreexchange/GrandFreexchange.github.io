@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Demonic pacts throne scroll","item":"https://osrs.lol/items/demonic-pacts-throne-scroll"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Demonic Pacts Throne Scroll OSRS Price & Trends","url":"https://osrs.lol/items/demonic-pacts-throne-scroll","description":"Demonic pacts throne scroll OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33362.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Demonic pacts throne scroll worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Demonic pacts throne scroll last traded at 177,206 GP (instant buy) and 180,141 GP (instant sell). Its average over the last 29 days was 152,129 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Demonic pacts throne scroll</h2>
             <p class="text-secondary italic mb-4">“Use it on the Throne inside your Player Owned House to decorate it in the style of Leagues VI: Demonic Pacts”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Demonic pacts throne scroll was trading on the Grand Exchange at 177,206 GP (high) and 180,141 GP (low), with 1 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip.</p>
+            <p class="mb-4">Demonic pacts throne scroll is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Demonic pacts throne scroll was trading on the Grand Exchange at 177,206 GP (high) and 180,141 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,73 @@
                     <dd class="font-bold text-primary">33362</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Demonic pacts throne scroll price history</h3>
+            <p class="mb-4">Over the last 29 days Demonic pacts throne scroll rose slightly (+5.2%), from about 115,595 GP to 121,606 GP, trading between 22,222 GP and 510,500 GP with a 30-day average of 152,129 GP. In the past week it rose sharply (+143%). On an average day about 4 are traded on the GE. The price has swung by 96% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Demonic pacts throne scroll</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">121,606</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">135,986</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">149,083</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">136,938</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">125,779</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">134,329</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">50,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Demonic pacts throne scroll worth in OSRS?</h4>
+                    <p class="text-secondary">Demonic pacts throne scroll last traded at 177,206 GP (instant buy) and 180,141 GP (instant sell). Its average over the last 29 days was 152,129 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/demonic-pacts-relic-hunter-t3-armour-set" class="text-accent hover:underline">Demonic pacts relic hunter (t3) armour set</a></li>
@@ -876,6 +987,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

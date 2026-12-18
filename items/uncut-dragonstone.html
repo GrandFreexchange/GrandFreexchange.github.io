@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Uncut dragonstone","item":"https://osrs.lol/items/uncut-dragonstone"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Uncut Dragonstone OSRS Price & Trends","url":"https://osrs.lol/items/uncut-dragonstone","description":"Uncut dragonstone OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. This would be worth more cut.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1631.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Uncut dragonstone worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Uncut dragonstone last traded at 13,161 GP (instant buy) and 12,830 GP (instant sell). Its average over the last 30 days was 13,257 GP."}},{"@type":"Question","name":"What is the GE buy limit for Uncut dragonstone?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Uncut dragonstone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 128,300,000 GP."}},{"@type":"Question","name":"Is Uncut dragonstone worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 600 GP, but buying one costs 13,161 GP plus 145 GP for a nature rune, a loss of 12,706 GP. It becomes worth alching below 455 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Uncut dragonstone</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="13452" data-target="sell">13,452 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="12729" data-target="buy">12,729 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="13161" data-target="sell">13,161 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="12830" data-target="buy">12,830 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">454 GP (3.57%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">454 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">68 GP (0.53%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">68 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">15,605</span>
+                    <span class="font-bold text-primary">14,000</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Uncut dragonstone</h2>
             <p class="text-secondary italic mb-4">“This would be worth more cut.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Uncut dragonstone was trading on the Grand Exchange at 13,452 GP (high) and 12,729 GP (low), with 15,605 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 454 GP per item, or 4,540,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 12,990 GP after paying for the nature rune.</p>
+            <p class="mb-4">Uncut dragonstone is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 February 2002 and weighs 0.003 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Uncut dragonstone was trading on the Grand Exchange at 13,161 GP (high) and 12,830 GP (low), with 14,000 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 68 GP per item, or 680,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 12,706 GP after paying for the nature rune. By GP traded in the last 24 hours (about 181,937,000 GP), Uncut dragonstone ranks #250 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 February 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.003 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1631</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Uncut dragonstone price history</h3>
+            <p class="mb-4">Over the last 30 days Uncut dragonstone fell (-9.4%), from about 14,123 GP to 12,793 GP, trading between 12,478 GP and 14,253 GP with a 30-day average of 13,257 GP. In the past week it held steady (-0.3%). On an average day about 156,264 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Uncut dragonstone</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">12,613</td>
+                        <td class="col-high">12,973</td>
+                        <td class="col-volume">180,716</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">12,609</td>
+                        <td class="col-high">12,919</td>
+                        <td class="col-volume">173,693</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">12,478</td>
+                        <td class="col-high">12,776</td>
+                        <td class="col-volume">171,374</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">12,578</td>
+                        <td class="col-high">12,867</td>
+                        <td class="col-volume">177,819</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">12,566</td>
+                        <td class="col-high">12,887</td>
+                        <td class="col-volume">207,865</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">12,611</td>
+                        <td class="col-high">12,889</td>
+                        <td class="col-volume">174,126</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">12,635</td>
+                        <td class="col-high">13,034</td>
+                        <td class="col-volume">165,932</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Uncut dragonstone worth in OSRS?</h4>
+                    <p class="text-secondary">Uncut dragonstone last traded at 13,161 GP (instant buy) and 12,830 GP (instant sell). Its average over the last 30 days was 13,257 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Uncut dragonstone?</h4>
+                    <p class="text-secondary">You can buy 10,000 Uncut dragonstone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 128,300,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Uncut dragonstone worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 600 GP, but buying one costs 13,161 GP plus 145 GP for a nature rune, a loss of 12,706 GP. It becomes worth alching below 455 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/uncut-diamond" class="text-accent hover:underline">Uncut diamond</a></li>
@@ -874,6 +1001,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

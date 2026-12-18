@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bronze platelegs (g)","item":"https://osrs.lol/items/bronze-platelegs-g"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bronze Platelegs (g) OSRS Price & Trends","url":"https://osrs.lol/items/bronze-platelegs-g","description":"Bronze platelegs (g) OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. Bronze platelegs with gold trim.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12207.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bronze platelegs (g) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bronze platelegs (g) last traded at 3,039 GP (instant buy) and 2,555 GP (instant sell). Its average over the last 30 days was 3,794 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bronze platelegs (g)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Bronze platelegs (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,220 GP."}},{"@type":"Question","name":"Is Bronze platelegs (g) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 48 GP, but buying one costs 3,039 GP plus 145 GP for a nature rune, a loss of 3,136 GP. Its alch value is less than a nature rune, so it never pays to alch."}},{"@type":"Question","name":"What do you need to wear Bronze platelegs (g)?","acceptedAnswer":{"@type":"Answer","text":"Bronze platelegs (g) needs 1 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Bronze platelegs (g)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3198" data-target="sell">3,198 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2100" data-target="buy">2,100 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3039" data-target="sell">3,039 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2555" data-target="buy">2,555 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,035 GP (49.29%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,035 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">424 GP (16.59%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">424 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3</span>
+                    <span class="font-bold text-primary">7</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bronze platelegs (g)</h2>
             <p class="text-secondary italic mb-4">“Bronze platelegs with gold trim.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bronze platelegs (g) was trading on the Grand Exchange at 3,198 GP (high) and 2,100 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,035 GP per item, or 4,140 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 3,288 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bronze platelegs (g) is a free-to-play legs-slot item that needs 1 Defence to equip. It was added to the game on 12 June 2014 and weighs 9.071 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bronze platelegs (g) was trading on the Grand Exchange at 3,039 GP (high) and 2,555 GP (low), with 7 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 424 GP per item, or 1,696 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 3,136 GP after paying for the nature rune. By GP traded in the last 24 hours (about 19,579 GP), Bronze platelegs (g) ranks #2,790 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,169 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.071 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12207</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bronze platelegs (g) price history</h3>
+            <p class="mb-4">Over the last 30 days Bronze platelegs (g) rose sharply (+158%), from about 1,843 GP to 4,750 GP, trading between 1,688 GP and 8,449 GP with a 30-day average of 3,794 GP. In the past week it rose slightly (+3.7%). On an average day about 41 are traded on the GE. The price has swung by 80% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bronze platelegs (g)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">3,679</td>
+                        <td class="col-high">5,821</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">3,983</td>
+                        <td class="col-high">6,929</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,164</td>
+                        <td class="col-high">6,657</td>
+                        <td class="col-volume">40</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">3,828</td>
+                        <td class="col-high">3,654</td>
+                        <td class="col-volume">60</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,561</td>
+                        <td class="col-high">2,274</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,953</td>
+                        <td class="col-high">6,323</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,906</td>
+                        <td class="col-high">5,253</td>
+                        <td class="col-volume">49</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-21</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-11</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+8</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+6</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+7</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 1 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Bronze platelegs (g) comes in 3 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Bronze platelegs (g) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/bronze-platelegs" class="text-accent hover:underline">Bronze platelegs</a></th>
+                        <td class="col-low">65</td>
+                        <td class="col-high">88</td>
+                        
+                        <td class="col-volume">178</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Bronze platelegs (g)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,555</td>
+                        <td class="col-high">3,039</td>
+                        
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/bronze-platelegs-t" class="text-accent hover:underline">Bronze platelegs (t)</a></th>
+                        <td class="col-low">1,503</td>
+                        <td class="col-high">10,000</td>
+                        
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bronze platelegs (g) worth in OSRS?</h4>
+                    <p class="text-secondary">Bronze platelegs (g) last traded at 3,039 GP (instant buy) and 2,555 GP (instant sell). Its average over the last 30 days was 3,794 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bronze platelegs (g)?</h4>
+                    <p class="text-secondary">You can buy 4 Bronze platelegs (g) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,220 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bronze platelegs (g) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 48 GP, but buying one costs 3,039 GP plus 145 GP for a nature rune, a loss of 3,136 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Bronze platelegs (g)?</h4>
+                    <p class="text-secondary">Bronze platelegs (g) needs 1 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bronze-platelegs" class="text-accent hover:underline">Bronze platelegs</a></li>
@@ -876,6 +1079,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

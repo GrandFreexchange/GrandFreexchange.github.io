@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Xerician robe","item":"https://osrs.lol/items/xerician-robe"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Xerician Robe OSRS Price & Trends","url":"https://osrs.lol/items/xerician-robe","description":"Xerician robe OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13389.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Xerician robe worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Xerician robe last traded at 5,167 GP (instant buy) and 4,350 GP (instant sell). Its average over the last 30 days was 4,354 GP."}},{"@type":"Question","name":"What is the GE buy limit for Xerician robe?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Xerician robe every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 543,750 GP."}},{"@type":"Question","name":"Is Xerician robe worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 42 GP, but buying one costs 5,167 GP plus 145 GP for a nature rune, a loss of 5,270 GP. Its alch value is less than a nature rune, so it never pays to alch."}},{"@type":"Question","name":"What do you need to wear Xerician robe?","acceptedAnswer":{"@type":"Answer","text":"Xerician robe needs 20 Magic and 10 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Xerician robe</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5867" data-target="sell">5,867 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5167" data-target="buy">5,167 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5167" data-target="sell">5,167 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4350" data-target="buy">4,350 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">583 GP (11.28%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">583 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">714 GP (16.41%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">714 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">113</span>
+                    <span class="font-bold text-primary">182</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Xerician robe</h2>
             <p class="text-secondary italic mb-4">“The forgotten magicks of Xeric imbue this garment with a little power.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Xerician robe was trading on the Grand Exchange at 5,867 GP (high) and 5,167 GP (low), with 113 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 583 GP per item, or 72,875 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 5,963 GP after paying for the nature rune.</p>
+            <p class="mb-4">Xerician robe is a members-only legs-slot item that needs 20 Magic and 10 Defence to equip. It was added to the game on 7 January 2016 and weighs 0.18 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Xerician robe was trading on the Grand Exchange at 5,167 GP (high) and 4,350 GP (low), with 182 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 714 GP per item, or 89,250 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 5,270 GP after paying for the nature rune. By GP traded in the last 24 hours (about 866,047 GP), Xerician robe ranks #1,556 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 January 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.18 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13389</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Xerician robe price history</h3>
+            <p class="mb-4">Over the last 30 days Xerician robe rose slightly (+7.2%), from about 4,442 GP to 4,764 GP, trading between 2,603 GP and 6,823 GP with a 30-day average of 4,354 GP. In the past week it fell (-13%). On an average day about 2,003 are traded on the GE. The price has swung by 62% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Xerician robe</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">4,342</td>
+                        <td class="col-high">5,185</td>
+                        <td class="col-volume">1,543</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">4,846</td>
+                        <td class="col-high">5,526</td>
+                        <td class="col-volume">2,100</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,816</td>
+                        <td class="col-high">5,250</td>
+                        <td class="col-volume">1,831</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,750</td>
+                        <td class="col-high">5,747</td>
+                        <td class="col-volume">2,326</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">4,594</td>
+                        <td class="col-high">6,655</td>
+                        <td class="col-volume">2,878</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">4,309</td>
+                        <td class="col-high">6,823</td>
+                        <td class="col-volume">2,699</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">4,653</td>
+                        <td class="col-high">6,300</td>
+                        <td class="col-volume">1,440</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 20 Magic and 10 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Xerician robe worth in OSRS?</h4>
+                    <p class="text-secondary">Xerician robe last traded at 5,167 GP (instant buy) and 4,350 GP (instant sell). Its average over the last 30 days was 4,354 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Xerician robe?</h4>
+                    <p class="text-secondary">You can buy 125 Xerician robe every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 543,750 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Xerician robe worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 42 GP, but buying one costs 5,167 GP plus 145 GP for a nature rune, a loss of 5,270 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Xerician robe?</h4>
+                    <p class="text-secondary">Xerician robe needs 20 Magic and 10 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/xerician-hat" class="text-accent hover:underline">Xerician hat</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"White elegant blouse","item":"https://osrs.lol/items/white-elegant-blouse"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"White Elegant Blouse OSRS Price & Trends","url":"https://osrs.lol/items/white-elegant-blouse","description":"White elegant blouse OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. A well made elegant ladies' white blouse.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10420.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is White elegant blouse worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"White elegant blouse last traded at 8,000 GP (instant buy) and 5,000 GP (instant sell). Its average over the last 30 days was 7,274 GP."}},{"@type":"Question","name":"What is the GE buy limit for White elegant blouse?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 White elegant blouse every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 20,000 GP."}},{"@type":"Question","name":"Is White elegant blouse worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,200 GP, but buying one costs 8,000 GP plus 145 GP for a nature rune, a loss of 6,945 GP. It becomes worth alching below 1,055 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About White elegant blouse</h2>
             <p class="text-secondary italic mb-4">“A well made elegant ladies&#39; white blouse.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, White elegant blouse was trading on the Grand Exchange at 8,000 GP (high) and 5,000 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,840 GP per item, or 11,360 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 6,938 GP after paying for the nature rune.</p>
+            <p class="mb-4">White elegant blouse is a members-only body-slot item with no level requirement to equip. It was added to the game on 5 December 2006 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, White elegant blouse was trading on the Grand Exchange at 8,000 GP (high) and 5,000 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,840 GP per item, or 11,360 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 6,945 GP after paying for the nature rune. By GP traded in the last 24 hours (about 13,000 GP), White elegant blouse ranks #2,927 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10420</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">White elegant blouse price history</h3>
+            <p class="mb-4">Over the last 30 days White elegant blouse fell sharply (-26%), from about 10,034 GP to 7,466 GP, trading between 2,792 GP and 13,659 GP with a 30-day average of 7,274 GP. In the past week it fell (-20%). On an average day about 26 are traded on the GE. The price has swung by 80% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for White elegant blouse</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">5,008</td>
+                        <td class="col-high">9,923</td>
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">5,000</td>
+                        <td class="col-high">4,007</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,701</td>
+                        <td class="col-high">9,623</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,022</td>
+                        <td class="col-high">4,280</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,792</td>
+                        <td class="col-high">5,004</td>
+                        <td class="col-volume">47</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">5,278</td>
+                        <td class="col-high">11,891</td>
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">5,046</td>
+                        <td class="col-high">13,654</td>
+                        <td class="col-volume">17</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>White elegant blouse gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is White elegant blouse worth in OSRS?</h4>
+                    <p class="text-secondary">White elegant blouse last traded at 8,000 GP (instant buy) and 5,000 GP (instant sell). Its average over the last 30 days was 7,274 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for White elegant blouse?</h4>
+                    <p class="text-secondary">You can buy 4 White elegant blouse every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 20,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is White elegant blouse worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,200 GP, but buying one costs 8,000 GP plus 145 GP for a nature rune, a loss of 6,945 GP. It becomes worth alching below 1,055 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/white-dark-bow-paint" class="text-accent hover:underline">White dark bow paint</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

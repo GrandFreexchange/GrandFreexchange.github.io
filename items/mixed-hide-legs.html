@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mixed hide legs","item":"https://osrs.lol/items/mixed-hide-legs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mixed Hide Legs OSRS Price & Trends","url":"https://osrs.lol/items/mixed-hide-legs","description":"Mixed hide legs OSRS GE price: live high and low prices, margin after tax, buy limit (100) and high alch value. Made from the hide of a few different creatures.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29283.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mixed hide legs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mixed hide legs last traded at 23,972 GP (instant buy) and 22,727 GP (instant sell). Its average over the last 30 days was 25,900 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mixed hide legs?","acceptedAnswer":{"@type":"Answer","text":"You can buy 100 Mixed hide legs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,272,700 GP."}},{"@type":"Question","name":"Is Mixed hide legs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 2,400 GP, but buying one costs 23,972 GP plus 145 GP for a nature rune, a loss of 21,717 GP. It becomes worth alching below 2,255 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Mixed hide legs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="24454" data-target="sell">24,454 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="24250" data-target="buy">24,250 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="23972" data-target="sell">23,972 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="22727" data-target="buy">22,727 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-285 GP (-1.18%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-285 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">766 GP (3.37%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">766 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">406</span>
+                    <span class="font-bold text-primary">507</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mixed hide legs</h2>
             <p class="text-secondary italic mb-4">“Made from the hide of a few different creatures.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mixed hide legs was trading on the Grand Exchange at 24,454 GP (high) and 24,250 GP (low), with 406 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 22,192 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mixed hide legs is a members-only legs-slot item with no level requirement to equip. It was added to the game on 20 March 2024 and weighs 2 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Mixed hide legs was trading on the Grand Exchange at 23,972 GP (high) and 22,727 GP (low), with 507 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 766 GP per item, or 76,600 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 21,717 GP after paying for the nature rune. By GP traded in the last 24 hours (about 11,838,197 GP), Mixed hide legs ranks #783 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 March 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29283</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mixed hide legs price history</h3>
+            <p class="mb-4">Over the last 30 days Mixed hide legs fell (-14%), from about 27,590 GP to 23,812 GP, trading between 23,482 GP and 29,795 GP with a 30-day average of 25,900 GP. In the past week it fell (-9.0%). On an average day about 6,887 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mixed hide legs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">23,497</td>
+                        <td class="col-high">24,126</td>
+                        <td class="col-volume">5,837</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">23,724</td>
+                        <td class="col-high">24,086</td>
+                        <td class="col-volume">4,555</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">23,482</td>
+                        <td class="col-high">24,158</td>
+                        <td class="col-volume">4,988</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">24,399</td>
+                        <td class="col-high">24,860</td>
+                        <td class="col-volume">6,131</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">25,065</td>
+                        <td class="col-high">25,539</td>
+                        <td class="col-volume">6,233</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">26,127</td>
+                        <td class="col-high">26,270</td>
+                        <td class="col-volume">5,642</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">26,094</td>
+                        <td class="col-high">26,251</td>
+                        <td class="col-volume">3,648</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-loss">-2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+14</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+20</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+23</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+22</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+16</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+20</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mixed hide legs worth in OSRS?</h4>
+                    <p class="text-secondary">Mixed hide legs last traded at 23,972 GP (instant buy) and 22,727 GP (instant sell). Its average over the last 30 days was 25,900 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mixed hide legs?</h4>
+                    <p class="text-secondary">You can buy 100 Mixed hide legs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,272,700 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mixed hide legs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 2,400 GP, but buying one costs 23,972 GP plus 145 GP for a nature rune, a loss of 21,717 GP. It becomes worth alching below 2,255 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mixed-hide-cape" class="text-accent hover:underline">Mixed hide cape</a></li>
@@ -876,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

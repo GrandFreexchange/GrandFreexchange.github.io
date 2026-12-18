@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Super fishing potion(1)","item":"https://osrs.lol/items/super-fishing-potion-1"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Super Fishing Potion(1) OSRS Price & Trends","url":"https://osrs.lol/items/super-fishing-potion-1","description":"Super fishing potion(1) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. 1 dose of super fishing potion.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31611.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Super fishing potion(1) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Super fishing potion(1) last traded at 805 GP (instant buy) and 9 GP (instant sell). Its average over the last 30 days was 672 GP."}},{"@type":"Question","name":"Is Super fishing potion(1) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 805 GP plus 145 GP for a nature rune, a loss of 926 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Super fishing potion(1)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="727" data-target="sell">727 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="805" data-target="sell">805 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="9" data-target="buy">9 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">704 GP (7822.22%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">704 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">780 GP (8666.67%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">780 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Super fishing potion(1)</h2>
             <p class="text-secondary italic mb-4">“1 dose of super fishing potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Super fishing potion(1) was trading on the Grand Exchange at 727 GP (high) and 9 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 704 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 841 GP after paying for the nature rune.</p>
+            <p class="mb-4">Super fishing potion(1) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Super fishing potion(1) was trading on the Grand Exchange at 805 GP (high) and 9 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 780 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 926 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,123 @@
                     <dd class="font-bold text-primary">31611</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Super fishing potion(1) price history</h3>
+            <p class="mb-4">Over the last 30 days Super fishing potion(1) fell slightly (-6.1%), from about 649 GP to 609 GP, trading between 9 GP and 1,200 GP with a 30-day average of 672 GP. In the past week it held steady (+0.6%). On an average day about 40 are traded on the GE. The price has swung by 99% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Super fishing potion(1)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">274</td>
+                        <td class="col-high">944</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">805</td>
+                        <td class="col-high">1,001</td>
+                        <td class="col-volume">40</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">817</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">9</td>
+                        <td class="col-high">836</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">1,046</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">1,167</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">1,111</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Super fishing potion(1) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Super fishing potion(1) at 9 GP a dose, against 375 GP for Super fishing potion(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Super fishing potion(1) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Super fishing potion(1)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">9</td>
+                        <td class="col-high">805</td>
+                        <td class="col-margin">9</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/super-fishing-potion-2" class="text-accent hover:underline">Super fishing potion(2)</a></th>
+                        <td class="col-low">200</td>
+                        <td class="col-high">1,890</td>
+                        <td class="col-margin">100</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/super-fishing-potion-3" class="text-accent hover:underline">Super fishing potion(3)</a></th>
+                        <td class="col-low">700</td>
+                        <td class="col-high">720</td>
+                        <td class="col-margin">233</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/super-fishing-potion-4" class="text-accent hover:underline">Super fishing potion(4)</a></th>
+                        <td class="col-low">1,501</td>
+                        <td class="col-high">1,790</td>
+                        <td class="col-margin">375</td>
+                        <td class="col-volume">161</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Super fishing potion(1) worth in OSRS?</h4>
+                    <p class="text-secondary">Super fishing potion(1) last traded at 805 GP (instant buy) and 9 GP (instant sell). Its average over the last 30 days was 672 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Super fishing potion(1) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 805 GP plus 145 GP for a nature rune, a loss of 926 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/super-energy-4" class="text-accent hover:underline">Super energy(4)</a></li>
@@ -876,6 +1037,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

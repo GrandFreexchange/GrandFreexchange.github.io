@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Teal boots","item":"https://osrs.lol/items/teal-boots"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Teal Boots OSRS Price & Trends","url":"https://osrs.lol/items/teal-boots","description":"Teal boots OSRS GE price: live high and low prices, margin after tax, buy limit (150) and high alch value. Very stylish!","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2924.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Teal boots worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Teal boots last traded at 1,297 GP (instant buy) and 710 GP (instant sell). Its average over the last 30 days was 2,502 GP."}},{"@type":"Question","name":"What is the GE buy limit for Teal boots?","acceptedAnswer":{"@type":"Answer","text":"You can buy 150 Teal boots every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 106,500 GP."}},{"@type":"Question","name":"Is Teal boots worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 1,297 GP plus 145 GP for a nature rune, a loss of 1,142 GP. It becomes worth alching below 155 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Teal boots</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1000" data-target="sell">1,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1297" data-target="sell">1,297 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="710" data-target="buy">710 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">270 GP (38.03%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">270 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">562 GP (79.15%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">562 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">123</span>
+                    <span class="font-bold text-primary">30</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Teal boots</h2>
             <p class="text-secondary italic mb-4">“Very stylish!”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Teal boots was trading on the Grand Exchange at 1,000 GP (high) and 710 GP (low), with 123 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 270 GP per item, or 40,500 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 838 GP after paying for the nature rune.</p>
+            <p class="mb-4">Teal boots is a free-to-play feet-slot item with no level requirement to equip. It was added to the game on 29 June 2004 and weighs 0.34 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Teal boots was trading on the Grand Exchange at 1,297 GP (high) and 710 GP (low), with 30 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 562 GP per item, or 84,300 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 1,142 GP after paying for the nature rune. By GP traded in the last 24 hours (about 30,105 GP), Teal boots ranks #2,666 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">29 June 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.34 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2924</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Teal boots price history</h3>
+            <p class="mb-4">Over the last 30 days Teal boots fell slightly (-7.2%), from about 1,271 GP to 1,180 GP, trading between 700 GP and 42,979 GP with a 30-day average of 2,502 GP. In the past week it fell (-21%). On an average day about 230 are traded on the GE. The price has swung by 98% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Teal boots</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,008</td>
+                        <td class="col-high">1,351</td>
+                        <td class="col-volume">329</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,126</td>
+                        <td class="col-high">1,438</td>
+                        <td class="col-volume">199</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">710</td>
+                        <td class="col-high">1,127</td>
+                        <td class="col-volume">620</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">722</td>
+                        <td class="col-high">1,385</td>
+                        <td class="col-volume">282</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,350</td>
+                        <td class="col-high">1,473</td>
+                        <td class="col-volume">264</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,172</td>
+                        <td class="col-high">1,605</td>
+                        <td class="col-volume">379</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,488</td>
+                        <td class="col-high">1,487</td>
+                        <td class="col-volume">198</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Teal boots worth in OSRS?</h4>
+                    <p class="text-secondary">Teal boots last traded at 1,297 GP (instant buy) and 710 GP (instant sell). Its average over the last 30 days was 2,502 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Teal boots?</h4>
+                    <p class="text-secondary">You can buy 150 Teal boots every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 106,500 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Teal boots worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 1,297 GP plus 145 GP for a nature rune, a loss of 1,142 GP. It becomes worth alching below 155 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/teal-gloves" class="text-accent hover:underline">Teal gloves</a></li>
@@ -876,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

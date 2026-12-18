@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ring of the gods","item":"https://osrs.lol/items/ring-of-the-gods"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ring Of The Gods OSRS Price & Trends","url":"https://osrs.lol/items/ring-of-the-gods","description":"Ring of the gods OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12601.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ring of the gods worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ring of the gods last traded at 993,187 GP (instant buy) and 972,098 GP (instant sell). Its average over the last 30 days was 942,647 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ring of the gods?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Ring of the gods every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 7,776,784 GP."}},{"@type":"Question","name":"Is Ring of the gods worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 993,187 GP plus 145 GP for a nature rune, a loss of 963,332 GP. It becomes worth alching below 29,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ring of the gods</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1000000" data-target="sell">1,000,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="963177" data-target="buy">963,177 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="993187" data-target="sell">993,187 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="972098" data-target="buy">972,098 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">16,823 GP (1.75%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">16,823 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,226 GP (0.13%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,226 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">46</span>
+                    <span class="font-bold text-primary">45</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ring of the gods</h2>
             <p class="text-secondary italic mb-4">“An ancient ring said to bring you closer to the Gods.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ring of the gods was trading on the Grand Exchange at 1,000,000 GP (high) and 963,177 GP (low), with 46 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 16,823 GP per item, or 134,584 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 970,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ring of the gods is a members-only ring-slot item with no level requirement to equip. It was added to the game on 26 June 2014 and weighs 0.3 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ring of the gods was trading on the Grand Exchange at 993,187 GP (high) and 972,098 GP (low), with 45 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,226 GP per item, or 9,808 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 963,332 GP after paying for the nature rune. By GP traded in the last 24 hours (about 44,218,913 GP), Ring of the gods ranks #493 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.3 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12601</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ring of the gods price history</h3>
+            <p class="mb-4">Over the last 30 days Ring of the gods rose (+17%), from about 829,988 GP to 972,177 GP, trading between 765,464 GP and 1,021,784 GP with a 30-day average of 942,647 GP. In the past week it fell slightly (-2.9%). On an average day about 360 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ring of the gods</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">957,638</td>
+                        <td class="col-high">986,715</td>
+                        <td class="col-volume">419</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">938,194</td>
+                        <td class="col-high">970,483</td>
+                        <td class="col-volume">335</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">977,979</td>
+                        <td class="col-high">1,005,710</td>
+                        <td class="col-volume">351</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">981,943</td>
+                        <td class="col-high">1,011,777</td>
+                        <td class="col-volume">411</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">979,720</td>
+                        <td class="col-high">1,014,259</td>
+                        <td class="col-volume">418</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">979,280</td>
+                        <td class="col-high">1,012,125</td>
+                        <td class="col-volume">396</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">984,883</td>
+                        <td class="col-high">1,017,112</td>
+                        <td class="col-volume">355</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+4</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ring of the gods worth in OSRS?</h4>
+                    <p class="text-secondary">Ring of the gods last traded at 993,187 GP (instant buy) and 972,098 GP (instant sell). Its average over the last 30 days was 942,647 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ring of the gods?</h4>
+                    <p class="text-secondary">You can buy 8 Ring of the gods every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 7,776,784 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ring of the gods worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 993,187 GP plus 145 GP for a nature rune, a loss of 963,332 GP. It becomes worth alching below 29,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ring-of-the-elements" class="text-accent hover:underline">Ring of the elements</a></li>
@@ -873,6 +1033,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

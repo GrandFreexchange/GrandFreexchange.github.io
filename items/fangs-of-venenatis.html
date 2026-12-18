@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Fangs of Venenatis","item":"https://osrs.lol/items/fangs-of-venenatis"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Fangs Of Venenatis OSRS Price & Trends","url":"https://osrs.lol/items/fangs-of-venenatis","description":"Fangs of Venenatis OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/27670.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Fangs of Venenatis worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Fangs of Venenatis last traded at 79,000 GP (instant buy) and 51,900 GP (instant sell). Its average over the last 30 days was 58,351 GP."}},{"@type":"Question","name":"What is the GE buy limit for Fangs of Venenatis?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Fangs of Venenatis every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 415,200 GP."}},{"@type":"Question","name":"Is Fangs of Venenatis worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 79,000 GP plus 145 GP for a nature rune, a loss of 31,145 GP. It becomes worth alching below 47,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="79000" data-target="sell">79,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="50003" data-target="buy">50,003 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="51900" data-target="buy">51,900 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">27,417 GP (54.83%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">27,417 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">25,520 GP (49.17%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">25,520 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">9</span>
+                    <span class="font-bold text-primary">16</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Fangs of Venenatis</h2>
             <p class="text-secondary italic mb-4">“The fangs of a matriarch spider. They seem to maintain a sense of her power.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Fangs of Venenatis was trading on the Grand Exchange at 79,000 GP (high) and 50,003 GP (low), with 9 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 27,417 GP per item, or 219,336 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 31,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Fangs of Venenatis is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 25 January 2023 and weighs 2 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Fangs of Venenatis was trading on the Grand Exchange at 79,000 GP (high) and 51,900 GP (low), with 16 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 25,520 GP per item, or 204,160 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 31,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,047,200 GP), Fangs of Venenatis ranks #1,498 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">25 January 2023</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">27670</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Fangs of Venenatis price history</h3>
+            <p class="mb-4">Over the last 30 days Fangs of Venenatis rose (+23%), from about 48,369 GP to 59,315 GP, trading between 43,005 GP and 146,885 GP with a 30-day average of 58,351 GP. In the past week it held steady (+0.7%). On an average day about 148 are traded on the GE. The price has swung by 71% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Fangs of Venenatis</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">52,253</td>
+                        <td class="col-high">66,376</td>
+                        <td class="col-volume">108</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">52,082</td>
+                        <td class="col-high">64,828</td>
+                        <td class="col-volume">77</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">50,800</td>
+                        <td class="col-high">66,391</td>
+                        <td class="col-volume">176</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">58,026</td>
+                        <td class="col-high">68,409</td>
+                        <td class="col-volume">187</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">56,067</td>
+                        <td class="col-high">61,275</td>
+                        <td class="col-volume">168</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">64,426</td>
+                        <td class="col-high">65,297</td>
+                        <td class="col-volume">161</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">55,887</td>
+                        <td class="col-high">61,859</td>
+                        <td class="col-volume">125</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Fangs of Venenatis worth in OSRS?</h4>
+                    <p class="text-secondary">Fangs of Venenatis last traded at 79,000 GP (instant buy) and 51,900 GP (instant sell). Its average over the last 30 days was 58,351 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Fangs of Venenatis?</h4>
+                    <p class="text-secondary">You can buy 8 Fangs of Venenatis every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 415,200 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Fangs of Venenatis worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 79,000 GP plus 145 GP for a nature rune, a loss of 31,145 GP. It becomes worth alching below 47,855 GP.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/fancy-tiara" rel="prev" class="text-accent hover:underline">← Fancy tiara</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +990,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

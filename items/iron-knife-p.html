@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Iron knife(p)","item":"https://osrs.lol/items/iron-knife-p"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Iron Knife(p) OSRS Price & Trends","url":"https://osrs.lol/items/iron-knife-p","description":"Iron knife(p) OSRS GE price: live high and low prices, margin after tax, buy limit (7,000) and high alch value. A finely balanced throwing knife.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/871.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Iron knife(p) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Iron knife(p) last traded at 2,999 GP (instant buy) and 297 GP (instant sell). Its average over the last 7 days was 706 GP."}},{"@type":"Question","name":"What is the GE buy limit for Iron knife(p)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 7,000 Iron knife(p) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,079,000 GP."}},{"@type":"Question","name":"Is Iron knife(p) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 2,999 GP plus 145 GP for a nature rune, a loss of 3,143 GP. Its alch value is less than a nature rune, so it never pays to alch."}},{"@type":"Question","name":"What do you need to wear Iron knife(p)?","acceptedAnswer":{"@type":"Answer","text":"Iron knife(p) needs 1 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Iron knife(p)</h2>
             <p class="text-secondary italic mb-4">“A finely balanced throwing knife.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Iron knife(p) was trading on the Grand Exchange at 2,999 GP (high) and 297 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2,643 GP per item, or 18,501,000 GP for a full buy limit of 7,000. Buying one at the high price and casting High Level Alchemy on it lost 3,136 GP after paying for the nature rune.</p>
+            <p class="mb-4">Iron knife(p) is a members-only one-handed weapon (thrown) that needs 1 Ranged to equip. It was added to the game on 14 April 2003.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Iron knife(p) was trading on the Grand Exchange at 2,999 GP (high) and 297 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2,643 GP per item, or 18,501,000 GP for a full buy limit of 7,000. Buying one at the high price and casting High Level Alchemy on it lost 3,143 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,176 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">14 April 2003</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">871</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Iron knife(p) price history</h3>
+            <p class="mb-4">Over the last 7 days Iron knife(p) rose sharply (+159%), from about 259 GP to 670 GP, trading between 180 GP and 2,999 GP with a 30-day average of 706 GP. In the past week it fell sharply (-78%). On an average day about 52 are traded on the GE. The price has swung by 94% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Iron knife(p)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">670</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">290</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">2,999</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">180</td>
+                        <td class="col-volume">213</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">8 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">229</td>
+                        <td class="col-volume">101</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">5 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">312</td>
+                        <td class="col-volume">42</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">259</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+5</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 3 ticks (1.8 seconds per hit). Requirements: 1 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Iron knife(p) comes in 4 versions that trade separately on the GE. 2 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Iron knife(p) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/iron-knife" class="text-accent hover:underline">Iron knife</a></th>
+                        <td class="col-low">40</td>
+                        <td class="col-high">42</td>
+                        
+                        <td class="col-volume">8,222</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Iron knife(p)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">297</td>
+                        <td class="col-high">2,999</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/iron-knife-p-plus" class="text-accent hover:underline">Iron knife(p+)</a></th>
+                        <td class="col-low">718</td>
+                        <td class="col-high">18,905</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/iron-knife-p-plus-plus" class="text-accent hover:underline">Iron knife(p++)</a></th>
+                        <td class="col-low">3</td>
+                        <td class="col-high">1,201</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Iron knife(p) worth in OSRS?</h4>
+                    <p class="text-secondary">Iron knife(p) last traded at 2,999 GP (instant buy) and 297 GP (instant sell). Its average over the last 7 days was 706 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Iron knife(p)?</h4>
+                    <p class="text-secondary">You can buy 7,000 Iron knife(p) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,079,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Iron knife(p) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 2,999 GP plus 145 GP for a nature rune, a loss of 3,143 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Iron knife(p)?</h4>
+                    <p class="text-secondary">Iron knife(p) needs 1 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/iron-knife" class="text-accent hover:underline">Iron knife</a></li>
@@ -876,6 +1086,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

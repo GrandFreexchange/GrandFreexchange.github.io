@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Moonlight mead(m)","item":"https://osrs.lol/items/moonlight-mead-m"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Moonlight Mead(m) OSRS Price & Trends","url":"https://osrs.lol/items/moonlight-mead-m","description":"Moonlight mead(m) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5749.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Moonlight mead(m) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Moonlight mead(m) last traded at 5,494 GP (instant buy) and 2,878 GP (instant sell)."}},{"@type":"Question","name":"What is the GE buy limit for Moonlight mead(m)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Moonlight mead(m) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,756,000 GP."}},{"@type":"Question","name":"Is Moonlight mead(m) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 5,494 GP plus 145 GP for a nature rune, a loss of 5,636 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Moonlight mead(m)</h2>
             <p class="text-secondary italic mb-4">“This looks a good deal stronger than normal Moonlight Mead.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Moonlight mead(m) was trading on the Grand Exchange at 5,494 GP (high) and 2,878 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2,507 GP per item, or 5,014,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 5,629 GP after paying for the nature rune.</p>
+            <p class="mb-4">Moonlight mead(m) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.55 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Moonlight mead(m) was trading on the Grand Exchange at 5,494 GP (high) and 2,878 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2,507 GP per item, or 5,014,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 5,636 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,79 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.55 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5749</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Moonlight mead(m) comes in 4 versions that trade separately on the GE. 1 of the others is cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Moonlight mead(m) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/moonlight-mead" class="text-accent hover:underline">Moonlight mead</a></th>
+                        <td class="col-low">150</td>
+                        <td class="col-high">130</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/moonlight-mead-4" class="text-accent hover:underline">Moonlight mead(4)</a></th>
+                        <td class="col-low">28,991</td>
+                        <td class="col-high">29,991</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Moonlight mead(m)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,878</td>
+                        <td class="col-high">5,494</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/moonlight-mead-m4" class="text-accent hover:underline">Moonlight mead(m4)</a></th>
+                        <td class="col-low">136,865</td>
+                        <td class="col-high">150,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Moonlight mead(m) worth in OSRS?</h4>
+                    <p class="text-secondary">Moonlight mead(m) last traded at 5,494 GP (instant buy) and 2,878 GP (instant sell).</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Moonlight mead(m)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Moonlight mead(m) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,756,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Moonlight mead(m) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 5,494 GP plus 145 GP for a nature rune, a loss of 5,636 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/moonlight-mead-4" class="text-accent hover:underline">Moonlight mead(4)</a></li>
@@ -872,6 +985,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

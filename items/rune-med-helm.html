@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rune med helm","item":"https://osrs.lol/items/rune-med-helm"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rune Med Helm OSRS Price & Trends","url":"https://osrs.lol/items/rune-med-helm","description":"Rune med helm OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. A medium sized helmet.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1147.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rune med helm worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rune med helm last traded at 11,293 GP (instant buy) and 11,347 GP (instant sell). Its average over the last 30 days was 11,036 GP."}},{"@type":"Question","name":"What is the GE buy limit for Rune med helm?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Rune med helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 794,290 GP."}},{"@type":"Question","name":"Is Rune med helm worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 11,520 GP, so buying at 11,293 GP and paying 145 GP for a nature rune leaves 82 GP profit per cast."}},{"@type":"Question","name":"What do you need to wear Rune med helm?","acceptedAnswer":{"@type":"Answer","text":"Rune med helm needs 40 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Rune med helm</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11289" data-target="sell">11,289 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11105" data-target="buy">11,105 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11293" data-target="sell">11,293 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11347" data-target="buy">11,347 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-41 GP (-0.37%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-41 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-279 GP (-2.46%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-279 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4,011</span>
+                    <span class="font-bold text-primary">3,331</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rune med helm</h2>
             <p class="text-secondary italic mb-4">“A medium sized helmet.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rune med helm was trading on the Grand Exchange at 11,289 GP (high) and 11,105 GP (low), with 4,011 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 93 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rune med helm is a free-to-play head-slot item that needs 40 Defence to equip. It was added to the game on 26 July 2001 and weighs 1.814 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Rune med helm was trading on the Grand Exchange at 11,293 GP (high) and 11,347 GP (low), with 3,331 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 82 GP after paying for the nature rune. By GP traded in the last 24 hours (about 37,706,920 GP), Rune med helm ranks #517 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 July 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.814 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1147</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rune med helm price history</h3>
+            <p class="mb-4">Over the last 30 days Rune med helm held steady (-1.0%), from about 11,105 GP to 10,992 GP, trading between 10,820 GP and 11,284 GP with a 30-day average of 11,036 GP. In the past week it held steady (-0.9%). On an average day about 51,444 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rune med helm</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">10,902</td>
+                        <td class="col-high">11,082</td>
+                        <td class="col-volume">36,099</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,854</td>
+                        <td class="col-high">10,962</td>
+                        <td class="col-volume">37,644</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">10,832</td>
+                        <td class="col-high">10,980</td>
+                        <td class="col-volume">44,163</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">10,838</td>
+                        <td class="col-high">10,921</td>
+                        <td class="col-volume">41,375</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">10,917</td>
+                        <td class="col-high">11,043</td>
+                        <td class="col-volume">49,687</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">11,038</td>
+                        <td class="col-high">11,100</td>
+                        <td class="col-volume">41,919</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">11,052</td>
+                        <td class="col-high">11,131</td>
+                        <td class="col-volume">38,088</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+22</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+23</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+21</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+22</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rune med helm worth in OSRS?</h4>
+                    <p class="text-secondary">Rune med helm last traded at 11,293 GP (instant buy) and 11,347 GP (instant sell). Its average over the last 30 days was 11,036 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Rune med helm?</h4>
+                    <p class="text-secondary">You can buy 70 Rune med helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 794,290 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rune med helm worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 11,520 GP, so buying at 11,293 GP and paying 145 GP for a nature rune leaves 82 GP profit per cast.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Rune med helm?</h4>
+                    <p class="text-secondary">Rune med helm needs 40 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rune-mace" class="text-accent hover:underline">Rune mace</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

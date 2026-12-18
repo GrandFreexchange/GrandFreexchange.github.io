@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Chef's delight","item":"https://osrs.lol/items/chef-s-delight"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Chef's Delight OSRS Price & Trends","url":"https://osrs.lol/items/chef-s-delight","description":"Chef's delight OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. A fruity, full-bodied ale.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5755.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Chef's delight worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Chef's delight last traded at 360 GP (instant buy) and 271 GP (instant sell). Its average over the last 30 days was 238 GP."}},{"@type":"Question","name":"What is the GE buy limit for Chef's delight?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Chef's delight every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 542,000 GP."}},{"@type":"Question","name":"Is Chef's delight worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 360 GP plus 145 GP for a nature rune, a loss of 504 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="360" data-target="sell">360 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="237" data-target="buy">237 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="271" data-target="buy">271 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">116 GP (48.95%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">116 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">82 GP (30.26%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">82 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">85</span>
+                    <span class="font-bold text-primary">184</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Chef&#39;s delight</h2>
             <p class="text-secondary italic mb-4">“A fruity, full-bodied ale.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Chef&#39;s delight was trading on the Grand Exchange at 360 GP (high) and 237 GP (low), with 85 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 116 GP per item, or 232,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 497 GP after paying for the nature rune.</p>
+            <p class="mb-4">Chef&#39;s delight is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.55 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Chef&#39;s delight was trading on the Grand Exchange at 360 GP (high) and 271 GP (low), with 184 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 82 GP per item, or 164,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 504 GP after paying for the nature rune. By GP traded in the last 24 hours (about 58,052 GP), Chef&#39;s delight ranks #2,451 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,146 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.55 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5755</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Chef&#39;s delight price history</h3>
+            <p class="mb-4">Over the last 30 days Chef&#39;s delight fell slightly (-2.2%), from about 268 GP to 262 GP, trading between 89 GP and 345 GP with a 30-day average of 238 GP. In the past week it rose slightly (+2.1%). On an average day about 1,794 are traded on the GE. The price has swung by 74% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Chef&#39;s delight</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">188</td>
+                        <td class="col-high">336</td>
+                        <td class="col-volume">1,055</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">182</td>
+                        <td class="col-high">345</td>
+                        <td class="col-volume">1,889</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">229</td>
+                        <td class="col-high">342</td>
+                        <td class="col-volume">1,546</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">179</td>
+                        <td class="col-high">331</td>
+                        <td class="col-volume">1,876</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">191</td>
+                        <td class="col-high">334</td>
+                        <td class="col-volume">1,674</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">178</td>
+                        <td class="col-high">300</td>
+                        <td class="col-volume">1,999</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">184</td>
+                        <td class="col-high">329</td>
+                        <td class="col-volume">1,300</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Chef&#39;s delight comes in 5 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Chef&#39;s delight and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Chef&#39;s delight</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">271</td>
+                        <td class="col-high">360</td>
+                        
+                        <td class="col-volume">184</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/chef-s-delight-flatpack" class="text-accent hover:underline">Chef&#39;s delight (flatpack)</a></th>
+                        <td class="col-low">42,057</td>
+                        <td class="col-high">10,655</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/chef-s-delight-4" class="text-accent hover:underline">Chef&#39;s delight(4)</a></th>
+                        <td class="col-low">16,609</td>
+                        <td class="col-high">49,995</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/chef-s-delight-m" class="text-accent hover:underline">Chef&#39;s delight(m)</a></th>
+                        <td class="col-low">30,000</td>
+                        <td class="col-high">34,000</td>
+                        
+                        <td class="col-volume">18</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/chef-s-delight-m4" class="text-accent hover:underline">Chef&#39;s delight(m4)</a></th>
+                        <td class="col-low">148,000</td>
+                        <td class="col-high">193,809</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Chef&#39;s delight worth in OSRS?</h4>
+                    <p class="text-secondary">Chef&#39;s delight last traded at 360 GP (instant buy) and 271 GP (instant sell). Its average over the last 30 days was 238 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Chef&#39;s delight?</h4>
+                    <p class="text-secondary">You can buy 2,000 Chef&#39;s delight every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 542,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Chef&#39;s delight worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 360 GP plus 145 GP for a nature rune, a loss of 504 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/chef-s-delight-flatpack" class="text-accent hover:underline">Chef&#39;s delight (flatpack)</a></li>
@@ -871,6 +1051,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

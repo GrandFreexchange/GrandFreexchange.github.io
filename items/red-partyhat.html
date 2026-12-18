@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Red partyhat","item":"https://osrs.lol/items/red-partyhat"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Red Partyhat OSRS Price & Trends","url":"https://osrs.lol/items/red-partyhat","description":"Red partyhat OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value. A nice hat from a cracker.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1038.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Red partyhat worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Red partyhat last traded at 7,527 GP (instant buy) and 5,000 GP (instant sell). Its average over the last 30 days was 9,055 GP."}},{"@type":"Question","name":"What is the GE buy limit for Red partyhat?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Red partyhat every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 25,000 GP."}},{"@type":"Question","name":"Is Red partyhat worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 7,527 GP plus 145 GP for a nature rune, a loss of 7,671 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Red partyhat</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="6891" data-target="sell">6,891 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="6750" data-target="buy">6,750 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="7527" data-target="sell">7,527 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5000" data-target="buy">5,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">4 GP (0.06%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">2,377 GP (47.54%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,377 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">952</span>
+                    <span class="font-bold text-primary">710</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Red partyhat</h2>
             <p class="text-secondary italic mb-4">“A nice hat from a cracker.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Red partyhat was trading on the Grand Exchange at 6,891 GP (high) and 6,750 GP (low), with 952 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4 GP per item, or 20 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 7,028 GP after paying for the nature rune.</p>
+            <p class="mb-4">Red partyhat is a free-to-play head-slot item with no level requirement to equip. It was added to the game on 24 December 2001 and weighs 0.056 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Red partyhat was trading on the Grand Exchange at 7,527 GP (high) and 5,000 GP (low), with 710 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,377 GP per item, or 11,885 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 7,671 GP after paying for the nature rune. By GP traded in the last 24 hours (about 4,447,085 GP), Red partyhat ranks #1,046 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">24 December 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.056 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1038</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Red partyhat price history</h3>
+            <p class="mb-4">Over the last 30 days Red partyhat fell sharply (-59%), from about 9,476 GP to 3,886 GP, trading between 3,416 GP and 12,509 GP with a 30-day average of 9,055 GP. In the past week it fell sharply (-62%). On an average day about 1,035 are traded on the GE. The price has swung by 73% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Red partyhat</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">3,571</td>
+                        <td class="col-high">4,200</td>
+                        <td class="col-volume">7,908</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">3,416</td>
+                        <td class="col-high">4,502</td>
+                        <td class="col-volume">5,001</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,221</td>
+                        <td class="col-high">12,509</td>
+                        <td class="col-volume">302</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">11,005</td>
+                        <td class="col-high">12,362</td>
+                        <td class="col-volume">403</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">8,472</td>
+                        <td class="col-high">9,193</td>
+                        <td class="col-volume">780</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">8,832</td>
+                        <td class="col-high">9,186</td>
+                        <td class="col-volume">860</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">9,891</td>
+                        <td class="col-high">10,409</td>
+                        <td class="col-volume">538</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Red partyhat gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Red partyhat worth in OSRS?</h4>
+                    <p class="text-secondary">Red partyhat last traded at 7,527 GP (instant buy) and 5,000 GP (instant sell). Its average over the last 30 days was 9,055 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Red partyhat?</h4>
+                    <p class="text-secondary">You can buy 5 Red partyhat every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 25,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Red partyhat worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 7,527 GP plus 145 GP for a nature rune, a loss of 7,671 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/red-headband" class="text-accent hover:underline">Red headband</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

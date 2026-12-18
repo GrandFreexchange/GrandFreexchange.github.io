@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Colossal wyrm teleport scroll","item":"https://osrs.lol/items/colossal-wyrm-teleport-scroll"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Colossal Wyrm Teleport Scroll OSRS Price & Trends","url":"https://osrs.lol/items/colossal-wyrm-teleport-scroll","description":"Colossal wyrm teleport scroll OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30040.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Colossal wyrm teleport scroll worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Colossal wyrm teleport scroll last traded at 16,899 GP (instant buy) and 10,763 GP (instant sell). Its average over the last 30 days was 12,297 GP."}},{"@type":"Question","name":"Is Colossal wyrm teleport scroll worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 6 GP, but buying one costs 16,899 GP plus 145 GP for a nature rune, a loss of 17,038 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Colossal wyrm teleport scroll</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="16999" data-target="sell">16,999 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10250" data-target="buy">10,250 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="16899" data-target="sell">16,899 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10763" data-target="buy">10,763 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">6,410 GP (62.54%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">6,410 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">5,799 GP (53.88%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5,799 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">163</span>
+                    <span class="font-bold text-primary">119</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Colossal wyrm teleport scroll</h2>
             <p class="text-secondary italic mb-4">“A teleport to the Colossal Wyrm Remains in the Avium Savannah.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Colossal wyrm teleport scroll was trading on the Grand Exchange at 16,999 GP (high) and 10,250 GP (low), with 163 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 6,410 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 17,131 GP after paying for the nature rune.</p>
+            <p class="mb-4">Colossal wyrm teleport scroll is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 25 September 2024.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Colossal wyrm teleport scroll was trading on the Grand Exchange at 16,899 GP (high) and 10,763 GP (low), with 119 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5,799 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 17,038 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,645,889 GP), Colossal wyrm teleport scroll ranks #1,350 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,89 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">25 September 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">30040</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Colossal wyrm teleport scroll price history</h3>
+            <p class="mb-4">Over the last 30 days Colossal wyrm teleport scroll fell sharply (-25%), from about 19,380 GP to 14,471 GP, trading between 6,519 GP and 27,824 GP with a 30-day average of 12,297 GP. In the past week it rose sharply (+97%). On an average day about 1,560 are traded on the GE. The price has swung by 77% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Colossal wyrm teleport scroll</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">12,659</td>
+                        <td class="col-high">16,283</td>
+                        <td class="col-volume">1,609</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,519</td>
+                        <td class="col-high">16,810</td>
+                        <td class="col-volume">2,699</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">10,362</td>
+                        <td class="col-high">27,824</td>
+                        <td class="col-volume">976</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">11,296</td>
+                        <td class="col-high">17,976</td>
+                        <td class="col-volume">704</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">8,003</td>
+                        <td class="col-high">10,269</td>
+                        <td class="col-volume">1,653</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">6,867</td>
+                        <td class="col-high">8,946</td>
+                        <td class="col-volume">1,725</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">6,781</td>
+                        <td class="col-high">7,926</td>
+                        <td class="col-volume">968</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Colossal wyrm teleport scroll worth in OSRS?</h4>
+                    <p class="text-secondary">Colossal wyrm teleport scroll last traded at 16,899 GP (instant buy) and 10,763 GP (instant sell). Its average over the last 30 days was 12,297 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Colossal wyrm teleport scroll worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 6 GP, but buying one costs 16,899 GP plus 145 GP for a nature rune, a loss of 17,038 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/chasm-teleport-scroll" class="text-accent hover:underline">Chasm teleport scroll</a></li>
@@ -876,6 +999,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

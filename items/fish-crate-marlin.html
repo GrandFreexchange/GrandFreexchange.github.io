@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Fish crate (marlin)","item":"https://osrs.lol/items/fish-crate-marlin"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Fish Crate (marlin) OSRS Price & Trends","url":"https://osrs.lol/items/fish-crate-marlin","description":"Fish crate (marlin) OSRS GE price: live high and low prices, margin after tax, buy limit (250) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/32383.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Fish crate (marlin) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Fish crate (marlin) last traded at 32,999 GP (instant buy) and 33,000 GP (instant sell). Its average over the last 30 days was 31,548 GP."}},{"@type":"Question","name":"What is the GE buy limit for Fish crate (marlin)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 250 Fish crate (marlin) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,250,000 GP."}},{"@type":"Question","name":"Is Fish crate (marlin) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 32,999 GP plus 145 GP for a nature rune, a loss of 33,141 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Fish crate (marlin)</h2>
             <p class="text-secondary italic mb-4">“A sturdy container packed with ice and full to the brim with marlin.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Fish crate (marlin) was trading on the Grand Exchange at 32,999 GP (high) and 33,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 33,134 GP after paying for the nature rune.</p>
+            <p class="mb-4">Fish crate (marlin) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Fish crate (marlin) was trading on the Grand Exchange at 32,999 GP (high) and 33,000 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 33,141 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,148 @@
                     <dd class="font-bold text-primary">32383</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Fish crate (marlin) price history</h3>
+            <p class="mb-4">Over the last 30 days Fish crate (marlin) rose sharply (+80%), from about 18,336 GP to 33,000 GP, trading between 24,096 GP and 34,805 GP with a 30-day average of 31,548 GP. In the past week it rose (+19%). On an average day about 1,683 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Fish crate (marlin)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">33,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">181</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">33,004</td>
+                        <td class="col-high">32,999</td>
+                        <td class="col-volume">718</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">32,347</td>
+                        <td class="col-high">33,364</td>
+                        <td class="col-volume">1,965</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">32,236</td>
+                        <td class="col-high">34,687</td>
+                        <td class="col-volume">803</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">31,596</td>
+                        <td class="col-high">30,020</td>
+                        <td class="col-volume">2,526</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">32,318</td>
+                        <td class="col-high">30,067</td>
+                        <td class="col-volume">1,901</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">25,665</td>
+                        <td class="col-high">29,793</td>
+                        <td class="col-volume">8,918</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Fish crate (marlin) comes in 7 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Fish crate (marlin) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-bluefin" class="text-accent hover:underline">Fish crate (bluefin)</a></th>
+                        <td class="col-low">9,300</td>
+                        <td class="col-high">10,200</td>
+                        
+                        <td class="col-volume">298</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-empty" class="text-accent hover:underline">Fish crate (empty)</a></th>
+                        <td class="col-low">1,235</td>
+                        <td class="col-high">1,250</td>
+                        
+                        <td class="col-volume">1,640</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-giant-krill" class="text-accent hover:underline">Fish crate (giant krill)</a></th>
+                        <td class="col-low">500</td>
+                        <td class="col-high">760</td>
+                        
+                        <td class="col-volume">275</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-haddock" class="text-accent hover:underline">Fish crate (haddock)</a></th>
+                        <td class="col-low">1,300</td>
+                        <td class="col-high">1,500</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-halibut" class="text-accent hover:underline">Fish crate (halibut)</a></th>
+                        <td class="col-low">15,500</td>
+                        <td class="col-high">15,800</td>
+                        
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Fish crate (marlin)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">33,000</td>
+                        <td class="col-high">32,999</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-yellowfin" class="text-accent hover:underline">Fish crate (yellowfin)</a></th>
+                        <td class="col-low">5,550</td>
+                        <td class="col-high">5,600</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Fish crate (marlin) worth in OSRS?</h4>
+                    <p class="text-secondary">Fish crate (marlin) last traded at 32,999 GP (instant buy) and 33,000 GP (instant sell). Its average over the last 30 days was 31,548 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Fish crate (marlin)?</h4>
+                    <p class="text-secondary">You can buy 250 Fish crate (marlin) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,250,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Fish crate (marlin) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 32,999 GP plus 145 GP for a nature rune, a loss of 33,141 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/fish-crate-halibut" class="text-accent hover:underline">Fish crate (halibut)</a></li>
@@ -876,6 +1062,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

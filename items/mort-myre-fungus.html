@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mort myre fungus","item":"https://osrs.lol/items/mort-myre-fungus"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mort Myre Fungus OSRS Price & Trends","url":"https://osrs.lol/items/mort-myre-fungus","description":"Mort myre fungus OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. A mushroom from the swamps of Mort Myre.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2970.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mort myre fungus worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mort myre fungus last traded at 177 GP (instant buy) and 165 GP (instant sell). Its average over the last 30 days was 141 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mort myre fungus?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Mort myre fungus every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,145,000 GP."}},{"@type":"Question","name":"Is Mort myre fungus worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 177 GP plus 145 GP for a nature rune, a loss of 321 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Mort myre fungus</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="180" data-target="sell">180 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="179" data-target="buy">179 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="177" data-target="sell">177 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="165" data-target="buy">165 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-2 GP (-1.12%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">9 GP (5.45%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">51,743</span>
+                    <span class="font-bold text-primary">34,078</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mort myre fungus</h2>
             <p class="text-secondary italic mb-4">“A mushroom from the swamps of Mort Myre.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mort myre fungus was trading on the Grand Exchange at 180 GP (high) and 179 GP (low), with 51,743 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 317 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mort myre fungus is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 13 July 2004 and weighs 0.01 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Mort myre fungus was trading on the Grand Exchange at 177 GP (high) and 165 GP (low), with 34,078 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9 GP per item, or 117,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 321 GP after paying for the nature rune. By GP traded in the last 24 hours (about 5,827,338 GP), Mort myre fungus ranks #976 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">13 July 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.01 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2970</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mort myre fungus price history</h3>
+            <p class="mb-4">Over the last 30 days Mort myre fungus rose sharply (+29%), from about 126 GP to 162 GP, trading between 121 GP and 168 GP with a 30-day average of 141 GP. In the past week it rose slightly (+4.9%). On an average day about 505,584 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mort myre fungus</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">158</td>
+                        <td class="col-high">166</td>
+                        <td class="col-volume">507,027</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">157</td>
+                        <td class="col-high">168</td>
+                        <td class="col-volume">558,193</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">156</td>
+                        <td class="col-high">164</td>
+                        <td class="col-volume">447,940</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">158</td>
+                        <td class="col-high">168</td>
+                        <td class="col-volume">554,730</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">153</td>
+                        <td class="col-high">163</td>
+                        <td class="col-volume">537,605</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">155</td>
+                        <td class="col-high">166</td>
+                        <td class="col-volume">566,929</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">150</td>
+                        <td class="col-high">159</td>
+                        <td class="col-volume">499,662</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mort myre fungus worth in OSRS?</h4>
+                    <p class="text-secondary">Mort myre fungus last traded at 177 GP (instant buy) and 165 GP (instant sell). Its average over the last 30 days was 141 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mort myre fungus?</h4>
+                    <p class="text-secondary">You can buy 13,000 Mort myre fungus every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,145,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mort myre fungus worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 177 GP plus 145 GP for a nature rune, a loss of 321 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mort-myre-pear" class="text-accent hover:underline">Mort myre pear</a></li>
@@ -868,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

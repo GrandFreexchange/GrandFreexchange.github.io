@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Tormented synapse","item":"https://osrs.lol/items/tormented-synapse"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Tormented Synapse OSRS Price & Trends","url":"https://osrs.lol/items/tormented-synapse","description":"Tormented synapse OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value. Glowing hot and writhing in pain.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29580.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Tormented synapse worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Tormented synapse last traded at 33,170,000 GP (instant buy) and 32,461,105 GP (instant sell). Its average over the last 30 days was 31,412,365 GP."}},{"@type":"Question","name":"What is the GE buy limit for Tormented synapse?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Tormented synapse every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 162,305,525 GP."}},{"@type":"Question","name":"Is Tormented synapse worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 480,000 GP, but buying one costs 33,170,000 GP plus 145 GP for a nature rune, a loss of 32,690,145 GP. It becomes worth alching below 479,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Tormented synapse</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="32829547" data-target="sell">32,829,547 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="32720238" data-target="buy">32,720,238 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="33170000" data-target="sell">33,170,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="32461105" data-target="buy">32,461,105 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-547,281 GP (-1.67%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-547,281 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">45,495 GP (0.14%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">45,495 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">150</span>
+                    <span class="font-bold text-primary">94</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Tormented synapse</h2>
             <p class="text-secondary italic mb-4">“Glowing hot and writhing in pain.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Tormented synapse was trading on the Grand Exchange at 32,829,547 GP (high) and 32,720,238 GP (low), with 150 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 32,349,685 GP after paying for the nature rune.</p>
+            <p class="mb-4">Tormented synapse is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 10 July 2024 and weighs 1.814 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Tormented synapse was trading on the Grand Exchange at 33,170,000 GP (high) and 32,461,105 GP (low), with 94 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 45,495 GP per item, or 227,475 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 32,690,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 3,084,661,935 GP), Tormented synapse ranks #20 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">10 July 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.814 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29580</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Tormented synapse price history</h3>
+            <p class="mb-4">Over the last 30 days Tormented synapse rose (+13%), from about 28,897,216 GP to 32,531,426 GP, trading between 28,393,819 GP and 33,901,043 GP with a 30-day average of 31,412,365 GP. In the past week it held steady (+0.8%). On an average day about 1,166 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Tormented synapse</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">32,273,417</td>
+                        <td class="col-high">32,789,435</td>
+                        <td class="col-volume">1,101</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">32,396,998</td>
+                        <td class="col-high">32,911,079</td>
+                        <td class="col-volume">1,042</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">32,472,070</td>
+                        <td class="col-high">33,025,880</td>
+                        <td class="col-volume">1,085</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">32,521,188</td>
+                        <td class="col-high">33,075,972</td>
+                        <td class="col-volume">1,182</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">32,789,374</td>
+                        <td class="col-high">33,307,103</td>
+                        <td class="col-volume">1,272</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">32,698,393</td>
+                        <td class="col-high">33,221,523</td>
+                        <td class="col-volume">1,207</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">32,017,591</td>
+                        <td class="col-high">32,537,235</td>
+                        <td class="col-volume">1,106</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Tormented synapse worth in OSRS?</h4>
+                    <p class="text-secondary">Tormented synapse last traded at 33,170,000 GP (instant buy) and 32,461,105 GP (instant sell). Its average over the last 30 days was 31,412,365 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Tormented synapse?</h4>
+                    <p class="text-secondary">You can buy 5 Tormented synapse every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 162,305,525 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Tormented synapse worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 480,000 GP, but buying one costs 33,170,000 GP plus 145 GP for a nature rune, a loss of 32,690,145 GP. It becomes worth alching below 479,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/tormented-ornament-kit" class="text-accent hover:underline">Tormented ornament kit</a></li>
@@ -868,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

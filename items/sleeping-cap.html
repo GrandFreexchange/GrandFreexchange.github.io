@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Sleeping cap","item":"https://osrs.lol/items/sleeping-cap"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Sleeping Cap OSRS Price & Trends","url":"https://osrs.lol/items/sleeping-cap","description":"Sleeping cap OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. A cap for wearing whilzzzzzzzzzz.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10398.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Sleeping cap worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Sleeping cap last traded at 128,962 GP (instant buy) and 96,719 GP (instant sell). Its average over the last 30 days was 52,375 GP."}},{"@type":"Question","name":"What is the GE buy limit for Sleeping cap?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Sleeping cap every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 386,876 GP."}},{"@type":"Question","name":"Is Sleeping cap worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,200 GP, but buying one costs 128,962 GP plus 145 GP for a nature rune, a loss of 127,907 GP. It becomes worth alching below 1,055 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Sleeping cap</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="150000" data-target="sell">150,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="122000" data-target="buy">122,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="128962" data-target="sell">128,962 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="96719" data-target="buy">96,719 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">25,000 GP (20.49%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">25,000 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">29,664 GP (30.67%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">29,664 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">50</span>
+                    <span class="font-bold text-primary">23</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Sleeping cap</h2>
             <p class="text-secondary italic mb-4">“A cap for wearing whilzzzzzzzzzz.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Sleeping cap was trading on the Grand Exchange at 150,000 GP (high) and 122,000 GP (low), with 50 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 25,000 GP per item, or 100,000 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 148,938 GP after paying for the nature rune.</p>
+            <p class="mb-4">Sleeping cap is a members-only head-slot item with no level requirement to equip. It was added to the game on 5 December 2006 and weighs 0.4 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Sleeping cap was trading on the Grand Exchange at 128,962 GP (high) and 96,719 GP (low), with 23 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 29,664 GP per item, or 118,656 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 127,907 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,595,332 GP), Sleeping cap ranks #1,202 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.4 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10398</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Sleeping cap price history</h3>
+            <p class="mb-4">Over the last 30 days Sleeping cap rose sharply (+810%), from about 22,222 GP to 202,202 GP, trading between 21,902 GP and 1,000,000 GP with a 30-day average of 52,375 GP. In the past week it rose sharply (+661%). On an average day about 60 are traded on the GE. The price has swung by 98% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Sleeping cap</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">159,570</td>
+                        <td class="col-high">244,834</td>
+                        <td class="col-volume">326</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">75,073</td>
+                        <td class="col-high">93,247</td>
+                        <td class="col-volume">684</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">24,666</td>
+                        <td class="col-high">33,835</td>
+                        <td class="col-volume">31</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">24,643</td>
+                        <td class="col-high">29,900</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">24,037</td>
+                        <td class="col-high">31,361</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">24,398</td>
+                        <td class="col-high">30,240</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">23,662</td>
+                        <td class="col-high">29,461</td>
+                        <td class="col-volume">33</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Sleeping cap gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Sleeping cap worth in OSRS?</h4>
+                    <p class="text-secondary">Sleeping cap last traded at 128,962 GP (instant buy) and 96,719 GP (instant sell). Its average over the last 30 days was 52,375 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Sleeping cap?</h4>
+                    <p class="text-secondary">You can buy 4 Sleeping cap every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 386,876 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Sleeping cap worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,200 GP, but buying one costs 128,962 GP plus 145 GP for a nature rune, a loss of 127,907 GP. It becomes worth alching below 1,055 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/sulliuscep-cap" class="text-accent hover:underline">Sulliuscep cap</a></li>
@@ -867,6 +997,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

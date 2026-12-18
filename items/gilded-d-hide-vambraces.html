@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Gilded d'hide vambraces","item":"https://osrs.lol/items/gilded-d-hide-vambraces"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Gilded D'hide Vambraces OSRS Price & Trends","url":"https://osrs.lol/items/gilded-d-hide-vambraces","description":"Gilded d'hide vambraces OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Made with 100% golden dragonhide.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23261.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Gilded d'hide vambraces worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Gilded d'hide vambraces last traded at 5,449,000 GP (instant buy) and 5,106,888 GP (instant sell). Its average over the last 30 days was 4,898,272 GP."}},{"@type":"Question","name":"What is the GE buy limit for Gilded d'hide vambraces?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Gilded d'hide vambraces every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 40,855,104 GP."}},{"@type":"Question","name":"Is Gilded d'hide vambraces worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 24,000 GP, but buying one costs 5,449,000 GP plus 145 GP for a nature rune, a loss of 5,425,145 GP. It becomes worth alching below 23,855 GP."}},{"@type":"Question","name":"What do you need to wear Gilded d'hide vambraces?","acceptedAnswer":{"@type":"Answer","text":"Gilded d'hide vambraces needs 40 Ranged to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Gilded d&#39;hide vambraces</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5238192" data-target="sell">5,238,192 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5106838" data-target="buy">5,106,838 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5449000" data-target="sell">5,449,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5106888" data-target="buy">5,106,888 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">26,591 GP (0.52%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">26,591 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">233,132 GP (4.57%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">233,132 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">2</span>
+                    <span class="font-bold text-primary">3</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Gilded d&#39;hide vambraces</h2>
             <p class="text-secondary italic mb-4">“Made with 100% golden dragonhide.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Gilded d&#39;hide vambraces was trading on the Grand Exchange at 5,238,192 GP (high) and 5,106,838 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 26,591 GP per item, or 212,728 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 5,214,330 GP after paying for the nature rune.</p>
+            <p class="mb-4">Gilded d&#39;hide vambraces is a free-to-play hands-slot item that needs 40 Ranged to equip. It was added to the game on 11 April 2019 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Gilded d&#39;hide vambraces was trading on the Grand Exchange at 5,449,000 GP (high) and 5,106,888 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 233,132 GP per item, or 1,865,056 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 5,425,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 15,833,832 GP), Gilded d&#39;hide vambraces ranks #714 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 April 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23261</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Gilded d&#39;hide vambraces price history</h3>
+            <p class="mb-4">Over the last 30 days Gilded d&#39;hide vambraces rose (+21%), from about 4,340,213 GP to 5,251,197 GP, trading between 4,196,565 GP and 5,822,075 GP with a 30-day average of 4,898,272 GP. In the past week it fell slightly (-5.9%). On an average day about 27 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Gilded d&#39;hide vambraces</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">5,070,321</td>
+                        <td class="col-high">5,432,072</td>
+                        <td class="col-volume">17</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">5,102,117</td>
+                        <td class="col-high">5,272,861</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">5,130,114</td>
+                        <td class="col-high">5,419,947</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">5,334,019</td>
+                        <td class="col-high">5,603,470</td>
+                        <td class="col-volume">46</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">5,446,892</td>
+                        <td class="col-high">5,744,522</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">5,442,515</td>
+                        <td class="col-high">5,822,075</td>
+                        <td class="col-volume">17</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">5,435,477</td>
+                        <td class="col-high">5,729,367</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+8</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Gilded d&#39;hide vambraces worth in OSRS?</h4>
+                    <p class="text-secondary">Gilded d&#39;hide vambraces last traded at 5,449,000 GP (instant buy) and 5,106,888 GP (instant sell). Its average over the last 30 days was 4,898,272 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Gilded d&#39;hide vambraces?</h4>
+                    <p class="text-secondary">You can buy 8 Gilded d&#39;hide vambraces every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 40,855,104 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Gilded d&#39;hide vambraces worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 24,000 GP, but buying one costs 5,449,000 GP plus 145 GP for a nature rune, a loss of 5,425,145 GP. It becomes worth alching below 23,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Gilded d&#39;hide vambraces?</h4>
+                    <p class="text-secondary">Gilded d&#39;hide vambraces needs 40 Ranged to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/gilded-d-hide-chaps" class="text-accent hover:underline">Gilded d&#39;hide chaps</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

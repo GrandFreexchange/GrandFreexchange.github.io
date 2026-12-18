@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Blood Moon armour set","item":"https://osrs.lol/items/blood-moon-armour-set"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Blood Moon Armour Set OSRS Price & Trends","url":"https://osrs.lol/items/blood-moon-armour-set","description":"Blood Moon armour set OSRS GE price: live high and low prices, margin after tax, buy limit (2) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31136.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Blood Moon armour set worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Blood Moon armour set last traded at 15,046,456 GP (instant buy) and 14,666,473 GP (instant sell). Its average over the last 30 days was 14,580,089 GP."}},{"@type":"Question","name":"What is the GE buy limit for Blood Moon armour set?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2 Blood Moon armour set every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 29,332,946 GP."}},{"@type":"Question","name":"Is Blood Moon armour set worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 15,046,456 GP plus 145 GP for a nature rune, a loss of 14,959,601 GP. It becomes worth alching below 86,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Blood Moon armour set</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="14995000" data-target="sell">14,995,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="14561789" data-target="buy">14,561,789 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="15046456" data-target="sell">15,046,456 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="14666473" data-target="buy">14,666,473 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">133,311 GP (0.92%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">133,311 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">79,054 GP (0.54%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">79,054 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">40</span>
+                    <span class="font-bold text-primary">29</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Blood Moon armour set</h2>
             <p class="text-secondary italic mb-4">“A set containing a Blood Moon helm, Blood Moon chestplate, Blood Moon tassets and Dual macuahuitl.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Blood Moon armour set was trading on the Grand Exchange at 14,995,000 GP (high) and 14,561,789 GP (low), with 40 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 133,311 GP per item, or 266,622 GP for a full buy limit of 2. Buying one at the high price and casting High Level Alchemy on it lost 14,908,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Blood Moon armour set is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Blood Moon armour set was trading on the Grand Exchange at 15,046,456 GP (high) and 14,666,473 GP (low), with 29 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 79,054 GP per item, or 158,108 GP for a full buy limit of 2. Buying one at the high price and casting High Level Alchemy on it lost 14,959,601 GP after paying for the nature rune. By GP traded in the last 24 hours (about 430,837,471 GP), Blood Moon armour set ranks #147 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">31136</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Blood Moon armour set price history</h3>
+            <p class="mb-4">Over the last 30 days Blood Moon armour set rose (+10%), from about 13,439,161 GP to 14,805,560 GP, trading between 13,267,828 GP and 15,600,801 GP with a 30-day average of 14,580,089 GP. In the past week it held steady (+1.1%). On an average day about 305 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Blood Moon armour set</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">14,643,549</td>
+                        <td class="col-high">14,967,571</td>
+                        <td class="col-volume">287</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">14,696,788</td>
+                        <td class="col-high">14,990,313</td>
+                        <td class="col-volume">266</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">14,650,548</td>
+                        <td class="col-high">14,960,468</td>
+                        <td class="col-volume">316</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">14,757,523</td>
+                        <td class="col-high">15,096,767</td>
+                        <td class="col-volume">313</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">15,011,845</td>
+                        <td class="col-high">15,361,972</td>
+                        <td class="col-volume">377</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">14,839,267</td>
+                        <td class="col-high">15,261,686</td>
+                        <td class="col-volume">353</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">14,483,816</td>
+                        <td class="col-high">14,812,619</td>
+                        <td class="col-volume">323</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Blood Moon armour set worth in OSRS?</h4>
+                    <p class="text-secondary">Blood Moon armour set last traded at 15,046,456 GP (instant buy) and 14,666,473 GP (instant sell). Its average over the last 30 days was 14,580,089 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Blood Moon armour set?</h4>
+                    <p class="text-secondary">You can buy 2 Blood Moon armour set every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 29,332,946 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Blood Moon armour set worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 15,046,456 GP plus 145 GP for a nature rune, a loss of 14,959,601 GP. It becomes worth alching below 86,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/blood-essence" class="text-accent hover:underline">Blood essence</a></li>
@@ -876,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

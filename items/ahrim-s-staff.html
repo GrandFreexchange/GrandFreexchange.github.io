@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ahrim's staff","item":"https://osrs.lol/items/ahrim-s-staff"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ahrim's Staff OSRS Price & Trends","url":"https://osrs.lol/items/ahrim-s-staff","description":"Ahrim's staff OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. Ahrim the Blighted's quarterstaff.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4710.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ahrim's staff worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ahrim's staff last traded at 131,394 GP (instant buy) and 119,596 GP (instant sell). Its average over the last 30 days was 121,830 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ahrim's staff?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Ahrim's staff every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,793,940 GP."}},{"@type":"Question","name":"Is Ahrim's staff worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 51,000 GP, but buying one costs 131,394 GP plus 145 GP for a nature rune, a loss of 80,539 GP. It becomes worth alching below 50,855 GP."}},{"@type":"Question","name":"What do you need to wear Ahrim's staff?","acceptedAnswer":{"@type":"Answer","text":"Ahrim's staff needs 70 Magic and 70 Attack to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ahrim&#39;s staff</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="132000" data-target="sell">132,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="116472" data-target="buy">116,472 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="131394" data-target="sell">131,394 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="119596" data-target="buy">119,596 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">12,888 GP (11.07%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">12,888 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">9,171 GP (7.67%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9,171 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">100</span>
+                    <span class="font-bold text-primary">50</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ahrim&#39;s staff</h2>
             <p class="text-secondary italic mb-4">“Ahrim the Blighted&#39;s quarterstaff.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ahrim&#39;s staff was trading on the Grand Exchange at 132,000 GP (high) and 116,472 GP (low), with 100 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 12,888 GP per item, or 193,320 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 81,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ahrim&#39;s staff is a members-only one-handed weapon (staff) that needs 70 Magic and 70 Attack to equip. It was added to the game on 9 May 2005 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ahrim&#39;s staff was trading on the Grand Exchange at 131,394 GP (high) and 119,596 GP (low), with 50 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9,171 GP per item, or 137,565 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 80,539 GP after paying for the nature rune. By GP traded in the last 24 hours (about 6,274,750 GP), Ahrim&#39;s staff ranks #951 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,162 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">9 May 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4710</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ahrim&#39;s staff price history</h3>
+            <p class="mb-4">Over the last 30 days Ahrim&#39;s staff held steady (-1.4%), from about 127,548 GP to 125,754 GP, trading between 97,039 GP and 143,709 GP with a 30-day average of 121,830 GP. In the past week it fell slightly (-4.1%). On an average day about 586 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ahrim&#39;s staff</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">120,385</td>
+                        <td class="col-high">131,123</td>
+                        <td class="col-volume">544</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">119,181</td>
+                        <td class="col-high">131,336</td>
+                        <td class="col-volume">619</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">116,064</td>
+                        <td class="col-high">126,548</td>
+                        <td class="col-volume">607</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">120,314</td>
+                        <td class="col-high">126,851</td>
+                        <td class="col-volume">602</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">122,079</td>
+                        <td class="col-high">131,919</td>
+                        <td class="col-volume">638</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">124,469</td>
+                        <td class="col-high">132,624</td>
+                        <td class="col-volume">553</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">126,945</td>
+                        <td class="col-high">135,394</td>
+                        <td class="col-volume">533</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+12</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+65</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+68</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-profit">+5%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 6 ticks (3.6 seconds per hit). Requirements: 70 Magic and 70 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Ahrim&#39;s staff comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Ahrim&#39;s staff and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Ahrim&#39;s staff</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">119,596</td>
+                        <td class="col-high">131,394</td>
+                        
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/ahrim-s-staff-0" class="text-accent hover:underline">Ahrim&#39;s staff 0</a></th>
+                        <td class="col-low">67,963</td>
+                        <td class="col-high">61,644</td>
+                        
+                        <td class="col-volume">14</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ahrim&#39;s staff worth in OSRS?</h4>
+                    <p class="text-secondary">Ahrim&#39;s staff last traded at 131,394 GP (instant buy) and 119,596 GP (instant sell). Its average over the last 30 days was 121,830 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ahrim&#39;s staff?</h4>
+                    <p class="text-secondary">You can buy 15 Ahrim&#39;s staff every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,793,940 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ahrim&#39;s staff worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 51,000 GP, but buying one costs 131,394 GP plus 145 GP for a nature rune, a loss of 80,539 GP. It becomes worth alching below 50,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Ahrim&#39;s staff?</h4>
+                    <p class="text-secondary">Ahrim&#39;s staff needs 70 Magic and 70 Attack to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ahrim-s-robetop-0" class="text-accent hover:underline">Ahrim&#39;s robetop 0</a></li>
@@ -876,6 +1072,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

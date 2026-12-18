@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Spiked manacles","item":"https://osrs.lol/items/spiked-manacles"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Spiked Manacles OSRS Price & Trends","url":"https://osrs.lol/items/spiked-manacles","description":"Spiked manacles OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23389.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Spiked manacles worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Spiked manacles last traded at 316,508 GP (instant buy) and 306,764 GP (instant sell). Its average over the last 30 days was 322,926 GP."}},{"@type":"Question","name":"What is the GE buy limit for Spiked manacles?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Spiked manacles every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,454,112 GP."}},{"@type":"Question","name":"Is Spiked manacles worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,500 GP, but buying one costs 316,508 GP plus 145 GP for a nature rune, a loss of 315,153 GP. It becomes worth alching below 1,355 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Spiked manacles</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="313045" data-target="sell">313,045 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="303487" data-target="buy">303,487 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="316508" data-target="sell">316,508 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="306764" data-target="buy">306,764 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3,298 GP (1.09%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,298 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">3,414 GP (1.11%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,414 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">125</span>
+                    <span class="font-bold text-primary">63</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Spiked manacles</h2>
             <p class="text-secondary italic mb-4">“Some very spikey metal bands, better make sure I don&#39;t cut myself while walking.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Spiked manacles was trading on the Grand Exchange at 313,045 GP (high) and 303,487 GP (low), with 125 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,298 GP per item, or 26,384 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 311,683 GP after paying for the nature rune.</p>
+            <p class="mb-4">Spiked manacles is a members-only feet-slot item with no level requirement to equip. It was added to the game on 11 April 2019 and weighs 3 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Spiked manacles was trading on the Grand Exchange at 316,508 GP (high) and 306,764 GP (low), with 63 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,414 GP per item, or 27,312 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 315,153 GP after paying for the nature rune. By GP traded in the last 24 hours (about 19,633,068 GP), Spiked manacles ranks #668 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 April 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23389</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Spiked manacles price history</h3>
+            <p class="mb-4">Over the last 30 days Spiked manacles held steady (-1.2%), from about 306,234 GP to 302,444 GP, trading between 275,780 GP and 394,940 GP with a 30-day average of 322,926 GP. In the past week it held steady (+1.6%). On an average day about 827 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Spiked manacles</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">298,305</td>
+                        <td class="col-high">306,582</td>
+                        <td class="col-volume">847</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">284,136</td>
+                        <td class="col-high">297,016</td>
+                        <td class="col-volume">824</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">302,027</td>
+                        <td class="col-high">316,253</td>
+                        <td class="col-volume">875</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">284,127</td>
+                        <td class="col-high">303,665</td>
+                        <td class="col-volume">812</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">275,780</td>
+                        <td class="col-high">292,832</td>
+                        <td class="col-volume">891</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">292,286</td>
+                        <td class="col-high">305,349</td>
+                        <td class="col-volume">760</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">289,673</td>
+                        <td class="col-high">305,754</td>
+                        <td class="col-volume">710</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-1</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Spiked manacles worth in OSRS?</h4>
+                    <p class="text-secondary">Spiked manacles last traded at 316,508 GP (instant buy) and 306,764 GP (instant sell). Its average over the last 30 days was 322,926 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Spiked manacles?</h4>
+                    <p class="text-secondary">You can buy 8 Spiked manacles every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,454,112 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Spiked manacles worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,500 GP, but buying one costs 316,508 GP plus 145 GP for a nature rune, a loss of 315,153 GP. It becomes worth alching below 1,355 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/spiked-boots" class="text-accent hover:underline">Spiked boots</a></li>
@@ -867,6 +1027,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

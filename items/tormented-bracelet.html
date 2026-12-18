@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Tormented bracelet","item":"https://osrs.lol/items/tormented-bracelet"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Tormented Bracelet OSRS Price & Trends","url":"https://osrs.lol/items/tormented-bracelet","description":"Tormented bracelet OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19544.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Tormented bracelet worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Tormented bracelet last traded at 17,465,990 GP (instant buy) and 17,114,972 GP (instant sell). Its average over the last 30 days was 16,382,677 GP."}},{"@type":"Question","name":"What is the GE buy limit for Tormented bracelet?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Tormented bracelet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 136,919,776 GP."}},{"@type":"Question","name":"Is Tormented bracelet worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120,600 GP, but buying one costs 17,465,990 GP plus 145 GP for a nature rune, a loss of 17,345,535 GP. It becomes worth alching below 120,455 GP."}},{"@type":"Question","name":"What do you need to wear Tormented bracelet?","acceptedAnswer":{"@type":"Answer","text":"Tormented bracelet needs 75 Hitpoints to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Tormented bracelet</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="17465999" data-target="sell">17,465,999 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="17052839" data-target="buy">17,052,839 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="17465990" data-target="sell">17,465,990 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="17114972" data-target="buy">17,114,972 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">63,841 GP (0.37%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">63,841 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,699 GP (0.01%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,699 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">95</span>
+                    <span class="font-bold text-primary">44</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Tormented bracelet</h2>
             <p class="text-secondary italic mb-4">“A deep sense of torment burns within this powerful bracelet.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Tormented bracelet was trading on the Grand Exchange at 17,465,999 GP (high) and 17,052,839 GP (low), with 95 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 63,841 GP per item, or 510,728 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 17,345,537 GP after paying for the nature rune.</p>
+            <p class="mb-4">Tormented bracelet is a members-only hands-slot item that needs 75 Hitpoints to equip. It was added to the game on 6 May 2016 and weighs 0.25 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Tormented bracelet was trading on the Grand Exchange at 17,465,990 GP (high) and 17,114,972 GP (low), with 44 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,699 GP per item, or 13,592 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 17,345,535 GP after paying for the nature rune. By GP traded in the last 24 hours (about 760,781,164 GP), Tormented bracelet ranks #95 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.25 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19544</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Tormented bracelet price history</h3>
+            <p class="mb-4">Over the last 30 days Tormented bracelet rose (+16%), from about 14,717,149 GP to 17,121,019 GP, trading between 14,572,940 GP and 17,450,126 GP with a 30-day average of 16,382,677 GP. In the past week it held steady (+0.4%). On an average day about 654 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Tormented bracelet</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">16,970,216</td>
+                        <td class="col-high">17,271,821</td>
+                        <td class="col-volume">629</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">17,039,111</td>
+                        <td class="col-high">17,345,996</td>
+                        <td class="col-volume">640</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">17,026,119</td>
+                        <td class="col-high">17,318,700</td>
+                        <td class="col-volume">598</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">17,034,976</td>
+                        <td class="col-high">17,347,110</td>
+                        <td class="col-volume">667</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">16,958,535</td>
+                        <td class="col-high">17,278,071</td>
+                        <td class="col-volume">732</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">16,932,587</td>
+                        <td class="col-high">17,239,946</td>
+                        <td class="col-volume">724</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">16,900,194</td>
+                        <td class="col-high">17,212,063</td>
+                        <td class="col-volume">633</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-profit">+5%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+2</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 75 Hitpoints.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Tormented bracelet worth in OSRS?</h4>
+                    <p class="text-secondary">Tormented bracelet last traded at 17,465,990 GP (instant buy) and 17,114,972 GP (instant sell). Its average over the last 30 days was 16,382,677 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Tormented bracelet?</h4>
+                    <p class="text-secondary">You can buy 8 Tormented bracelet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 136,919,776 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Tormented bracelet worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120,600 GP, but buying one costs 17,465,990 GP plus 145 GP for a nature rune, a loss of 17,345,535 GP. It becomes worth alching below 120,455 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Tormented bracelet?</h4>
+                    <p class="text-secondary">Tormented bracelet needs 75 Hitpoints to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/tormented-ornament-kit" class="text-accent hover:underline">Tormented ornament kit</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

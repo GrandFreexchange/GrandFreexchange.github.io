@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Super hunter potion(4)","item":"https://osrs.lol/items/super-hunter-potion-4"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Super Hunter Potion(4) OSRS Price & Trends","url":"https://osrs.lol/items/super-hunter-potion-4","description":"Super hunter potion(4) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. 4 doses of super hunter potion.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31626.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Super hunter potion(4) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Super hunter potion(4) last traded at 795 GP (instant buy) and 442 GP (instant sell). Its average over the last 30 days was 432 GP."}},{"@type":"Question","name":"Is Super hunter potion(4) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 150 GP, but buying one costs 795 GP plus 145 GP for a nature rune, a loss of 790 GP. It becomes worth alching below 5 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Super hunter potion(4)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="401" data-target="sell">401 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="362" data-target="buy">362 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="795" data-target="sell">795 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="442" data-target="buy">442 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">31 GP (8.56%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">31 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">338 GP (76.47%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">338 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">2,056</span>
+                    <span class="font-bold text-primary">1,800</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Super hunter potion(4)</h2>
             <p class="text-secondary italic mb-4">“4 doses of super hunter potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Super hunter potion(4) was trading on the Grand Exchange at 401 GP (high) and 362 GP (low), with 2,056 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 31 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 389 GP after paying for the nature rune.</p>
+            <p class="mb-4">Super hunter potion(4) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Super hunter potion(4) was trading on the Grand Exchange at 795 GP (high) and 442 GP (low), with 1,800 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 338 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 790 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,113,300 GP), Super hunter potion(4) ranks #1,482 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,123 @@
                     <dd class="font-bold text-primary">31626</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Super hunter potion(4) price history</h3>
+            <p class="mb-4">Over the last 30 days Super hunter potion(4) fell sharply (-30%), from about 507 GP to 355 GP, trading between 310 GP and 689 GP with a 30-day average of 432 GP. In the past week it fell sharply (-35%). On an average day about 16,288 are traded on the GE. The price has swung by 55% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Super hunter potion(4)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">310</td>
+                        <td class="col-high">399</td>
+                        <td class="col-volume">21,868</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">349</td>
+                        <td class="col-high">382</td>
+                        <td class="col-volume">16,339</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">364</td>
+                        <td class="col-high">425</td>
+                        <td class="col-volume">14,252</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">452</td>
+                        <td class="col-high">476</td>
+                        <td class="col-volume">15,009</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">313</td>
+                        <td class="col-high">458</td>
+                        <td class="col-volume">9,053</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">323</td>
+                        <td class="col-high">312</td>
+                        <td class="col-volume">28,105</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">398</td>
+                        <td class="col-high">689</td>
+                        <td class="col-volume">17,321</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Super hunter potion(4) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Super hunter potion(1) at 20 GP a dose, against 111 GP for Super hunter potion(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Super hunter potion(4) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/super-hunter-potion-1" class="text-accent hover:underline">Super hunter potion(1)</a></th>
+                        <td class="col-low">20</td>
+                        <td class="col-high">299</td>
+                        <td class="col-margin">20</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/super-hunter-potion-2" class="text-accent hover:underline">Super hunter potion(2)</a></th>
+                        <td class="col-low">155</td>
+                        <td class="col-high">1,583</td>
+                        <td class="col-margin">78</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/super-hunter-potion-3" class="text-accent hover:underline">Super hunter potion(3)</a></th>
+                        <td class="col-low">190</td>
+                        <td class="col-high">280</td>
+                        <td class="col-margin">63</td>
+                        <td class="col-volume">979</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Super hunter potion(4)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">442</td>
+                        <td class="col-high">795</td>
+                        <td class="col-margin">111</td>
+                        <td class="col-volume">1,800</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Super hunter potion(4) worth in OSRS?</h4>
+                    <p class="text-secondary">Super hunter potion(4) last traded at 795 GP (instant buy) and 442 GP (instant sell). Its average over the last 30 days was 432 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Super hunter potion(4) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 150 GP, but buying one costs 795 GP plus 145 GP for a nature rune, a loss of 790 GP. It becomes worth alching below 5 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/super-hunter-potion-3" class="text-accent hover:underline">Super hunter potion(3)</a></li>
@@ -876,6 +1037,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Elkhorn potion (unf)","item":"https://osrs.lol/items/elkhorn-potion-unf"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Elkhorn Potion (unf) OSRS Price & Trends","url":"https://osrs.lol/items/elkhorn-potion-unf","description":"Elkhorn potion (unf) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31662.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Elkhorn potion (unf) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Elkhorn potion (unf) last traded at 1,124 GP (instant buy) and 1,095 GP (instant sell). Its average over the last 30 days was 978 GP."}},{"@type":"Question","name":"What is the GE buy limit for Elkhorn potion (unf)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Elkhorn potion (unf) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,950,000 GP."}},{"@type":"Question","name":"Is Elkhorn potion (unf) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 1,124 GP plus 145 GP for a nature rune, a loss of 1,254 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1,100</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Elkhorn potion (unf)</h2>
             <p class="text-secondary italic mb-4">“I need another ingredient to finish this Elkhorn potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Elkhorn potion (unf) was trading on the Grand Exchange at 1,124 GP (high) and 1,095 GP (low), with 1,100 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 7 GP per item, or 70,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 1,247 GP after paying for the nature rune.</p>
+            <p class="mb-4">Elkhorn potion (unf) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Elkhorn potion (unf) was trading on the Grand Exchange at 1,124 GP (high) and 1,095 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 7 GP per item, or 70,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 1,254 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">31662</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Elkhorn potion (unf) price history</h3>
+            <p class="mb-4">Over the last 30 days Elkhorn potion (unf) fell sharply (-36%), from about 1,067 GP to 688 GP, trading between 195 GP and 1,154 GP with a 30-day average of 978 GP. In the past week it fell sharply (-25%). On an average day about 7,333 are traded on the GE. The price has swung by 83% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Elkhorn potion (unf)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">812</td>
+                        <td class="col-high">563</td>
+                        <td class="col-volume">9,742</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,104</td>
+                        <td class="col-volume">3,758</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">811</td>
+                        <td class="col-high">1,040</td>
+                        <td class="col-volume">4,092</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">841</td>
+                        <td class="col-high">942</td>
+                        <td class="col-volume">6,334</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,095</td>
+                        <td class="col-high">1,062</td>
+                        <td class="col-volume">26,842</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,002</td>
+                        <td class="col-high">1,138</td>
+                        <td class="col-volume">2,878</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">781</td>
+                        <td class="col-high">1,053</td>
+                        <td class="col-volume">4,232</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Elkhorn potion (unf) worth in OSRS?</h4>
+                    <p class="text-secondary">Elkhorn potion (unf) last traded at 1,124 GP (instant buy) and 1,095 GP (instant sell). Its average over the last 30 days was 978 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Elkhorn potion (unf)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Elkhorn potion (unf) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,950,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Elkhorn potion (unf) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 1,124 GP plus 145 GP for a nature rune, a loss of 1,254 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/elkhorn-frag" class="text-accent hover:underline">Elkhorn frag</a></li>
@@ -876,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

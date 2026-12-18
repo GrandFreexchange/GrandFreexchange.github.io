@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Black platelegs (t)","item":"https://osrs.lol/items/black-platelegs-t"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Black Platelegs (t) OSRS Price & Trends","url":"https://osrs.lol/items/black-platelegs-t","description":"Black platelegs (t) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Black platelegs with trim.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2585.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Black platelegs (t) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Black platelegs (t) last traded at 700 GP (instant buy) and 404 GP (instant sell). Its average over the last 30 days was 19,621 GP."}},{"@type":"Question","name":"What is the GE buy limit for Black platelegs (t)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Black platelegs (t) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,232 GP."}},{"@type":"Question","name":"Is Black platelegs (t) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 1,152 GP, so buying at 700 GP and paying 145 GP for a nature rune leaves 307 GP profit per cast."}},{"@type":"Question","name":"What do you need to wear Black platelegs (t)?","acceptedAnswer":{"@type":"Answer","text":"Black platelegs (t) needs 10 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Black platelegs (t)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1539" data-target="sell">1,539 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="100" data-target="buy">100 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="700" data-target="sell">700 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="404" data-target="buy">404 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,409 GP (1409.00%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,409 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">282 GP (69.80%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">282 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Black platelegs (t)</h2>
             <p class="text-secondary italic mb-4">“Black platelegs with trim.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Black platelegs (t) was trading on the Grand Exchange at 1,539 GP (high) and 100 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,409 GP per item, or 11,272 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 525 GP after paying for the nature rune.</p>
+            <p class="mb-4">Black platelegs (t) is a free-to-play legs-slot item that needs 10 Defence to equip. It was added to the game on 5 May 2004 and weighs 9.071 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Black platelegs (t) was trading on the Grand Exchange at 700 GP (high) and 404 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 282 GP per item, or 2,256 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it made 307 GP after paying for the nature rune. By GP traded in the last 24 hours (about 552 GP), Black platelegs (t) ranks #3,412 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,169 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 May 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.071 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2585</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Black platelegs (t) price history</h3>
+            <p class="mb-4">Over the last 30 days Black platelegs (t) fell sharply (-66%), from about 5,039 GP to 1,698 GP, trading between 1 GP and 458,000 GP with a 30-day average of 19,621 GP. In the past week it fell sharply (-32%). On an average day about 31 are traded on the GE. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Black platelegs (t)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">84</td>
+                        <td class="col-high">3,312</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,282</td>
+                        <td class="col-high">4,122</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">2,988</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,045</td>
+                        <td class="col-high">3,127</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">488</td>
+                        <td class="col-high">4,211</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,934</td>
+                        <td class="col-high">5,274</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,157</td>
+                        <td class="col-high">2,863</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-21</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-11</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+21</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+20</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+19</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+20</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 10 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Black platelegs (t) comes in 3 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Black platelegs (t) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platelegs" class="text-accent hover:underline">Black platelegs</a></th>
+                        <td class="col-low">950</td>
+                        <td class="col-high">974</td>
+                        
+                        <td class="col-volume">129</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platelegs-g" class="text-accent hover:underline">Black platelegs (g)</a></th>
+                        <td class="col-low">13,000</td>
+                        <td class="col-high">17,736</td>
+                        
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Black platelegs (t)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">404</td>
+                        <td class="col-high">700</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Black platelegs (t) worth in OSRS?</h4>
+                    <p class="text-secondary">Black platelegs (t) last traded at 700 GP (instant buy) and 404 GP (instant sell). Its average over the last 30 days was 19,621 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Black platelegs (t)?</h4>
+                    <p class="text-secondary">You can buy 8 Black platelegs (t) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,232 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Black platelegs (t) worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 1,152 GP, so buying at 700 GP and paying 145 GP for a nature rune leaves 307 GP profit per cast.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Black platelegs (t)?</h4>
+                    <p class="text-secondary">Black platelegs (t) needs 10 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/black-platelegs-g" class="text-accent hover:underline">Black platelegs (g)</a></li>
@@ -876,6 +1079,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

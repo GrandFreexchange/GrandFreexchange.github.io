@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Necklace of Fangs","item":"https://osrs.lol/items/necklace-of-fangs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Necklace Of Fangs OSRS Price & Trends","url":"https://osrs.lol/items/necklace-of-fangs","description":"Necklace of Fangs OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. Toothy, and makes for decent arrowheads in a pinch.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/34401.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Necklace of Fangs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Necklace of Fangs last traded at 35,842 GP (instant buy) and 33,971 GP (instant sell). Its average over the last 30 days was 32,809 GP."}},{"@type":"Question","name":"Is Necklace of Fangs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 35,842 GP plus 145 GP for a nature rune, a loss of 5,987 GP. It becomes worth alching below 29,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Necklace of Fangs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="39685" data-target="sell">39,685 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="37915" data-target="buy">37,915 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="35842" data-target="sell">35,842 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="33971" data-target="buy">33,971 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">977 GP (2.58%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">977 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,155 GP (3.40%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,155 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">239</span>
+                    <span class="font-bold text-primary">145</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Necklace of Fangs</h2>
             <p class="text-secondary italic mb-4">“Toothy, and makes for decent arrowheads in a pinch.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Necklace of Fangs was trading on the Grand Exchange at 39,685 GP (high) and 37,915 GP (low), with 239 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 977 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 9,823 GP after paying for the nature rune.</p>
+            <p class="mb-4">Necklace of Fangs is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Necklace of Fangs was trading on the Grand Exchange at 35,842 GP (high) and 33,971 GP (low), with 145 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,155 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 5,987 GP after paying for the nature rune. By GP traded in the last 24 hours (about 5,061,443 GP), Necklace of Fangs ranks #1,014 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">34401</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Necklace of Fangs price history</h3>
+            <p class="mb-4">Over the last 30 days Necklace of Fangs rose (+12%), from about 31,221 GP to 35,072 GP, trading between 29,051 GP and 48,361 GP with a 30-day average of 32,809 GP. In the past week it rose (+14%). On an average day about 1,637 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Necklace of Fangs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">34,234</td>
+                        <td class="col-high">35,910</td>
+                        <td class="col-volume">1,847</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">36,617</td>
+                        <td class="col-high">48,361</td>
+                        <td class="col-volume">1,525</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">33,785</td>
+                        <td class="col-high">38,253</td>
+                        <td class="col-volume">1,600</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">30,794</td>
+                        <td class="col-high">33,957</td>
+                        <td class="col-volume">1,758</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">30,173</td>
+                        <td class="col-high">32,888</td>
+                        <td class="col-volume">1,854</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">30,276</td>
+                        <td class="col-high">31,893</td>
+                        <td class="col-volume">1,718</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">29,854</td>
+                        <td class="col-high">31,630</td>
+                        <td class="col-volume">1,353</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Necklace of Fangs worth in OSRS?</h4>
+                    <p class="text-secondary">Necklace of Fangs last traded at 35,842 GP (instant buy) and 33,971 GP (instant sell). Its average over the last 30 days was 32,809 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Necklace of Fangs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 35,842 GP plus 145 GP for a nature rune, a loss of 5,987 GP. It becomes worth alching below 29,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/necklace-of-faith" class="text-accent hover:underline">Necklace of faith</a></li>
@@ -871,6 +986,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

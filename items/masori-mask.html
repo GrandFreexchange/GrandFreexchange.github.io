@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Masori mask","item":"https://osrs.lol/items/masori-mask"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Masori Mask OSRS Price & Trends","url":"https://osrs.lol/items/masori-mask","description":"Masori mask OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. An ancient mask once worn by a powerful ranger.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/27226.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Masori mask worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Masori mask last traded at 16,256,459 GP (instant buy) and 15,598,626 GP (instant sell). Its average over the last 30 days was 15,131,431 GP."}},{"@type":"Question","name":"What is the GE buy limit for Masori mask?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Masori mask every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 124,789,008 GP."}},{"@type":"Question","name":"Is Masori mask worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 480,000 GP, but buying one costs 16,256,459 GP plus 145 GP for a nature rune, a loss of 15,776,604 GP. It becomes worth alching below 479,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Masori mask</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="15629741" data-target="sell">15,629,741 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="15242498" data-target="buy">15,242,498 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="16256459" data-target="sell">16,256,459 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="15598626" data-target="buy">15,598,626 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">74,649 GP (0.49%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">74,649 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">332,704 GP (2.13%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">332,704 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">46</span>
+                    <span class="font-bold text-primary">38</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Masori mask</h2>
             <p class="text-secondary italic mb-4">“An ancient mask once worn by a powerful ranger.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Masori mask was trading on the Grand Exchange at 15,629,741 GP (high) and 15,242,498 GP (low), with 46 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 74,649 GP per item, or 597,192 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 15,149,879 GP after paying for the nature rune.</p>
+            <p class="mb-4">Masori mask is a members-only head-slot item with no level requirement to equip. It was added to the game on 24 August 2022 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Masori mask was trading on the Grand Exchange at 16,256,459 GP (high) and 15,598,626 GP (low), with 38 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 332,704 GP per item, or 2,661,632 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 15,776,604 GP after paying for the nature rune. By GP traded in the last 24 hours (about 605,246,615 GP), Masori mask ranks #111 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">24 August 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">27226</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Masori mask price history</h3>
+            <p class="mb-4">Over the last 30 days Masori mask rose (+18%), from about 13,941,116 GP to 16,486,802 GP, trading between 13,792,330 GP and 16,691,249 GP with a 30-day average of 15,131,431 GP. In the past week it rose (+15%). On an average day about 364 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Masori mask</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">16,282,355</td>
+                        <td class="col-high">16,691,249</td>
+                        <td class="col-volume">331</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">16,158,221</td>
+                        <td class="col-high">16,488,114</td>
+                        <td class="col-volume">345</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">15,655,097</td>
+                        <td class="col-high">15,950,890</td>
+                        <td class="col-volume">325</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">14,714,755</td>
+                        <td class="col-high">15,016,852</td>
+                        <td class="col-volume">376</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">14,537,755</td>
+                        <td class="col-high">14,831,818</td>
+                        <td class="col-volume">389</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">14,382,568</td>
+                        <td class="col-high">14,693,558</td>
+                        <td class="col-volume">442</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">14,231,457</td>
+                        <td class="col-high">14,565,386</td>
+                        <td class="col-volume">341</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+12</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+4</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Masori mask comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Masori mask and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Masori mask</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">15,598,626</td>
+                        <td class="col-high">16,256,459</td>
+                        
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/masori-mask-f" class="text-accent hover:underline">Masori mask (f)</a></th>
+                        <td class="col-low">23,878,397</td>
+                        <td class="col-high">24,700,000</td>
+                        
+                        <td class="col-volume">24</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Masori mask worth in OSRS?</h4>
+                    <p class="text-secondary">Masori mask last traded at 16,256,459 GP (instant buy) and 15,598,626 GP (instant sell). Its average over the last 30 days was 15,131,431 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Masori mask?</h4>
+                    <p class="text-secondary">You can buy 8 Masori mask every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 124,789,008 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Masori mask worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 480,000 GP, but buying one costs 16,256,459 GP plus 145 GP for a nature rune, a loss of 15,776,604 GP. It becomes worth alching below 479,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/masori-chaps-f" class="text-accent hover:underline">Masori chaps (f)</a></li>
@@ -876,6 +1068,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

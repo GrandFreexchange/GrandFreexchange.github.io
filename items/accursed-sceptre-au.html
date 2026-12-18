@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Accursed sceptre (au)","item":"https://osrs.lol/items/accursed-sceptre-au"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Accursed Sceptre (au) OSRS Price & Trends","url":"https://osrs.lol/items/accursed-sceptre-au","description":"Accursed sceptre (au) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/27676.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Accursed sceptre (au) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Accursed sceptre (au) last traded at 1,876,043 GP (instant buy) and 1,815,211 GP (instant sell). Its average over the last 30 days was 1,866,363 GP."}},{"@type":"Question","name":"What is the GE buy limit for Accursed sceptre (au)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Accursed sceptre (au) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 14,521,688 GP."}},{"@type":"Question","name":"Is Accursed sceptre (au) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 72,000 GP, but buying one costs 1,876,043 GP plus 145 GP for a nature rune, a loss of 1,804,188 GP. It becomes worth alching below 71,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Accursed sceptre (au)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1783632" data-target="sell">1,783,632 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1799852" data-target="buy">1,799,852 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1876043" data-target="sell">1,876,043 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1815211" data-target="buy">1,815,211 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-51,892 GP (-2.88%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-51,892 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">23,312 GP (1.28%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">23,312 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">42</span>
+                    <span class="font-bold text-primary">24</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Accursed sceptre (au)</h2>
             <p class="text-secondary italic mb-4">“A mighty sceptre used in long forgotten battles.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Accursed sceptre (au) was trading on the Grand Exchange at 1,783,632 GP (high) and 1,799,852 GP (low), with 42 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,711,770 GP after paying for the nature rune.</p>
+            <p class="mb-4">Accursed sceptre (au) is a members-only one-handed weapon (staff) with no level requirement to equip. It was added to the game on 25 January 2023 and weighs 0.198 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Accursed sceptre (au) was trading on the Grand Exchange at 1,876,043 GP (high) and 1,815,211 GP (low), with 24 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 23,312 GP per item, or 186,496 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 1,804,188 GP after paying for the nature rune. By GP traded in the last 24 hours (about 44,295,048 GP), Accursed sceptre (au) ranks #491 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">25 January 2023</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.198 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">27676</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Accursed sceptre (au) price history</h3>
+            <p class="mb-4">Over the last 30 days Accursed sceptre (au) rose slightly (+3.9%), from about 1,796,500 GP to 1,866,469 GP, trading between 1,740,126 GP and 1,972,880 GP with a 30-day average of 1,866,363 GP. In the past week it rose slightly (+4.8%). On an average day about 267 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Accursed sceptre (au)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,835,045</td>
+                        <td class="col-high">1,897,893</td>
+                        <td class="col-volume">263</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,740,126</td>
+                        <td class="col-high">1,775,681</td>
+                        <td class="col-volume">293</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,755,476</td>
+                        <td class="col-high">1,802,284</td>
+                        <td class="col-volume">293</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,796,665</td>
+                        <td class="col-high">1,846,406</td>
+                        <td class="col-volume">257</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,753,674</td>
+                        <td class="col-high">1,806,922</td>
+                        <td class="col-volume">272</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,763,160</td>
+                        <td class="col-high">1,817,760</td>
+                        <td class="col-volume">290</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,751,846</td>
+                        <td class="col-high">1,808,517</td>
+                        <td class="col-volume">269</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+22</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+20</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Accursed sceptre (au) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Accursed sceptre (au) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Accursed sceptre (au)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1,815,211</td>
+                        <td class="col-high">1,876,043</td>
+                        
+                        <td class="col-volume">24</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/accursed-sceptre-u" class="text-accent hover:underline">Accursed sceptre (u)</a></th>
+                        <td class="col-low">1,851,570</td>
+                        <td class="col-high">1,890,000</td>
+                        
+                        <td class="col-volume">41</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Accursed sceptre (au) worth in OSRS?</h4>
+                    <p class="text-secondary">Accursed sceptre (au) last traded at 1,876,043 GP (instant buy) and 1,815,211 GP (instant sell). Its average over the last 30 days was 1,866,363 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Accursed sceptre (au)?</h4>
+                    <p class="text-secondary">You can buy 8 Accursed sceptre (au) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 14,521,688 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Accursed sceptre (au) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 72,000 GP, but buying one costs 1,876,043 GP plus 145 GP for a nature rune, a loss of 1,804,188 GP. It becomes worth alching below 71,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/accursed-sceptre-u" class="text-accent hover:underline">Accursed sceptre (u)</a></li>
@@ -873,6 +1065,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

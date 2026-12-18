@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Oathplate armour set","item":"https://osrs.lol/items/oathplate-armour-set"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Oathplate Armour Set OSRS Price & Trends","url":"https://osrs.lol/items/oathplate-armour-set","description":"Oathplate armour set OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30744.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Oathplate armour set worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Oathplate armour set last traded at 224,738,048 GP (instant buy) and 218,732,673 GP (instant sell). Its average over the last 30 days was 212,662,177 GP."}},{"@type":"Question","name":"What is the GE buy limit for Oathplate armour set?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Oathplate armour set every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,093,663,365 GP."}},{"@type":"Question","name":"Is Oathplate armour set worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 224,738,048 GP plus 145 GP for a nature rune, a loss of 224,651,193 GP. It becomes worth alching below 86,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Oathplate armour set</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="219000000" data-target="sell">219,000,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="217846080" data-target="buy">217,846,080 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="224738048" data-target="sell">224,738,048 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="218732673" data-target="buy">218,732,673 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-3,226,080 GP (-1.48%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-3,226,080 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,510,615 GP (0.69%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,510,615 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">29</span>
+                    <span class="font-bold text-primary">16</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Oathplate armour set</h2>
             <p class="text-secondary italic mb-4">“A set containing a Oathplate helm, Oathplate chest, and Oathplate legs.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Oathplate armour set was trading on the Grand Exchange at 219,000,000 GP (high) and 217,846,080 GP (low), with 29 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 218,913,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Oathplate armour set is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Oathplate armour set was trading on the Grand Exchange at 224,738,048 GP (high) and 218,732,673 GP (low), with 16 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,510,615 GP per item, or 7,553,075 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 224,651,193 GP after paying for the nature rune. By GP traded in the last 24 hours (about 3,547,765,768 GP), Oathplate armour set ranks #12 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">30744</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Oathplate armour set price history</h3>
+            <p class="mb-4">Over the last 30 days Oathplate armour set rose (+8.1%), from about 200,561,702 GP to 216,773,197 GP, trading between 196,687,830 GP and 222,402,875 GP with a 30-day average of 212,662,177 GP. In the past week it held steady (+0.5%). On an average day about 179 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Oathplate armour set</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">215,501,871</td>
+                        <td class="col-high">218,044,523</td>
+                        <td class="col-volume">166</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">212,084,786</td>
+                        <td class="col-high">215,826,076</td>
+                        <td class="col-volume">181</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">212,460,640</td>
+                        <td class="col-high">216,172,360</td>
+                        <td class="col-volume">169</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">215,777,428</td>
+                        <td class="col-high">219,904,753</td>
+                        <td class="col-volume">196</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">217,341,592</td>
+                        <td class="col-high">220,416,602</td>
+                        <td class="col-volume">193</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">217,615,878</td>
+                        <td class="col-high">221,076,428</td>
+                        <td class="col-volume">197</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">214,093,496</td>
+                        <td class="col-high">217,314,394</td>
+                        <td class="col-volume">179</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Oathplate armour set worth in OSRS?</h4>
+                    <p class="text-secondary">Oathplate armour set last traded at 224,738,048 GP (instant buy) and 218,732,673 GP (instant sell). Its average over the last 30 days was 212,662,177 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Oathplate armour set?</h4>
+                    <p class="text-secondary">You can buy 5 Oathplate armour set every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,093,663,365 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Oathplate armour set worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 224,738,048 GP plus 145 GP for a nature rune, a loss of 224,651,193 GP. It becomes worth alching below 86,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/oathplate-chest" class="text-accent hover:underline">Oathplate chest</a></li>
@@ -876,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

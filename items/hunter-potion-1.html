@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Hunter potion(1)","item":"https://osrs.lol/items/hunter-potion-1"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Hunter Potion(1) OSRS Price & Trends","url":"https://osrs.lol/items/hunter-potion-1","description":"Hunter potion(1) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. 1 dose of Hunter potion.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10004.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Hunter potion(1) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Hunter potion(1) last traded at 361 GP (instant buy) and 60 GP (instant sell). Its average over the last 30 days was 141 GP."}},{"@type":"Question","name":"What is the GE buy limit for Hunter potion(1)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Hunter potion(1) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 120,000 GP."}},{"@type":"Question","name":"Is Hunter potion(1) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 361 GP plus 145 GP for a nature rune, a loss of 503 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Hunter potion(1)</h2>
             <p class="text-secondary italic mb-4">“1 dose of Hunter potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Hunter potion(1) was trading on the Grand Exchange at 361 GP (high) and 60 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 294 GP per item, or 588,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 496 GP after paying for the nature rune.</p>
+            <p class="mb-4">Hunter potion(1) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 21 November 2006 and weighs 0.02 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Hunter potion(1) was trading on the Grand Exchange at 361 GP (high) and 60 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 294 GP per item, or 588,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 503 GP after paying for the nature rune. By GP traded in the last 24 hours (about 421 GP), Hunter potion(1) ranks #3,434 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">21 November 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.02 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10004</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Hunter potion(1) price history</h3>
+            <p class="mb-4">Over the last 30 days Hunter potion(1) rose sharply (+177%), from about 103 GP to 286 GP, trading between 33 GP and 631 GP with a 30-day average of 141 GP. In the past week it rose sharply (+323%). On an average day about 1,136 are traded on the GE. The price has swung by 95% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Hunter potion(1)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">60</td>
+                        <td class="col-high">511</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">438</td>
+                        <td class="col-high">513</td>
+                        <td class="col-volume">1,950</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">76</td>
+                        <td class="col-high">452</td>
+                        <td class="col-volume">337</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">60</td>
+                        <td class="col-high">631</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">60</td>
+                        <td class="col-high">371</td>
+                        <td class="col-volume">2,262</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">60</td>
+                        <td class="col-high">70</td>
+                        <td class="col-volume">242</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">60</td>
+                        <td class="col-high">75</td>
+                        <td class="col-volume">129</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Hunter potion(1) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Hunter potion(2) at 15 GP a dose, against 62 GP for Hunter potion(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Hunter potion(1) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Hunter potion(1)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">60</td>
+                        <td class="col-high">361</td>
+                        <td class="col-margin">60</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/hunter-potion-2" class="text-accent hover:underline">Hunter potion(2)</a></th>
+                        <td class="col-low">30</td>
+                        <td class="col-high">250</td>
+                        <td class="col-margin">15</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/hunter-potion-3" class="text-accent hover:underline">Hunter potion(3)</a></th>
+                        <td class="col-low">177</td>
+                        <td class="col-high">228</td>
+                        <td class="col-margin">59</td>
+                        <td class="col-volume">371</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/hunter-potion-4" class="text-accent hover:underline">Hunter potion(4)</a></th>
+                        <td class="col-low">247</td>
+                        <td class="col-high">269</td>
+                        <td class="col-margin">62</td>
+                        <td class="col-volume">80</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Hunter potion(1) worth in OSRS?</h4>
+                    <p class="text-secondary">Hunter potion(1) last traded at 361 GP (instant buy) and 60 GP (instant sell). Its average over the last 30 days was 141 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Hunter potion(1)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Hunter potion(1) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 120,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Hunter potion(1) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 361 GP plus 145 GP for a nature rune, a loss of 503 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/hunter-potion-2" class="text-accent hover:underline">Hunter potion(2)</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

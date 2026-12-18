@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rune plateskirt","item":"https://osrs.lol/items/rune-plateskirt"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rune Plateskirt OSRS Price & Trends","url":"https://osrs.lol/items/rune-plateskirt","description":"Rune plateskirt OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. Designer leg protection.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1093.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rune plateskirt worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rune plateskirt last traded at 38,500 GP (instant buy) and 37,943 GP (instant sell). Its average over the last 30 days was 37,907 GP."}},{"@type":"Question","name":"What is the GE buy limit for Rune plateskirt?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Rune plateskirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,656,010 GP."}},{"@type":"Question","name":"Is Rune plateskirt worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 38,400 GP, but buying one costs 38,500 GP plus 145 GP for a nature rune, a loss of 245 GP. It becomes worth alching below 38,255 GP."}},{"@type":"Question","name":"What do you need to wear Rune plateskirt?","acceptedAnswer":{"@type":"Answer","text":"Rune plateskirt needs 40 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="38500" data-target="sell">38,500 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="37970" data-target="buy">37,970 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="37943" data-target="buy">37,943 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-240 GP (-0.63%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-240 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-213 GP (-0.56%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-213 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4,605</span>
+                    <span class="font-bold text-primary">3,650</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rune plateskirt</h2>
             <p class="text-secondary italic mb-4">“Designer leg protection.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rune plateskirt was trading on the Grand Exchange at 38,500 GP (high) and 37,970 GP (low), with 4,605 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 238 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rune plateskirt is a free-to-play legs-slot item that needs 40 Defence to equip. It was added to the game on 26 July 2001 and weighs 8.164 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Rune plateskirt was trading on the Grand Exchange at 38,500 GP (high) and 37,943 GP (low), with 3,650 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 245 GP after paying for the nature rune. By GP traded in the last 24 hours (about 139,508,475 GP), Rune plateskirt ranks #288 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,170 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 July 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">8.164 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1093</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rune plateskirt price history</h3>
+            <p class="mb-4">Over the last 30 days Rune plateskirt held steady (-0.4%), from about 37,986 GP to 37,838 GP, trading between 37,579 GP and 38,132 GP with a 30-day average of 37,907 GP. In the past week it held steady (-0.2%). On an average day about 28,491 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rune plateskirt</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">37,773</td>
+                        <td class="col-high">37,902</td>
+                        <td class="col-volume">21,699</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">37,648</td>
+                        <td class="col-high">37,760</td>
+                        <td class="col-volume">25,161</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">37,599</td>
+                        <td class="col-high">37,816</td>
+                        <td class="col-volume">24,927</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">37,686</td>
+                        <td class="col-high">37,748</td>
+                        <td class="col-volume">25,797</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">37,690</td>
+                        <td class="col-high">37,880</td>
+                        <td class="col-volume">33,879</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">37,865</td>
+                        <td class="col-high">38,020</td>
+                        <td class="col-volume">29,790</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">37,812</td>
+                        <td class="col-high">38,025</td>
+                        <td class="col-volume">25,271</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-21</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-11</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+51</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+49</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+47</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+49</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Rune plateskirt comes in 3 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Rune plateskirt and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Rune plateskirt</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">37,943</td>
+                        <td class="col-high">38,500</td>
+                        
+                        <td class="col-volume">3,650</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-plateskirt-g" class="text-accent hover:underline">Rune plateskirt (g)</a></th>
+                        <td class="col-low">37,100</td>
+                        <td class="col-high">41,200</td>
+                        
+                        <td class="col-volume">29</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/rune-plateskirt-t" class="text-accent hover:underline">Rune plateskirt (t)</a></th>
+                        <td class="col-low">36,500</td>
+                        <td class="col-high">43,149</td>
+                        
+                        <td class="col-volume">5</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rune plateskirt worth in OSRS?</h4>
+                    <p class="text-secondary">Rune plateskirt last traded at 38,500 GP (instant buy) and 37,943 GP (instant sell). Its average over the last 30 days was 37,907 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Rune plateskirt?</h4>
+                    <p class="text-secondary">You can buy 70 Rune plateskirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,656,010 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rune plateskirt worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 38,400 GP, but buying one costs 38,500 GP plus 145 GP for a nature rune, a loss of 245 GP. It becomes worth alching below 38,255 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Rune plateskirt?</h4>
+                    <p class="text-secondary">Rune plateskirt needs 40 Defence to equip.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/commander-zilyana" class="text-accent hover:underline">Commander Zilyana</a>, <a href="/bosses/alchemical-hydra" class="text-accent hover:underline">Alchemical Hydra</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rune-platelegs-t" class="text-accent hover:underline">Rune platelegs (t)</a></li>
@@ -876,6 +1080,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

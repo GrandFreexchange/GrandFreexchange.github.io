@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Extended antifire(3)","item":"https://osrs.lol/items/extended-antifire-3"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Extended Antifire(3) OSRS Price & Trends","url":"https://osrs.lol/items/extended-antifire-3","description":"Extended antifire(3) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11953.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Extended antifire(3) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Extended antifire(3) last traded at 494 GP (instant buy) and 203 GP (instant sell). Its average over the last 30 days was 233 GP."}},{"@type":"Question","name":"What is the GE buy limit for Extended antifire(3)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Extended antifire(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 406,000 GP."}},{"@type":"Question","name":"Is Extended antifire(3) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 198 GP, but buying one costs 494 GP plus 145 GP for a nature rune, a loss of 441 GP. It becomes worth alching below 53 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">180</span>
+                    <span class="font-bold text-primary">147</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Extended antifire(3)</h2>
             <p class="text-secondary italic mb-4">“3 doses of extended anti-firebreath potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Extended antifire(3) was trading on the Grand Exchange at 494 GP (high) and 203 GP (low), with 180 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 282 GP per item, or 564,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 434 GP after paying for the nature rune.</p>
+            <p class="mb-4">Extended antifire(3) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 March 2014 and weighs 0.03 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Extended antifire(3) was trading on the Grand Exchange at 494 GP (high) and 203 GP (low), with 147 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 282 GP per item, or 564,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 441 GP after paying for the nature rune. By GP traded in the last 24 hours (about 51,230 GP), Extended antifire(3) ranks #2,492 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 March 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.03 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11953</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Extended antifire(3) price history</h3>
+            <p class="mb-4">Over the last 30 days Extended antifire(3) rose (+15%), from about 234 GP to 268 GP, trading between 129 GP and 498 GP with a 30-day average of 233 GP. In the past week it held steady (-0.4%). On an average day about 4,168 are traded on the GE. The price has swung by 74% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Extended antifire(3)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">220</td>
+                        <td class="col-high">315</td>
+                        <td class="col-volume">1,969</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">350</td>
+                        <td class="col-high">495</td>
+                        <td class="col-volume">2,498</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">217</td>
+                        <td class="col-high">224</td>
+                        <td class="col-volume">239</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">144</td>
+                        <td class="col-high">202</td>
+                        <td class="col-volume">2,985</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">176</td>
+                        <td class="col-high">196</td>
+                        <td class="col-volume">2,133</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">204</td>
+                        <td class="col-high">281</td>
+                        <td class="col-volume">1,146</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">225</td>
+                        <td class="col-high">312</td>
+                        <td class="col-volume">322</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Extended antifire(3) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Extended antifire(3) at 68 GP a dose, against 104 GP for Extended antifire(2). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Extended antifire(3) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/extended-antifire-1" class="text-accent hover:underline">Extended antifire(1)</a></th>
+                        <td class="col-low">92</td>
+                        <td class="col-high">135</td>
+                        <td class="col-margin">92</td>
+                        <td class="col-volume">2,226</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/extended-antifire-2" class="text-accent hover:underline">Extended antifire(2)</a></th>
+                        <td class="col-low">208</td>
+                        <td class="col-high">230</td>
+                        <td class="col-margin">104</td>
+                        <td class="col-volume">1,002</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Extended antifire(3)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">203</td>
+                        <td class="col-high">494</td>
+                        <td class="col-margin">68</td>
+                        <td class="col-volume">147</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/extended-antifire-4" class="text-accent hover:underline">Extended antifire(4)</a></th>
+                        <td class="col-low">305</td>
+                        <td class="col-high">317</td>
+                        <td class="col-margin">76</td>
+                        <td class="col-volume">11,740</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Extended antifire(3) worth in OSRS?</h4>
+                    <p class="text-secondary">Extended antifire(3) last traded at 494 GP (instant buy) and 203 GP (instant sell). Its average over the last 30 days was 233 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Extended antifire(3)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Extended antifire(3) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 406,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Extended antifire(3) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 198 GP, but buying one costs 494 GP plus 145 GP for a nature rune, a loss of 441 GP. It becomes worth alching below 53 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/extended-antifire-2" class="text-accent hover:underline">Extended antifire(2)</a></li>
@@ -876,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

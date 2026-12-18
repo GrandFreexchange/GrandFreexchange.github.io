@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Pirate leggings (beige)","item":"https://osrs.lol/items/pirate-leggings-beige"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Pirate Leggings (beige) OSRS Price & Trends","url":"https://osrs.lol/items/pirate-leggings-beige","description":"Pirate leggings (beige) OSRS GE price: live high and low prices, margin after tax, buy limit (150) and high alch value. A sea worthy pair of trousers.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/7116.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Pirate leggings (beige) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Pirate leggings (beige) last traded at 100,000 GP (instant buy) and 59,000 GP (instant sell). Its average over the last 22 days was 454 GP."}},{"@type":"Question","name":"What is the GE buy limit for Pirate leggings (beige)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 150 Pirate leggings (beige) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,850,000 GP."}},{"@type":"Question","name":"Is Pirate leggings (beige) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 210 GP, but buying one costs 100,000 GP plus 145 GP for a nature rune, a loss of 99,935 GP. It becomes worth alching below 65 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Pirate leggings (beige)</h2>
             <p class="text-secondary italic mb-4">“A sea worthy pair of trousers.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Pirate leggings (beige) was trading on the Grand Exchange at 100,000 GP (high) and 59,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 39,000 GP per item, or 5,850,000 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 99,928 GP after paying for the nature rune.</p>
+            <p class="mb-4">Pirate leggings (beige) is a members-only legs-slot item with no level requirement to equip. It was added to the game on 7 February 2006 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Pirate leggings (beige) was trading on the Grand Exchange at 100,000 GP (high) and 59,000 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 39,000 GP per item, or 5,850,000 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 99,935 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,142 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 February 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">7116</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Pirate leggings (beige) price history</h3>
+            <p class="mb-4">Over the last 22 days Pirate leggings (beige) rose sharply (+635%), from about 142 GP to 1,044 GP, trading between 1 GP and 9,525 GP with a 30-day average of 454 GP. In the past week it rose sharply (+104300%). On an average day about 3 are traded on the GE. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Pirate leggings (beige)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,044</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">120</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9 Dec</th>
+                        <td class="col-low">563</td>
+                        <td class="col-high">9,525</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">8 Dec</th>
+                        <td class="col-low">1,717</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">7 Dec</th>
+                        <td class="col-low">140</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">5 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">258</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Pirate leggings (beige) gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Pirate leggings (beige) comes in 4 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Pirate leggings (beige) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Pirate leggings (beige)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">59,000</td>
+                        <td class="col-high">100,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/pirate-leggings-blue" class="text-accent hover:underline">Pirate leggings (blue)</a></th>
+                        <td class="col-low">140</td>
+                        <td class="col-high">183</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/pirate-leggings-brown" class="text-accent hover:underline">Pirate leggings (brown)</a></th>
+                        <td class="col-low">138</td>
+                        <td class="col-high">5,000</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/pirate-leggings-red" class="text-accent hover:underline">Pirate leggings (red)</a></th>
+                        <td class="col-low">5</td>
+                        <td class="col-high">150</td>
+                        
+                        <td class="col-volume">151</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Pirate leggings (beige) worth in OSRS?</h4>
+                    <p class="text-secondary">Pirate leggings (beige) last traded at 100,000 GP (instant buy) and 59,000 GP (instant sell). Its average over the last 22 days was 454 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Pirate leggings (beige)?</h4>
+                    <p class="text-secondary">You can buy 150 Pirate leggings (beige) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,850,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Pirate leggings (beige) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 210 GP, but buying one costs 100,000 GP plus 145 GP for a nature rune, a loss of 99,935 GP. It becomes worth alching below 65 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/pirate-hat-patch" class="text-accent hover:underline">Pirate hat &amp; patch</a></li>
@@ -873,6 +1049,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

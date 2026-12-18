@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Eternal crystal","item":"https://osrs.lol/items/eternal-crystal"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Eternal Crystal OSRS Price & Trends","url":"https://osrs.lol/items/eternal-crystal","description":"Eternal crystal OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. A powerful crystal of magic.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13227.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Eternal crystal worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Eternal crystal last traded at 2,944,436 GP (instant buy) and 2,805,000 GP (instant sell). Its average over the last 30 days was 2,785,129 GP."}},{"@type":"Question","name":"What is the GE buy limit for Eternal crystal?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Eternal crystal every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 42,075,000 GP."}},{"@type":"Question","name":"Is Eternal crystal worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 27,000 GP, but buying one costs 2,944,436 GP plus 145 GP for a nature rune, a loss of 2,917,581 GP. It becomes worth alching below 26,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Eternal crystal</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2961046" data-target="sell">2,961,046 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2944436" data-target="sell">2,944,436 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2805000" data-target="buy">2,805,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">96,826 GP (3.45%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">96,826 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">80,548 GP (2.87%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">80,548 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">7</span>
+                    <span class="font-bold text-primary">9</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Eternal crystal</h2>
             <p class="text-secondary italic mb-4">“A powerful crystal of magic.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Eternal crystal was trading on the Grand Exchange at 2,961,046 GP (high) and 2,805,000 GP (low), with 7 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 96,826 GP per item, or 1,452,390 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 2,934,184 GP after paying for the nature rune.</p>
+            <p class="mb-4">Eternal crystal is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 August 2015 and weighs 0.05 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Eternal crystal was trading on the Grand Exchange at 2,944,436 GP (high) and 2,805,000 GP (low), with 9 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 80,548 GP per item, or 1,208,220 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 2,917,581 GP after paying for the nature rune. By GP traded in the last 24 hours (about 25,872,462 GP), Eternal crystal ranks #595 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 August 2015</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.05 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13227</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Eternal crystal price history</h3>
+            <p class="mb-4">Over the last 30 days Eternal crystal rose (+12%), from about 2,483,384 GP to 2,786,305 GP, trading between 2,384,638 GP and 3,280,309 GP with a 30-day average of 2,785,129 GP. In the past week it rose slightly (+7.4%). On an average day about 75 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Eternal crystal</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,713,133</td>
+                        <td class="col-high">2,859,477</td>
+                        <td class="col-volume">58</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,678,369</td>
+                        <td class="col-high">2,772,912</td>
+                        <td class="col-volume">73</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,550,892</td>
+                        <td class="col-high">2,617,941</td>
+                        <td class="col-volume">80</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,454,281</td>
+                        <td class="col-high">2,597,073</td>
+                        <td class="col-volume">91</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,670,090</td>
+                        <td class="col-high">2,762,824</td>
+                        <td class="col-volume">85</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,677,538</td>
+                        <td class="col-high">2,732,822</td>
+                        <td class="col-volume">107</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,579,091</td>
+                        <td class="col-high">2,610,694</td>
+                        <td class="col-volume">85</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Eternal crystal worth in OSRS?</h4>
+                    <p class="text-secondary">Eternal crystal last traded at 2,944,436 GP (instant buy) and 2,805,000 GP (instant sell). Its average over the last 30 days was 2,785,129 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Eternal crystal?</h4>
+                    <p class="text-secondary">You can buy 15 Eternal crystal every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 42,075,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Eternal crystal worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 27,000 GP, but buying one costs 2,944,436 GP plus 145 GP for a nature rune, a loss of 2,917,581 GP. It becomes worth alching below 26,855 GP.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/cerberus" class="text-accent hover:underline">Cerberus</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/eternal-boots" class="text-accent hover:underline">Eternal boots</a></li>
@@ -873,6 +1001,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ruby bolt tips","item":"https://osrs.lol/items/ruby-bolt-tips"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ruby Bolt Tips OSRS Price & Trends","url":"https://osrs.lol/items/ruby-bolt-tips","description":"Ruby bolt tips OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. Ruby bolt tips.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/9191.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ruby bolt tips worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ruby bolt tips last traded at 98 GP (instant buy) and 97 GP (instant sell). Its average over the last 30 days was 91 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ruby bolt tips?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Ruby bolt tips every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,067,000 GP."}},{"@type":"Question","name":"Is Ruby bolt tips worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 40 GP, but buying one costs 98 GP plus 145 GP for a nature rune, a loss of 203 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ruby bolt tips</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="97" data-target="sell">97 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="92" data-target="buy">92 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="98" data-target="sell">98 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="97" data-target="buy">97 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">4 GP (4.35%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">0 GP (0.00%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">0 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">101,366</span>
+                    <span class="font-bold text-primary">167,866</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ruby bolt tips</h2>
             <p class="text-secondary italic mb-4">“Ruby bolt tips.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ruby bolt tips was trading on the Grand Exchange at 97 GP (high) and 92 GP (low), with 101,366 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4 GP per item, or 44,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 195 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ruby bolt tips is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 31 July 2006.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ruby bolt tips was trading on the Grand Exchange at 98 GP (high) and 97 GP (low), with 167,866 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 203 GP after paying for the nature rune. By GP traded in the last 24 hours (about 16,366,935 GP), Ruby bolt tips ranks #705 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">31 July 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">9191</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ruby bolt tips price history</h3>
+            <p class="mb-4">Over the last 30 days Ruby bolt tips rose sharply (+34%), from about 75 GP to 100 GP, trading between 74 GP and 105 GP with a 30-day average of 91 GP. In the past week it rose slightly (+4.2%). On an average day about 1,319,784 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ruby bolt tips</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">98</td>
+                        <td class="col-high">101</td>
+                        <td class="col-volume">1,359,202</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">97</td>
+                        <td class="col-high">98</td>
+                        <td class="col-volume">1,272,457</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">103</td>
+                        <td class="col-high">105</td>
+                        <td class="col-volume">1,257,223</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">99</td>
+                        <td class="col-high">104</td>
+                        <td class="col-volume">1,497,803</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">104</td>
+                        <td class="col-high">105</td>
+                        <td class="col-volume">1,548,646</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">99</td>
+                        <td class="col-high">101</td>
+                        <td class="col-volume">1,049,957</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">95</td>
+                        <td class="col-high">96</td>
+                        <td class="col-volume">1,269,773</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ruby bolt tips worth in OSRS?</h4>
+                    <p class="text-secondary">Ruby bolt tips last traded at 98 GP (instant buy) and 97 GP (instant sell). Its average over the last 30 days was 91 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ruby bolt tips?</h4>
+                    <p class="text-secondary">You can buy 11,000 Ruby bolt tips every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,067,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ruby bolt tips worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 40 GP, but buying one costs 98 GP plus 145 GP for a nature rune, a loss of 203 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/vorkath" class="text-accent hover:underline">Vorkath</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ruby-amulet-u" class="text-accent hover:underline">Ruby amulet (u)</a></li>
@@ -876,6 +1004,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

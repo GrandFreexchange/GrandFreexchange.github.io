@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ahrim's robetop","item":"https://osrs.lol/items/ahrim-s-robetop"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ahrim's Robetop OSRS Price & Trends","url":"https://osrs.lol/items/ahrim-s-robetop","description":"Ahrim's robetop OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. Ahrim the Blighted's armoured robe top.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4712.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ahrim's robetop worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ahrim's robetop last traded at 1,216,998 GP (instant buy) and 1,188,185 GP (instant sell). Its average over the last 30 days was 1,122,292 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ahrim's robetop?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Ahrim's robetop every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 17,822,775 GP."}},{"@type":"Question","name":"Is Ahrim's robetop worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 1,216,998 GP plus 145 GP for a nature rune, a loss of 1,187,143 GP. It becomes worth alching below 29,855 GP."}},{"@type":"Question","name":"What do you need to wear Ahrim's robetop?","acceptedAnswer":{"@type":"Answer","text":"Ahrim's robetop needs 70 Magic and 70 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ahrim&#39;s robetop</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1213736" data-target="sell">1,213,736 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1182568" data-target="buy">1,182,568 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1216998" data-target="sell">1,216,998 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1188185" data-target="buy">1,188,185 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">6,894 GP (0.58%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">6,894 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">4,474 GP (0.38%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4,474 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">123</span>
+                    <span class="font-bold text-primary">86</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ahrim&#39;s robetop</h2>
             <p class="text-secondary italic mb-4">“Ahrim the Blighted&#39;s armoured robe top.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ahrim&#39;s robetop was trading on the Grand Exchange at 1,213,736 GP (high) and 1,182,568 GP (low), with 123 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 6,894 GP per item, or 103,410 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 1,183,874 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ahrim&#39;s robetop is a members-only body-slot item that needs 70 Magic and 70 Defence to equip. It was added to the game on 9 May 2005 and weighs 4.535 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ahrim&#39;s robetop was trading on the Grand Exchange at 1,216,998 GP (high) and 1,188,185 GP (low), with 86 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,474 GP per item, or 67,110 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 1,187,143 GP after paying for the nature rune. By GP traded in the last 24 hours (about 103,422,869 GP), Ahrim&#39;s robetop ranks #330 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,162 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">9 May 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">4.535 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4712</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ahrim&#39;s robetop price history</h3>
+            <p class="mb-4">Over the last 30 days Ahrim&#39;s robetop rose sharply (+29%), from about 941,919 GP to 1,214,405 GP, trading between 923,558 GP and 1,254,588 GP with a 30-day average of 1,122,292 GP. In the past week it held steady (-0.8%). On an average day about 862 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ahrim&#39;s robetop</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,200,304</td>
+                        <td class="col-high">1,228,505</td>
+                        <td class="col-volume">827</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,164,916</td>
+                        <td class="col-high">1,197,608</td>
+                        <td class="col-volume">778</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,172,942</td>
+                        <td class="col-high">1,201,120</td>
+                        <td class="col-volume">833</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,178,939</td>
+                        <td class="col-high">1,206,801</td>
+                        <td class="col-volume">907</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,173,903</td>
+                        <td class="col-high">1,202,165</td>
+                        <td class="col-volume">988</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,182,793</td>
+                        <td class="col-high">1,214,603</td>
+                        <td class="col-volume">855</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,210,236</td>
+                        <td class="col-high">1,239,389</td>
+                        <td class="col-volume">850</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+30</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-10</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+52</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+37</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+63</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+30</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-profit">+1%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 70 Magic and 70 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Ahrim&#39;s robetop comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Ahrim&#39;s robetop and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Ahrim&#39;s robetop</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1,188,185</td>
+                        <td class="col-high">1,216,998</td>
+                        
+                        <td class="col-volume">86</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/ahrim-s-robetop-0" class="text-accent hover:underline">Ahrim&#39;s robetop 0</a></th>
+                        <td class="col-low">1,127,456</td>
+                        <td class="col-high">1,100,664</td>
+                        
+                        <td class="col-volume">12</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ahrim&#39;s robetop worth in OSRS?</h4>
+                    <p class="text-secondary">Ahrim&#39;s robetop last traded at 1,216,998 GP (instant buy) and 1,188,185 GP (instant sell). Its average over the last 30 days was 1,122,292 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ahrim&#39;s robetop?</h4>
+                    <p class="text-secondary">You can buy 15 Ahrim&#39;s robetop every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 17,822,775 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ahrim&#39;s robetop worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 1,216,998 GP plus 145 GP for a nature rune, a loss of 1,187,143 GP. It becomes worth alching below 29,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Ahrim&#39;s robetop?</h4>
+                    <p class="text-secondary">Ahrim&#39;s robetop needs 70 Magic and 70 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ahrim-s-robeskirt-0" class="text-accent hover:underline">Ahrim&#39;s robeskirt 0</a></li>
@@ -872,6 +1068,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

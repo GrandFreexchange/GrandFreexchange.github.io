@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Kharidian headpiece","item":"https://osrs.lol/items/kharidian-headpiece"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Kharidian Headpiece OSRS Price & Trends","url":"https://osrs.lol/items/kharidian-headpiece","description":"Kharidian headpiece OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. Wear it on your head.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4591.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Kharidian headpiece worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Kharidian headpiece last traded at 421 GP (instant buy) and 144 GP (instant sell). Its average over the last 30 days was 192 GP."}},{"@type":"Question","name":"What is the GE buy limit for Kharidian headpiece?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Kharidian headpiece every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,160 GP."}},{"@type":"Question","name":"Is Kharidian headpiece worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 421 GP plus 145 GP for a nature rune, a loss of 565 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Kharidian headpiece</h2>
             <p class="text-secondary italic mb-4">“Wear it on your head.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Kharidian headpiece was trading on the Grand Exchange at 421 GP (high) and 144 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 269 GP per item, or 4,035 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 558 GP after paying for the nature rune.</p>
+            <p class="mb-4">Kharidian headpiece is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 4 April 2005 and weighs 0.07 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Kharidian headpiece was trading on the Grand Exchange at 421 GP (high) and 144 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 269 GP per item, or 4,035 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 565 GP after paying for the nature rune. By GP traded in the last 24 hours (about 283 GP), Kharidian headpiece ranks #3,461 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 April 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.07 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4591</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Kharidian headpiece price history</h3>
+            <p class="mb-4">Over the last 30 days Kharidian headpiece rose sharply (+83%), from about 137 GP to 251 GP, trading between 40 GP and 390 GP with a 30-day average of 192 GP. In the past week it rose (+18%). On an average day about 25 are traded on the GE. The price has swung by 90% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Kharidian headpiece</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">245</td>
+                        <td class="col-high">257</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">390</td>
+                        <td class="col-volume">17</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">216</td>
+                        <td class="col-high">363</td>
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">246</td>
+                        <td class="col-high">229</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">144</td>
+                        <td class="col-high">208</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">201</td>
+                        <td class="col-volume">46</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">213</td>
+                        <td class="col-volume">90</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Kharidian headpiece worth in OSRS?</h4>
+                    <p class="text-secondary">Kharidian headpiece last traded at 421 GP (instant buy) and 144 GP (instant sell). Its average over the last 30 days was 192 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Kharidian headpiece?</h4>
+                    <p class="text-secondary">You can buy 15 Kharidian headpiece every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,160 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Kharidian headpiece worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 421 GP plus 145 GP for a nature rune, a loss of 565 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/key-master-teleport" rel="prev" class="text-accent hover:underline">← Key master teleport</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +990,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

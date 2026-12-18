@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Raw marlin","item":"https://osrs.lol/items/raw-marlin"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Raw Marlin OSRS Price & Trends","url":"https://osrs.lol/items/raw-marlin","description":"Raw marlin OSRS GE price: live high and low prices, margin after tax, buy limit (15,000) and high alch value. I should try cooking this.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/32349.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Raw marlin worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Raw marlin last traded at 3,579 GP (instant buy) and 3,560 GP (instant sell). Its average over the last 30 days was 3,366 GP."}},{"@type":"Question","name":"What is the GE buy limit for Raw marlin?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15,000 Raw marlin every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 53,400,000 GP."}},{"@type":"Question","name":"Is Raw marlin worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 102 GP, but buying one costs 3,579 GP plus 145 GP for a nature rune, a loss of 3,622 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3579" data-target="sell">3,579 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3571" data-target="buy">3,571 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3560" data-target="buy">3,560 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-63 GP (-1.76%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-63 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-52 GP (-1.46%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-52 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">18,368</span>
+                    <span class="font-bold text-primary">22,421</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Raw marlin</h2>
             <p class="text-secondary italic mb-4">“I should try cooking this.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Raw marlin was trading on the Grand Exchange at 3,579 GP (high) and 3,571 GP (low), with 18,368 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 3,615 GP after paying for the nature rune.</p>
+            <p class="mb-4">Raw marlin is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Raw marlin was trading on the Grand Exchange at 3,579 GP (high) and 3,560 GP (low), with 22,421 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 3,622 GP after paying for the nature rune. By GP traded in the last 24 hours (about 80,031,760 GP), Raw marlin ranks #373 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">32349</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Raw marlin price history</h3>
+            <p class="mb-4">Over the last 30 days Raw marlin rose slightly (+7.2%), from about 3,312 GP to 3,551 GP, trading between 3,168 GP and 3,576 GP with a 30-day average of 3,366 GP. In the past week it rose slightly (+2.3%). On an average day about 240,042 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Raw marlin</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">3,536</td>
+                        <td class="col-high">3,565</td>
+                        <td class="col-volume">192,620</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">3,516</td>
+                        <td class="col-high">3,576</td>
+                        <td class="col-volume">278,450</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">3,495</td>
+                        <td class="col-high">3,516</td>
+                        <td class="col-volume">232,067</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">3,491</td>
+                        <td class="col-high">3,494</td>
+                        <td class="col-volume">262,348</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">3,474</td>
+                        <td class="col-high">3,487</td>
+                        <td class="col-volume">278,584</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,478</td>
+                        <td class="col-high">3,494</td>
+                        <td class="col-volume">252,214</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,448</td>
+                        <td class="col-high">3,491</td>
+                        <td class="col-volume">241,661</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Raw marlin worth in OSRS?</h4>
+                    <p class="text-secondary">Raw marlin last traded at 3,579 GP (instant buy) and 3,560 GP (instant sell). Its average over the last 30 days was 3,366 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Raw marlin?</h4>
+                    <p class="text-secondary">You can buy 15,000 Raw marlin every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 53,400,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Raw marlin worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 102 GP, but buying one costs 3,579 GP plus 145 GP for a nature rune, a loss of 3,622 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/raw-manta-ray" class="text-accent hover:underline">Raw manta ray</a></li>
@@ -873,6 +992,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

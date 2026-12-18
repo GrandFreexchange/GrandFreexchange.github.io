@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ruby amulet (u)","item":"https://osrs.lol/items/ruby-amulet-u"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ruby Amulet (u) OSRS Price & Trends","url":"https://osrs.lol/items/ruby-amulet-u","description":"Ruby amulet (u) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. It needs a string so I can wear it.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1679.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ruby amulet (u) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ruby amulet (u) last traded at 1,119 GP (instant buy) and 1,099 GP (instant sell). Its average over the last 30 days was 1,019 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ruby amulet (u)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Ruby amulet (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,990,000 GP."}},{"@type":"Question","name":"Is Ruby amulet (u) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,215 GP, but buying one costs 1,119 GP plus 145 GP for a nature rune, a loss of 49 GP. It becomes worth alching below 1,070 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ruby amulet (u)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1059" data-target="sell">1,059 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1047" data-target="buy">1,047 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1119" data-target="sell">1,119 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1099" data-target="buy">1,099 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-9 GP (-0.86%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-9 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-2 GP (-0.18%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">18,700</span>
+                    <span class="font-bold text-primary">10,403</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ruby amulet (u)</h2>
             <p class="text-secondary italic mb-4">“It needs a string so I can wear it.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ruby amulet (u) was trading on the Grand Exchange at 1,059 GP (high) and 1,047 GP (low), with 18,700 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 18 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ruby amulet (u) is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 8 May 2001 and weighs 0.004 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ruby amulet (u) was trading on the Grand Exchange at 1,119 GP (high) and 1,099 GP (low), with 10,403 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 49 GP after paying for the nature rune. By GP traded in the last 24 hours (about 11,536,927 GP), Ruby amulet (u) ranks #788 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">8 May 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.004 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1679</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ruby amulet (u) price history</h3>
+            <p class="mb-4">Over the last 30 days Ruby amulet (u) rose slightly (+4.7%), from about 975 GP to 1,021 GP, trading between 950 GP and 1,191 GP with a 30-day average of 1,019 GP. In the past week it fell slightly (-2.9%). On an average day about 106,812 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ruby amulet (u)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">990</td>
+                        <td class="col-high">1,051</td>
+                        <td class="col-volume">129,354</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">989</td>
+                        <td class="col-high">1,016</td>
+                        <td class="col-volume">50,039</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,013</td>
+                        <td class="col-high">1,033</td>
+                        <td class="col-volume">34,844</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,040</td>
+                        <td class="col-high">1,046</td>
+                        <td class="col-volume">57,294</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,055</td>
+                        <td class="col-high">1,111</td>
+                        <td class="col-volume">129,747</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,051</td>
+                        <td class="col-high">1,097</td>
+                        <td class="col-volume">152,489</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,024</td>
+                        <td class="col-high">1,078</td>
+                        <td class="col-volume">130,320</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Ruby amulet (u) comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Ruby amulet (u) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/ruby-amulet" class="text-accent hover:underline">Ruby amulet</a></th>
+                        <td class="col-low">1,043</td>
+                        <td class="col-high">1,087</td>
+                        
+                        <td class="col-volume">19,354</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Ruby amulet (u)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1,099</td>
+                        <td class="col-high">1,119</td>
+                        
+                        <td class="col-volume">10,403</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ruby amulet (u) worth in OSRS?</h4>
+                    <p class="text-secondary">Ruby amulet (u) last traded at 1,119 GP (instant buy) and 1,099 GP (instant sell). Its average over the last 30 days was 1,019 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ruby amulet (u)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Ruby amulet (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 10,990,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ruby amulet (u) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,215 GP, but buying one costs 1,119 GP plus 145 GP for a nature rune, a loss of 49 GP. It becomes worth alching below 1,070 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ruby-amulet" class="text-accent hover:underline">Ruby amulet</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

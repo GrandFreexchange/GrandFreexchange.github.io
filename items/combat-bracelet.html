@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Combat bracelet","item":"https://osrs.lol/items/combat-bracelet"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Combat Bracelet OSRS Price & Trends","url":"https://osrs.lol/items/combat-bracelet","description":"Combat bracelet OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11126.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Combat bracelet worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Combat bracelet last traded at 12,200 GP (instant buy) and 12,180 GP (instant sell). Its average over the last 30 days was 12,079 GP."}},{"@type":"Question","name":"What is the GE buy limit for Combat bracelet?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Combat bracelet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 121,800,000 GP."}},{"@type":"Question","name":"Is Combat bracelet worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 12,624 GP, so buying at 12,200 GP and paying 145 GP for a nature rune leaves 279 GP profit per cast."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="12200" data-target="sell">12,200 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="12130" data-target="buy">12,130 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="12180" data-target="buy">12,180 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-174 GP (-1.43%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-174 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-224 GP (-1.84%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-224 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">15,791</span>
+                    <span class="font-bold text-primary">7,260</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Combat bracelet</h2>
             <p class="text-secondary italic mb-4">“You will need to recharge the bracelet at the Legends Guild.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Combat bracelet was trading on the Grand Exchange at 12,200 GP (high) and 12,130 GP (low), with 15,791 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 286 GP after paying for the nature rune.</p>
+            <p class="mb-4">Combat bracelet is a members-only hands-slot item with no level requirement to equip. It was added to the game on 30 April 2007 and weighs 0.25 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Combat bracelet was trading on the Grand Exchange at 12,200 GP (high) and 12,180 GP (low), with 7,260 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 279 GP after paying for the nature rune. By GP traded in the last 24 hours (about 88,499,400 GP), Combat bracelet ranks #356 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,165 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">30 April 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.25 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11126</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Combat bracelet price history</h3>
+            <p class="mb-4">Over the last 30 days Combat bracelet held steady (+0.6%), from about 12,046 GP to 12,121 GP, trading between 12,018 GP and 12,160 GP with a 30-day average of 12,079 GP. In the past week it held steady (+0.3%). On an average day about 113,296 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Combat bracelet</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">12,082</td>
+                        <td class="col-high">12,160</td>
+                        <td class="col-volume">97,807</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">12,022</td>
+                        <td class="col-high">12,093</td>
+                        <td class="col-volume">180,224</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">12,064</td>
+                        <td class="col-high">12,075</td>
+                        <td class="col-volume">106,865</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">12,028</td>
+                        <td class="col-high">12,055</td>
+                        <td class="col-volume">126,449</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">12,055</td>
+                        <td class="col-high">12,084</td>
+                        <td class="col-volume">119,834</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">12,083</td>
+                        <td class="col-high">12,096</td>
+                        <td class="col-volume">100,545</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">12,056</td>
+                        <td class="col-high">12,103</td>
+                        <td class="col-volume">111,902</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+7</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+5</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+6</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Combat bracelet comes in 3 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Combat bracelet and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Combat bracelet</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">12,180</td>
+                        <td class="col-high">12,200</td>
+                        
+                        <td class="col-volume">7,260</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/combat-bracelet-4" class="text-accent hover:underline">Combat bracelet(4)</a></th>
+                        <td class="col-low">11,876</td>
+                        <td class="col-high">12,181</td>
+                        
+                        <td class="col-volume">150</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/combat-bracelet-6" class="text-accent hover:underline">Combat bracelet(6)</a></th>
+                        <td class="col-low">12,157</td>
+                        <td class="col-high">12,384</td>
+                        
+                        <td class="col-volume">4,067</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Combat bracelet worth in OSRS?</h4>
+                    <p class="text-secondary">Combat bracelet last traded at 12,200 GP (instant buy) and 12,180 GP (instant sell). Its average over the last 30 days was 12,079 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Combat bracelet?</h4>
+                    <p class="text-secondary">You can buy 10,000 Combat bracelet every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 121,800,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Combat bracelet worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 12,624 GP, so buying at 12,200 GP and paying 145 GP for a nature rune leaves 279 GP profit per cast.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/combat-bracelet-4" class="text-accent hover:underline">Combat bracelet(4)</a></li>
@@ -876,6 +1075,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

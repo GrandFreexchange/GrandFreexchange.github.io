@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Echo virtus ornament kit","item":"https://osrs.lol/items/echo-virtus-ornament-kit"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Echo Virtus Ornament Kit OSRS Price & Trends","url":"https://osrs.lol/items/echo-virtus-ornament-kit","description":"Echo virtus ornament kit OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30443.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Echo virtus ornament kit worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Echo virtus ornament kit last traded at 934,771 GP (instant buy) and 884,428 GP (instant sell). Its average over the last 30 days was 883,312 GP."}},{"@type":"Question","name":"Is Echo virtus ornament kit worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 934,771 GP plus 145 GP for a nature rune, a loss of 931,916 GP. It becomes worth alching below 2,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Echo virtus ornament kit</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="943000" data-target="sell">943,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="862320" data-target="buy">862,320 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="934771" data-target="sell">934,771 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="884428" data-target="buy">884,428 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">61,820 GP (7.17%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">61,820 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">31,648 GP (3.58%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">31,648 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">37</span>
+                    <span class="font-bold text-primary">24</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Echo virtus ornament kit</h2>
             <p class="text-secondary italic mb-4">“Used on Virtus robes to decorate them in the style of Leagues V: Raging Echoes.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Echo virtus ornament kit was trading on the Grand Exchange at 943,000 GP (high) and 862,320 GP (low), with 37 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 61,820 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 940,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Echo virtus ornament kit is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Echo virtus ornament kit was trading on the Grand Exchange at 934,771 GP (high) and 884,428 GP (low), with 24 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 31,648 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 931,916 GP after paying for the nature rune. By GP traded in the last 24 hours (about 21,830,388 GP), Echo virtus ornament kit ranks #635 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">30443</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Echo virtus ornament kit price history</h3>
+            <p class="mb-4">Over the last 30 days Echo virtus ornament kit rose (+9.9%), from about 806,447 GP to 886,231 GP, trading between 727,320 GP and 1,146,191 GP with a 30-day average of 883,312 GP. In the past week it fell slightly (-2.3%). On an average day about 301 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Echo virtus ornament kit</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">859,959</td>
+                        <td class="col-high">912,503</td>
+                        <td class="col-volume">294</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">852,077</td>
+                        <td class="col-high">902,930</td>
+                        <td class="col-volume">288</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">860,474</td>
+                        <td class="col-high">904,939</td>
+                        <td class="col-volume">276</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">891,865</td>
+                        <td class="col-high">956,090</td>
+                        <td class="col-volume">312</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">976,051</td>
+                        <td class="col-high">1,026,989</td>
+                        <td class="col-volume">392</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">867,556</td>
+                        <td class="col-high">928,829</td>
+                        <td class="col-volume">308</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">884,506</td>
+                        <td class="col-high">928,947</td>
+                        <td class="col-volume">316</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Echo virtus ornament kit worth in OSRS?</h4>
+                    <p class="text-secondary">Echo virtus ornament kit last traded at 934,771 GP (instant buy) and 884,428 GP (instant sell). Its average over the last 30 days was 883,312 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Echo virtus ornament kit worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 934,771 GP plus 145 GP for a nature rune, a loss of 931,916 GP. It becomes worth alching below 2,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/echo-venator-bow-ornament-kit" class="text-accent hover:underline">Echo venator bow ornament kit</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

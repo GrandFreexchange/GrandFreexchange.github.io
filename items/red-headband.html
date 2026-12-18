@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Red headband","item":"https://osrs.lol/items/red-headband"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Red Headband OSRS Price & Trends","url":"https://osrs.lol/items/red-headband","description":"Red headband OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. A minimalist's hat.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2645.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Red headband worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Red headband last traded at 1,236 GP (instant buy) and 1,200 GP (instant sell). Its average over the last 30 days was 1,160 GP."}},{"@type":"Question","name":"What is the GE buy limit for Red headband?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Red headband every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 4,800 GP."}},{"@type":"Question","name":"Is Red headband worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 1,236 GP plus 145 GP for a nature rune, a loss of 1,357 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1236" data-target="sell">1,236 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1159" data-target="buy">1,159 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1200" data-target="buy">1,200 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">53 GP (4.57%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">53 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">12 GP (1.00%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">12 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">9</span>
+                    <span class="font-bold text-primary">8</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Red headband</h2>
             <p class="text-secondary italic mb-4">“A minimalist&#39;s hat.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Red headband was trading on the Grand Exchange at 1,236 GP (high) and 1,159 GP (low), with 9 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 53 GP per item, or 212 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 1,350 GP after paying for the nature rune.</p>
+            <p class="mb-4">Red headband is a members-only head-slot item with no level requirement to equip. It was added to the game on 5 May 2004 and weighs 0.04 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Red headband was trading on the Grand Exchange at 1,236 GP (high) and 1,200 GP (low), with 8 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 12 GP per item, or 48 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 1,357 GP after paying for the nature rune. By GP traded in the last 24 hours (about 9,744 GP), Red headband ranks #3,002 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 May 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.04 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2645</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Red headband price history</h3>
+            <p class="mb-4">Over the last 30 days Red headband fell (-15%), from about 1,428 GP to 1,210 GP, trading between 614 GP and 1,804 GP with a 30-day average of 1,160 GP. In the past week it rose (+18%). On an average day about 43 are traded on the GE. The price has swung by 66% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Red headband</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,197</td>
+                        <td class="col-high">1,223</td>
+                        <td class="col-volume">69</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,008</td>
+                        <td class="col-high">1,152</td>
+                        <td class="col-volume">73</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">882</td>
+                        <td class="col-high">1,205</td>
+                        <td class="col-volume">58</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">968</td>
+                        <td class="col-high">1,181</td>
+                        <td class="col-volume">59</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">855</td>
+                        <td class="col-high">1,202</td>
+                        <td class="col-volume">71</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">904</td>
+                        <td class="col-high">1,152</td>
+                        <td class="col-volume">53</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">956</td>
+                        <td class="col-high">1,090</td>
+                        <td class="col-volume">46</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Red headband gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Red headband worth in OSRS?</h4>
+                    <p class="text-secondary">Red headband last traded at 1,236 GP (instant buy) and 1,200 GP (instant sell). Its average over the last 30 days was 1,160 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Red headband?</h4>
+                    <p class="text-secondary">You can buy 4 Red headband every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 4,800 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Red headband worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 24 GP, but buying one costs 1,236 GP plus 145 GP for a nature rune, a loss of 1,357 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/red-hat" class="text-accent hover:underline">Red hat</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

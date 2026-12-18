@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Umbral potion (unf)","item":"https://osrs.lol/items/umbral-potion-unf"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Umbral Potion (unf) OSRS Price & Trends","url":"https://osrs.lol/items/umbral-potion-unf","description":"Umbral potion (unf) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31668.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Umbral potion (unf) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Umbral potion (unf) last traded at 3,290 GP (instant buy) and 3,133 GP (instant sell). Its average over the last 30 days was 2,995 GP."}},{"@type":"Question","name":"Is Umbral potion (unf) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 3,290 GP plus 145 GP for a nature rune, a loss of 3,420 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Umbral potion (unf)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3300" data-target="sell">3,300 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3290" data-target="sell">3,290 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3133" data-target="buy">3,133 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">101 GP (3.22%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">101 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">92 GP (2.94%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">92 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">13,681</span>
+                    <span class="font-bold text-primary">13,349</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Umbral potion (unf)</h2>
             <p class="text-secondary italic mb-4">“I need another ingredient to finish this Umbral potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Umbral potion (unf) was trading on the Grand Exchange at 3,300 GP (high) and 3,133 GP (low), with 13,681 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 101 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 3,423 GP after paying for the nature rune.</p>
+            <p class="mb-4">Umbral potion (unf) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Umbral potion (unf) was trading on the Grand Exchange at 3,290 GP (high) and 3,133 GP (low), with 13,349 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 92 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 3,420 GP after paying for the nature rune. By GP traded in the last 24 hours (about 42,870,314 GP), Umbral potion (unf) ranks #498 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">31668</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Umbral potion (unf) price history</h3>
+            <p class="mb-4">Over the last 30 days Umbral potion (unf) rose (+23%), from about 2,589 GP to 3,175 GP, trading between 2,556 GP and 3,476 GP with a 30-day average of 2,995 GP. In the past week it held steady (-0.2%). On an average day about 106,791 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Umbral potion (unf)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">3,117</td>
+                        <td class="col-high">3,233</td>
+                        <td class="col-volume">136,540</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">3,068</td>
+                        <td class="col-high">3,122</td>
+                        <td class="col-volume">92,421</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">3,044</td>
+                        <td class="col-high">3,044</td>
+                        <td class="col-volume">143,443</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,872</td>
+                        <td class="col-high">2,947</td>
+                        <td class="col-volume">104,145</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,974</td>
+                        <td class="col-high">3,024</td>
+                        <td class="col-volume">154,852</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,147</td>
+                        <td class="col-high">3,212</td>
+                        <td class="col-volume">72,093</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,168</td>
+                        <td class="col-high">3,197</td>
+                        <td class="col-volume">57,897</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Umbral potion (unf) worth in OSRS?</h4>
+                    <p class="text-secondary">Umbral potion (unf) last traded at 3,290 GP (instant buy) and 3,133 GP (instant sell). Its average over the last 30 days was 2,995 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Umbral potion (unf) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 3,290 GP plus 145 GP for a nature rune, a loss of 3,420 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/umbral-frag" class="text-accent hover:underline">Umbral frag</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

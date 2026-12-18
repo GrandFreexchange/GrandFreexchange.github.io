@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Adamant gold-trimmed set (sk)","item":"https://osrs.lol/items/adamant-gold-trimmed-set-sk"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Adamant Gold-trimmed Set (sk) OSRS Price & Trends","url":"https://osrs.lol/items/adamant-gold-trimmed-set-sk","description":"Adamant gold-trimmed set (sk) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13022.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Adamant gold-trimmed set (sk) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Adamant gold-trimmed set (sk) last traded at 174,990 GP (instant buy) and 112,926 GP (instant sell). Its average over the last 30 days was 111,837 GP."}},{"@type":"Question","name":"What is the GE buy limit for Adamant gold-trimmed set (sk)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Adamant gold-trimmed set (sk) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 903,408 GP."}},{"@type":"Question","name":"Is Adamant gold-trimmed set (sk) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 4,800 GP, but buying one costs 174,990 GP plus 145 GP for a nature rune, a loss of 170,335 GP. It becomes worth alching below 4,655 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">N/A</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Adamant gold-trimmed set (sk)</h2>
             <p class="text-secondary italic mb-4">“A set containing a full helm, platebody, skirt and kiteshield.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Adamant gold-trimmed set (sk) was trading on the Grand Exchange at 174,990 GP (high) and 112,926 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 58,565 GP per item, or 468,520 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 170,328 GP after paying for the nature rune.</p>
+            <p class="mb-4">Adamant gold-trimmed set (sk) is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 26 February 2015 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Adamant gold-trimmed set (sk) was trading on the Grand Exchange at 174,990 GP (high) and 112,926 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 58,565 GP per item, or 468,520 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 170,335 GP after paying for the nature rune. By GP traded in the last 24 hours (about 287,916 GP), Adamant gold-trimmed set (sk) ranks #1,886 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 February 2015</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13022</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Adamant gold-trimmed set (sk) price history</h3>
+            <p class="mb-4">Over the last 30 days Adamant gold-trimmed set (sk) rose slightly (+3.9%), from about 123,385 GP to 128,157 GP, trading between 83,531 GP and 156,850 GP with a 30-day average of 111,837 GP. In the past week it rose (+19%). On an average day about 9 are traded on the GE. The price has swung by 47% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Adamant gold-trimmed set (sk)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">99,463</td>
+                        <td class="col-high">156,850</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">86,000</td>
+                        <td class="col-high">107,697</td>
+                        <td class="col-volume">12</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">86,000</td>
+                        <td class="col-high">151,481</td>
+                        <td class="col-volume">17</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">102,428</td>
+                        <td class="col-high">133,302</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">129,849</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">92,212</td>
+                        <td class="col-high">152,497</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">86,000</td>
+                        <td class="col-high">129,729</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Adamant gold-trimmed set (sk) comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Adamant gold-trimmed set (sk) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/adamant-gold-trimmed-set-lg" class="text-accent hover:underline">Adamant gold-trimmed set (lg)</a></th>
+                        <td class="col-low">59,507</td>
+                        <td class="col-high">69,118</td>
+                        
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Adamant gold-trimmed set (sk)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">112,926</td>
+                        <td class="col-high">174,990</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Adamant gold-trimmed set (sk) worth in OSRS?</h4>
+                    <p class="text-secondary">Adamant gold-trimmed set (sk) last traded at 174,990 GP (instant buy) and 112,926 GP (instant sell). Its average over the last 30 days was 111,837 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Adamant gold-trimmed set (sk)?</h4>
+                    <p class="text-secondary">You can buy 8 Adamant gold-trimmed set (sk) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 903,408 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Adamant gold-trimmed set (sk) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 4,800 GP, but buying one costs 174,990 GP plus 145 GP for a nature rune, a loss of 170,335 GP. It becomes worth alching below 4,655 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/adamant-gold-trimmed-set-lg" class="text-accent hover:underline">Adamant gold-trimmed set (lg)</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

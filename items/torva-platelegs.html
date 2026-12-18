@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Torva platelegs","item":"https://osrs.lol/items/torva-platelegs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Torva Platelegs OSRS Price & Trends","url":"https://osrs.lol/items/torva-platelegs","description":"Torva platelegs OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. An ancient warrior's platelegs.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/26386.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Torva platelegs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Torva platelegs last traded at 97,127,089 GP (instant buy) and 94,360,004 GP (instant sell). Its average over the last 30 days was 93,360,702 GP."}},{"@type":"Question","name":"What is the GE buy limit for Torva platelegs?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Torva platelegs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 754,880,032 GP."}},{"@type":"Question","name":"Is Torva platelegs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 240,000 GP, but buying one costs 97,127,089 GP plus 145 GP for a nature rune, a loss of 96,887,234 GP. It becomes worth alching below 239,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Torva platelegs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="95225220" data-target="sell">95,225,220 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="92611835" data-target="buy">92,611,835 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="97127089" data-target="sell">97,127,089 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="94360004" data-target="buy">94,360,004 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">708,881 GP (0.77%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">708,881 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">824,544 GP (0.87%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">824,544 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">29</span>
+                    <span class="font-bold text-primary">17</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Torva platelegs</h2>
             <p class="text-secondary italic mb-4">“An ancient warrior&#39;s platelegs.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Torva platelegs was trading on the Grand Exchange at 95,225,220 GP (high) and 92,611,835 GP (low), with 29 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 708,881 GP per item, or 5,671,048 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 94,985,358 GP after paying for the nature rune.</p>
+            <p class="mb-4">Torva platelegs is a members-only legs-slot item with no level requirement to equip. It was added to the game on 5 January 2022 and weighs 9.071 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Torva platelegs was trading on the Grand Exchange at 97,127,089 GP (high) and 94,360,004 GP (low), with 17 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 824,544 GP per item, or 6,596,352 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 96,887,234 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,627,640,291 GP), Torva platelegs ranks #45 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 January 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.071 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">26386</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Torva platelegs price history</h3>
+            <p class="mb-4">Over the last 30 days Torva platelegs rose slightly (+3.1%), from about 89,753,782 GP to 92,492,142 GP, trading between 88,807,798 GP and 100,746,680 GP with a 30-day average of 93,360,702 GP. In the past week it held steady (-0.4%). On an average day about 191 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Torva platelegs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">91,725,687</td>
+                        <td class="col-high">93,258,596</td>
+                        <td class="col-volume">171</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">91,319,533</td>
+                        <td class="col-high">92,752,206</td>
+                        <td class="col-volume">156</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">90,424,455</td>
+                        <td class="col-high">91,927,056</td>
+                        <td class="col-volume">189</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">90,557,912</td>
+                        <td class="col-high">91,965,412</td>
+                        <td class="col-volume">188</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">90,434,488</td>
+                        <td class="col-high">91,823,851</td>
+                        <td class="col-volume">211</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">90,334,992</td>
+                        <td class="col-high">91,937,544</td>
+                        <td class="col-volume">224</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">92,021,835</td>
+                        <td class="col-high">93,676,171</td>
+                        <td class="col-volume">202</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-24</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-11</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+87</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+78</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+79</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-9</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+102</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Torva platelegs comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Torva platelegs and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Torva platelegs</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">94,360,004</td>
+                        <td class="col-high">97,127,089</td>
+                        
+                        <td class="col-volume">17</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/torva-platelegs-damaged" class="text-accent hover:underline">Torva platelegs (damaged)</a></th>
+                        <td class="col-low">79,551,223</td>
+                        <td class="col-high">80,738,793</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Torva platelegs worth in OSRS?</h4>
+                    <p class="text-secondary">Torva platelegs last traded at 97,127,089 GP (instant buy) and 94,360,004 GP (instant sell). Its average over the last 30 days was 93,360,702 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Torva platelegs?</h4>
+                    <p class="text-secondary">You can buy 8 Torva platelegs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 754,880,032 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Torva platelegs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 240,000 GP, but buying one costs 97,127,089 GP plus 145 GP for a nature rune, a loss of 96,887,234 GP. It becomes worth alching below 239,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/torva-platebody-damaged" class="text-accent hover:underline">Torva platebody (damaged)</a></li>
@@ -876,6 +1068,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

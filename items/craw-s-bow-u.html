@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Craw's bow (u)","item":"https://osrs.lol/items/craw-s-bow-u"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Craw's Bow (u) OSRS Price & Trends","url":"https://osrs.lol/items/craw-s-bow-u","description":"Craw's bow (u) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/22547.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Craw's bow (u) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Craw's bow (u) last traded at 11,650,000 GP (instant buy) and 11,322,222 GP (instant sell). Its average over the last 30 days was 11,753,732 GP."}},{"@type":"Question","name":"What is the GE buy limit for Craw's bow (u)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Craw's bow (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 90,577,776 GP."}},{"@type":"Question","name":"Is Craw's bow (u) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 72,000 GP, but buying one costs 11,650,000 GP plus 145 GP for a nature rune, a loss of 11,578,145 GP. It becomes worth alching below 71,855 GP."}},{"@type":"Question","name":"What do you need to wear Craw's bow (u)?","acceptedAnswer":{"@type":"Answer","text":"Craw's bow (u) needs 60 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Craw&#39;s bow (u)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11315153" data-target="sell">11,315,153 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11206003" data-target="buy">11,206,003 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11650000" data-target="sell">11,650,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11322222" data-target="buy">11,322,222 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-117,153 GP (-1.05%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-117,153 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">94,778 GP (0.84%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">94,778 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">35</span>
+                    <span class="font-bold text-primary">41</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Craw&#39;s bow (u)</h2>
             <p class="text-secondary italic mb-4">“This bow once belonged to a formidable follower of Armadyl.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Craw&#39;s bow (u) was trading on the Grand Exchange at 11,315,153 GP (high) and 11,206,003 GP (low), with 35 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 11,243,291 GP after paying for the nature rune.</p>
+            <p class="mb-4">Craw&#39;s bow (u) is a members-only two-handed weapon (bow) that needs 60 Ranged to equip. It was added to the game on 26 July 2018 and weighs 3.175 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Craw&#39;s bow (u) was trading on the Grand Exchange at 11,650,000 GP (high) and 11,322,222 GP (low), with 41 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 94,778 GP per item, or 758,224 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 11,578,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 470,930,551 GP), Craw&#39;s bow (u) ranks #139 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 July 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3.175 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">22547</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Craw&#39;s bow (u) price history</h3>
+            <p class="mb-4">Over the last 30 days Craw&#39;s bow (u) rose slightly (+2.8%), from about 10,935,066 GP to 11,239,358 GP, trading between 10,649,742 GP and 13,415,135 GP with a 30-day average of 11,753,732 GP. In the past week it fell (-12%). On an average day about 304 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Craw&#39;s bow (u)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">11,093,014</td>
+                        <td class="col-high">11,385,701</td>
+                        <td class="col-volume">260</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">11,465,224</td>
+                        <td class="col-high">11,708,947</td>
+                        <td class="col-volume">267</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,738,336</td>
+                        <td class="col-high">11,986,860</td>
+                        <td class="col-volume">270</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">11,802,050</td>
+                        <td class="col-high">12,036,558</td>
+                        <td class="col-volume">343</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">11,494,421</td>
+                        <td class="col-high">11,744,476</td>
+                        <td class="col-volume">301</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">12,130,124</td>
+                        <td class="col-high">12,425,477</td>
+                        <td class="col-volume">380</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">12,533,220</td>
+                        <td class="col-high">12,870,111</td>
+                        <td class="col-volume">349</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+75</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+60</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 4 ticks (2.4 seconds per hit). Requirements: 60 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Craw&#39;s bow (u) worth in OSRS?</h4>
+                    <p class="text-secondary">Craw&#39;s bow (u) last traded at 11,650,000 GP (instant buy) and 11,322,222 GP (instant sell). Its average over the last 30 days was 11,753,732 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Craw&#39;s bow (u)?</h4>
+                    <p class="text-secondary">You can buy 8 Craw&#39;s bow (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 90,577,776 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Craw&#39;s bow (u) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 72,000 GP, but buying one costs 11,650,000 GP plus 145 GP for a nature rune, a loss of 11,578,145 GP. It becomes worth alching below 71,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Craw&#39;s bow (u)?</h4>
+                    <p class="text-secondary">Craw&#39;s bow (u) needs 60 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/corrupted-twisted-bow" class="text-accent hover:underline">Corrupted twisted bow</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

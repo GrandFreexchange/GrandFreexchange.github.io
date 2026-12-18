@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Guthix rest(2)","item":"https://osrs.lol/items/guthix-rest-2"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Guthix Rest(2) OSRS Price & Trends","url":"https://osrs.lol/items/guthix-rest-2","description":"Guthix rest(2) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value. A cup of Guthix Rest.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4421.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Guthix rest(2) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Guthix rest(2) last traded at 1,052 GP (instant buy) and 951 GP (instant sell). Its average over the last 30 days was 1,077 GP."}},{"@type":"Question","name":"What is the GE buy limit for Guthix rest(2)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Guthix rest(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,902,000 GP."}},{"@type":"Question","name":"Is Guthix rest(2) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30 GP, but buying one costs 1,052 GP plus 145 GP for a nature rune, a loss of 1,167 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Guthix rest(2)</h2>
             <p class="text-secondary italic mb-4">“A cup of Guthix Rest.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Guthix rest(2) was trading on the Grand Exchange at 1,052 GP (high) and 951 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 80 GP per item, or 160,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 1,160 GP after paying for the nature rune.</p>
+            <p class="mb-4">Guthix rest(2) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 28 February 2005 and weighs 0.05 kg. It is also used in a quest.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Guthix rest(2) was trading on the Grand Exchange at 1,052 GP (high) and 951 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 80 GP per item, or 160,000 GP for a full buy limit of 2,000. Buying one at the high price and casting High Level Alchemy on it lost 1,167 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,002 GP), Guthix rest(2) ranks #3,365 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">28 February 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.05 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4421</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Guthix rest(2) price history</h3>
+            <p class="mb-4">Over the last 30 days Guthix rest(2) fell (-21%), from about 1,041 GP to 822 GP, trading between 683 GP and 3,052 GP with a 30-day average of 1,077 GP. In the past week it fell sharply (-26%). On an average day about 305 are traded on the GE. The price has swung by 78% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Guthix rest(2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">683</td>
+                        <td class="col-high">961</td>
+                        <td class="col-volume">117</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">725</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">140</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">950</td>
+                        <td class="col-high">984</td>
+                        <td class="col-volume">114</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,068</td>
+                        <td class="col-high">204</td>
+                        <td class="col-volume">56</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,151</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">79</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,151</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">168</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,141</td>
+                        <td class="col-high">1,090</td>
+                        <td class="col-volume">139</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Guthix rest(2) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Guthix rest(2) at 476 GP a dose, against 738 GP for Guthix rest(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Guthix rest(2) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/guthix-rest-1" class="text-accent hover:underline">Guthix rest(1)</a></th>
+                        <td class="col-low">611</td>
+                        <td class="col-high">611</td>
+                        <td class="col-margin">611</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Guthix rest(2)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">951</td>
+                        <td class="col-high">1,052</td>
+                        <td class="col-margin">476</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/guthix-rest-3" class="text-accent hover:underline">Guthix rest(3)</a></th>
+                        <td class="col-low">1,972</td>
+                        <td class="col-high">1,972</td>
+                        <td class="col-margin">657</td>
+                        <td class="col-volume">217</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/guthix-rest-4" class="text-accent hover:underline">Guthix rest(4)</a></th>
+                        <td class="col-low">2,950</td>
+                        <td class="col-high">3,206</td>
+                        <td class="col-margin">738</td>
+                        <td class="col-volume">641</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Guthix rest(2) worth in OSRS?</h4>
+                    <p class="text-secondary">Guthix rest(2) last traded at 1,052 GP (instant buy) and 951 GP (instant sell). Its average over the last 30 days was 1,077 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Guthix rest(2)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Guthix rest(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,902,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Guthix rest(2) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30 GP, but buying one costs 1,052 GP plus 145 GP for a nature rune, a loss of 1,167 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/guthix-rest-1" class="text-accent hover:underline">Guthix rest(1)</a></li>
@@ -872,6 +1045,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

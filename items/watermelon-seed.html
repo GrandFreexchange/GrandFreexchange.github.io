@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Watermelon seed","item":"https://osrs.lol/items/watermelon-seed"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Watermelon Seed OSRS Price & Trends","url":"https://osrs.lol/items/watermelon-seed","description":"Watermelon seed OSRS GE price: live high and low prices, margin after tax, buy limit (200) and high alch value. A watermelon seed - plant in an allotment.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5321.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Watermelon seed worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Watermelon seed last traded at 169 GP (instant buy) and 122 GP (instant sell). Its average over the last 30 days was 78 GP."}},{"@type":"Question","name":"What is the GE buy limit for Watermelon seed?","acceptedAnswer":{"@type":"Answer","text":"You can buy 200 Watermelon seed every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 24,400 GP."}},{"@type":"Question","name":"Is Watermelon seed worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 33 GP, but buying one costs 169 GP plus 145 GP for a nature rune, a loss of 281 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Watermelon seed</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="170" data-target="sell">170 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="128" data-target="buy">128 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="169" data-target="sell">169 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="122" data-target="buy">122 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">39 GP (30.47%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">39 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">44 GP (36.07%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">44 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">14,365</span>
+                    <span class="font-bold text-primary">11,988</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Watermelon seed</h2>
             <p class="text-secondary italic mb-4">“A watermelon seed - plant in an allotment.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Watermelon seed was trading on the Grand Exchange at 170 GP (high) and 128 GP (low), with 14,365 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 39 GP per item, or 7,800 GP for a full buy limit of 200. Buying one at the high price and casting High Level Alchemy on it lost 275 GP after paying for the nature rune.</p>
+            <p class="mb-4">Watermelon seed is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 6 June 2005.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Watermelon seed was trading on the Grand Exchange at 169 GP (high) and 122 GP (low), with 11,988 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 44 GP per item, or 8,800 GP for a full buy limit of 200. Buying one at the high price and casting High Level Alchemy on it lost 281 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,744,254 GP), Watermelon seed ranks #1,330 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 June 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5321</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Watermelon seed price history</h3>
+            <p class="mb-4">Over the last 30 days Watermelon seed rose sharply (+99%), from about 60 GP to 120 GP, trading between 48 GP and 132 GP with a 30-day average of 78 GP. In the past week it rose sharply (+48%). On an average day about 124,361 are traded on the GE. The price has swung by 64% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Watermelon seed</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">107</td>
+                        <td class="col-high">132</td>
+                        <td class="col-volume">122,102</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">83</td>
+                        <td class="col-high">99</td>
+                        <td class="col-volume">120,800</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">95</td>
+                        <td class="col-high">106</td>
+                        <td class="col-volume">122,259</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">87</td>
+                        <td class="col-high">101</td>
+                        <td class="col-volume">127,285</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">73</td>
+                        <td class="col-high">88</td>
+                        <td class="col-volume">128,067</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">80</td>
+                        <td class="col-high">93</td>
+                        <td class="col-volume">126,397</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">74</td>
+                        <td class="col-high">87</td>
+                        <td class="col-volume">121,463</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Watermelon seed worth in OSRS?</h4>
+                    <p class="text-secondary">Watermelon seed last traded at 169 GP (instant buy) and 122 GP (instant sell). Its average over the last 30 days was 78 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Watermelon seed?</h4>
+                    <p class="text-secondary">You can buy 200 Watermelon seed every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 24,400 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Watermelon seed worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 33 GP, but buying one costs 169 GP plus 145 GP for a nature rune, a loss of 281 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/phantom-muspah" class="text-accent hover:underline">Phantom Muspah</a>, <a href="/bosses/alchemical-hydra" class="text-accent hover:underline">Alchemical Hydra</a>, <a href="/bosses/vorkath" class="text-accent hover:underline">Vorkath</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/watermelon" class="text-accent hover:underline">Watermelon</a></li>
@@ -876,6 +1004,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

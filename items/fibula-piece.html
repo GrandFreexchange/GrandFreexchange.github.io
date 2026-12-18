@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Fibula piece","item":"https://osrs.lol/items/fibula-piece"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Fibula Piece OSRS Price & Trends","url":"https://osrs.lol/items/fibula-piece","description":"Fibula piece OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. An interesting looking bone shard.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/6167.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Fibula piece worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Fibula piece last traded at 20,943 GP (instant buy) and 6,002 GP (instant sell). Its average over the last 21 days was 18,252 GP."}},{"@type":"Question","name":"What is the GE buy limit for Fibula piece?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Fibula piece every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 66,022,000 GP."}},{"@type":"Question","name":"Is Fibula piece worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 36 GP, but buying one costs 20,943 GP plus 145 GP for a nature rune, a loss of 21,052 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Fibula piece</h2>
             <p class="text-secondary italic mb-4">“An interesting looking bone shard.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Fibula piece was trading on the Grand Exchange at 20,943 GP (high) and 6,002 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 14,523 GP per item, or 159,753,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 21,045 GP after paying for the nature rune.</p>
+            <p class="mb-4">Fibula piece is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 1 August 2005 and weighs 3.175 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Fibula piece was trading on the Grand Exchange at 20,943 GP (high) and 6,002 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 14,523 GP per item, or 159,753,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 21,052 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">1 August 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3.175 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">6167</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Fibula piece price history</h3>
+            <p class="mb-4">Over the last 21 days Fibula piece held steady (0.0%), from about 20,943 GP to 20,943 GP, trading between 6,002 GP and 100,000 GP with a 30-day average of 18,252 GP. In the past week it rose sharply (+161%). On an average day about 3 are traded on the GE. The price has swung by 94% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Fibula piece</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">20,943</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">9,223</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">15,668</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">6,002</td>
+                        <td class="col-high">10,020</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">8 Dec</th>
+                        <td class="col-low">6,057</td>
+                        <td class="col-high">19,965</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">7 Dec</th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">6 Dec</th>
+                        <td class="col-low">12,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Fibula piece worth in OSRS?</h4>
+                    <p class="text-secondary">Fibula piece last traded at 20,943 GP (instant buy) and 6,002 GP (instant sell). Its average over the last 21 days was 18,252 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Fibula piece?</h4>
+                    <p class="text-secondary">You can buy 11,000 Fibula piece every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 66,022,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Fibula piece worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 36 GP, but buying one costs 20,943 GP plus 145 GP for a nature rune, a loss of 21,052 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ribcage-piece" class="text-accent hover:underline">Ribcage piece</a></li>
@@ -868,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

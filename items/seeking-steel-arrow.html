@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Seeking steel arrow","item":"https://osrs.lol/items/seeking-steel-arrow"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Seeking Steel Arrow OSRS Price & Trends","url":"https://osrs.lol/items/seeking-steel-arrow","description":"Seeking steel arrow OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. Bloodwood-treated arrows with steel heads.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33565.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Seeking steel arrow worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Seeking steel arrow last traded at 70 GP (instant buy) and 57 GP (instant sell). Its average over the last 11 days was 72 GP."}},{"@type":"Question","name":"Is Seeking steel arrow worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 7 GP, but buying one costs 70 GP plus 145 GP for a nature rune, a loss of 208 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Seeking steel arrow</h2>
             <p class="text-secondary italic mb-4">“Bloodwood-treated arrows with steel heads.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Seeking steel arrow was trading on the Grand Exchange at 70 GP (high) and 57 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 12 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 201 GP after paying for the nature rune.</p>
+            <p class="mb-4">Seeking steel arrow is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Seeking steel arrow was trading on the Grand Exchange at 70 GP (high) and 57 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 12 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 208 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">33565</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Seeking steel arrow price history</h3>
+            <p class="mb-4">Over the last 11 days Seeking steel arrow fell sharply (-69%), from about 186 GP to 57 GP, trading between 45 GP and 186 GP with a 30-day average of 72 GP. On an average day about 50 are traded on the GE. The price has swung by 76% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Seeking steel arrow</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">2 Dec</th>
+                        <td class="col-low">57</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">46</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">1 Dec</th>
+                        <td class="col-low">57</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">29 Nov</th>
+                        <td class="col-low">57</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">165</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">26 Nov</th>
+                        <td class="col-low">57</td>
+                        <td class="col-high">53</td>
+                        <td class="col-volume">52</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">25 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">45</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">24 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">61</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">23 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">61</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Seeking steel arrow worth in OSRS?</h4>
+                    <p class="text-secondary">Seeking steel arrow last traded at 70 GP (instant buy) and 57 GP (instant sell). Its average over the last 11 days was 72 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Seeking steel arrow worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 7 GP, but buying one costs 70 GP plus 145 GP for a nature rune, a loss of 208 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/seeking-rune-arrow" class="text-accent hover:underline">Seeking rune arrow</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Green d'hide chaps","item":"https://osrs.lol/items/green-d-hide-chaps"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Green D'hide Chaps OSRS Price & Trends","url":"https://osrs.lol/items/green-d-hide-chaps","description":"Green d'hide chaps OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. Made from 100% real dragonhide.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1099.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Green d'hide chaps worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Green d'hide chaps last traded at 2,200 GP (instant buy) and 2,099 GP (instant sell). Its average over the last 30 days was 2,193 GP."}},{"@type":"Question","name":"What is the GE buy limit for Green d'hide chaps?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Green d'hide chaps every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 262,375 GP."}},{"@type":"Question","name":"Is Green d'hide chaps worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 2,340 GP, but buying one costs 2,200 GP plus 145 GP for a nature rune, a loss of 5 GP. It becomes worth alching below 2,195 GP."}},{"@type":"Question","name":"What do you need to wear Green d'hide chaps?","acceptedAnswer":{"@type":"Answer","text":"Green d'hide chaps needs 40 Ranged to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Green d&#39;hide chaps</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2199" data-target="sell">2,199 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2172" data-target="buy">2,172 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2200" data-target="sell">2,200 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2099" data-target="buy">2,099 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-16 GP (-0.74%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-16 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">57 GP (2.72%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">57 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">608</span>
+                    <span class="font-bold text-primary">758</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Green d&#39;hide chaps</h2>
             <p class="text-secondary italic mb-4">“Made from 100% real dragonhide.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Green d&#39;hide chaps was trading on the Grand Exchange at 2,199 GP (high) and 2,172 GP (low), with 608 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 3 GP after paying for the nature rune.</p>
+            <p class="mb-4">Green d&#39;hide chaps is a free-to-play legs-slot item that needs 40 Ranged to equip. It was added to the game on 29 March 2004 and weighs 5.443 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Green d&#39;hide chaps was trading on the Grand Exchange at 2,200 GP (high) and 2,099 GP (low), with 758 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 57 GP per item, or 7,125 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 5 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,629,321 GP), Green d&#39;hide chaps ranks #1,353 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,169 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">29 March 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">5.443 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1099</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Green d&#39;hide chaps price history</h3>
+            <p class="mb-4">Over the last 30 days Green d&#39;hide chaps rose slightly (+3.6%), from about 2,078 GP to 2,153 GP, trading between 2,031 GP and 2,680 GP with a 30-day average of 2,193 GP. In the past week it held steady (-1.9%). On an average day about 9,114 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Green d&#39;hide chaps</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,118</td>
+                        <td class="col-high">2,188</td>
+                        <td class="col-volume">7,723</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,071</td>
+                        <td class="col-high">2,152</td>
+                        <td class="col-volume">7,964</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,057</td>
+                        <td class="col-high">2,132</td>
+                        <td class="col-volume">11,142</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,102</td>
+                        <td class="col-high">2,205</td>
+                        <td class="col-volume">8,115</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,072</td>
+                        <td class="col-high">2,175</td>
+                        <td class="col-volume">11,457</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,075</td>
+                        <td class="col-high">2,218</td>
+                        <td class="col-volume">10,485</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,126</td>
+                        <td class="col-high">2,265</td>
+                        <td class="col-volume">9,517</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+8</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+12</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+18</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+8</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+17</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Green d&#39;hide chaps comes in 3 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Green d&#39;hide chaps and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Green d&#39;hide chaps</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,099</td>
+                        <td class="col-high">2,200</td>
+                        
+                        <td class="col-volume">758</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/green-d-hide-chaps-g" class="text-accent hover:underline">Green d&#39;hide chaps (g)</a></th>
+                        <td class="col-low">50,415</td>
+                        <td class="col-high">56,670</td>
+                        
+                        <td class="col-volume">36</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/green-d-hide-chaps-t" class="text-accent hover:underline">Green d&#39;hide chaps (t)</a></th>
+                        <td class="col-low">9,434</td>
+                        <td class="col-high">12,000</td>
+                        
+                        <td class="col-volume">13</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Green d&#39;hide chaps worth in OSRS?</h4>
+                    <p class="text-secondary">Green d&#39;hide chaps last traded at 2,200 GP (instant buy) and 2,099 GP (instant sell). Its average over the last 30 days was 2,193 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Green d&#39;hide chaps?</h4>
+                    <p class="text-secondary">You can buy 125 Green d&#39;hide chaps every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 262,375 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Green d&#39;hide chaps worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 2,340 GP, but buying one costs 2,200 GP plus 145 GP for a nature rune, a loss of 5 GP. It becomes worth alching below 2,195 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Green d&#39;hide chaps?</h4>
+                    <p class="text-secondary">Green d&#39;hide chaps needs 40 Ranged to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/green-d-hide-body-t" class="text-accent hover:underline">Green d&#39;hide body (t)</a></li>
@@ -876,6 +1079,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

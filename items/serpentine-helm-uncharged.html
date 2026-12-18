@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Serpentine helm (uncharged)","item":"https://osrs.lol/items/serpentine-helm-uncharged"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Serpentine Helm (uncharged) OSRS Price & Trends","url":"https://osrs.lol/items/serpentine-helm-uncharged","description":"Serpentine helm (uncharged) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12929.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Serpentine helm (uncharged) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Serpentine helm (uncharged) last traded at 2,610,564 GP (instant buy) and 2,546,206 GP (instant sell). Its average over the last 30 days was 2,458,389 GP."}},{"@type":"Question","name":"What is the GE buy limit for Serpentine helm (uncharged)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Serpentine helm (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 20,369,648 GP."}},{"@type":"Question","name":"Is Serpentine helm (uncharged) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 66,000 GP, but buying one costs 2,610,564 GP plus 145 GP for a nature rune, a loss of 2,544,709 GP. It becomes worth alching below 65,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Serpentine helm (uncharged)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2599929" data-target="sell">2,599,929 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2577543" data-target="buy">2,577,543 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2610564" data-target="sell">2,610,564 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2546206" data-target="buy">2,546,206 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-29,612 GP (-1.15%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-29,612 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">12,147 GP (0.48%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">12,147 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">138</span>
+                    <span class="font-bold text-primary">86</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Serpentine helm (uncharged)</h2>
             <p class="text-secondary italic mb-4">“Needs to be charged with Zulrah&#39;s scales.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Serpentine helm (uncharged) was trading on the Grand Exchange at 2,599,929 GP (high) and 2,577,543 GP (low), with 138 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 2,534,067 GP after paying for the nature rune.</p>
+            <p class="mb-4">Serpentine helm (uncharged) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 8 January 2015 and weighs 0.9 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Serpentine helm (uncharged) was trading on the Grand Exchange at 2,610,564 GP (high) and 2,546,206 GP (low), with 86 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 12,147 GP per item, or 97,176 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 2,544,709 GP after paying for the nature rune. By GP traded in the last 24 hours (about 221,741,110 GP), Serpentine helm (uncharged) ranks #219 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">8 January 2015</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.9 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12929</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Serpentine helm (uncharged) price history</h3>
+            <p class="mb-4">Over the last 30 days Serpentine helm (uncharged) rose slightly (+6.2%), from about 2,373,522 GP to 2,521,815 GP, trading between 2,337,357 GP and 2,628,696 GP with a 30-day average of 2,458,389 GP. In the past week it rose slightly (+3.7%). On an average day about 1,127 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Serpentine helm (uncharged)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,495,487</td>
+                        <td class="col-high">2,548,142</td>
+                        <td class="col-volume">1,007</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,483,840</td>
+                        <td class="col-high">2,540,892</td>
+                        <td class="col-volume">1,125</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,418,861</td>
+                        <td class="col-high">2,476,949</td>
+                        <td class="col-volume">1,035</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,393,234</td>
+                        <td class="col-high">2,456,989</td>
+                        <td class="col-volume">1,224</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,388,303</td>
+                        <td class="col-high">2,440,558</td>
+                        <td class="col-volume">1,332</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,409,900</td>
+                        <td class="col-high">2,467,757</td>
+                        <td class="col-volume">1,155</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,400,274</td>
+                        <td class="col-high">2,465,082</td>
+                        <td class="col-volume">1,123</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Serpentine helm (uncharged) worth in OSRS?</h4>
+                    <p class="text-secondary">Serpentine helm (uncharged) last traded at 2,610,564 GP (instant buy) and 2,546,206 GP (instant sell). Its average over the last 30 days was 2,458,389 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Serpentine helm (uncharged)?</h4>
+                    <p class="text-secondary">You can buy 8 Serpentine helm (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 20,369,648 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Serpentine helm (uncharged) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 66,000 GP, but buying one costs 2,610,564 GP plus 145 GP for a nature rune, a loss of 2,544,709 GP. It becomes worth alching below 65,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/serpentine-visage" class="text-accent hover:underline">Serpentine visage</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

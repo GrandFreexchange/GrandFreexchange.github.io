@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Saradomin d'hide body","item":"https://osrs.lol/items/saradomin-d-hide-body"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Saradomin D'hide Body OSRS Price & Trends","url":"https://osrs.lol/items/saradomin-d-hide-body","description":"Saradomin d'hide body OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Saradomin blessed dragonhide body armour.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10386.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Saradomin d'hide body worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Saradomin d'hide body last traded at 97,000 GP (instant buy) and 89,771 GP (instant sell). Its average over the last 30 days was 73,283 GP."}},{"@type":"Question","name":"What is the GE buy limit for Saradomin d'hide body?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Saradomin d'hide body every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 718,168 GP."}},{"@type":"Question","name":"Is Saradomin d'hide body worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 7,800 GP, but buying one costs 97,000 GP plus 145 GP for a nature rune, a loss of 89,345 GP. It becomes worth alching below 7,655 GP."}},{"@type":"Question","name":"What do you need to wear Saradomin d'hide body?","acceptedAnswer":{"@type":"Answer","text":"Saradomin d'hide body needs 70 Ranged and 40 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Saradomin d&#39;hide body</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="94578" data-target="sell">94,578 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="88785" data-target="buy">88,785 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="97000" data-target="sell">97,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="89771" data-target="buy">89,771 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3,902 GP (4.39%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,902 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">5,289 GP (5.89%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">5,289 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">50</span>
+                    <span class="font-bold text-primary">44</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Saradomin d&#39;hide body</h2>
             <p class="text-secondary italic mb-4">“Saradomin blessed dragonhide body armour.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Saradomin d&#39;hide body was trading on the Grand Exchange at 94,578 GP (high) and 88,785 GP (low), with 50 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,902 GP per item, or 31,216 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 86,916 GP after paying for the nature rune.</p>
+            <p class="mb-4">Saradomin d&#39;hide body is a members-only body-slot item that needs 70 Ranged and 40 Defence to equip. It was added to the game on 5 December 2006 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Saradomin d&#39;hide body was trading on the Grand Exchange at 97,000 GP (high) and 89,771 GP (low), with 44 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 5,289 GP per item, or 42,312 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 89,345 GP after paying for the nature rune. By GP traded in the last 24 hours (about 4,108,962 GP), Saradomin d&#39;hide body ranks #1,061 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10386</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Saradomin d&#39;hide body price history</h3>
+            <p class="mb-4">Over the last 30 days Saradomin d&#39;hide body rose (+20%), from about 73,154 GP to 87,451 GP, trading between 59,395 GP and 102,501 GP with a 30-day average of 73,283 GP. In the past week it rose (+23%). On an average day about 355 are traded on the GE. The price has swung by 42% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Saradomin d&#39;hide body</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">83,676</td>
+                        <td class="col-high">91,225</td>
+                        <td class="col-volume">419</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">81,293</td>
+                        <td class="col-high">89,443</td>
+                        <td class="col-volume">359</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">77,880</td>
+                        <td class="col-high">88,428</td>
+                        <td class="col-volume">297</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">75,350</td>
+                        <td class="col-high">82,693</td>
+                        <td class="col-volume">416</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">73,042</td>
+                        <td class="col-high">85,928</td>
+                        <td class="col-volume">405</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">76,285</td>
+                        <td class="col-high">102,501</td>
+                        <td class="col-volume">341</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">68,924</td>
+                        <td class="col-high">73,049</td>
+                        <td class="col-volume">317</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+30</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+55</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+47</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+60</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+50</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+55</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 70 Ranged and 40 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Saradomin d&#39;hide body worth in OSRS?</h4>
+                    <p class="text-secondary">Saradomin d&#39;hide body last traded at 97,000 GP (instant buy) and 89,771 GP (instant sell). Its average over the last 30 days was 73,283 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Saradomin d&#39;hide body?</h4>
+                    <p class="text-secondary">You can buy 8 Saradomin d&#39;hide body every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 718,168 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Saradomin d&#39;hide body worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 7,800 GP, but buying one costs 97,000 GP plus 145 GP for a nature rune, a loss of 89,345 GP. It becomes worth alching below 7,655 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Saradomin d&#39;hide body?</h4>
+                    <p class="text-secondary">Saradomin d&#39;hide body needs 70 Ranged and 40 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/saradomin-crozier" class="text-accent hover:underline">Saradomin crozier</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

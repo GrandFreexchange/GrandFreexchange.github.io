@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ring of the elements","item":"https://osrs.lol/items/ring-of-the-elements"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ring Of The Elements OSRS Price & Trends","url":"https://osrs.lol/items/ring-of-the-elements","description":"Ring of the elements OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A mystical ring.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/26815.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ring of the elements worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ring of the elements last traded at 840,505 GP (instant buy) and 785,091 GP (instant sell). Its average over the last 30 days was 792,021 GP."}},{"@type":"Question","name":"Is Ring of the elements worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,200 GP, but buying one costs 840,505 GP plus 145 GP for a nature rune, a loss of 839,450 GP. It becomes worth alching below 1,055 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ring of the elements</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="805042" data-target="sell">805,042 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="787712" data-target="buy">787,712 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="840505" data-target="sell">840,505 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="785091" data-target="buy">785,091 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,230 GP (0.16%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,230 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">38,604 GP (4.92%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">38,604 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">13</span>
+                    <span class="font-bold text-primary">28</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ring of the elements</h2>
             <p class="text-secondary italic mb-4">“A mystical ring.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ring of the elements was trading on the Grand Exchange at 805,042 GP (high) and 787,712 GP (low), with 13 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,230 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 803,980 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ring of the elements is a members-only ring-slot item with no level requirement to equip. It was added to the game on 23 March 2022 and weighs 0.01 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ring of the elements was trading on the Grand Exchange at 840,505 GP (high) and 785,091 GP (low), with 28 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 38,604 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 839,450 GP after paying for the nature rune. By GP traded in the last 24 hours (about 22,758,344 GP), Ring of the elements ranks #626 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,92 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">23 March 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.01 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">26815</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ring of the elements price history</h3>
+            <p class="mb-4">Over the last 30 days Ring of the elements rose (+12%), from about 716,847 GP to 803,334 GP, trading between 659,163 GP and 993,670 GP with a 30-day average of 792,021 GP. In the past week it held steady (-1.5%). On an average day about 195 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ring of the elements</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">785,455</td>
+                        <td class="col-high">821,212</td>
+                        <td class="col-volume">192</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">766,754</td>
+                        <td class="col-high">811,716</td>
+                        <td class="col-volume">182</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">779,639</td>
+                        <td class="col-high">815,435</td>
+                        <td class="col-volume">230</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">781,978</td>
+                        <td class="col-high">822,692</td>
+                        <td class="col-volume">208</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">780,506</td>
+                        <td class="col-high">820,726</td>
+                        <td class="col-volume">226</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">799,842</td>
+                        <td class="col-high">831,710</td>
+                        <td class="col-volume">234</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">794,981</td>
+                        <td class="col-high">835,826</td>
+                        <td class="col-volume">180</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Ring of the elements gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ring of the elements worth in OSRS?</h4>
+                    <p class="text-secondary">Ring of the elements last traded at 840,505 GP (instant buy) and 785,091 GP (instant sell). Its average over the last 30 days was 792,021 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ring of the elements worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,200 GP, but buying one costs 840,505 GP plus 145 GP for a nature rune, a loss of 839,450 GP. It becomes worth alching below 1,055 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ring-of-suffering" class="text-accent hover:underline">Ring of suffering</a></li>
@@ -872,6 +998,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

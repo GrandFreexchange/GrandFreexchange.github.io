@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Asgarnian ale(m4)","item":"https://osrs.lol/items/asgarnian-ale-m4"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Asgarnian Ale(m4) OSRS Price & Trends","url":"https://osrs.lol/items/asgarnian-ale-m4","description":"Asgarnian ale(m4) OSRS GE price: live high and low prices, margin after tax, buy limit (2,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5865.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Asgarnian ale(m4) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Asgarnian ale(m4) last traded at 76,000 GP (instant buy) and 75,601 GP (instant sell). Its average over the last 8 days was 75,400 GP."}},{"@type":"Question","name":"What is the GE buy limit for Asgarnian ale(m4)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 2,000 Asgarnian ale(m4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 151,202,000 GP."}},{"@type":"Question","name":"Is Asgarnian ale(m4) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 76,000 GP plus 145 GP for a nature rune, a loss of 76,144 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Asgarnian ale(m4)</h2>
             <p class="text-secondary italic mb-4">“This keg contains 4 pints of mature Asgarnian Ale.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Asgarnian ale(m4) was trading on the Grand Exchange at 76,000 GP (high) and 75,601 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 76,137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Asgarnian ale(m4) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.028 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Asgarnian ale(m4) was trading on the Grand Exchange at 76,000 GP (high) and 75,601 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 76,144 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,146 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.028 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5865</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Asgarnian ale(m4) price history</h3>
+            <p class="mb-4">Over the last 8 days Asgarnian ale(m4) held steady (+0.8%), from about 75,000 GP to 75,601 GP, trading between 75,000 GP and 76,000 GP with a 30-day average of 75,400 GP. On an average day about 4 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Asgarnian ale(m4)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">75,601</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">75,601</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">6 Dec</th>
+                        <td class="col-low">75,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">5 Dec</th>
+                        <td class="col-low">75,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2 Dec</th>
+                        <td class="col-low">75,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">25 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">76,000</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">23 Nov</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">76,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Asgarnian ale(m4) comes in 5 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Asgarnian ale(m4) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/asgarnian-ale" class="text-accent hover:underline">Asgarnian ale</a></th>
+                        <td class="col-low">262</td>
+                        <td class="col-high">400</td>
+                        
+                        <td class="col-volume">353</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/asgarnian-ale-flatpack" class="text-accent hover:underline">Asgarnian ale (flatpack)</a></th>
+                        <td class="col-low">2,000</td>
+                        <td class="col-high">14,452</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/asgarnian-ale-4" class="text-accent hover:underline">Asgarnian ale(4)</a></th>
+                        <td class="col-low">10,000</td>
+                        <td class="col-high">59,999</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/asgarnian-ale-m" class="text-accent hover:underline">Asgarnian ale(m)</a></th>
+                        <td class="col-low">14,000</td>
+                        <td class="col-high">75,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Asgarnian ale(m4)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">75,601</td>
+                        <td class="col-high">76,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Asgarnian ale(m4) worth in OSRS?</h4>
+                    <p class="text-secondary">Asgarnian ale(m4) last traded at 76,000 GP (instant buy) and 75,601 GP (instant sell). Its average over the last 8 days was 75,400 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Asgarnian ale(m4)?</h4>
+                    <p class="text-secondary">You can buy 2,000 Asgarnian ale(m4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 151,202,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Asgarnian ale(m4) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 76,000 GP plus 145 GP for a nature rune, a loss of 76,144 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/asgarnian-ale-m" class="text-accent hover:underline">Asgarnian ale(m)</a></li>
@@ -876,6 +1056,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

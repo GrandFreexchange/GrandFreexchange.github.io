@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Antidote++(2)","item":"https://osrs.lol/items/antidote-plus-plus-2"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Antidote++(2) OSRS Price & Trends","url":"https://osrs.lol/items/antidote-plus-plus-2","description":"Antidote++(2) OSRS GE price: live high and low prices, margin after tax, buy limit (4,000) and high alch value. 2 doses of super strong antipoison potion.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5956.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Antidote++(2) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Antidote++(2) last traded at 1,161 GP (instant buy) and 3,024 GP (instant sell). Its average over the last 30 days was 3,632 GP."}},{"@type":"Question","name":"What is the GE buy limit for Antidote++(2)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4,000 Antidote++(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,096,000 GP."}},{"@type":"Question","name":"Is Antidote++(2) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 129 GP, but buying one costs 1,161 GP plus 145 GP for a nature rune, a loss of 1,177 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1161" data-target="sell">1,161 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3000" data-target="buy">3,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3024" data-target="buy">3,024 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-1,862 GP (-62.07%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-1,862 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-1,886 GP (-62.37%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-1,886 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">40</span>
+                    <span class="font-bold text-primary">31</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Antidote++(2)</h2>
             <p class="text-secondary italic mb-4">“2 doses of super strong antipoison potion.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Antidote++(2) was trading on the Grand Exchange at 1,161 GP (high) and 3,000 GP (low), with 40 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,170 GP after paying for the nature rune.</p>
+            <p class="mb-4">Antidote++(2) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.035 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Antidote++(2) was trading on the Grand Exchange at 1,161 GP (high) and 3,024 GP (low), with 31 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,177 GP after paying for the nature rune. By GP traded in the last 24 hours (about 64,868 GP), Antidote++(2) ranks #2,402 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,139 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.035 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5956</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Antidote++(2) price history</h3>
+            <p class="mb-4">Over the last 30 days Antidote++(2) rose (+16%), from about 3,631 GP to 4,200 GP, trading between 3,000 GP and 4,695 GP with a 30-day average of 3,632 GP. In the past week it held steady (+1.3%). On an average day about 333 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Antidote++(2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">4,200</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">201</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">4,200</td>
+                        <td class="col-high">1,161</td>
+                        <td class="col-volume">704</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,178</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">402</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">3,560</td>
+                        <td class="col-high">4,695</td>
+                        <td class="col-volume">318</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">3,423</td>
+                        <td class="col-high">3,422</td>
+                        <td class="col-volume">213</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,388</td>
+                        <td class="col-high">4,283</td>
+                        <td class="col-volume">374</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,793</td>
+                        <td class="col-high">4,501</td>
+                        <td class="col-volume">589</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Antidote++(2) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Antidote++(2) at 1,512 GP a dose, against 2,201 GP for Antidote++(1). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Antidote++(2) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/antidote-plus-plus-1" class="text-accent hover:underline">Antidote++(1)</a></th>
+                        <td class="col-low">2,201</td>
+                        <td class="col-high">2,659</td>
+                        <td class="col-margin">2,201</td>
+                        <td class="col-volume">176</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Antidote++(2)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">3,024</td>
+                        <td class="col-high">1,161</td>
+                        <td class="col-margin">1,512</td>
+                        <td class="col-volume">31</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/antidote-plus-plus-3" class="text-accent hover:underline">Antidote++(3)</a></th>
+                        <td class="col-low">6,412</td>
+                        <td class="col-high">7,750</td>
+                        <td class="col-margin">2,137</td>
+                        <td class="col-volume">959</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/antidote-plus-plus-4" class="text-accent hover:underline">Antidote++(4)</a></th>
+                        <td class="col-low">8,705</td>
+                        <td class="col-high">8,893</td>
+                        <td class="col-margin">2,176</td>
+                        <td class="col-volume">17,800</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Antidote++(2) worth in OSRS?</h4>
+                    <p class="text-secondary">Antidote++(2) last traded at 1,161 GP (instant buy) and 3,024 GP (instant sell). Its average over the last 30 days was 3,632 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Antidote++(2)?</h4>
+                    <p class="text-secondary">You can buy 4,000 Antidote++(2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 12,096,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Antidote++(2) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 129 GP, but buying one costs 1,161 GP plus 145 GP for a nature rune, a loss of 1,177 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/antidote-plus-plus-1" class="text-accent hover:underline">Antidote++(1)</a></li>
@@ -872,6 +1045,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

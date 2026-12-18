@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Swords and emblem (p)","item":"https://osrs.lol/items/swords-and-emblem-p"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Swords And Emblem (p) OSRS Price & Trends","url":"https://osrs.lol/items/swords-and-emblem-p","description":"Swords and emblem (p) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. Sadly, the blades are only decorative","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31199.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Swords and emblem (p) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Swords and emblem (p) last traded at 50,000 GP (instant buy) and 17,000 GP (instant sell). Its average over the last 27 days was 20,735 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Swords and emblem (p)</h2>
             <p class="text-secondary italic mb-4">“Sadly, the blades are only decorative”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Swords and emblem (p) was trading on the Grand Exchange at 50,000 GP (high) and 17,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 32,000 GP per item.</p>
+            <p class="mb-4">Swords and emblem (p) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Swords and emblem (p) was trading on the Grand Exchange at 50,000 GP (high) and 17,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 32,000 GP per item. By GP traded in the last 24 hours (about 33,500 GP), Swords and emblem (p) ranks #2,639 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,119 @@
                     <dd class="font-bold text-primary">31199</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Swords and emblem (p) price history</h3>
+            <p class="mb-4">Over the last 27 days Swords and emblem (p) rose sharply (+142%), from about 15,972 GP to 38,573 GP, trading between 1 GP and 50,000 GP with a 30-day average of 20,735 GP. In the past week it rose sharply (+803%). On an average day about 5 are traded on the GE. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Swords and emblem (p)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">27,146</td>
+                        <td class="col-high">50,000</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">30,685</td>
+                        <td class="col-high">37,845</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">17,000</td>
+                        <td class="col-high">29,369</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">17,000</td>
+                        <td class="col-high">29,612</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">17,000</td>
+                        <td class="col-high">22,105</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">19,411</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">30</td>
+                        <td class="col-high">8,509</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Swords and emblem (p) comes in 4 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Swords and emblem (p) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/swords-and-emblem" class="text-accent hover:underline">Swords and emblem</a></th>
+                        <td class="col-low">17,000</td>
+                        <td class="col-high">38,356</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/swords-and-emblem-b" class="text-accent hover:underline">Swords and emblem (b)</a></th>
+                        <td class="col-low">17,000</td>
+                        <td class="col-high">30,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/swords-and-emblem-g" class="text-accent hover:underline">Swords and emblem (g)</a></th>
+                        <td class="col-low">17,000</td>
+                        <td class="col-high">26,000</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Swords and emblem (p)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">17,000</td>
+                        <td class="col-high">50,000</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Swords and emblem (p) worth in OSRS?</h4>
+                    <p class="text-secondary">Swords and emblem (p) last traded at 50,000 GP (instant buy) and 17,000 GP (instant sell). Its average over the last 27 days was 20,735 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/swords-and-emblem-g" class="text-accent hover:underline">Swords and emblem (g)</a></li>
@@ -873,6 +1030,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ancient totem","item":"https://osrs.lol/items/ancient-totem"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ancient Totem OSRS Price & Trends","url":"https://osrs.lol/items/ancient-totem","description":"Ancient totem OSRS GE price: live high and low prices, margin after tax, buy limit (250) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/21810.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ancient totem worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ancient totem last traded at 997,804 GP (instant buy) and 997,803 GP (instant sell). Its average over the last 30 days was 998,014 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ancient totem?","acceptedAnswer":{"@type":"Answer","text":"You can buy 250 Ancient totem every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 249,450,750 GP."}},{"@type":"Question","name":"Is Ancient totem worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 600,000 GP, but buying one costs 997,804 GP plus 145 GP for a nature rune, a loss of 397,949 GP. It becomes worth alching below 599,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ancient totem</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="997842" data-target="sell">997,842 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="997804" data-target="sell">997,804 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="997803" data-target="buy">997,803 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-19,917 GP (-2.00%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-19,917 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-19,955 GP (-2.00%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-19,955 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">603</span>
+                    <span class="font-bold text-primary">519</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ancient totem</h2>
             <p class="text-secondary italic mb-4">“A mysterious artifact of ancient times, of reasonable value to emblem traders.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ancient totem was trading on the Grand Exchange at 997,842 GP (high) and 997,803 GP (low), with 603 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 397,980 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ancient totem is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 23 November 2017 and weighs 0.1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ancient totem was trading on the Grand Exchange at 997,804 GP (high) and 997,803 GP (low), with 519 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 397,949 GP after paying for the nature rune. By GP traded in the last 24 hours (about 517,860,017 GP), Ancient totem ranks #125 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">23 November 2017</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">21810</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ancient totem price history</h3>
+            <p class="mb-4">Over the last 30 days Ancient totem held steady (+0.0%), from about 997,723 GP to 997,908 GP, trading between 997,008 GP and 1,005,322 GP with a 30-day average of 998,014 GP. In the past week it held steady (+0.0%). On an average day about 4,608 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ancient totem</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">997,801</td>
+                        <td class="col-high">998,015</td>
+                        <td class="col-volume">4,869</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">997,801</td>
+                        <td class="col-high">997,804</td>
+                        <td class="col-volume">4,495</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">997,801</td>
+                        <td class="col-high">998,033</td>
+                        <td class="col-volume">4,516</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">997,801</td>
+                        <td class="col-high">997,982</td>
+                        <td class="col-volume">5,049</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">998,418</td>
+                        <td class="col-high">998,528</td>
+                        <td class="col-volume">4,737</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">997,801</td>
+                        <td class="col-high">997,804</td>
+                        <td class="col-volume">4,736</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">997,801</td>
+                        <td class="col-high">997,907</td>
+                        <td class="col-volume">4,870</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ancient totem worth in OSRS?</h4>
+                    <p class="text-secondary">Ancient totem last traded at 997,804 GP (instant buy) and 997,803 GP (instant sell). Its average over the last 30 days was 998,014 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ancient totem?</h4>
+                    <p class="text-secondary">You can buy 250 Ancient totem every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 249,450,750 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ancient totem worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 600,000 GP, but buying one costs 997,804 GP plus 145 GP for a nature rune, a loss of 397,949 GP. It becomes worth alching below 599,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ancient-stole" class="text-accent hover:underline">Ancient stole</a></li>
@@ -872,6 +999,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

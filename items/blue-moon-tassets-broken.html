@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Blue Moon tassets (broken)","item":"https://osrs.lol/items/blue-moon-tassets-broken"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Blue Moon Tassets (broken) OSRS Price & Trends","url":"https://osrs.lol/items/blue-moon-tassets-broken","description":"Blue Moon tassets (broken) OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. The tassets of the Blue Moon.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29061.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Blue Moon tassets (broken) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Blue Moon tassets (broken) last traded at 2,104,964 GP (instant buy) and 2,117,850 GP (instant sell). Its average over the last 30 days was 1,986,527 GP."}},{"@type":"Question","name":"What is the GE buy limit for Blue Moon tassets (broken)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Blue Moon tassets (broken) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 31,767,750 GP."}},{"@type":"Question","name":"Is Blue Moon tassets (broken) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 173,946 GP, but buying one costs 2,104,964 GP plus 145 GP for a nature rune, a loss of 1,931,163 GP. It becomes worth alching below 173,801 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2104964" data-target="sell">2,104,964 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2117558" data-target="buy">2,117,558 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="2117850" data-target="buy">2,117,850 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-54,693 GP (-2.58%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-54,693 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-54,985 GP (-2.60%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-54,985 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">5</span>
+                    <span class="font-bold text-primary">3</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Blue Moon tassets (broken)</h2>
             <p class="text-secondary italic mb-4">“The tassets of the Blue Moon.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Blue Moon tassets (broken) was trading on the Grand Exchange at 2,104,964 GP (high) and 2,117,558 GP (low), with 5 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,931,156 GP after paying for the nature rune.</p>
+            <p class="mb-4">Blue Moon tassets (broken) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 20 March 2024 and weighs 1.36 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Blue Moon tassets (broken) was trading on the Grand Exchange at 2,104,964 GP (high) and 2,117,850 GP (low), with 3 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,931,163 GP after paying for the nature rune. By GP traded in the last 24 hours (about 6,334,221 GP), Blue Moon tassets (broken) ranks #947 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 March 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.36 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29061</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Blue Moon tassets (broken) price history</h3>
+            <p class="mb-4">Over the last 30 days Blue Moon tassets (broken) rose (+9.7%), from about 1,912,265 GP to 2,097,350 GP, trading between 1,612,583 GP and 2,269,641 GP with a 30-day average of 1,986,527 GP. In the past week it fell slightly (-7.6%). On an average day about 27 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Blue Moon tassets (broken)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,097,350</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,090,019</td>
+                        <td class="col-high">2,104,964</td>
+                        <td class="col-volume">20</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,085,658</td>
+                        <td class="col-high">2,126,226</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,041,149</td>
+                        <td class="col-high">2,051,335</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,181,317</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,255,138</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,269,641</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Blue Moon tassets (broken) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Blue Moon tassets (broken) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/blue-moon-tassets" class="text-accent hover:underline">Blue Moon tassets</a></th>
+                        <td class="col-low">3,158,090</td>
+                        <td class="col-high">3,094,929</td>
+                        
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Blue Moon tassets (broken)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">2,117,850</td>
+                        <td class="col-high">2,104,964</td>
+                        
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Blue Moon tassets (broken) worth in OSRS?</h4>
+                    <p class="text-secondary">Blue Moon tassets (broken) last traded at 2,104,964 GP (instant buy) and 2,117,850 GP (instant sell). Its average over the last 30 days was 1,986,527 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Blue Moon tassets (broken)?</h4>
+                    <p class="text-secondary">You can buy 15 Blue Moon tassets (broken) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 31,767,750 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Blue Moon tassets (broken) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 173,946 GP, but buying one costs 2,104,964 GP plus 145 GP for a nature rune, a loss of 1,931,163 GP. It becomes worth alching below 173,801 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/blue-moon-tassets" class="text-accent hover:underline">Blue Moon tassets</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Demonic hood (t2)","item":"https://osrs.lol/items/demonic-hood-t2"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Demonic Hood (t2) OSRS Price & Trends","url":"https://osrs.lol/items/demonic-hood-t2","description":"Demonic hood (t2) OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. The hood of a Demonic Relic Hunter.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33272.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Demonic hood (t2) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Demonic hood (t2) last traded at 1,000,000 GP (instant buy) and 593,876 GP (instant sell). Its average over the last 30 days was 664,587 GP."}},{"@type":"Question","name":"What is the GE buy limit for Demonic hood (t2)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Demonic hood (t2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,375,504 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Demonic hood (t2)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1555869" data-target="sell">1,555,869 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1000000" data-target="sell">1,000,000 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="593876" data-target="buy">593,876 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">930,876 GP (156.75%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">930,876 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">386,124 GP (65.02%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">386,124 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Demonic hood (t2)</h2>
             <p class="text-secondary italic mb-4">“The hood of a Demonic Relic Hunter.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Demonic hood (t2) was trading on the Grand Exchange at 1,555,869 GP (high) and 593,876 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 930,876 GP per item, or 3,723,504 GP for a full buy limit of 4.</p>
+            <p class="mb-4">Demonic hood (t2) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Demonic hood (t2) was trading on the Grand Exchange at 1,000,000 GP (high) and 593,876 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 386,124 GP per item, or 1,544,496 GP for a full buy limit of 4. By GP traded in the last 24 hours (about 796,938 GP), Demonic hood (t2) ranks #1,576 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,116 @@
                     <dd class="font-bold text-primary">33272</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Demonic hood (t2) price history</h3>
+            <p class="mb-4">Over the last 30 days Demonic hood (t2) fell (-21%), from about 977,023 GP to 773,745 GP, trading between 150,000 GP and 3,931,351 GP with a 30-day average of 664,587 GP. In the past week it fell slightly (-3.4%). On an average day about 9 are traded on the GE. The price has swung by 96% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Demonic hood (t2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">561,210</td>
+                        <td class="col-high">986,280</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">534,541</td>
+                        <td class="col-high">928,113</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">675,749</td>
+                        <td class="col-high">1,138,801</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">651,814</td>
+                        <td class="col-high">1,424,185</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">561,576</td>
+                        <td class="col-high">2,300,000</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">528,735</td>
+                        <td class="col-high">1,607,795</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">449,311</td>
+                        <td class="col-high">1,152,606</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Demonic hood (t2) comes in 3 versions that trade separately on the GE. 1 of the others is cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Demonic hood (t2) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/demonic-hood-t1" class="text-accent hover:underline">Demonic hood (t1)</a></th>
+                        <td class="col-low">46,521</td>
+                        <td class="col-high">48,268</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Demonic hood (t2)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">593,876</td>
+                        <td class="col-high">1,000,000</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/demonic-hood-t3" class="text-accent hover:underline">Demonic hood (t3)</a></th>
+                        <td class="col-low">2,800,000</td>
+                        <td class="col-high">2,901,999</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Demonic hood (t2) worth in OSRS?</h4>
+                    <p class="text-secondary">Demonic hood (t2) last traded at 1,000,000 GP (instant buy) and 593,876 GP (instant sell). Its average over the last 30 days was 664,587 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Demonic hood (t2)?</h4>
+                    <p class="text-secondary">You can buy 4 Demonic hood (t2) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,375,504 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/demonic-hood-t1" class="text-accent hover:underline">Demonic hood (t1)</a></li>
@@ -876,6 +1030,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

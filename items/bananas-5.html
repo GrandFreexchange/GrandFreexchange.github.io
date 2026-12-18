@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bananas(5)","item":"https://osrs.lol/items/bananas-5"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bananas(5) OSRS Price & Trends","url":"https://osrs.lol/items/bananas-5","description":"Bananas(5) OSRS GE price: live high and low prices, margin after tax, buy limit (600) and high alch value. A fruit basket filled with bananas.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5416.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bananas(5) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bananas(5) last traded at 830 GP (instant buy) and 715 GP (instant sell). Its average over the last 30 days was 845 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bananas(5)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 600 Bananas(5) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 429,000 GP."}},{"@type":"Question","name":"Is Bananas(5) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 830 GP plus 145 GP for a nature rune, a loss of 974 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="830" data-target="sell">830 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="811" data-target="buy">811 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="715" data-target="buy">715 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3 GP (0.37%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">99 GP (13.85%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">99 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">2,096</span>
+                    <span class="font-bold text-primary">2,329</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bananas(5)</h2>
             <p class="text-secondary italic mb-4">“A fruit basket filled with bananas.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bananas(5) was trading on the Grand Exchange at 830 GP (high) and 811 GP (low), with 2,096 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3 GP per item, or 1,800 GP for a full buy limit of 600. Buying one at the high price and casting High Level Alchemy on it lost 967 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bananas(5) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.17 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bananas(5) was trading on the Grand Exchange at 830 GP (high) and 715 GP (low), with 2,329 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 99 GP per item, or 59,400 GP for a full buy limit of 600. Buying one at the high price and casting High Level Alchemy on it lost 974 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,799,153 GP), Bananas(5) ranks #1,316 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.17 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5416</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bananas(5) price history</h3>
+            <p class="mb-4">Over the last 30 days Bananas(5) held steady (+1.8%), from about 827 GP to 841 GP, trading between 602 GP and 1,168 GP with a 30-day average of 845 GP. In the past week it fell (-23%). On an average day about 18,830 are traded on the GE. The price has swung by 48% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bananas(5)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">767</td>
+                        <td class="col-high">915</td>
+                        <td class="col-volume">17,660</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">780</td>
+                        <td class="col-high">858</td>
+                        <td class="col-volume">15,778</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">758</td>
+                        <td class="col-high">904</td>
+                        <td class="col-volume">16,655</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">841</td>
+                        <td class="col-high">868</td>
+                        <td class="col-volume">25,018</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">746</td>
+                        <td class="col-high">915</td>
+                        <td class="col-volume">20,936</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">907</td>
+                        <td class="col-high">1,004</td>
+                        <td class="col-volume">14,801</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,016</td>
+                        <td class="col-high">1,164</td>
+                        <td class="col-volume">15,022</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bananas(5) worth in OSRS?</h4>
+                    <p class="text-secondary">Bananas(5) last traded at 830 GP (instant buy) and 715 GP (instant sell). Its average over the last 30 days was 845 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bananas(5)?</h4>
+                    <p class="text-secondary">You can buy 600 Bananas(5) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 429,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bananas(5) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 830 GP plus 145 GP for a nature rune, a loss of 974 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/banana-tree-seed" rel="prev" class="text-accent hover:underline">← Banana tree seed</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +990,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

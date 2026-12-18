@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Skills necklace(4)","item":"https://osrs.lol/items/skills-necklace-4"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Skills Necklace(4) OSRS Price & Trends","url":"https://osrs.lol/items/skills-necklace-4","description":"Skills necklace(4) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. This will help me travel.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11105.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Skills necklace(4) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Skills necklace(4) last traded at 12,393 GP (instant buy) and 11,810 GP (instant sell). Its average over the last 30 days was 12,731 GP."}},{"@type":"Question","name":"What is the GE buy limit for Skills necklace(4)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Skills necklace(4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 118,100,000 GP."}},{"@type":"Question","name":"Is Skills necklace(4) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 12,120 GP, but buying one costs 12,393 GP plus 145 GP for a nature rune, a loss of 418 GP. It becomes worth alching below 11,975 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Skills necklace(4)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="12395" data-target="sell">12,395 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="12393" data-target="sell">12,393 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11810" data-target="buy">11,810 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">338 GP (2.86%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">338 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">336 GP (2.85%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">336 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">330</span>
+                    <span class="font-bold text-primary">314</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Skills necklace(4)</h2>
             <p class="text-secondary italic mb-4">“This will help me travel.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Skills necklace(4) was trading on the Grand Exchange at 12,395 GP (high) and 11,810 GP (low), with 330 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 338 GP per item, or 3,380,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 413 GP after paying for the nature rune.</p>
+            <p class="mb-4">Skills necklace(4) is a members-only neck-slot item with no level requirement to equip. It was added to the game on 30 April 2007 and weighs 0.01 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Skills necklace(4) was trading on the Grand Exchange at 12,393 GP (high) and 11,810 GP (low), with 314 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 336 GP per item, or 3,360,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 418 GP after paying for the nature rune. By GP traded in the last 24 hours (about 3,799,871 GP), Skills necklace(4) ranks #1,086 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,135 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">30 April 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.01 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11105</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Skills necklace(4) price history</h3>
+            <p class="mb-4">Over the last 30 days Skills necklace(4) held steady (+1.0%), from about 11,952 GP to 12,074 GP, trading between 11,604 GP and 22,006 GP with a 30-day average of 12,731 GP. In the past week it fell (-10.0%). On an average day about 2,923 are traded on the GE. The price has swung by 47% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Skills necklace(4)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">11,823</td>
+                        <td class="col-high">12,324</td>
+                        <td class="col-volume">2,446</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">11,894</td>
+                        <td class="col-high">12,137</td>
+                        <td class="col-volume">2,785</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,919</td>
+                        <td class="col-high">12,770</td>
+                        <td class="col-volume">2,038</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">12,209</td>
+                        <td class="col-high">13,017</td>
+                        <td class="col-volume">3,964</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">12,231</td>
+                        <td class="col-high">12,960</td>
+                        <td class="col-volume">3,766</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">12,283</td>
+                        <td class="col-high">13,284</td>
+                        <td class="col-volume">2,898</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">12,262</td>
+                        <td class="col-high">14,558</td>
+                        <td class="col-volume">3,481</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Skills necklace(4) gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Skills necklace(4) comes in 3 versions that trade separately on the GE. 1 of the others is cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Skills necklace(4) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/skills-necklace" class="text-accent hover:underline">Skills necklace</a></th>
+                        <td class="col-low">11,801</td>
+                        <td class="col-high">11,802</td>
+                        
+                        <td class="col-volume">1,682</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Skills necklace(4)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">11,810</td>
+                        <td class="col-high">12,393</td>
+                        
+                        <td class="col-volume">314</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/skills-necklace-6" class="text-accent hover:underline">Skills necklace(6)</a></th>
+                        <td class="col-low">12,281</td>
+                        <td class="col-high">12,295</td>
+                        
+                        <td class="col-volume">1,294</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Skills necklace(4) worth in OSRS?</h4>
+                    <p class="text-secondary">Skills necklace(4) last traded at 12,393 GP (instant buy) and 11,810 GP (instant sell). Its average over the last 30 days was 12,731 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Skills necklace(4)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Skills necklace(4) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 118,100,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Skills necklace(4) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 12,120 GP, but buying one costs 12,393 GP plus 145 GP for a nature rune, a loss of 418 GP. It becomes worth alching below 11,975 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/skills-necklace" class="text-accent hover:underline">Skills necklace</a></li>
@@ -876,6 +1045,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

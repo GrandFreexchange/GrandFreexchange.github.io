@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Boots of stone","item":"https://osrs.lol/items/boots-of-stone"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Boots Of Stone OSRS Price & Trends","url":"https://osrs.lol/items/boots-of-stone","description":"Boots of stone OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. A pair of heat resistant boots with rocky soles.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23037.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Boots of stone worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Boots of stone last traded at 1,000 GP (instant buy) and 440 GP (instant sell). Its average over the last 30 days was 498 GP."}},{"@type":"Question","name":"What is the GE buy limit for Boots of stone?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Boots of stone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 55,000 GP."}},{"@type":"Question","name":"Is Boots of stone worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 1,000 GP plus 145 GP for a nature rune, a loss of 1,025 GP. Its alch value is less than a nature rune, so it never pays to alch."}},{"@type":"Question","name":"What do you need to wear Boots of stone?","acceptedAnswer":{"@type":"Answer","text":"Boots of stone needs 44 Slayer to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Boots of stone</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="720" data-target="sell">720 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1000" data-target="sell">1,000 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="440" data-target="buy">440 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">266 GP (60.45%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">266 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">540 GP (122.73%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">540 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">26</span>
+                    <span class="font-bold text-primary">14</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Boots of stone</h2>
             <p class="text-secondary italic mb-4">“A pair of heat resistant boots with rocky soles.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Boots of stone was trading on the Grand Exchange at 720 GP (high) and 440 GP (low), with 26 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 266 GP per item, or 33,250 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 738 GP after paying for the nature rune.</p>
+            <p class="mb-4">Boots of stone is a members-only feet-slot item that needs 44 Slayer to equip. It was added to the game on 10 January 2019 and weighs 3.175 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Boots of stone was trading on the Grand Exchange at 1,000 GP (high) and 440 GP (low), with 14 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 540 GP per item, or 67,500 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 1,025 GP after paying for the nature rune. By GP traded in the last 24 hours (about 10,080 GP), Boots of stone ranks #2,992 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">10 January 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3.175 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23037</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Boots of stone price history</h3>
+            <p class="mb-4">Over the last 30 days Boots of stone rose sharply (+57%), from about 450 GP to 706 GP, trading between 27 GP and 1,052 GP with a 30-day average of 498 GP. In the past week it rose sharply (+79%). On an average day about 349 are traded on the GE. The price has swung by 97% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Boots of stone</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">458</td>
+                        <td class="col-high">953</td>
+                        <td class="col-volume">307</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">516</td>
+                        <td class="col-high">781</td>
+                        <td class="col-volume">314</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">136</td>
+                        <td class="col-high">497</td>
+                        <td class="col-volume">213</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">27</td>
+                        <td class="col-high">453</td>
+                        <td class="col-volume">301</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">327</td>
+                        <td class="col-high">586</td>
+                        <td class="col-volume">327</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">419</td>
+                        <td class="col-high">839</td>
+                        <td class="col-volume">619</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">256</td>
+                        <td class="col-high">533</td>
+                        <td class="col-volume">380</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 44 Slayer.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Boots of stone worth in OSRS?</h4>
+                    <p class="text-secondary">Boots of stone last traded at 1,000 GP (instant buy) and 440 GP (instant sell). Its average over the last 30 days was 498 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Boots of stone?</h4>
+                    <p class="text-secondary">You can buy 125 Boots of stone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 55,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Boots of stone worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 120 GP, but buying one costs 1,000 GP plus 145 GP for a nature rune, a loss of 1,025 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Boots of stone?</h4>
+                    <p class="text-secondary">Boots of stone needs 44 Slayer to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/boots-of-darkness" class="text-accent hover:underline">Boots of darkness</a></li>
@@ -872,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

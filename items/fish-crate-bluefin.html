@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Fish crate (bluefin)","item":"https://osrs.lol/items/fish-crate-bluefin"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Fish Crate (bluefin) OSRS Price & Trends","url":"https://osrs.lol/items/fish-crate-bluefin","description":"Fish crate (bluefin) OSRS GE price: live high and low prices, margin after tax, buy limit (250) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/32380.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Fish crate (bluefin) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Fish crate (bluefin) last traded at 10,200 GP (instant buy) and 9,300 GP (instant sell). Its average over the last 30 days was 9,988 GP."}},{"@type":"Question","name":"What is the GE buy limit for Fish crate (bluefin)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 250 Fish crate (bluefin) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,325,000 GP."}},{"@type":"Question","name":"Is Fish crate (bluefin) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 10,200 GP plus 145 GP for a nature rune, a loss of 10,342 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Fish crate (bluefin)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="9934" data-target="sell">9,934 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="10200" data-target="sell">10,200 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="9300" data-target="buy">9,300 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">436 GP (4.69%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">436 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">696 GP (7.48%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">696 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">198</span>
+                    <span class="font-bold text-primary">298</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Fish crate (bluefin)</h2>
             <p class="text-secondary italic mb-4">“A sturdy container packed with ice and full to the brim with bluefin.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Fish crate (bluefin) was trading on the Grand Exchange at 9,934 GP (high) and 9,300 GP (low), with 198 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 436 GP per item, or 109,000 GP for a full buy limit of 250. Buying one at the high price and casting High Level Alchemy on it lost 10,069 GP after paying for the nature rune.</p>
+            <p class="mb-4">Fish crate (bluefin) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Fish crate (bluefin) was trading on the Grand Exchange at 10,200 GP (high) and 9,300 GP (low), with 298 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 696 GP per item, or 174,000 GP for a full buy limit of 250. Buying one at the high price and casting High Level Alchemy on it lost 10,342 GP after paying for the nature rune. By GP traded in the last 24 hours (about 2,905,500 GP), Fish crate (bluefin) ranks #1,166 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,148 @@
                     <dd class="font-bold text-primary">32380</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Fish crate (bluefin) price history</h3>
+            <p class="mb-4">Over the last 30 days Fish crate (bluefin) fell slightly (-5.0%), from about 10,497 GP to 9,968 GP, trading between 7,372 GP and 13,159 GP with a 30-day average of 9,988 GP. In the past week it held steady (+1.3%). On an average day about 1,289 are traded on the GE. The price has swung by 44% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Fish crate (bluefin)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">9,986</td>
+                        <td class="col-high">9,950</td>
+                        <td class="col-volume">1,218</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,024</td>
+                        <td class="col-high">10,200</td>
+                        <td class="col-volume">663</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">10,057</td>
+                        <td class="col-high">10,200</td>
+                        <td class="col-volume">811</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">9,919</td>
+                        <td class="col-high">10,430</td>
+                        <td class="col-volume">1,254</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">10,034</td>
+                        <td class="col-high">10,845</td>
+                        <td class="col-volume">345</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">10,100</td>
+                        <td class="col-high">11,411</td>
+                        <td class="col-volume">567</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">9,995</td>
+                        <td class="col-high">9,693</td>
+                        <td class="col-volume">1,802</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Fish crate (bluefin) comes in 7 versions that trade separately on the GE. 4 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Fish crate (bluefin) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Fish crate (bluefin)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">9,300</td>
+                        <td class="col-high">10,200</td>
+                        
+                        <td class="col-volume">298</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-empty" class="text-accent hover:underline">Fish crate (empty)</a></th>
+                        <td class="col-low">1,235</td>
+                        <td class="col-high">1,250</td>
+                        
+                        <td class="col-volume">1,640</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-giant-krill" class="text-accent hover:underline">Fish crate (giant krill)</a></th>
+                        <td class="col-low">500</td>
+                        <td class="col-high">760</td>
+                        
+                        <td class="col-volume">275</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-haddock" class="text-accent hover:underline">Fish crate (haddock)</a></th>
+                        <td class="col-low">1,300</td>
+                        <td class="col-high">1,500</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-halibut" class="text-accent hover:underline">Fish crate (halibut)</a></th>
+                        <td class="col-low">15,500</td>
+                        <td class="col-high">15,800</td>
+                        
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-marlin" class="text-accent hover:underline">Fish crate (marlin)</a></th>
+                        <td class="col-low">33,000</td>
+                        <td class="col-high">32,999</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/fish-crate-yellowfin" class="text-accent hover:underline">Fish crate (yellowfin)</a></th>
+                        <td class="col-low">5,550</td>
+                        <td class="col-high">5,600</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Fish crate (bluefin) worth in OSRS?</h4>
+                    <p class="text-secondary">Fish crate (bluefin) last traded at 10,200 GP (instant buy) and 9,300 GP (instant sell). Its average over the last 30 days was 9,988 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Fish crate (bluefin)?</h4>
+                    <p class="text-secondary">You can buy 250 Fish crate (bluefin) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,325,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Fish crate (bluefin) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 10,200 GP plus 145 GP for a nature rune, a loss of 10,342 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/fish-chunks" class="text-accent hover:underline">Fish chunks</a></li>
@@ -876,6 +1062,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Blue dragon leather","item":"https://osrs.lol/items/blue-dragon-leather"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Blue Dragon Leather OSRS Price & Trends","url":"https://osrs.lol/items/blue-dragon-leather","description":"Blue dragon leather OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. It's a piece of prepared blue dragonhide.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2505.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Blue dragon leather worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Blue dragon leather last traded at 2,065 GP (instant buy) and 1,997 GP (instant sell). Its average over the last 30 days was 2,004 GP."}},{"@type":"Question","name":"What is the GE buy limit for Blue dragon leather?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Blue dragon leather every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 25,961,000 GP."}},{"@type":"Question","name":"Is Blue dragon leather worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 42 GP, but buying one costs 2,065 GP plus 145 GP for a nature rune, a loss of 2,168 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Blue dragon leather</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2074" data-target="sell">2,074 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1983" data-target="buy">1,983 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2065" data-target="sell">2,065 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1997" data-target="buy">1,997 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">50 GP (2.52%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">50 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">27 GP (1.35%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">27 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">87,337</span>
+                    <span class="font-bold text-primary">40,543</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Blue dragon leather</h2>
             <p class="text-secondary italic mb-4">“It&#39;s a piece of prepared blue dragonhide.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Blue dragon leather was trading on the Grand Exchange at 2,074 GP (high) and 1,983 GP (low), with 87,337 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 50 GP per item, or 650,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 2,170 GP after paying for the nature rune.</p>
+            <p class="mb-4">Blue dragon leather is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 29 March 2004 and weighs 3.175 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Blue dragon leather was trading on the Grand Exchange at 2,065 GP (high) and 1,997 GP (low), with 40,543 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 27 GP per item, or 351,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 2,168 GP after paying for the nature rune. By GP traded in the last 24 hours (about 82,342,833 GP), Blue dragon leather ranks #371 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">29 March 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3.175 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2505</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Blue dragon leather price history</h3>
+            <p class="mb-4">Over the last 30 days Blue dragon leather held steady (+0.4%), from about 1,999 GP to 2,007 GP, trading between 1,875 GP and 2,210 GP with a 30-day average of 2,004 GP. In the past week it held steady (-0.6%). On an average day about 583,163 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Blue dragon leather</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,987</td>
+                        <td class="col-high">2,026</td>
+                        <td class="col-volume">528,341</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,042</td>
+                        <td class="col-high">2,118</td>
+                        <td class="col-volume">665,459</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,171</td>
+                        <td class="col-high">2,210</td>
+                        <td class="col-volume">593,576</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,177</td>
+                        <td class="col-high">2,129</td>
+                        <td class="col-volume">597,225</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,990</td>
+                        <td class="col-high">2,021</td>
+                        <td class="col-volume">723,487</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,008</td>
+                        <td class="col-high">2,048</td>
+                        <td class="col-volume">739,664</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,997</td>
+                        <td class="col-high">2,041</td>
+                        <td class="col-volume">620,191</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Blue dragon leather worth in OSRS?</h4>
+                    <p class="text-secondary">Blue dragon leather last traded at 2,065 GP (instant buy) and 1,997 GP (instant sell). Its average over the last 30 days was 2,004 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Blue dragon leather?</h4>
+                    <p class="text-secondary">You can buy 13,000 Blue dragon leather every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 25,961,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Blue dragon leather worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 42 GP, but buying one costs 2,065 GP plus 145 GP for a nature rune, a loss of 2,168 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/blue-dark-bow-paint" class="text-accent hover:underline">Blue dark bow paint</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

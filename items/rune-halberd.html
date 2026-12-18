@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rune halberd","item":"https://osrs.lol/items/rune-halberd"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rune Halberd OSRS Price & Trends","url":"https://osrs.lol/items/rune-halberd","description":"Rune halberd OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. A rune halberd.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/3202.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rune halberd worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rune halberd last traded at 39,000 GP (instant buy) and 37,465 GP (instant sell). Its average over the last 30 days was 37,798 GP."}},{"@type":"Question","name":"What is the GE buy limit for Rune halberd?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Rune halberd every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,622,550 GP."}},{"@type":"Question","name":"Is Rune halberd worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 38,400 GP, but buying one costs 39,000 GP plus 145 GP for a nature rune, a loss of 745 GP. It becomes worth alching below 38,255 GP."}},{"@type":"Question","name":"What do you need to wear Rune halberd?","acceptedAnswer":{"@type":"Answer","text":"Rune halberd needs 40 Attack and 20 Strength to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="39000" data-target="sell">39,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="37535" data-target="buy">37,535 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="37465" data-target="buy">37,465 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">685 GP (1.82%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">685 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">755 GP (2.02%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">755 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">519</span>
+                    <span class="font-bold text-primary">229</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rune halberd</h2>
             <p class="text-secondary italic mb-4">“A rune halberd.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rune halberd was trading on the Grand Exchange at 39,000 GP (high) and 37,535 GP (low), with 519 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 685 GP per item, or 47,950 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 738 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rune halberd is a members-only two-handed weapon (polearm) that needs 40 Attack and 20 Strength to equip. It was added to the game on 20 September 2004 and weighs 3.175 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Rune halberd was trading on the Grand Exchange at 39,000 GP (high) and 37,465 GP (low), with 229 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 755 GP per item, or 52,850 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 745 GP after paying for the nature rune. By GP traded in the last 24 hours (about 8,755,243 GP), Rune halberd ranks #868 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,131 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 September 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3.175 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">3202</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rune halberd price history</h3>
+            <p class="mb-4">Over the last 30 days Rune halberd held steady (+0.2%), from about 37,743 GP to 37,831 GP, trading between 37,298 GP and 38,728 GP with a 30-day average of 37,798 GP. In the past week it held steady (+0.3%). On an average day about 4,445 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rune halberd</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">37,570</td>
+                        <td class="col-high">38,092</td>
+                        <td class="col-volume">3,946</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">37,458</td>
+                        <td class="col-high">37,914</td>
+                        <td class="col-volume">4,472</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">37,443</td>
+                        <td class="col-high">38,728</td>
+                        <td class="col-volume">4,698</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">37,480</td>
+                        <td class="col-high">38,041</td>
+                        <td class="col-volume">5,082</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">37,424</td>
+                        <td class="col-high">37,807</td>
+                        <td class="col-volume">5,815</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">37,354</td>
+                        <td class="col-high">38,264</td>
+                        <td class="col-volume">5,621</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">37,311</td>
+                        <td class="col-high">38,155</td>
+                        <td class="col-volume">4,578</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+48</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+67</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-4</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+68</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 7 ticks (4.2 seconds per hit). Requirements: 40 Attack and 20 Strength.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rune halberd worth in OSRS?</h4>
+                    <p class="text-secondary">Rune halberd last traded at 39,000 GP (instant buy) and 37,465 GP (instant sell). Its average over the last 30 days was 37,798 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Rune halberd?</h4>
+                    <p class="text-secondary">You can buy 70 Rune halberd every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,622,550 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rune halberd worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 38,400 GP, but buying one costs 39,000 GP plus 145 GP for a nature rune, a loss of 745 GP. It becomes worth alching below 38,255 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Rune halberd?</h4>
+                    <p class="text-secondary">Rune halberd needs 40 Attack and 20 Strength to equip, and a members account.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/cerberus" class="text-accent hover:underline">Cerberus</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rune-gold-trimmed-set-sk" class="text-accent hover:underline">Rune gold-trimmed set (sk)</a></li>
@@ -876,6 +1041,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Headless atlatl dart","item":"https://osrs.lol/items/headless-atlatl-dart"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Headless Atlatl Dart OSRS Price & Trends","url":"https://osrs.lol/items/headless-atlatl-dart","description":"Headless atlatl dart OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31010.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Headless atlatl dart worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Headless atlatl dart last traded at 124 GP (instant buy) and 101 GP (instant sell). Its average over the last 30 days was 80 GP."}},{"@type":"Question","name":"What is the GE buy limit for Headless atlatl dart?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Headless atlatl dart every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,111,000 GP."}},{"@type":"Question","name":"Is Headless atlatl dart worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 147 GP, but buying one costs 124 GP plus 145 GP for a nature rune, a loss of 122 GP. It becomes worth alching below 2 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="124" data-target="sell">124 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="70" data-target="buy">70 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="101" data-target="buy">101 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">52 GP (74.29%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">52 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">21 GP (20.79%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">21 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">72,885</span>
+                    <span class="font-bold text-primary">14,000</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Headless atlatl dart</h2>
             <p class="text-secondary italic mb-4">“An atlatl dart shaft with flights attached.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Headless atlatl dart was trading on the Grand Exchange at 124 GP (high) and 70 GP (low), with 72,885 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 52 GP per item, or 572,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 115 GP after paying for the nature rune.</p>
+            <p class="mb-4">Headless atlatl dart is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Headless atlatl dart was trading on the Grand Exchange at 124 GP (high) and 101 GP (low), with 14,000 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 21 GP per item, or 231,000 GP for a full buy limit of 11,000. Buying one at the high price and casting High Level Alchemy on it lost 122 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,575,000 GP), Headless atlatl dart ranks #1,363 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">31010</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Headless atlatl dart price history</h3>
+            <p class="mb-4">Over the last 30 days Headless atlatl dart rose sharply (+32%), from about 75 GP to 99 GP, trading between 56 GP and 113 GP with a 30-day average of 80 GP. In the past week it rose (+22%). On an average day about 340,325 are traded on the GE. The price has swung by 50% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Headless atlatl dart</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">93</td>
+                        <td class="col-high">104</td>
+                        <td class="col-volume">359,092</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">99</td>
+                        <td class="col-high">113</td>
+                        <td class="col-volume">254,265</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">100</td>
+                        <td class="col-high">104</td>
+                        <td class="col-volume">267,083</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">83</td>
+                        <td class="col-high">91</td>
+                        <td class="col-volume">246,973</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">81</td>
+                        <td class="col-high">88</td>
+                        <td class="col-volume">341,462</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">96</td>
+                        <td class="col-high">100</td>
+                        <td class="col-volume">267,436</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">76</td>
+                        <td class="col-high">85</td>
+                        <td class="col-volume">284,929</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Headless atlatl dart worth in OSRS?</h4>
+                    <p class="text-secondary">Headless atlatl dart last traded at 124 GP (instant buy) and 101 GP (instant sell). Its average over the last 30 days was 80 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Headless atlatl dart?</h4>
+                    <p class="text-secondary">You can buy 11,000 Headless atlatl dart every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,111,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Headless atlatl dart worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 147 GP, but buying one costs 124 GP plus 145 GP for a nature rune, a loss of 122 GP. It becomes worth alching below 2 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/headless-arrow" class="text-accent hover:underline">Headless arrow</a></li>
@@ -876,6 +995,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Inquisitor's great helm","item":"https://osrs.lol/items/inquisitor-s-great-helm"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Inquisitor's Great Helm OSRS Price & Trends","url":"https://osrs.lol/items/inquisitor-s-great-helm","description":"Inquisitor's great helm OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24419.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Inquisitor's great helm worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Inquisitor's great helm last traded at 89,000,000 GP (instant buy) and 88,095,000 GP (instant sell). Its average over the last 30 days was 101,636,496 GP."}},{"@type":"Question","name":"What is the GE buy limit for Inquisitor's great helm?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Inquisitor's great helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 704,760,000 GP."}},{"@type":"Question","name":"Is Inquisitor's great helm worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300,000 GP, but buying one costs 89,000,000 GP plus 145 GP for a nature rune, a loss of 88,700,145 GP. It becomes worth alching below 299,855 GP."}},{"@type":"Question","name":"What do you need to wear Inquisitor's great helm?","acceptedAnswer":{"@type":"Answer","text":"Inquisitor's great helm needs 70 Strength and 30 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="89000000" data-target="sell">89,000,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="88290000" data-target="buy">88,290,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="88095000" data-target="buy">88,095,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-1,070,000 GP (-1.21%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-1,070,000 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-875,000 GP (-0.99%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-875,000 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">24</span>
+                    <span class="font-bold text-primary">17</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Inquisitor&#39;s great helm</h2>
             <p class="text-secondary italic mb-4">“The great helmet of the turncloak justiciar.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Inquisitor&#39;s great helm was trading on the Grand Exchange at 89,000,000 GP (high) and 88,290,000 GP (low), with 24 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 88,700,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Inquisitor&#39;s great helm is a members-only head-slot item that needs 70 Strength and 30 Defence to equip. It was added to the game on 6 February 2020 and weighs 2.721 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Inquisitor&#39;s great helm was trading on the Grand Exchange at 89,000,000 GP (high) and 88,095,000 GP (low), with 17 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 88,700,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,505,307,500 GP), Inquisitor&#39;s great helm ranks #52 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 February 2020</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.721 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24419</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Inquisitor&#39;s great helm price history</h3>
+            <p class="mb-4">Over the last 30 days Inquisitor&#39;s great helm fell (-22%), from about 113,140,094 GP to 88,069,177 GP, trading between 83,493,235 GP and 118,316,362 GP with a 30-day average of 101,636,496 GP. In the past week it rose slightly (+2.8%). On an average day about 162 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Inquisitor&#39;s great helm</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">87,361,137</td>
+                        <td class="col-high">88,777,217</td>
+                        <td class="col-volume">160</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">83,676,478</td>
+                        <td class="col-high">85,132,626</td>
+                        <td class="col-volume">152</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">84,215,376</td>
+                        <td class="col-high">85,697,917</td>
+                        <td class="col-volume">152</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">85,254,983</td>
+                        <td class="col-high">87,048,877</td>
+                        <td class="col-volume">169</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">86,236,860</td>
+                        <td class="col-high">88,311,536</td>
+                        <td class="col-volume">192</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">83,493,235</td>
+                        <td class="col-high">85,367,221</td>
+                        <td class="col-volume">198</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">84,349,353</td>
+                        <td class="col-high">86,941,368</td>
+                        <td class="col-volume">176</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-loss">-2</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-2</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+8</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-5</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-5</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+19</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+21</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+12</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+4</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+1</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 70 Strength and 30 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Inquisitor&#39;s great helm worth in OSRS?</h4>
+                    <p class="text-secondary">Inquisitor&#39;s great helm last traded at 89,000,000 GP (instant buy) and 88,095,000 GP (instant sell). Its average over the last 30 days was 101,636,496 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Inquisitor&#39;s great helm?</h4>
+                    <p class="text-secondary">You can buy 8 Inquisitor&#39;s great helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 704,760,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Inquisitor&#39;s great helm worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300,000 GP, but buying one costs 89,000,000 GP plus 145 GP for a nature rune, a loss of 88,700,145 GP. It becomes worth alching below 299,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Inquisitor&#39;s great helm?</h4>
+                    <p class="text-secondary">Inquisitor&#39;s great helm needs 70 Strength and 30 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/inquisitor-s-armour-set" class="text-accent hover:underline">Inquisitor&#39;s armour set</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

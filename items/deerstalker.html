@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Deerstalker","item":"https://osrs.lol/items/deerstalker"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Deerstalker OSRS Price & Trends","url":"https://osrs.lol/items/deerstalker","description":"Deerstalker OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. Elementary!","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12540.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Deerstalker worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Deerstalker last traded at 78,999 GP (instant buy) and 31,769 GP (instant sell). Its average over the last 30 days was 29,628 GP."}},{"@type":"Question","name":"What is the GE buy limit for Deerstalker?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Deerstalker every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 127,076 GP."}},{"@type":"Question","name":"Is Deerstalker worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,380 GP, but buying one costs 78,999 GP plus 145 GP for a nature rune, a loss of 77,764 GP. It becomes worth alching below 1,235 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="78999" data-target="sell">78,999 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="30257" data-target="buy">30,257 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="31769" data-target="buy">31,769 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">47,163 GP (155.87%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">47,163 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">45,651 GP (143.70%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">45,651 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Deerstalker</h2>
             <p class="text-secondary italic mb-4">“Elementary!”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Deerstalker was trading on the Grand Exchange at 78,999 GP (high) and 30,257 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 47,163 GP per item, or 188,652 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 77,757 GP after paying for the nature rune.</p>
+            <p class="mb-4">Deerstalker is a members-only head-slot item with no level requirement to equip. It was added to the game on 12 June 2014 and weighs 0.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Deerstalker was trading on the Grand Exchange at 78,999 GP (high) and 31,769 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 45,651 GP per item, or 182,604 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 77,764 GP after paying for the nature rune. By GP traded in the last 24 hours (about 110,768 GP), Deerstalker ranks #2,214 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12540</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Deerstalker price history</h3>
+            <p class="mb-4">Over the last 30 days Deerstalker rose sharply (+213%), from about 22,418 GP to 70,102 GP, trading between 15,950 GP and 108,087 GP with a 30-day average of 29,628 GP. In the past week it rose sharply (+147%). On an average day about 33 are traded on the GE. The price has swung by 85% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Deerstalker</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">32,116</td>
+                        <td class="col-high">108,087</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">28,863</td>
+                        <td class="col-high">33,420</td>
+                        <td class="col-volume">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">30,422</td>
+                        <td class="col-high">37,103</td>
+                        <td class="col-volume">47</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">25,904</td>
+                        <td class="col-high">27,859</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">27,010</td>
+                        <td class="col-high">32,835</td>
+                        <td class="col-volume">43</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">30,507</td>
+                        <td class="col-high">35,350</td>
+                        <td class="col-volume">24</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">29,108</td>
+                        <td class="col-high">27,542</td>
+                        <td class="col-volume">31</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Deerstalker gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Deerstalker worth in OSRS?</h4>
+                    <p class="text-secondary">Deerstalker last traded at 78,999 GP (instant buy) and 31,769 GP (instant sell). Its average over the last 30 days was 29,628 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Deerstalker?</h4>
+                    <p class="text-secondary">You can buy 4 Deerstalker every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 127,076 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Deerstalker worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,380 GP, but buying one costs 78,999 GP plus 145 GP for a nature rune, a loss of 77,764 GP. It becomes worth alching below 1,235 GP.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/death-tiara" rel="prev" class="text-accent hover:underline">← Death tiara</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +993,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

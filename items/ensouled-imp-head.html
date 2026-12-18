@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ensouled imp head","item":"https://osrs.lol/items/ensouled-imp-head"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ensouled Imp Head OSRS Price & Trends","url":"https://osrs.lol/items/ensouled-imp-head","description":"Ensouled imp head OSRS GE price: live high and low prices, margin after tax, buy limit (3,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13454.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ensouled imp head worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ensouled imp head last traded at 1,012 GP (instant buy) and 1,000 GP (instant sell). Its average over the last 30 days was 1,157 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ensouled imp head?","acceptedAnswer":{"@type":"Answer","text":"You can buy 3,000 Ensouled imp head every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,000,000 GP."}},{"@type":"Question","name":"Is Ensouled imp head worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 93 GP, but buying one costs 1,012 GP plus 145 GP for a nature rune, a loss of 1,064 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">11</span>
+                    <span class="font-bold text-primary">8</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ensouled imp head</h2>
             <p class="text-secondary italic mb-4">“The creature&#39;s soul is still in here. I could reanimate it with Basic Reanimation.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ensouled imp head was trading on the Grand Exchange at 1,012 GP (high) and 1,000 GP (low), with 11 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,057 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ensouled imp head is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 7 January 2016 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ensouled imp head was trading on the Grand Exchange at 1,012 GP (high) and 1,000 GP (low), with 8 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,064 GP after paying for the nature rune. By GP traded in the last 24 hours (about 8,048 GP), Ensouled imp head ranks #3,034 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 January 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13454</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ensouled imp head price history</h3>
+            <p class="mb-4">Over the last 30 days Ensouled imp head held steady (-0.6%), from about 1,010 GP to 1,004 GP, trading between 1,004 GP and 2,713 GP with a 30-day average of 1,157 GP. In the past week it held steady (-0.7%). On an average day about 322 are traded on the GE. The price has swung by 63% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ensouled imp head</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,004</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">209</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,010</td>
+                        <td class="col-high">1,012</td>
+                        <td class="col-volume">342</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,010</td>
+                        <td class="col-high">1,012</td>
+                        <td class="col-volume">321</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,010</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">241</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,010</td>
+                        <td class="col-high">1,012</td>
+                        <td class="col-volume">417</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,010</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">340</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,010</td>
+                        <td class="col-high">1,012</td>
+                        <td class="col-volume">239</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ensouled imp head worth in OSRS?</h4>
+                    <p class="text-secondary">Ensouled imp head last traded at 1,012 GP (instant buy) and 1,000 GP (instant sell). Its average over the last 30 days was 1,157 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ensouled imp head?</h4>
+                    <p class="text-secondary">You can buy 3,000 Ensouled imp head every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,000,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ensouled imp head worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 93 GP, but buying one costs 1,012 GP plus 145 GP for a nature rune, a loss of 1,064 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ensouled-horror-head" class="text-accent hover:underline">Ensouled horror head</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

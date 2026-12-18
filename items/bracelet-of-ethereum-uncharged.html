@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bracelet of ethereum (uncharged)","item":"https://osrs.lol/items/bracelet-of-ethereum-uncharged"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bracelet Of Ethereum (uncharged) OSRS Price & Trends","url":"https://osrs.lol/items/bracelet-of-ethereum-uncharged","description":"Bracelet of ethereum (uncharged) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/21817.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bracelet of ethereum (uncharged) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bracelet of ethereum (uncharged) last traded at 42,673 GP (instant buy) and 42,671 GP (instant sell). Its average over the last 30 days was 42,707 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bracelet of ethereum (uncharged)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Bracelet of ethereum (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 426,710,000 GP."}},{"@type":"Question","name":"Is Bracelet of ethereum (uncharged) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 43,200 GP, so buying at 42,673 GP and paying 145 GP for a nature rune leaves 382 GP profit per cast."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">30,073</span>
+                    <span class="font-bold text-primary">24,640</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bracelet of ethereum (uncharged)</h2>
             <p class="text-secondary italic mb-4">“The bracelet is dull and powerless.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bracelet of ethereum (uncharged) was trading on the Grand Exchange at 42,673 GP (high) and 42,671 GP (low), with 30,073 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 389 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bracelet of ethereum (uncharged) is a members-only hands-slot item with no level requirement to equip. It was added to the game on 23 November 2017 and weighs 0.25 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bracelet of ethereum (uncharged) was trading on the Grand Exchange at 42,673 GP (high) and 42,671 GP (low), with 24,640 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it made 382 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,051,438,080 GP), Bracelet of ethereum (uncharged) ranks #72 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">23 November 2017</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.25 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">21817</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bracelet of ethereum (uncharged) price history</h3>
+            <p class="mb-4">Over the last 30 days Bracelet of ethereum (uncharged) held steady (-0.7%), from about 43,125 GP to 42,802 GP, trading between 42,423 GP and 43,270 GP with a 30-day average of 42,707 GP. In the past week it held steady (+0.2%). On an average day about 218,394 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bracelet of ethereum (uncharged)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">42,663</td>
+                        <td class="col-high">42,940</td>
+                        <td class="col-volume">221,001</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">42,585</td>
+                        <td class="col-high">42,776</td>
+                        <td class="col-volume">219,415</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">42,586</td>
+                        <td class="col-high">42,646</td>
+                        <td class="col-volume">218,299</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">42,627</td>
+                        <td class="col-high">42,678</td>
+                        <td class="col-volume">230,441</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">42,655</td>
+                        <td class="col-high">42,676</td>
+                        <td class="col-volume">226,399</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">42,651</td>
+                        <td class="col-high">42,724</td>
+                        <td class="col-volume">253,157</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">42,644</td>
+                        <td class="col-high">42,770</td>
+                        <td class="col-volume">256,541</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Bracelet of ethereum (uncharged) gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bracelet of ethereum (uncharged) worth in OSRS?</h4>
+                    <p class="text-secondary">Bracelet of ethereum (uncharged) last traded at 42,673 GP (instant buy) and 42,671 GP (instant sell). Its average over the last 30 days was 42,707 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bracelet of ethereum (uncharged)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Bracelet of ethereum (uncharged) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 426,710,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bracelet of ethereum (uncharged) worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 43,200 GP, so buying at 42,673 GP and paying 145 GP for a nature rune leaves 382 GP profit per cast.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bracelet-of-clay" class="text-accent hover:underline">Bracelet of clay</a></li>
@@ -869,6 +999,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

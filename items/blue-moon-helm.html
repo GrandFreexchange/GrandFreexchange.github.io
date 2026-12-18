@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Blue Moon helm","item":"https://osrs.lol/items/blue-moon-helm"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Blue Moon Helm OSRS Price & Trends","url":"https://osrs.lol/items/blue-moon-helm","description":"Blue Moon helm OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. The helm of the Blue Moon.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29019.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Blue Moon helm worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Blue Moon helm last traded at 662,947 GP (instant buy) and 649,488 GP (instant sell). Its average over the last 30 days was 689,423 GP."}},{"@type":"Question","name":"What is the GE buy limit for Blue Moon helm?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Blue Moon helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,742,320 GP."}},{"@type":"Question","name":"Is Blue Moon helm worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 61,800 GP, but buying one costs 662,947 GP plus 145 GP for a nature rune, a loss of 601,292 GP. It becomes worth alching below 61,655 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Blue Moon helm</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="678850" data-target="sell">678,850 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="641117" data-target="buy">641,117 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="662947" data-target="sell">662,947 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="649488" data-target="buy">649,488 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">24,156 GP (3.77%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">24,156 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">201 GP (0.03%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">201 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">37</span>
+                    <span class="font-bold text-primary">11</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Blue Moon helm</h2>
             <p class="text-secondary italic mb-4">“The helm of the Blue Moon.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Blue Moon helm was trading on the Grand Exchange at 678,850 GP (high) and 641,117 GP (low), with 37 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 24,156 GP per item, or 362,340 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 617,188 GP after paying for the nature rune.</p>
+            <p class="mb-4">Blue Moon helm is a members-only head-slot item with no level requirement to equip. It was added to the game on 20 March 2024 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Blue Moon helm was trading on the Grand Exchange at 662,947 GP (high) and 649,488 GP (low), with 11 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 201 GP per item, or 3,015 GP for a full buy limit of 15. Buying one at the high price and casting High Level Alchemy on it lost 601,292 GP after paying for the nature rune. By GP traded in the last 24 hours (about 7,218,393 GP), Blue Moon helm ranks #916 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 March 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29019</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Blue Moon helm price history</h3>
+            <p class="mb-4">Over the last 30 days Blue Moon helm fell slightly (-7.0%), from about 718,571 GP to 668,550 GP, trading between 611,728 GP and 823,024 GP with a 30-day average of 689,423 GP. In the past week it rose slightly (+2.5%). On an average day about 230 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Blue Moon helm</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">655,895</td>
+                        <td class="col-high">681,204</td>
+                        <td class="col-volume">213</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">678,527</td>
+                        <td class="col-high">704,033</td>
+                        <td class="col-volume">204</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">676,005</td>
+                        <td class="col-high">701,694</td>
+                        <td class="col-volume">258</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">639,861</td>
+                        <td class="col-high">663,261</td>
+                        <td class="col-volume">259</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">664,252</td>
+                        <td class="col-high">677,791</td>
+                        <td class="col-volume">294</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">639,379</td>
+                        <td class="col-high">668,239</td>
+                        <td class="col-volume">243</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">638,186</td>
+                        <td class="col-high">666,773</td>
+                        <td class="col-volume">236</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-profit">+1%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Blue Moon helm comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Blue Moon helm and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Blue Moon helm</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">649,488</td>
+                        <td class="col-high">662,947</td>
+                        
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/blue-moon-helm-broken" class="text-accent hover:underline">Blue Moon helm (broken)</a></th>
+                        <td class="col-low">74,508</td>
+                        <td class="col-high">75,020</td>
+                        
+                        <td class="col-volume">4</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Blue Moon helm worth in OSRS?</h4>
+                    <p class="text-secondary">Blue Moon helm last traded at 662,947 GP (instant buy) and 649,488 GP (instant sell). Its average over the last 30 days was 689,423 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Blue Moon helm?</h4>
+                    <p class="text-secondary">You can buy 15 Blue Moon helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,742,320 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Blue Moon helm worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 61,800 GP, but buying one costs 662,947 GP plus 145 GP for a nature rune, a loss of 601,292 GP. It becomes worth alching below 61,655 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/blue-moon-chestplate-broken" class="text-accent hover:underline">Blue Moon chestplate (broken)</a></li>
@@ -876,6 +1068,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

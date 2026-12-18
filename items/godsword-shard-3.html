@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Godsword shard 3","item":"https://osrs.lol/items/godsword-shard-3"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Godsword Shard 3 OSRS Price & Trends","url":"https://osrs.lol/items/godsword-shard-3","description":"Godsword shard 3 OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. A part of the Godsword blade.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11822.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Godsword shard 3 worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Godsword shard 3 last traded at 150,000 GP (instant buy) and 149,010 GP (instant sell). Its average over the last 30 days was 153,220 GP."}},{"@type":"Question","name":"What is the GE buy limit for Godsword shard 3?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Godsword shard 3 every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,639,110,000 GP."}},{"@type":"Question","name":"Is Godsword shard 3 worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 150,000 GP, but buying one costs 150,000 GP plus 145 GP for a nature rune, a loss of 145 GP. It becomes worth alching below 149,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Godsword shard 3</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="151663" data-target="sell">151,663 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="150000" data-target="sell">150,000 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="149010" data-target="buy">149,010 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-380 GP (-0.26%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-380 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-2,010 GP (-1.35%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2,010 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">26</span>
+                    <span class="font-bold text-primary">8</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Godsword shard 3</h2>
             <p class="text-secondary italic mb-4">“A part of the Godsword blade.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Godsword shard 3 was trading on the Grand Exchange at 151,663 GP (high) and 149,010 GP (low), with 26 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,801 GP after paying for the nature rune.</p>
+            <p class="mb-4">Godsword shard 3 is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 17 October 2013 and weighs 2.5 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Godsword shard 3 was trading on the Grand Exchange at 150,000 GP (high) and 149,010 GP (low), with 8 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,196,040 GP), Godsword shard 3 ranks #1,460 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,133 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">17 October 2013</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.5 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11822</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Godsword shard 3 price history</h3>
+            <p class="mb-4">Over the last 30 days Godsword shard 3 held steady (+1.8%), from about 149,554 GP to 152,258 GP, trading between 146,943 GP and 205,652 GP with a 30-day average of 153,220 GP. In the past week it fell slightly (-2.2%). On an average day about 133 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Godsword shard 3</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">150,073</td>
+                        <td class="col-high">154,442</td>
+                        <td class="col-volume">123</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">154,879</td>
+                        <td class="col-high">161,314</td>
+                        <td class="col-volume">136</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">154,711</td>
+                        <td class="col-high">161,677</td>
+                        <td class="col-volume">160</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">154,034</td>
+                        <td class="col-high">157,300</td>
+                        <td class="col-volume">159</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">153,298</td>
+                        <td class="col-high">156,921</td>
+                        <td class="col-volume">151</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">150,251</td>
+                        <td class="col-high">149,692</td>
+                        <td class="col-volume">219</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">150,034</td>
+                        <td class="col-high">161,458</td>
+                        <td class="col-volume">114</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Godsword shard 3 comes in 3 versions that trade separately on the GE. 1 of the others is cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Godsword shard 3 and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/godsword-shard-1" class="text-accent hover:underline">Godsword shard 1</a></th>
+                        <td class="col-low">148,550</td>
+                        <td class="col-high">150,023</td>
+                        
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/godsword-shard-2" class="text-accent hover:underline">Godsword shard 2</a></th>
+                        <td class="col-low">149,010</td>
+                        <td class="col-high">149,505</td>
+                        
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Godsword shard 3</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">149,010</td>
+                        <td class="col-high">150,000</td>
+                        
+                        <td class="col-volume">8</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Godsword shard 3 worth in OSRS?</h4>
+                    <p class="text-secondary">Godsword shard 3 last traded at 150,000 GP (instant buy) and 149,010 GP (instant sell). Its average over the last 30 days was 153,220 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Godsword shard 3?</h4>
+                    <p class="text-secondary">You can buy 11,000 Godsword shard 3 every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,639,110,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Godsword shard 3 worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 150,000 GP, but buying one costs 150,000 GP plus 145 GP for a nature rune, a loss of 145 GP. It becomes worth alching below 149,855 GP.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/general-graardor" class="text-accent hover:underline">General Graardor</a>, <a href="/bosses/commander-zilyana" class="text-accent hover:underline">Commander Zilyana</a>, <a href="/bosses/kree-arra" class="text-accent hover:underline">Kree&#39;arra</a>, <a href="/bosses/kril-tsutsaroth" class="text-accent hover:underline">K&#39;ril Tsutsaroth</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/godsword-shard-2" class="text-accent hover:underline">Godsword shard 2</a></li>
@@ -876,6 +1043,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

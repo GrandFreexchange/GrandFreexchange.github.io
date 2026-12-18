@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Gardening trowel","item":"https://osrs.lol/items/gardening-trowel"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Gardening Trowel OSRS Price & Trends","url":"https://osrs.lol/items/gardening-trowel","description":"Gardening trowel OSRS GE price: live high and low prices, margin after tax, buy limit (40) and high alch value. Not suitable for archaeological digs.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5325.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Gardening trowel worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Gardening trowel last traded at 300 GP (instant buy) and 280 GP (instant sell). Its average over the last 30 days was 205 GP."}},{"@type":"Question","name":"What is the GE buy limit for Gardening trowel?","acceptedAnswer":{"@type":"Answer","text":"You can buy 40 Gardening trowel every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,200 GP."}},{"@type":"Question","name":"Is Gardening trowel worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 7 GP, but buying one costs 300 GP plus 145 GP for a nature rune, a loss of 438 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Gardening trowel</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="247" data-target="sell">247 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="149" data-target="buy">149 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="300" data-target="sell">300 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="280" data-target="buy">280 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">98 GP (65.77%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">98 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">20 GP (7.14%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">20 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">140</span>
+                    <span class="font-bold text-primary">127</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Gardening trowel</h2>
             <p class="text-secondary italic mb-4">“Not suitable for archaeological digs.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Gardening trowel was trading on the Grand Exchange at 247 GP (high) and 149 GP (low), with 140 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 98 GP per item, or 3,920 GP for a full buy limit of 40. Buying one at the high price and casting High Level Alchemy on it lost 378 GP after paying for the nature rune.</p>
+            <p class="mb-4">Gardening trowel is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.056 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Gardening trowel was trading on the Grand Exchange at 300 GP (high) and 280 GP (low), with 127 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 20 GP per item, or 800 GP for a full buy limit of 40. Buying one at the high price and casting High Level Alchemy on it lost 438 GP after paying for the nature rune. By GP traded in the last 24 hours (about 36,830 GP), Gardening trowel ranks #2,606 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.056 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5325</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Gardening trowel price history</h3>
+            <p class="mb-4">Over the last 30 days Gardening trowel rose sharply (+33%), from about 209 GP to 278 GP, trading between 51 GP and 488 GP with a 30-day average of 205 GP. In the past week it rose sharply (+135%). On an average day about 1,396 are traded on the GE. The price has swung by 90% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Gardening trowel</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">273</td>
+                        <td class="col-high">283</td>
+                        <td class="col-volume">1,354</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">220</td>
+                        <td class="col-high">247</td>
+                        <td class="col-volume">1,567</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">199</td>
+                        <td class="col-high">254</td>
+                        <td class="col-volume">1,540</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">53</td>
+                        <td class="col-high">229</td>
+                        <td class="col-volume">1,254</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">51</td>
+                        <td class="col-high">233</td>
+                        <td class="col-volume">1,797</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">66</td>
+                        <td class="col-high">237</td>
+                        <td class="col-volume">1,695</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">60</td>
+                        <td class="col-high">177</td>
+                        <td class="col-volume">2,022</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Gardening trowel worth in OSRS?</h4>
+                    <p class="text-secondary">Gardening trowel last traded at 300 GP (instant buy) and 280 GP (instant sell). Its average over the last 30 days was 205 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Gardening trowel?</h4>
+                    <p class="text-secondary">You can buy 40 Gardening trowel every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,200 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Gardening trowel worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 7 GP, but buying one costs 300 GP plus 145 GP for a nature rune, a loss of 438 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/gardening-boots" class="text-accent hover:underline">Gardening boots</a></li>
@@ -867,6 +994,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

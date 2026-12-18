@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Smouldering stone","item":"https://osrs.lol/items/smouldering-stone"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Smouldering Stone OSRS Price & Trends","url":"https://osrs.lol/items/smouldering-stone","description":"Smouldering stone OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value. A smouldering stone from the depths of Hell.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/13233.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Smouldering stone worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Smouldering stone last traded at 3,777,887 GP (instant buy) and 3,686,739 GP (instant sell). Its average over the last 30 days was 2,988,221 GP."}},{"@type":"Question","name":"What is the GE buy limit for Smouldering stone?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Smouldering stone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 18,433,695 GP."}},{"@type":"Question","name":"Is Smouldering stone worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 27,000 GP, but buying one costs 3,777,887 GP plus 145 GP for a nature rune, a loss of 3,751,032 GP. It becomes worth alching below 26,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Smouldering stone</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3790370" data-target="sell">3,790,370 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3705459" data-target="buy">3,705,459 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="3777887" data-target="sell">3,777,887 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="3686739" data-target="buy">3,686,739 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">9,104 GP (0.25%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9,104 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">15,591 GP (0.42%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">15,591 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">18</span>
+                    <span class="font-bold text-primary">12</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Smouldering stone</h2>
             <p class="text-secondary italic mb-4">“A smouldering stone from the depths of Hell.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Smouldering stone was trading on the Grand Exchange at 3,790,370 GP (high) and 3,705,459 GP (low), with 18 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9,104 GP per item, or 45,520 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 3,763,508 GP after paying for the nature rune.</p>
+            <p class="mb-4">Smouldering stone is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 August 2015 and weighs 0.05 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Smouldering stone was trading on the Grand Exchange at 3,777,887 GP (high) and 3,686,739 GP (low), with 12 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 15,591 GP per item, or 77,955 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 3,751,032 GP after paying for the nature rune. By GP traded in the last 24 hours (about 44,787,756 GP), Smouldering stone ranks #486 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 August 2015</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.05 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">13233</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Smouldering stone price history</h3>
+            <p class="mb-4">Over the last 30 days Smouldering stone rose sharply (+43%), from about 2,630,352 GP to 3,762,432 GP, trading between 2,567,994 GP and 3,840,068 GP with a 30-day average of 2,988,221 GP. In the past week it rose (+16%). On an average day about 185 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Smouldering stone</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">3,684,795</td>
+                        <td class="col-high">3,840,068</td>
+                        <td class="col-volume">185</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">3,707,682</td>
+                        <td class="col-high">3,832,186</td>
+                        <td class="col-volume">201</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">3,554,930</td>
+                        <td class="col-high">3,672,794</td>
+                        <td class="col-volume">189</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">3,398,753</td>
+                        <td class="col-high">3,503,437</td>
+                        <td class="col-volume">233</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">3,444,778</td>
+                        <td class="col-high">3,562,970</td>
+                        <td class="col-volume">199</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,555,144</td>
+                        <td class="col-high">3,761,186</td>
+                        <td class="col-volume">225</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,186,956</td>
+                        <td class="col-high">3,302,365</td>
+                        <td class="col-volume">146</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Smouldering stone worth in OSRS?</h4>
+                    <p class="text-secondary">Smouldering stone last traded at 3,777,887 GP (instant buy) and 3,686,739 GP (instant sell). Its average over the last 30 days was 2,988,221 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Smouldering stone?</h4>
+                    <p class="text-secondary">You can buy 5 Smouldering stone every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 18,433,695 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Smouldering stone worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 27,000 GP, but buying one costs 3,777,887 GP plus 145 GP for a nature rune, a loss of 3,751,032 GP. It becomes worth alching below 26,855 GP.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/cerberus" class="text-accent hover:underline">Cerberus</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ring-of-stone" class="text-accent hover:underline">Ring of stone</a></li>
@@ -870,6 +998,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

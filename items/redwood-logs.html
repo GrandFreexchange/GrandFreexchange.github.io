@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Redwood logs","item":"https://osrs.lol/items/redwood-logs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Redwood Logs OSRS Price & Trends","url":"https://osrs.lol/items/redwood-logs","description":"Redwood logs OSRS GE price: live high and low prices, margin after tax, buy limit (12,000) and high alch value. Logs cut from a redwood tree.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19669.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Redwood logs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Redwood logs last traded at 797 GP (instant buy) and 770 GP (instant sell). Its average over the last 30 days was 734 GP."}},{"@type":"Question","name":"What is the GE buy limit for Redwood logs?","acceptedAnswer":{"@type":"Answer","text":"You can buy 12,000 Redwood logs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,240,000 GP."}},{"@type":"Question","name":"Is Redwood logs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 270 GP, but buying one costs 797 GP plus 145 GP for a nature rune, a loss of 672 GP. It becomes worth alching below 125 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Redwood logs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="777" data-target="sell">777 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="753" data-target="buy">753 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="797" data-target="sell">797 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="770" data-target="buy">770 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">9 GP (1.20%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">12 GP (1.56%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">12 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">185,269</span>
+                    <span class="font-bold text-primary">130,860</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Redwood logs</h2>
             <p class="text-secondary italic mb-4">“Logs cut from a redwood tree.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Redwood logs was trading on the Grand Exchange at 777 GP (high) and 753 GP (low), with 185,269 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9 GP per item, or 108,000 GP for a full buy limit of 12,000. Buying one at the high price and casting High Level Alchemy on it lost 645 GP after paying for the nature rune.</p>
+            <p class="mb-4">Redwood logs is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 2 June 2016 and weighs 2 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Redwood logs was trading on the Grand Exchange at 797 GP (high) and 770 GP (low), with 130,860 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 12 GP per item, or 144,000 GP for a full buy limit of 12,000. Buying one at the high price and casting High Level Alchemy on it lost 672 GP after paying for the nature rune. By GP traded in the last 24 hours (about 102,528,810 GP), Redwood logs ranks #331 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">2 June 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19669</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Redwood logs price history</h3>
+            <p class="mb-4">Over the last 30 days Redwood logs rose slightly (+7.6%), from about 721 GP to 776 GP, trading between 675 GP and 790 GP with a 30-day average of 734 GP. In the past week it rose slightly (+3.5%). On an average day about 1,738,152 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Redwood logs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">769</td>
+                        <td class="col-high">783</td>
+                        <td class="col-volume">1,879,048</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">774</td>
+                        <td class="col-high">790</td>
+                        <td class="col-volume">1,579,168</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">769</td>
+                        <td class="col-high">783</td>
+                        <td class="col-volume">1,625,485</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">767</td>
+                        <td class="col-high">783</td>
+                        <td class="col-volume">1,944,316</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">753</td>
+                        <td class="col-high">769</td>
+                        <td class="col-volume">2,209,557</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">731</td>
+                        <td class="col-high">751</td>
+                        <td class="col-volume">1,871,455</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">745</td>
+                        <td class="col-high">754</td>
+                        <td class="col-volume">1,975,676</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Redwood logs worth in OSRS?</h4>
+                    <p class="text-secondary">Redwood logs last traded at 797 GP (instant buy) and 770 GP (instant sell). Its average over the last 30 days was 734 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Redwood logs?</h4>
+                    <p class="text-secondary">You can buy 12,000 Redwood logs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 9,240,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Redwood logs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 270 GP, but buying one costs 797 GP plus 145 GP for a nature rune, a loss of 672 GP. It becomes worth alching below 125 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/redwood-hiking-staff" class="text-accent hover:underline">Redwood hiking staff</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

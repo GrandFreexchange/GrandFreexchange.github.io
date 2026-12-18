@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rosewood plank","item":"https://osrs.lol/items/rosewood-plank"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rosewood Plank OSRS Price & Trends","url":"https://osrs.lol/items/rosewood-plank","description":"Rosewood plank OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. A plank of exotic rosewood.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31438.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rosewood plank worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rosewood plank last traded at 4,900 GP (instant buy) and 4,912 GP (instant sell). Its average over the last 30 days was 4,773 GP."}},{"@type":"Question","name":"Is Rosewood plank worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 900 GP, but buying one costs 4,900 GP plus 145 GP for a nature rune, a loss of 4,145 GP. It becomes worth alching below 755 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Rosewood plank</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5069" data-target="sell">5,069 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5055" data-target="buy">5,055 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="4900" data-target="sell">4,900 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="4912" data-target="buy">4,912 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-87 GP (-1.72%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-87 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-110 GP (-2.24%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-110 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4,336</span>
+                    <span class="font-bold text-primary">11,408</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rosewood plank</h2>
             <p class="text-secondary italic mb-4">“A plank of exotic rosewood.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rosewood plank was trading on the Grand Exchange at 5,069 GP (high) and 5,055 GP (low), with 4,336 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 4,307 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rosewood plank is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Rosewood plank was trading on the Grand Exchange at 4,900 GP (high) and 4,912 GP (low), with 11,408 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 4,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 55,967,648 GP), Rosewood plank ranks #442 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">31438</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rosewood plank price history</h3>
+            <p class="mb-4">Over the last 30 days Rosewood plank rose sharply (+40%), from about 4,316 GP to 6,029 GP, trading between 4,204 GP and 6,119 GP with a 30-day average of 4,773 GP. In the past week it rose sharply (+27%). On an average day about 53,451 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rosewood plank</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">5,938</td>
+                        <td class="col-high">6,119</td>
+                        <td class="col-volume">86,408</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">5,537</td>
+                        <td class="col-high">5,498</td>
+                        <td class="col-volume">44,961</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">5,041</td>
+                        <td class="col-high">5,185</td>
+                        <td class="col-volume">45,348</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,884</td>
+                        <td class="col-high">4,962</td>
+                        <td class="col-volume">16,921</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">4,630</td>
+                        <td class="col-high">4,907</td>
+                        <td class="col-volume">87,105</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">4,626</td>
+                        <td class="col-high">4,779</td>
+                        <td class="col-volume">21,978</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">4,687</td>
+                        <td class="col-high">4,785</td>
+                        <td class="col-volume">14,997</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rosewood plank worth in OSRS?</h4>
+                    <p class="text-secondary">Rosewood plank last traded at 4,900 GP (instant buy) and 4,912 GP (instant sell). Its average over the last 30 days was 4,773 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rosewood plank worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 900 GP, but buying one costs 4,900 GP plus 145 GP for a nature rune, a loss of 4,145 GP. It becomes worth alching below 755 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rosewood-logs" class="text-accent hover:underline">Rosewood logs</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Swordfish","item":"https://osrs.lol/items/swordfish"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Swordfish OSRS Price & Trends","url":"https://osrs.lol/items/swordfish","description":"Swordfish OSRS GE price: live high and low prices, margin after tax, buy limit (6,000) and high alch value. I'd better be careful eating this!","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/373.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Swordfish worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Swordfish last traded at 204 GP (instant buy) and 197 GP (instant sell). Its average over the last 30 days was 183 GP."}},{"@type":"Question","name":"What is the GE buy limit for Swordfish?","acceptedAnswer":{"@type":"Answer","text":"You can buy 6,000 Swordfish every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,182,000 GP."}},{"@type":"Question","name":"Is Swordfish worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 48 GP, but buying one costs 204 GP plus 145 GP for a nature rune, a loss of 301 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Swordfish</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="207" data-target="sell">207 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="195" data-target="buy">195 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="204" data-target="sell">204 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="197" data-target="buy">197 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">8 GP (4.10%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">8 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">3 GP (1.52%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">111,772</span>
+                    <span class="font-bold text-primary">88,686</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Swordfish</h2>
             <p class="text-secondary italic mb-4">“I&#39;d better be careful eating this!”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Swordfish was trading on the Grand Exchange at 207 GP (high) and 195 GP (low), with 111,772 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 8 GP per item, or 48,000 GP for a full buy limit of 6,000. Buying one at the high price and casting High Level Alchemy on it lost 297 GP after paying for the nature rune.</p>
+            <p class="mb-4">Swordfish is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 11 June 2001 and weighs 0.45 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Swordfish was trading on the Grand Exchange at 204 GP (high) and 197 GP (low), with 88,686 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3 GP per item, or 18,000 GP for a full buy limit of 6,000. Buying one at the high price and casting High Level Alchemy on it lost 301 GP after paying for the nature rune. By GP traded in the last 24 hours (about 17,781,543 GP), Swordfish ranks #688 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 June 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.45 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">373</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Swordfish price history</h3>
+            <p class="mb-4">Over the last 30 days Swordfish rose slightly (+6.1%), from about 187 GP to 199 GP, trading between 158 GP and 202 GP with a 30-day average of 183 GP. In the past week it rose slightly (+5.3%). On an average day about 909,137 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Swordfish</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">195</td>
+                        <td class="col-high">202</td>
+                        <td class="col-volume">795,447</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">194</td>
+                        <td class="col-high">201</td>
+                        <td class="col-volume">710,712</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">189</td>
+                        <td class="col-high">196</td>
+                        <td class="col-volume">979,323</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">187</td>
+                        <td class="col-high">194</td>
+                        <td class="col-volume">742,681</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">188</td>
+                        <td class="col-high">193</td>
+                        <td class="col-volume">920,244</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">189</td>
+                        <td class="col-high">196</td>
+                        <td class="col-volume">897,364</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">186</td>
+                        <td class="col-high">191</td>
+                        <td class="col-volume">811,252</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Swordfish worth in OSRS?</h4>
+                    <p class="text-secondary">Swordfish last traded at 204 GP (instant buy) and 197 GP (instant sell). Its average over the last 30 days was 183 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Swordfish?</h4>
+                    <p class="text-secondary">You can buy 6,000 Swordfish every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,182,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Swordfish worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 48 GP, but buying one costs 204 GP plus 145 GP for a nature rune, a loss of 301 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/swift-blade" rel="prev" class="text-accent hover:underline">← Swift blade</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +990,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

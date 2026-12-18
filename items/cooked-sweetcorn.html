@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Cooked sweetcorn","item":"https://osrs.lol/items/cooked-sweetcorn"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Cooked Sweetcorn OSRS Price & Trends","url":"https://osrs.lol/items/cooked-sweetcorn","description":"Cooked sweetcorn OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. Delicious cooked sweetcorn.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5988.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Cooked sweetcorn worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Cooked sweetcorn last traded at 46 GP (instant buy) and 46 GP (instant sell). Its average over the last 30 days was 44 GP."}},{"@type":"Question","name":"What is the GE buy limit for Cooked sweetcorn?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Cooked sweetcorn every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 506,000 GP."}},{"@type":"Question","name":"Is Cooked sweetcorn worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 5 GP, but buying one costs 46 GP plus 145 GP for a nature rune, a loss of 186 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">N/A</span>
+                    <span class="font-bold text-primary">500</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Cooked sweetcorn</h2>
             <p class="text-secondary italic mb-4">“Delicious cooked sweetcorn.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Cooked sweetcorn was trading on the Grand Exchange at 46 GP (high) and 46 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 179 GP after paying for the nature rune.</p>
+            <p class="mb-4">Cooked sweetcorn is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 11 July 2005 and weighs 0.028 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Cooked sweetcorn was trading on the Grand Exchange at 46 GP (high) and 46 GP (low), with 500 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 186 GP after paying for the nature rune. By GP traded in the last 24 hours (about 23,000 GP), Cooked sweetcorn ranks #2,750 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 July 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.028 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5988</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Cooked sweetcorn price history</h3>
+            <p class="mb-4">Over the last 30 days Cooked sweetcorn rose sharply (+68%), from about 39 GP to 66 GP, trading between 3 GP and 90 GP with a 30-day average of 44 GP. In the past week it rose sharply (+35%). On an average day about 10,982 are traded on the GE. The price has swung by 97% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Cooked sweetcorn</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">51</td>
+                        <td class="col-high">80</td>
+                        <td class="col-volume">3,199</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">66</td>
+                        <td class="col-high">80</td>
+                        <td class="col-volume">2,099</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">65</td>
+                        <td class="col-high">80</td>
+                        <td class="col-volume">2,834</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">66</td>
+                        <td class="col-high">90</td>
+                        <td class="col-volume">1,856</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">67</td>
+                        <td class="col-high">68</td>
+                        <td class="col-volume">5,344</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">58</td>
+                        <td class="col-high">45</td>
+                        <td class="col-volume">9,967</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">45</td>
+                        <td class="col-high">52</td>
+                        <td class="col-volume">1,979</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Cooked sweetcorn worth in OSRS?</h4>
+                    <p class="text-secondary">Cooked sweetcorn last traded at 46 GP (instant buy) and 46 GP (instant sell). Its average over the last 30 days was 44 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Cooked sweetcorn?</h4>
+                    <p class="text-secondary">You can buy 11,000 Cooked sweetcorn every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 506,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Cooked sweetcorn worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 5 GP, but buying one costs 46 GP plus 145 GP for a nature rune, a loss of 186 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/cooked-sunlight-antelope" class="text-accent hover:underline">Cooked sunlight antelope</a></li>
@@ -874,6 +1001,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

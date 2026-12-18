@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Steel javelin tips","item":"https://osrs.lol/items/steel-javelin-tips"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Steel Javelin Tips OSRS Price & Trends","url":"https://osrs.lol/items/steel-javelin-tips","description":"Steel javelin tips OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. Needs a shaft.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19574.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Steel javelin tips worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Steel javelin tips last traded at 121 GP (instant buy) and 106 GP (instant sell). Its average over the last 30 days was 83 GP."}},{"@type":"Question","name":"What is the GE buy limit for Steel javelin tips?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Steel javelin tips every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,060,000 GP."}},{"@type":"Question","name":"Is Steel javelin tips worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 54 GP, but buying one costs 121 GP plus 145 GP for a nature rune, a loss of 212 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">10</span>
+                    <span class="font-bold text-primary">15</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Steel javelin tips</h2>
             <p class="text-secondary italic mb-4">“Needs a shaft.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Steel javelin tips was trading on the Grand Exchange at 121 GP (high) and 106 GP (low), with 10 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 13 GP per item, or 130,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 205 GP after paying for the nature rune.</p>
+            <p class="mb-4">Steel javelin tips is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 6 May 2016.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Steel javelin tips was trading on the Grand Exchange at 121 GP (high) and 106 GP (low), with 15 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 13 GP per item, or 130,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 212 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,703 GP), Steel javelin tips ranks #3,308 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19574</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Steel javelin tips price history</h3>
+            <p class="mb-4">Over the last 30 days Steel javelin tips rose sharply (+126%), from about 47 GP to 106 GP, trading between 3 GP and 248 GP with a 30-day average of 83 GP. In the past week it rose (+17%). On an average day about 4,327 are traded on the GE. The price has swung by 99% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Steel javelin tips</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">106</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">215</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">48</td>
+                        <td class="col-high">118</td>
+                        <td class="col-volume">3,921</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">148</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1,730</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">145</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2,430</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">97</td>
+                        <td class="col-high">81</td>
+                        <td class="col-volume">4,800</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">97</td>
+                        <td class="col-high">98</td>
+                        <td class="col-volume">2,950</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">91</td>
+                        <td class="col-high">90</td>
+                        <td class="col-volume">2,800</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Steel javelin tips worth in OSRS?</h4>
+                    <p class="text-secondary">Steel javelin tips last traded at 121 GP (instant buy) and 106 GP (instant sell). Its average over the last 30 days was 83 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Steel javelin tips?</h4>
+                    <p class="text-secondary">You can buy 10,000 Steel javelin tips every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,060,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Steel javelin tips worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 54 GP, but buying one costs 121 GP plus 145 GP for a nature rune, a loss of 212 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/steel-javelin" class="text-accent hover:underline">Steel javelin</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

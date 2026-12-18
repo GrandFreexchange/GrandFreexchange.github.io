@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Elysian sigil","item":"https://osrs.lol/items/elysian-sigil"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Elysian Sigil OSRS Price & Trends","url":"https://osrs.lol/items/elysian-sigil","description":"Elysian sigil OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value. A sigil in the shape of an elysian symbol.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12819.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Elysian sigil worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Elysian sigil last traded at 390,000,000 GP (instant buy) and 375,564,455 GP (instant sell). Its average over the last 25 days was 365,989,470 GP."}},{"@type":"Question","name":"What is the GE buy limit for Elysian sigil?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Elysian sigil every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,877,822,275 GP."}},{"@type":"Question","name":"Is Elysian sigil worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 450,000 GP, but buying one costs 390,000,000 GP plus 145 GP for a nature rune, a loss of 389,550,145 GP. It becomes worth alching below 449,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Elysian sigil</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="378888888" data-target="sell">378,888,888 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="370000000" data-target="buy">370,000,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="390000000" data-target="sell">390,000,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="375564455" data-target="buy">375,564,455 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3,888,888 GP (1.05%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,888,888 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">9,435,545 GP (2.51%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9,435,545 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Elysian sigil</h2>
             <p class="text-secondary italic mb-4">“A sigil in the shape of an elysian symbol.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Elysian sigil was trading on the Grand Exchange at 378,888,888 GP (high) and 370,000,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,888,888 GP per item, or 19,444,440 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 378,439,026 GP after paying for the nature rune.</p>
+            <p class="mb-4">Elysian sigil is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 16 October 2014 and weighs 3 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Elysian sigil was trading on the Grand Exchange at 390,000,000 GP (high) and 375,564,455 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9,435,545 GP per item, or 47,177,725 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 389,550,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 382,782,228 GP), Elysian sigil ranks #159 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">16 October 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12819</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Elysian sigil price history</h3>
+            <p class="mb-4">Over the last 25 days Elysian sigil rose (+11%), from about 340,878,434 GP to 380,000,000 GP, trading between 334,828,367 GP and 400,000,000 GP with a 30-day average of 365,989,470 GP. In the past week it rose slightly (+2.7%). On an average day about 2 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Elysian sigil</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">380,000,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">370,570,782</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">366,228,228</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">372,111,000</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">370,111,111</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">363,345,345</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">378,000,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Elysian sigil worth in OSRS?</h4>
+                    <p class="text-secondary">Elysian sigil last traded at 390,000,000 GP (instant buy) and 375,564,455 GP (instant sell). Its average over the last 25 days was 365,989,470 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Elysian sigil?</h4>
+                    <p class="text-secondary">You can buy 5 Elysian sigil every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,877,822,275 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Elysian sigil worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 450,000 GP, but buying one costs 390,000,000 GP plus 145 GP for a nature rune, a loss of 389,550,145 GP. It becomes worth alching below 449,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/elysian-spirit-shield" class="text-accent hover:underline">Elysian spirit shield</a></li>
@@ -869,6 +996,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Yellow dye","item":"https://osrs.lol/items/yellow-dye"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Yellow Dye OSRS Price & Trends","url":"https://osrs.lol/items/yellow-dye","description":"Yellow dye OSRS GE price: live high and low prices, margin after tax, buy limit (150) and high alch value. A little bottle of yellow dye.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1765.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Yellow dye worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Yellow dye last traded at 297 GP (instant buy) and 8 GP (instant sell). Its average over the last 30 days was 219 GP."}},{"@type":"Question","name":"What is the GE buy limit for Yellow dye?","acceptedAnswer":{"@type":"Answer","text":"You can buy 150 Yellow dye every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,200 GP."}},{"@type":"Question","name":"Is Yellow dye worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 297 GP plus 145 GP for a nature rune, a loss of 439 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Yellow dye</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="286" data-target="sell">286 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="203" data-target="buy">203 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="297" data-target="sell">297 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="8" data-target="buy">8 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">78 GP (38.42%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">78 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">284 GP (3550.00%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">284 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">561</span>
+                    <span class="font-bold text-primary">462</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Yellow dye</h2>
             <p class="text-secondary italic mb-4">“A little bottle of yellow dye.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Yellow dye was trading on the Grand Exchange at 286 GP (high) and 203 GP (low), with 561 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 78 GP per item, or 11,700 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 421 GP after paying for the nature rune.</p>
+            <p class="mb-4">Yellow dye is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 28 February 2001 and weighs 0.02 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Yellow dye was trading on the Grand Exchange at 297 GP (high) and 8 GP (low), with 462 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 284 GP per item, or 42,600 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 439 GP after paying for the nature rune. By GP traded in the last 24 hours (about 70,455 GP), Yellow dye ranks #2,375 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">28 February 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.02 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1765</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Yellow dye price history</h3>
+            <p class="mb-4">Over the last 30 days Yellow dye fell sharply (-30%), from about 330 GP to 232 GP, trading between 64 GP and 361 GP with a 30-day average of 219 GP. In the past week it rose (+23%). On an average day about 3,417 are traded on the GE. The price has swung by 82% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Yellow dye</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">224</td>
+                        <td class="col-high">239</td>
+                        <td class="col-volume">4,996</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">85</td>
+                        <td class="col-high">191</td>
+                        <td class="col-volume">5,212</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">64</td>
+                        <td class="col-high">150</td>
+                        <td class="col-volume">3,657</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">139</td>
+                        <td class="col-high">209</td>
+                        <td class="col-volume">3,990</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">178</td>
+                        <td class="col-high">244</td>
+                        <td class="col-volume">4,979</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">249</td>
+                        <td class="col-high">312</td>
+                        <td class="col-volume">3,409</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">169</td>
+                        <td class="col-high">208</td>
+                        <td class="col-volume">4,546</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Yellow dye worth in OSRS?</h4>
+                    <p class="text-secondary">Yellow dye last traded at 297 GP (instant buy) and 8 GP (instant sell). Its average over the last 30 days was 219 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Yellow dye?</h4>
+                    <p class="text-secondary">You can buy 150 Yellow dye every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,200 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Yellow dye worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3 GP, but buying one costs 297 GP plus 145 GP for a nature rune, a loss of 439 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/yellow-dark-bow-paint" class="text-accent hover:underline">Yellow dark bow paint</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

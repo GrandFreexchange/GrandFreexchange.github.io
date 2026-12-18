@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Black platebody (t)","item":"https://osrs.lol/items/black-platebody-t"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Black Platebody (t) OSRS Price & Trends","url":"https://osrs.lol/items/black-platebody-t","description":"Black platebody (t) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Black platebody with trim.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2583.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Black platebody (t) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Black platebody (t) last traded at 5,984 GP (instant buy) and 5,991 GP (instant sell). Its average over the last 30 days was 11,095 GP."}},{"@type":"Question","name":"What is the GE buy limit for Black platebody (t)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Black platebody (t) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 47,928 GP."}},{"@type":"Question","name":"Is Black platebody (t) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 2,304 GP, but buying one costs 5,984 GP plus 145 GP for a nature rune, a loss of 3,825 GP. It becomes worth alching below 2,159 GP."}},{"@type":"Question","name":"What do you need to wear Black platebody (t)?","acceptedAnswer":{"@type":"Answer","text":"Black platebody (t) needs 10 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="5984" data-target="sell">5,984 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="6000" data-target="buy">6,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5991" data-target="buy">5,991 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-135 GP (-2.25%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-135 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-126 GP (-2.10%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-126 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Black platebody (t)</h2>
             <p class="text-secondary italic mb-4">“Black platebody with trim.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Black platebody (t) was trading on the Grand Exchange at 5,984 GP (high) and 6,000 GP (low), with 4 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 3,818 GP after paying for the nature rune.</p>
+            <p class="mb-4">Black platebody (t) is a free-to-play body-slot item that needs 10 Defence to equip. It was added to the game on 5 May 2004 and weighs 9.979 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Black platebody (t) was trading on the Grand Exchange at 5,984 GP (high) and 5,991 GP (low), with 2 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 3,825 GP after paying for the nature rune. By GP traded in the last 24 hours (about 11,975 GP), Black platebody (t) ranks #2,946 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,204 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 May 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">9.979 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2583</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Black platebody (t) price history</h3>
+            <p class="mb-4">Over the last 30 days Black platebody (t) fell sharply (-38%), from about 14,215 GP to 8,825 GP, trading between 3,202 GP and 139,744 GP with a 30-day average of 11,095 GP. In the past week it rose (+24%). On an average day about 36 are traded on the GE. The price has swung by 98% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Black platebody (t)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">9,832</td>
+                        <td class="col-high">7,818</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">5,168</td>
+                        <td class="col-high">10,503</td>
+                        <td class="col-volume">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,293</td>
+                        <td class="col-high">6,364</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">3,202</td>
+                        <td class="col-high">5,828</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">3,202</td>
+                        <td class="col-high">7,823</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">3,971</td>
+                        <td class="col-high">7,845</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">3,202</td>
+                        <td class="col-high">11,056</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-30</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-15</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+41</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+40</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+30</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+40</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 10 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Black platebody (t) comes in 8 versions that trade separately on the GE. 6 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Black platebody (t) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platebody" class="text-accent hover:underline">Black platebody</a></th>
+                        <td class="col-low">2,049</td>
+                        <td class="col-high">2,167</td>
+                        
+                        <td class="col-volume">197</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platebody-g" class="text-accent hover:underline">Black platebody (g)</a></th>
+                        <td class="col-low">90,630</td>
+                        <td class="col-high">99,995</td>
+                        
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platebody-h1" class="text-accent hover:underline">Black platebody (h1)</a></th>
+                        <td class="col-low">1,366</td>
+                        <td class="col-high">2,281</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platebody-h2" class="text-accent hover:underline">Black platebody (h2)</a></th>
+                        <td class="col-low">1,130</td>
+                        <td class="col-high">1,664</td>
+                        
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platebody-h3" class="text-accent hover:underline">Black platebody (h3)</a></th>
+                        <td class="col-low">1,477</td>
+                        <td class="col-high">1,704</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platebody-h4" class="text-accent hover:underline">Black platebody (h4)</a></th>
+                        <td class="col-low">404</td>
+                        <td class="col-high">2,300</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-platebody-h5" class="text-accent hover:underline">Black platebody (h5)</a></th>
+                        <td class="col-low">404</td>
+                        <td class="col-high">3,500</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Black platebody (t)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">5,991</td>
+                        <td class="col-high">5,984</td>
+                        
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Black platebody (t) worth in OSRS?</h4>
+                    <p class="text-secondary">Black platebody (t) last traded at 5,984 GP (instant buy) and 5,991 GP (instant sell). Its average over the last 30 days was 11,095 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Black platebody (t)?</h4>
+                    <p class="text-secondary">You can buy 8 Black platebody (t) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 47,928 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Black platebody (t) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 2,304 GP, but buying one costs 5,984 GP plus 145 GP for a nature rune, a loss of 3,825 GP. It becomes worth alching below 2,159 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Black platebody (t)?</h4>
+                    <p class="text-secondary">Black platebody (t) needs 10 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/black-platebody-h5" class="text-accent hover:underline">Black platebody (h5)</a></li>
@@ -876,6 +1114,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

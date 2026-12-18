@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Golovanova fruit top","item":"https://osrs.lol/items/golovanova-fruit-top"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Golovanova Fruit Top OSRS Price & Trends","url":"https://osrs.lol/items/golovanova-fruit-top","description":"Golovanova fruit top OSRS GE price: live high and low prices, margin after tax, buy limit (100) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19653.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Golovanova fruit top worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Golovanova fruit top last traded at 962 GP (instant buy) and 615 GP (instant sell). Its average over the last 30 days was 734 GP."}},{"@type":"Question","name":"What is the GE buy limit for Golovanova fruit top?","acceptedAnswer":{"@type":"Answer","text":"You can buy 100 Golovanova fruit top every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 61,500 GP."}},{"@type":"Question","name":"Is Golovanova fruit top worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 962 GP plus 145 GP for a nature rune, a loss of 1,106 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="962" data-target="sell">962 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="799" data-target="buy">799 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="615" data-target="buy">615 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">144 GP (18.02%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">144 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">328 GP (53.33%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">328 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">379</span>
+                    <span class="font-bold text-primary">265</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Golovanova fruit top</h2>
             <p class="text-secondary italic mb-4">“The top of a Golovanova fruit - edible once cooked and full of Vitamin G.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Golovanova fruit top was trading on the Grand Exchange at 962 GP (high) and 799 GP (low), with 379 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 144 GP per item, or 14,400 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 1,099 GP after paying for the nature rune.</p>
+            <p class="mb-4">Golovanova fruit top is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 26 May 2016 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Golovanova fruit top was trading on the Grand Exchange at 962 GP (high) and 615 GP (low), with 265 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 328 GP per item, or 32,800 GP for a full buy limit of 100. Buying one at the high price and casting High Level Alchemy on it lost 1,106 GP after paying for the nature rune. By GP traded in the last 24 hours (about 208,953 GP), Golovanova fruit top ranks #1,987 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19653</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Golovanova fruit top price history</h3>
+            <p class="mb-4">Over the last 30 days Golovanova fruit top fell slightly (-7.0%), from about 910 GP to 846 GP, trading between 250 GP and 989 GP with a 30-day average of 734 GP. In the past week it held steady (+0.7%). On an average day about 2,093 are traded on the GE. The price has swung by 75% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Golovanova fruit top</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">781</td>
+                        <td class="col-high">911</td>
+                        <td class="col-volume">3,021</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">829</td>
+                        <td class="col-high">889</td>
+                        <td class="col-volume">2,182</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">894</td>
+                        <td class="col-high">989</td>
+                        <td class="col-volume">1,842</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">879</td>
+                        <td class="col-high">947</td>
+                        <td class="col-volume">1,796</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">811</td>
+                        <td class="col-high">768</td>
+                        <td class="col-volume">2,400</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">827</td>
+                        <td class="col-high">874</td>
+                        <td class="col-volume">2,274</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">794</td>
+                        <td class="col-high">887</td>
+                        <td class="col-volume">2,155</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Golovanova fruit top worth in OSRS?</h4>
+                    <p class="text-secondary">Golovanova fruit top last traded at 962 GP (instant buy) and 615 GP (instant sell). Its average over the last 30 days was 734 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Golovanova fruit top?</h4>
+                    <p class="text-secondary">You can buy 100 Golovanova fruit top every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 61,500 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Golovanova fruit top worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 962 GP plus 145 GP for a nature rune, a loss of 1,106 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/enchanted-top" class="text-accent hover:underline">Enchanted top</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

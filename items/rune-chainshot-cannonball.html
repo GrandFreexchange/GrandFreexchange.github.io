@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Rune chainshot cannonball","item":"https://osrs.lol/items/rune-chainshot-cannonball"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Rune Chainshot Cannonball OSRS Price & Trends","url":"https://osrs.lol/items/rune-chainshot-cannonball","description":"Rune chainshot cannonball OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. Ammo suited for a boat's cannon.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31928.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Rune chainshot cannonball worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Rune chainshot cannonball last traded at 1,499 GP (instant buy) and 977 GP (instant sell). Its average over the last 30 days was 1,331 GP."}},{"@type":"Question","name":"Is Rune chainshot cannonball worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 1,680 GP, so buying at 1,499 GP and paying 145 GP for a nature rune leaves 36 GP profit per cast."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Rune chainshot cannonball</h2>
             <p class="text-secondary italic mb-4">“Ammo suited for a boat&#39;s cannon.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Rune chainshot cannonball was trading on the Grand Exchange at 1,499 GP (high) and 977 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 493 GP per item. Buying one at the high price and casting High Level Alchemy on it made 43 GP after paying for the nature rune.</p>
+            <p class="mb-4">Rune chainshot cannonball is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Rune chainshot cannonball was trading on the Grand Exchange at 1,499 GP (high) and 977 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 493 GP per item. Buying one at the high price and casting High Level Alchemy on it made 36 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">31928</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Rune chainshot cannonball price history</h3>
+            <p class="mb-4">Over the last 30 days Rune chainshot cannonball rose sharply (+45%), from about 1,035 GP to 1,499 GP, trading between 151 GP and 2,605 GP with a 30-day average of 1,331 GP. In the past week it held steady (-1.0%). On an average day about 8,459 are traded on the GE. The price has swung by 94% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Rune chainshot cannonball</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,499</td>
+                        <td class="col-volume">30</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">977</td>
+                        <td class="col-high">1,699</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">977</td>
+                        <td class="col-high">1,823</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">977</td>
+                        <td class="col-high">1,823</td>
+                        <td class="col-volume">2,102</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">2,097</td>
+                        <td class="col-volume">101</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,034</td>
+                        <td class="col-high">1,818</td>
+                        <td class="col-volume">2,041</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,034</td>
+                        <td class="col-high">1,994</td>
+                        <td class="col-volume">186</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Rune chainshot cannonball worth in OSRS?</h4>
+                    <p class="text-secondary">Rune chainshot cannonball last traded at 1,499 GP (instant buy) and 977 GP (instant sell). Its average over the last 30 days was 1,331 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Rune chainshot cannonball worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 1,680 GP, so buying at 1,499 GP and paying 145 GP for a nature rune leaves 36 GP profit per cast.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/rune-chainbody" class="text-accent hover:underline">Rune chainbody</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

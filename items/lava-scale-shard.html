@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Lava scale shard","item":"https://osrs.lol/items/lava-scale-shard"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Lava Scale Shard OSRS Price & Trends","url":"https://osrs.lol/items/lava-scale-shard","description":"Lava scale shard OSRS GE price: live high and low prices, margin after tax, buy limit (11,000) and high alch value. Ground-up lava dragon scale.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11994.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Lava scale shard worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Lava scale shard last traded at 115 GP (instant buy) and 115 GP (instant sell). Its average over the last 30 days was 103 GP."}},{"@type":"Question","name":"What is the GE buy limit for Lava scale shard?","acceptedAnswer":{"@type":"Answer","text":"You can buy 11,000 Lava scale shard every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,265,000 GP."}},{"@type":"Question","name":"Is Lava scale shard worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 12 GP, but buying one costs 115 GP plus 145 GP for a nature rune, a loss of 248 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="115" data-target="sell">115 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="116" data-target="buy">116 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="115" data-target="buy">115 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-3 GP (-2.59%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-3 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-2 GP (-1.74%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-2 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">29,194</span>
+                    <span class="font-bold text-primary">32,128</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Lava scale shard</h2>
             <p class="text-secondary italic mb-4">“Ground-up lava dragon scale.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Lava scale shard was trading on the Grand Exchange at 115 GP (high) and 116 GP (low), with 29,194 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 241 GP after paying for the nature rune.</p>
+            <p class="mb-4">Lava scale shard is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 27 March 2014.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Lava scale shard was trading on the Grand Exchange at 115 GP (high) and 115 GP (low), with 32,128 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 248 GP after paying for the nature rune. By GP traded in the last 24 hours (about 3,694,720 GP), Lava scale shard ranks #1,094 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 March 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11994</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Lava scale shard price history</h3>
+            <p class="mb-4">Over the last 30 days Lava scale shard rose (+22%), from about 100 GP to 122 GP, trading between 60 GP and 135 GP with a 30-day average of 103 GP. In the past week it rose slightly (+3.8%). On an average day about 401,467 are traded on the GE. The price has swung by 56% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Lava scale shard</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">117</td>
+                        <td class="col-high">126</td>
+                        <td class="col-volume">291,371</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">111</td>
+                        <td class="col-high">115</td>
+                        <td class="col-volume">398,904</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">112</td>
+                        <td class="col-high">115</td>
+                        <td class="col-volume">474,903</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">118</td>
+                        <td class="col-high">123</td>
+                        <td class="col-volume">508,961</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">118</td>
+                        <td class="col-high">125</td>
+                        <td class="col-volume">574,601</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">101</td>
+                        <td class="col-high">112</td>
+                        <td class="col-volume">590,881</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">115</td>
+                        <td class="col-high">119</td>
+                        <td class="col-volume">333,075</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Lava scale shard worth in OSRS?</h4>
+                    <p class="text-secondary">Lava scale shard last traded at 115 GP (instant buy) and 115 GP (instant sell). Its average over the last 30 days was 103 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Lava scale shard?</h4>
+                    <p class="text-secondary">You can buy 11,000 Lava scale shard every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,265,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Lava scale shard worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 12 GP, but buying one costs 115 GP plus 145 GP for a nature rune, a loss of 248 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/lava-scale" class="text-accent hover:underline">Lava scale</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

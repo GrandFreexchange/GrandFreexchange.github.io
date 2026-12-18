@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Annihilation blueprints","item":"https://osrs.lol/items/annihilation-blueprints"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Annihilation Blueprints OSRS Price & Trends","url":"https://osrs.lol/items/annihilation-blueprints","description":"Annihilation blueprints OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33015.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Annihilation blueprints worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Annihilation blueprints last traded at 17,888,000 GP (instant buy) and 17,000,000 GP (instant sell). Its average over the last 30 days was 10,404,984 GP."}},{"@type":"Question","name":"What is the GE buy limit for Annihilation blueprints?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Annihilation blueprints every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 85,000,000 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="17888000" data-target="sell">17,888,000 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="15337469" data-target="buy">15,337,469 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="17000000" data-target="buy">17,000,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">2,192,771 GP (14.30%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,192,771 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">530,240 GP (3.12%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">530,240 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">N/A</span>
+                    <span class="font-bold text-primary">3</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Annihilation blueprints</h2>
             <p class="text-secondary italic mb-4">“Take this to an estate agent and ask them to redecorate your player-owned house for a Wilderness theme.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Annihilation blueprints was trading on the Grand Exchange at 17,888,000 GP (high) and 15,337,469 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2,192,771 GP per item, or 10,963,855 GP for a full buy limit of 5.</p>
+            <p class="mb-4">Annihilation blueprints is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Annihilation blueprints was trading on the Grand Exchange at 17,888,000 GP (high) and 17,000,000 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 530,240 GP per item, or 2,651,200 GP for a full buy limit of 5. By GP traded in the last 24 hours (about 52,332,000 GP), Annihilation blueprints ranks #452 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">33015</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Annihilation blueprints price history</h3>
+            <p class="mb-4">Over the last 30 days Annihilation blueprints rose sharply (+62%), from about 9,828,194 GP to 15,892,111 GP, trading between 8,563,882 GP and 15,892,111 GP with a 30-day average of 10,404,984 GP. In the past week it rose sharply (+53%). On an average day about 18 are traded on the GE. The price has swung by 46% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Annihilation blueprints</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">15,892,111</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">13,977,772</td>
+                        <td class="col-high">13,989,480</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">12,500,771</td>
+                        <td class="col-high">13,916,667</td>
+                        <td class="col-volume">24</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">12,233,271</td>
+                        <td class="col-high">13,807,282</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">11,192,428</td>
+                        <td class="col-high">11,660,004</td>
+                        <td class="col-volume">30</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">10,903,430</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">10,407,018</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Annihilation blueprints worth in OSRS?</h4>
+                    <p class="text-secondary">Annihilation blueprints last traded at 17,888,000 GP (instant buy) and 17,000,000 GP (instant sell). Its average over the last 30 days was 10,404,984 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Annihilation blueprints?</h4>
+                    <p class="text-secondary">You can buy 5 Annihilation blueprints every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 85,000,000 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/annihilation-teleport-scroll" class="text-accent hover:underline">Annihilation teleport scroll</a></li>
@@ -869,6 +984,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

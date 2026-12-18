@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bones to bananas (tablet)","item":"https://osrs.lol/items/bones-to-bananas-tablet"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bones To Bananas (tablet) OSRS Price & Trends","url":"https://osrs.lol/items/bones-to-bananas-tablet","description":"Bones to bananas (tablet) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. A tablet containing a magic spell.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/8014.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bones to bananas (tablet) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bones to bananas (tablet) last traded at 483 GP (instant buy) and 304 GP (instant sell). Its average over the last 30 days was 320 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bones to bananas (tablet)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Bones to bananas (tablet) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,040,000 GP."}},{"@type":"Question","name":"Is Bones to bananas (tablet) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 483 GP plus 145 GP for a nature rune, a loss of 627 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="483" data-target="sell">483 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="365" data-target="buy">365 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="304" data-target="buy">304 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">109 GP (29.86%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">109 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">170 GP (55.92%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">170 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">304</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bones to bananas (tablet)</h2>
             <p class="text-secondary italic mb-4">“A tablet containing a magic spell.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bones to bananas (tablet) was trading on the Grand Exchange at 483 GP (high) and 365 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 109 GP per item, or 1,090,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 620 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bones to bananas (tablet) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 31 May 2006.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bones to bananas (tablet) was trading on the Grand Exchange at 483 GP (high) and 304 GP (low), with 304 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 170 GP per item, or 1,700,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 627 GP after paying for the nature rune. By GP traded in the last 24 hours (about 119,624 GP), Bones to bananas (tablet) ranks #2,182 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">31 May 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">8014</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bones to bananas (tablet) price history</h3>
+            <p class="mb-4">Over the last 30 days Bones to bananas (tablet) rose (+19%), from about 339 GP to 403 GP, trading between 1 GP and 478 GP with a 30-day average of 320 GP. In the past week it rose slightly (+5.6%). On an average day about 11,455 are traded on the GE. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bones to bananas (tablet)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">335</td>
+                        <td class="col-high">471</td>
+                        <td class="col-volume">27,535</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">324</td>
+                        <td class="col-high">423</td>
+                        <td class="col-volume">11,621</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">283</td>
+                        <td class="col-high">478</td>
+                        <td class="col-volume">13,633</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">296</td>
+                        <td class="col-high">470</td>
+                        <td class="col-volume">9,781</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">312</td>
+                        <td class="col-high">451</td>
+                        <td class="col-volume">16,399</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">290</td>
+                        <td class="col-high">462</td>
+                        <td class="col-volume">10,320</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">292</td>
+                        <td class="col-high">471</td>
+                        <td class="col-volume">10,688</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bones to bananas (tablet) worth in OSRS?</h4>
+                    <p class="text-secondary">Bones to bananas (tablet) last traded at 483 GP (instant buy) and 304 GP (instant sell). Its average over the last 30 days was 320 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bones to bananas (tablet)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Bones to bananas (tablet) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,040,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bones to bananas (tablet) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 483 GP plus 145 GP for a nature rune, a loss of 627 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bones" class="text-accent hover:underline">Bones</a></li>
@@ -869,6 +996,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

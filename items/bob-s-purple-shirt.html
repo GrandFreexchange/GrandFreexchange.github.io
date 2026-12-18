@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bob's purple shirt","item":"https://osrs.lol/items/bob-s-purple-shirt"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bob's Purple Shirt OSRS Price & Trends","url":"https://osrs.lol/items/bob-s-purple-shirt","description":"Bob's purple shirt OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10324.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bob's purple shirt worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bob's purple shirt last traded at 9,132 GP (instant buy) and 8,561 GP (instant sell). Its average over the last 30 days was 10,521 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bob's purple shirt?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Bob's purple shirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 34,244 GP."}},{"@type":"Question","name":"Is Bob's purple shirt worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 9,132 GP plus 145 GP for a nature rune, a loss of 9,276 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="9132" data-target="sell">9,132 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="5134" data-target="buy">5,134 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="8561" data-target="buy">8,561 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3,816 GP (74.33%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,816 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">389 GP (4.54%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">389 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bob&#39;s purple shirt</h2>
             <p class="text-secondary italic mb-4">“&#39;Bob says: Keep your computer keylogger free and virus scanned.&#39;”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bob&#39;s purple shirt was trading on the Grand Exchange at 9,132 GP (high) and 5,134 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,816 GP per item, or 15,264 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 9,269 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bob&#39;s purple shirt is a members-only body-slot item with no level requirement to equip. It was added to the game on 5 December 2006 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bob&#39;s purple shirt was trading on the Grand Exchange at 9,132 GP (high) and 8,561 GP (low), with 2 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 389 GP per item, or 1,556 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 9,276 GP after paying for the nature rune. By GP traded in the last 24 hours (about 17,693 GP), Bob&#39;s purple shirt ranks #2,829 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10324</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bob&#39;s purple shirt price history</h3>
+            <p class="mb-4">Over the last 30 days Bob&#39;s purple shirt rose (+12%), from about 8,602 GP to 9,657 GP, trading between 5,854 GP and 18,868 GP with a 30-day average of 10,521 GP. In the past week it rose (+22%). On an average day about 28 are traded on the GE. The price has swung by 69% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bob&#39;s purple shirt</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">8,671</td>
+                        <td class="col-high">10,643</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">7,801</td>
+                        <td class="col-high">9,141</td>
+                        <td class="col-volume">26</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">8,301</td>
+                        <td class="col-high">11,706</td>
+                        <td class="col-volume">36</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">10,193</td>
+                        <td class="col-high">14,203</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">8,896</td>
+                        <td class="col-high">10,121</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">8,428</td>
+                        <td class="col-high">8,970</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">7,480</td>
+                        <td class="col-high">8,389</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Bob&#39;s purple shirt gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bob&#39;s purple shirt worth in OSRS?</h4>
+                    <p class="text-secondary">Bob&#39;s purple shirt last traded at 9,132 GP (instant buy) and 8,561 GP (instant sell). Its average over the last 30 days was 10,521 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bob&#39;s purple shirt?</h4>
+                    <p class="text-secondary">You can buy 4 Bob&#39;s purple shirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 34,244 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bob&#39;s purple shirt worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 9,132 GP plus 145 GP for a nature rune, a loss of 9,276 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bob-s-green-shirt" class="text-accent hover:underline">Bob&#39;s green shirt</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

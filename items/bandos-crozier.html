@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bandos crozier","item":"https://osrs.lol/items/bandos-crozier"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bandos Crozier OSRS Price & Trends","url":"https://osrs.lol/items/bandos-crozier","description":"Bandos crozier OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. A Bandos crozier.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12275.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bandos crozier worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bandos crozier last traded at 6,444 GP (instant buy) and 2,777 GP (instant sell). Its average over the last 30 days was 3,440 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bandos crozier?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Bandos crozier every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 22,216 GP."}},{"@type":"Question","name":"Is Bandos crozier worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 6,444 GP plus 145 GP for a nature rune, a loss of 3,589 GP. It becomes worth alching below 2,855 GP."}},{"@type":"Question","name":"What do you need to wear Bandos crozier?","acceptedAnswer":{"@type":"Answer","text":"Bandos crozier needs 60 Prayer to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">8</span>
+                    <span class="font-bold text-primary">7</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bandos crozier</h2>
             <p class="text-secondary italic mb-4">“A Bandos crozier.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bandos crozier was trading on the Grand Exchange at 6,444 GP (high) and 2,777 GP (low), with 8 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,539 GP per item, or 28,312 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 3,582 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bandos crozier is a members-only one-handed weapon (staff) that needs 60 Prayer to equip. It was added to the game on 12 June 2014 and weighs 2 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bandos crozier was trading on the Grand Exchange at 6,444 GP (high) and 2,777 GP (low), with 7 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,539 GP per item, or 28,312 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 3,589 GP after paying for the nature rune. By GP traded in the last 24 hours (about 32,274 GP), Bandos crozier ranks #2,648 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12275</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bandos crozier price history</h3>
+            <p class="mb-4">Over the last 30 days Bandos crozier rose (+13%), from about 3,701 GP to 4,189 GP, trading between 1,679 GP and 7,087 GP with a 30-day average of 3,440 GP. In the past week it fell slightly (-3.5%). On an average day about 47 are traded on the GE. The price has swung by 76% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bandos crozier</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">2,836</td>
+                        <td class="col-high">5,541</td>
+                        <td class="col-volume">61</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">3,018</td>
+                        <td class="col-high">3,850</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,841</td>
+                        <td class="col-high">5,035</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,761</td>
+                        <td class="col-high">5,129</td>
+                        <td class="col-volume">47</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,767</td>
+                        <td class="col-high">4,399</td>
+                        <td class="col-volume">54</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,767</td>
+                        <td class="col-high">5,105</td>
+                        <td class="col-volume">42</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,851</td>
+                        <td class="col-high">5,831</td>
+                        <td class="col-volume">44</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+7</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+25</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+32</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-profit">+6</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). Requirements: 60 Prayer.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bandos crozier worth in OSRS?</h4>
+                    <p class="text-secondary">Bandos crozier last traded at 6,444 GP (instant buy) and 2,777 GP (instant sell). Its average over the last 30 days was 3,440 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bandos crozier?</h4>
+                    <p class="text-secondary">You can buy 8 Bandos crozier every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 22,216 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bandos crozier worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 3,000 GP, but buying one costs 6,444 GP plus 145 GP for a nature rune, a loss of 3,589 GP. It becomes worth alching below 2,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Bandos crozier?</h4>
+                    <p class="text-secondary">Bandos crozier needs 60 Prayer to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bandos-coif" class="text-accent hover:underline">Bandos coif</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

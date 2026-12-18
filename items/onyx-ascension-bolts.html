@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Onyx ascension bolts","item":"https://osrs.lol/items/onyx-ascension-bolts"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Onyx Ascension Bolts OSRS Price & Trends","url":"https://osrs.lol/items/onyx-ascension-bolts","description":"Onyx ascension bolts OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/34702.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Onyx ascension bolts worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Onyx ascension bolts last traded at 8,928 GP (instant buy) and 8,900 GP (instant sell). Its average over the last 30 days was 8,875 GP."}},{"@type":"Question","name":"Is Onyx ascension bolts worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 8,430 GP, but buying one costs 8,928 GP plus 145 GP for a nature rune, a loss of 643 GP. It becomes worth alching below 8,285 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Onyx ascension bolts</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="8900" data-target="sell">8,900 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="8850" data-target="buy">8,850 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="8928" data-target="sell">8,928 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="8900" data-target="buy">8,900 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-128 GP (-1.45%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-128 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-150 GP (-1.69%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-150 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3,310</span>
+                    <span class="font-bold text-primary">8,461</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Onyx ascension bolts</h2>
             <p class="text-secondary italic mb-4">“Bolts chiselled from powerful crystals, tipped with onyx.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Onyx ascension bolts was trading on the Grand Exchange at 8,900 GP (high) and 8,850 GP (low), with 3,310 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 608 GP after paying for the nature rune.</p>
+            <p class="mb-4">Onyx ascension bolts is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Onyx ascension bolts was trading on the Grand Exchange at 8,928 GP (high) and 8,900 GP (low), with 8,461 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 643 GP after paying for the nature rune. By GP traded in the last 24 hours (about 75,421,354 GP), Onyx ascension bolts ranks #385 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,109 @@
                     <dd class="font-bold text-primary">34702</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Onyx ascension bolts price history</h3>
+            <p class="mb-4">Over the last 30 days Onyx ascension bolts held steady (-0.2%), from about 8,886 GP to 8,872 GP, trading between 8,785 GP and 8,965 GP with a 30-day average of 8,875 GP. In the past week it held steady (-0.3%). On an average day about 98,257 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Onyx ascension bolts</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">8,852</td>
+                        <td class="col-high">8,891</td>
+                        <td class="col-volume">64,456</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">8,889</td>
+                        <td class="col-high">8,908</td>
+                        <td class="col-volume">71,150</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">8,850</td>
+                        <td class="col-high">8,905</td>
+                        <td class="col-volume">111,337</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">8,820</td>
+                        <td class="col-high">8,888</td>
+                        <td class="col-volume">86,255</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">8,832</td>
+                        <td class="col-high">8,880</td>
+                        <td class="col-volume">134,855</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">8,821</td>
+                        <td class="col-high">8,902</td>
+                        <td class="col-volume">136,552</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">8,876</td>
+                        <td class="col-high">8,928</td>
+                        <td class="col-volume">88,456</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Onyx ascension bolts comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Onyx ascension bolts and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Onyx ascension bolts</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">8,900</td>
+                        <td class="col-high">8,928</td>
+                        
+                        <td class="col-volume">8,461</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/onyx-ascension-bolts-e" class="text-accent hover:underline">Onyx ascension bolts (e)</a></th>
+                        <td class="col-low">9,078</td>
+                        <td class="col-high">9,082</td>
+                        
+                        <td class="col-volume">21,025</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Onyx ascension bolts worth in OSRS?</h4>
+                    <p class="text-secondary">Onyx ascension bolts last traded at 8,928 GP (instant buy) and 8,900 GP (instant sell). Its average over the last 30 days was 8,875 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Onyx ascension bolts worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 8,430 GP, but buying one costs 8,928 GP plus 145 GP for a nature rune, a loss of 643 GP. It becomes worth alching below 8,285 GP.</p>
+                </div>
+            </div>
             <p class="mt-6">Guide: <a href="/guides/fractured-archive-raid-4-items" class="text-accent hover:underline">Fractured Archive (Raids 4) items and prices</a></p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
@@ -877,6 +1024,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

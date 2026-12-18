@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Golden apron","item":"https://osrs.lol/items/golden-apron"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Golden Apron OSRS Price & Trends","url":"https://osrs.lol/items/golden-apron","description":"Golden apron OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. An astonishingly gold apron.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/20208.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Golden apron worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Golden apron last traded at 192,847 GP (instant buy) and 142,804 GP (instant sell). Its average over the last 30 days was 144,324 GP."}},{"@type":"Question","name":"What is the GE buy limit for Golden apron?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Golden apron every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 571,216 GP."}},{"@type":"Question","name":"Is Golden apron worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 192,847 GP plus 145 GP for a nature rune, a loss of 192,991 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Golden apron</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="157286" data-target="sell">157,286 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="192847" data-target="sell">192,847 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="142804" data-target="buy">142,804 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">11,337 GP (7.94%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">11,337 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">46,187 GP (32.34%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">46,187 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">13</span>
+                    <span class="font-bold text-primary">7</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Golden apron</h2>
             <p class="text-secondary italic mb-4">“An astonishingly gold apron.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Golden apron was trading on the Grand Exchange at 157,286 GP (high) and 142,804 GP (low), with 13 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 11,337 GP per item, or 45,348 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 157,423 GP after paying for the nature rune.</p>
+            <p class="mb-4">Golden apron is a free-to-play body-slot item with no level requirement to equip. It was added to the game on 6 July 2016 and weighs 0.453 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Golden apron was trading on the Grand Exchange at 192,847 GP (high) and 142,804 GP (low), with 7 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 46,187 GP per item, or 184,748 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 192,991 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,174,779 GP), Golden apron ranks #1,464 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 July 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.453 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">20208</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Golden apron price history</h3>
+            <p class="mb-4">Over the last 30 days Golden apron rose (+15%), from about 120,084 GP to 138,119 GP, trading between 114,746 GP and 235,567 GP with a 30-day average of 144,324 GP. In the past week it rose slightly (+7.8%). On an average day about 40 are traded on the GE. The price has swung by 51% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Golden apron</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">131,229</td>
+                        <td class="col-high">145,009</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">117,603</td>
+                        <td class="col-high">133,839</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">128,031</td>
+                        <td class="col-high">161,462</td>
+                        <td class="col-volume">37</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">124,750</td>
+                        <td class="col-high">157,599</td>
+                        <td class="col-volume">35</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">127,556</td>
+                        <td class="col-high">152,535</td>
+                        <td class="col-volume">58</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">119,439</td>
+                        <td class="col-high">136,738</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">118,619</td>
+                        <td class="col-high">137,529</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Golden apron gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Golden apron worth in OSRS?</h4>
+                    <p class="text-secondary">Golden apron last traded at 192,847 GP (instant buy) and 142,804 GP (instant sell). Its average over the last 30 days was 144,324 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Golden apron?</h4>
+                    <p class="text-secondary">You can buy 4 Golden apron every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 571,216 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Golden apron worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 192,847 GP plus 145 GP for a nature rune, a loss of 192,991 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/golden-chef-s-hat" class="text-accent hover:underline">Golden chef&#39;s hat</a></li>
@@ -871,6 +1001,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

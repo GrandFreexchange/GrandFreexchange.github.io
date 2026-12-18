@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Guthan's armour set","item":"https://osrs.lol/items/guthan-s-armour-set"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Guthan's Armour Set OSRS Price & Trends","url":"https://osrs.lol/items/guthan-s-armour-set","description":"Guthan's armour set OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12873.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Guthan's armour set worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Guthan's armour set last traded at 680,000 GP (instant buy) and 675,495 GP (instant sell). Its average over the last 30 days was 661,275 GP."}},{"@type":"Question","name":"What is the GE buy limit for Guthan's armour set?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Guthan's armour set every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,403,960 GP."}},{"@type":"Question","name":"Is Guthan's armour set worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 240,000 GP, but buying one costs 680,000 GP plus 145 GP for a nature rune, a loss of 440,145 GP. It becomes worth alching below 239,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Guthan&#39;s armour set</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="725601" data-target="sell">725,601 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="700764" data-target="buy">700,764 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="680000" data-target="sell">680,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="675495" data-target="buy">675,495 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">10,325 GP (1.47%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">10,325 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-9,095 GP (-1.35%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-9,095 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">46</span>
+                    <span class="font-bold text-primary">19</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Guthan&#39;s armour set</h2>
             <p class="text-secondary italic mb-4">“A set containing a Guthan&#39;s helm, chainskirt, platebody and warspear.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Guthan&#39;s armour set was trading on the Grand Exchange at 725,601 GP (high) and 700,764 GP (low), with 46 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 10,325 GP per item, or 82,600 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 485,739 GP after paying for the nature rune.</p>
+            <p class="mb-4">Guthan&#39;s armour set is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 10 December 2014 and weighs 0.05 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Guthan&#39;s armour set was trading on the Grand Exchange at 680,000 GP (high) and 675,495 GP (low), with 19 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 440,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 12,877,203 GP), Guthan&#39;s armour set ranks #761 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">10 December 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.05 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12873</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Guthan&#39;s armour set price history</h3>
+            <p class="mb-4">Over the last 30 days Guthan&#39;s armour set rose slightly (+7.1%), from about 661,304 GP to 708,404 GP, trading between 553,977 GP and 761,269 GP with a 30-day average of 661,275 GP. In the past week it fell slightly (-4.4%). On an average day about 265 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Guthan&#39;s armour set</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">687,088</td>
+                        <td class="col-high">729,720</td>
+                        <td class="col-volume">229</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">721,312</td>
+                        <td class="col-high">743,299</td>
+                        <td class="col-volume">240</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">705,429</td>
+                        <td class="col-high">734,108</td>
+                        <td class="col-volume">241</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">702,705</td>
+                        <td class="col-high">741,197</td>
+                        <td class="col-volume">227</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">728,424</td>
+                        <td class="col-high">761,269</td>
+                        <td class="col-volume">331</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">718,584</td>
+                        <td class="col-high">745,203</td>
+                        <td class="col-volume">292</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">722,568</td>
+                        <td class="col-high">759,312</td>
+                        <td class="col-volume">220</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Guthan&#39;s armour set worth in OSRS?</h4>
+                    <p class="text-secondary">Guthan&#39;s armour set last traded at 680,000 GP (instant buy) and 675,495 GP (instant sell). Its average over the last 30 days was 661,275 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Guthan&#39;s armour set?</h4>
+                    <p class="text-secondary">You can buy 8 Guthan&#39;s armour set every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,403,960 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Guthan&#39;s armour set worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 240,000 GP, but buying one costs 680,000 GP plus 145 GP for a nature rune, a loss of 440,145 GP. It becomes worth alching below 239,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/guthan-s-chainskirt" class="text-accent hover:underline">Guthan&#39;s chainskirt</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

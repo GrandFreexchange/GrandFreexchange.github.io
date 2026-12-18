@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Steel spear(p)","item":"https://osrs.lol/items/steel-spear-p"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Steel Spear(p) OSRS Price & Trends","url":"https://osrs.lol/items/steel-spear-p","description":"Steel spear(p) OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. A poisoned steel tipped spear.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1255.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Steel spear(p) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Steel spear(p) last traded at 29 GP (instant buy) and 1 GP (instant sell). Its average over the last 21 days was 7 GP."}},{"@type":"Question","name":"What is the GE buy limit for Steel spear(p)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Steel spear(p) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 125 GP."}},{"@type":"Question","name":"Is Steel spear(p) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Yes, right now. High Level Alchemy gives 195 GP, so buying at 29 GP and paying 145 GP for a nature rune leaves 21 GP profit per cast."}},{"@type":"Question","name":"What do you need to wear Steel spear(p)?","acceptedAnswer":{"@type":"Answer","text":"Steel spear(p) needs 5 Attack to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Steel spear(p)</h2>
             <p class="text-secondary italic mb-4">“A poisoned steel tipped spear.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Steel spear(p) was trading on the Grand Exchange at 29 GP (high) and 1 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 28 GP per item, or 3,500 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it made 28 GP after paying for the nature rune.</p>
+            <p class="mb-4">Steel spear(p) is a members-only two-handed weapon (spear) that needs 5 Attack to equip. It was added to the game on 14 April 2003 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Steel spear(p) was trading on the Grand Exchange at 29 GP (high) and 1 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 28 GP per item, or 3,500 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it made 21 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,176 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">14 April 2003</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1255</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Steel spear(p) price history</h3>
+            <p class="mb-4">Over the last 21 days Steel spear(p) fell sharply (-97%), from about 35 GP to 1 GP, trading between 1 GP and 35 GP with a 30-day average of 7 GP. In the past week it fell sharply (-50%). On an average day about 12 are traded on the GE. The price has swung by 97% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Steel spear(p)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">24</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">2</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">9 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+12</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+12</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+12</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+12</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 4 ticks (2.4 seconds per hit). Requirements: 5 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Steel spear(p) comes in 4 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Steel spear(p) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/steel-spear" class="text-accent hover:underline">Steel spear</a></th>
+                        <td class="col-low">577</td>
+                        <td class="col-high">584</td>
+                        
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Steel spear(p)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">29</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/steel-spear-p-plus" class="text-accent hover:underline">Steel spear(p+)</a></th>
+                        <td class="col-low">1,792</td>
+                        <td class="col-high">1</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/steel-spear-p-plus-plus" class="text-accent hover:underline">Steel spear(p++)</a></th>
+                        <td class="col-low">477</td>
+                        <td class="col-high">477</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Steel spear(p) worth in OSRS?</h4>
+                    <p class="text-secondary">Steel spear(p) last traded at 29 GP (instant buy) and 1 GP (instant sell). Its average over the last 21 days was 7 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Steel spear(p)?</h4>
+                    <p class="text-secondary">You can buy 125 Steel spear(p) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 125 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Steel spear(p) worth high alching?</h4>
+                    <p class="text-secondary">Yes, right now. High Level Alchemy gives 195 GP, so buying at 29 GP and paying 145 GP for a nature rune leaves 21 GP profit per cast.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Steel spear(p)?</h4>
+                    <p class="text-secondary">Steel spear(p) needs 5 Attack to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/steel-spear" class="text-accent hover:underline">Steel spear</a></li>
@@ -876,6 +1086,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

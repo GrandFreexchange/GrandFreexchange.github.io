@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Heavy ballista","item":"https://osrs.lol/items/heavy-ballista"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Heavy Ballista OSRS Price & Trends","url":"https://osrs.lol/items/heavy-ballista","description":"Heavy ballista OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19481.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Heavy ballista worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Heavy ballista last traded at 958,878 GP (instant buy) and 922,110 GP (instant sell). Its average over the last 30 days was 887,911 GP."}},{"@type":"Question","name":"What is the GE buy limit for Heavy ballista?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Heavy ballista every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 7,376,880 GP."}},{"@type":"Question","name":"Is Heavy ballista worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 570,000 GP, but buying one costs 958,878 GP plus 145 GP for a nature rune, a loss of 389,023 GP. It becomes worth alching below 569,855 GP."}},{"@type":"Question","name":"What do you need to wear Heavy ballista?","acceptedAnswer":{"@type":"Answer","text":"Heavy ballista needs 75 Ranged to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="958878" data-target="sell">958,878 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="888651" data-target="buy">888,651 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="922110" data-target="buy">922,110 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">51,050 GP (5.74%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">51,050 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">17,591 GP (1.91%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">17,591 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">97</span>
+                    <span class="font-bold text-primary">68</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Heavy ballista</h2>
             <p class="text-secondary italic mb-4">“A powerful weapon forged from the wreckage of an airship.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Heavy ballista was trading on the Grand Exchange at 958,878 GP (high) and 888,651 GP (low), with 97 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 51,050 GP per item, or 408,400 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 389,016 GP after paying for the nature rune.</p>
+            <p class="mb-4">Heavy ballista is a members-only two-handed weapon (crossbow) that needs 75 Ranged to equip. It was added to the game on 6 May 2016 and weighs 6 kg. It is also used in a quest.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Heavy ballista was trading on the Grand Exchange at 958,878 GP (high) and 922,110 GP (low), with 68 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 17,591 GP per item, or 140,728 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 389,023 GP after paying for the nature rune. By GP traded in the last 24 hours (about 63,953,592 GP), Heavy ballista ranks #411 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19481</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Heavy ballista price history</h3>
+            <p class="mb-4">Over the last 30 days Heavy ballista rose slightly (+3.6%), from about 895,718 GP to 928,236 GP, trading between 827,628 GP and 941,483 GP with a 30-day average of 887,911 GP. In the past week it rose slightly (+2.9%). On an average day about 764 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Heavy ballista</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">914,989</td>
+                        <td class="col-high">941,483</td>
+                        <td class="col-volume">629</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">893,931</td>
+                        <td class="col-high">924,292</td>
+                        <td class="col-volume">715</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">863,586</td>
+                        <td class="col-high">890,660</td>
+                        <td class="col-volume">636</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">850,875</td>
+                        <td class="col-high">843,922</td>
+                        <td class="col-volume">763</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">867,574</td>
+                        <td class="col-high">898,311</td>
+                        <td class="col-volume">844</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">867,516</td>
+                        <td class="col-high">899,268</td>
+                        <td class="col-volume">871</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">888,019</td>
+                        <td class="col-high">916,498</td>
+                        <td class="col-volume">756</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+125</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 7 ticks (4.2 seconds per hit). Requirements: 75 Ranged.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Heavy ballista worth in OSRS?</h4>
+                    <p class="text-secondary">Heavy ballista last traded at 958,878 GP (instant buy) and 922,110 GP (instant sell). Its average over the last 30 days was 887,911 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Heavy ballista?</h4>
+                    <p class="text-secondary">You can buy 8 Heavy ballista every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 7,376,880 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Heavy ballista worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 570,000 GP, but buying one costs 958,878 GP plus 145 GP for a nature rune, a loss of 389,023 GP. It becomes worth alching below 569,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Heavy ballista?</h4>
+                    <p class="text-secondary">Heavy ballista needs 75 Ranged to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/heavy-frame" class="text-accent hover:underline">Heavy frame</a></li>
@@ -872,6 +1036,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

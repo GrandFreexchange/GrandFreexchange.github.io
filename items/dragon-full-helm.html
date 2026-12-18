@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Dragon full helm","item":"https://osrs.lol/items/dragon-full-helm"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Dragon Full Helm OSRS Price & Trends","url":"https://osrs.lol/items/dragon-full-helm","description":"Dragon full helm OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. Protects your head and looks impressive too.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/11335.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Dragon full helm worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Dragon full helm last traded at 37,755,102 GP (instant buy) and 35,664,384 GP (instant sell). Its average over the last 30 days was 37,345,333 GP."}},{"@type":"Question","name":"What is the GE buy limit for Dragon full helm?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Dragon full helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 285,315,072 GP."}},{"@type":"Question","name":"Is Dragon full helm worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 90,000 GP, but buying one costs 37,755,102 GP plus 145 GP for a nature rune, a loss of 37,665,247 GP. It becomes worth alching below 89,855 GP."}},{"@type":"Question","name":"What do you need to wear Dragon full helm?","acceptedAnswer":{"@type":"Answer","text":"Dragon full helm needs 60 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Dragon full helm</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="35664384" data-target="sell">35,664,384 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="35740000" data-target="buy">35,740,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="37755102" data-target="sell">37,755,102 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="35664384" data-target="buy">35,664,384 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-788,903 GP (-2.21%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-788,903 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,335,616 GP (3.74%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,335,616 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Dragon full helm</h2>
             <p class="text-secondary italic mb-4">“Protects your head and looks impressive too.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Dragon full helm was trading on the Grand Exchange at 35,664,384 GP (high) and 35,740,000 GP (low), with 5 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 35,574,522 GP after paying for the nature rune.</p>
+            <p class="mb-4">Dragon full helm is a members-only head-slot item that needs 60 Defence to equip. It was added to the game on 3 July 2007 and weighs 2 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Dragon full helm was trading on the Grand Exchange at 37,755,102 GP (high) and 35,664,384 GP (low), with 5 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,335,616 GP per item, or 10,684,928 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 37,665,247 GP after paying for the nature rune. By GP traded in the last 24 hours (about 183,548,715 GP), Dragon full helm ranks #249 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">3 July 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">11335</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Dragon full helm price history</h3>
+            <p class="mb-4">Over the last 30 days Dragon full helm fell (-8.6%), from about 39,270,413 GP to 35,889,768 GP, trading between 34,316,476 GP and 39,985,999 GP with a 30-day average of 37,345,333 GP. In the past week it held steady (-0.5%). On an average day about 32 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Dragon full helm</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">35,256,130</td>
+                        <td class="col-high">36,523,406</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">34,316,476</td>
+                        <td class="col-high">35,752,005</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">35,085,487</td>
+                        <td class="col-high">35,996,429</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">35,241,473</td>
+                        <td class="col-high">35,999,781</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">35,448,581</td>
+                        <td class="col-high">36,551,445</td>
+                        <td class="col-volume">43</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">35,666,163</td>
+                        <td class="col-high">36,778,424</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">35,542,066</td>
+                        <td class="col-high">36,607,599</td>
+                        <td class="col-volume">34</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-3</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+45</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+48</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+41</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+46</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 60 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Dragon full helm worth in OSRS?</h4>
+                    <p class="text-secondary">Dragon full helm last traded at 37,755,102 GP (instant buy) and 35,664,384 GP (instant sell). Its average over the last 30 days was 37,345,333 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Dragon full helm?</h4>
+                    <p class="text-secondary">You can buy 8 Dragon full helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 285,315,072 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Dragon full helm worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 90,000 GP, but buying one costs 37,755,102 GP plus 145 GP for a nature rune, a loss of 37,665,247 GP. It becomes worth alching below 89,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Dragon full helm?</h4>
+                    <p class="text-secondary">Dragon full helm needs 60 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/dragon-felling-axe" class="text-accent hover:underline">Dragon felling axe</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

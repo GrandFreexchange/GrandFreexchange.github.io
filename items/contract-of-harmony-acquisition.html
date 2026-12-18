@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Contract of Harmony Acquisition","item":"https://osrs.lol/items/contract-of-harmony-acquisition"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Contract Of Harmony Acquisition OSRS Price & Trends","url":"https://osrs.lol/items/contract-of-harmony-acquisition","description":"Contract of Harmony Acquisition OSRS GE price: live high and low prices, margin after tax, buy limit (50) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/30837.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Contract of Harmony Acquisition worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Contract of Harmony Acquisition last traded at 2,000,000 GP (instant buy) and 1,766,000 GP (instant sell). Its average over the last 30 days was 1,875,279 GP."}},{"@type":"Question","name":"What is the GE buy limit for Contract of Harmony Acquisition?","acceptedAnswer":{"@type":"Answer","text":"You can buy 50 Contract of Harmony Acquisition every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 88,300,000 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Contract of Harmony Acquisition</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2263898" data-target="sell">2,263,898 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2000000" data-target="sell">2,000,000 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1766000" data-target="buy">1,766,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">452,621 GP (25.63%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">452,621 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">194,000 GP (10.99%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">194,000 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1</span>
+                    <span class="font-bold text-primary">3</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Contract of Harmony Acquisition</h2>
             <p class="text-secondary italic mb-4">“A contract issued by Yama. Present it to him to discuss some new terms.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Contract of Harmony Acquisition was trading on the Grand Exchange at 2,263,898 GP (high) and 1,766,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 452,621 GP per item, or 22,631,050 GP for a full buy limit of 50.</p>
+            <p class="mb-4">Contract of Harmony Acquisition is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Contract of Harmony Acquisition was trading on the Grand Exchange at 2,000,000 GP (high) and 1,766,000 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 194,000 GP per item, or 9,700,000 GP for a full buy limit of 50. By GP traded in the last 24 hours (about 5,649,000 GP), Contract of Harmony Acquisition ranks #988 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">30837</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Contract of Harmony Acquisition price history</h3>
+            <p class="mb-4">Over the last 30 days Contract of Harmony Acquisition rose (+8.5%), from about 1,834,144 GP to 1,990,085 GP, trading between 1,328,799 GP and 2,623,121 GP with a 30-day average of 1,875,279 GP. In the past week it fell (-8.5%). On an average day about 22 are traded on the GE. The price has swung by 49% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Contract of Harmony Acquisition</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,807,388</td>
+                        <td class="col-high">2,172,781</td>
+                        <td class="col-volume">15</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">2,014,226</td>
+                        <td class="col-high">2,351,613</td>
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">2,224,050</td>
+                        <td class="col-high">2,338,613</td>
+                        <td class="col-volume">17</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">2,393,117</td>
+                        <td class="col-high">2,623,121</td>
+                        <td class="col-volume">28</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">2,183,844</td>
+                        <td class="col-high">2,453,915</td>
+                        <td class="col-volume">55</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">2,020,562</td>
+                        <td class="col-high">2,331,973</td>
+                        <td class="col-volume">25</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">2,078,726</td>
+                        <td class="col-high">2,270,461</td>
+                        <td class="col-volume">39</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Contract of Harmony Acquisition worth in OSRS?</h4>
+                    <p class="text-secondary">Contract of Harmony Acquisition last traded at 2,000,000 GP (instant buy) and 1,766,000 GP (instant sell). Its average over the last 30 days was 1,875,279 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Contract of Harmony Acquisition?</h4>
+                    <p class="text-secondary">You can buy 50 Contract of Harmony Acquisition every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 88,300,000 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/contract-of-glyphic-attenuation" class="text-accent hover:underline">Contract of Glyphic Attenuation</a></li>
@@ -874,6 +989,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

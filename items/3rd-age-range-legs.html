@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"3rd Age range legs","item":"https://osrs.lol/items/3rd-age-range-legs"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"3rd Age Range Legs OSRS Price & Trends","url":"https://osrs.lol/items/3rd-age-range-legs","description":"3rd Age range legs OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10332.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is 3rd Age range legs worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"3rd Age range legs last traded at 15,888,777 GP (instant buy) and 15,166,666 GP (instant sell). Its average over the last 30 days was 14,267,499 GP."}},{"@type":"Question","name":"What is the GE buy limit for 3rd Age range legs?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 3rd Age range legs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 121,333,328 GP."}},{"@type":"Question","name":"Is 3rd Age range legs worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,360 GP, but buying one costs 15,888,777 GP plus 145 GP for a nature rune, a loss of 15,858,562 GP. It becomes worth alching below 30,215 GP."}},{"@type":"Question","name":"What do you need to wear 3rd Age range legs?","acceptedAnswer":{"@type":"Answer","text":"3rd Age range legs needs 65 Ranged and 45 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">3rd Age range legs</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="15919000" data-target="sell">15,919,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="15888777" data-target="sell">15,888,777 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="15166666" data-target="buy">15,166,666 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">433,954 GP (2.86%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">433,954 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">404,336 GP (2.67%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">404,336 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About 3rd Age range legs</h2>
             <p class="text-secondary italic mb-4">“Fabulously ancient range protection crafted from white dragonhide.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, 3rd Age range legs was trading on the Grand Exchange at 15,919,000 GP (high) and 15,166,666 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 433,954 GP per item, or 3,471,632 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 15,888,778 GP after paying for the nature rune.</p>
+            <p class="mb-4">3rd Age range legs is a members-only legs-slot item that needs 65 Ranged and 45 Defence to equip. It was added to the game on 5 December 2006 and weighs 3 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, 3rd Age range legs was trading on the Grand Exchange at 15,888,777 GP (high) and 15,166,666 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 404,336 GP per item, or 3,234,688 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 15,858,562 GP after paying for the nature rune. By GP traded in the last 24 hours (about 15,527,722 GP), 3rd Age range legs ranks #718 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10332</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">3rd Age range legs price history</h3>
+            <p class="mb-4">Over the last 30 days 3rd Age range legs rose sharply (+41%), from about 11,008,517 GP to 15,544,455 GP, trading between 10,746,659 GP and 16,558,039 GP with a 30-day average of 14,267,499 GP. In the past week it rose slightly (+3.5%). On an average day about 15 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for 3rd Age range legs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">15,265,598</td>
+                        <td class="col-high">15,823,311</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">15,007,364</td>
+                        <td class="col-high">16,105,297</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">14,966,961</td>
+                        <td class="col-high">15,371,605</td>
+                        <td class="col-volume">13</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">14,684,131</td>
+                        <td class="col-high">15,510,686</td>
+                        <td class="col-volume">11</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">14,613,517</td>
+                        <td class="col-high">15,179,296</td>
+                        <td class="col-volume">22</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">14,630,895</td>
+                        <td class="col-high">15,217,368</td>
+                        <td class="col-volume">14</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">14,618,166</td>
+                        <td class="col-high">15,413,846</td>
+                        <td class="col-volume">18</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+17</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+31</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+25</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+33</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+30</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+31</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 65 Ranged and 45 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is 3rd Age range legs worth in OSRS?</h4>
+                    <p class="text-secondary">3rd Age range legs last traded at 15,888,777 GP (instant buy) and 15,166,666 GP (instant sell). Its average over the last 30 days was 14,267,499 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for 3rd Age range legs?</h4>
+                    <p class="text-secondary">You can buy 8 3rd Age range legs every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 121,333,328 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is 3rd Age range legs worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,360 GP, but buying one costs 15,888,777 GP plus 145 GP for a nature rune, a loss of 15,858,562 GP. It becomes worth alching below 30,215 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear 3rd Age range legs?</h4>
+                    <p class="text-secondary">3rd Age range legs needs 65 Ranged and 45 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/3rd-age-range-coif" class="text-accent hover:underline">3rd Age range coif</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

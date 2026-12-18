@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Hydra's claw","item":"https://osrs.lol/items/hydra-s-claw"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Hydra's Claw OSRS Price & Trends","url":"https://osrs.lol/items/hydra-s-claw","description":"Hydra's claw OSRS GE price: live high and low prices, margin after tax, buy limit (15) and high alch value. The claw of a ferocious hydra.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/22966.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Hydra's claw worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Hydra's claw last traded at 42,319,637 GP (instant buy) and 42,211,000 GP (instant sell). Its average over the last 30 days was 39,748,715 GP."}},{"@type":"Question","name":"What is the GE buy limit for Hydra's claw?","acceptedAnswer":{"@type":"Answer","text":"You can buy 15 Hydra's claw every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 633,165,000 GP."}},{"@type":"Question","name":"Is Hydra's claw worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 90,000 GP, but buying one costs 42,319,637 GP plus 145 GP for a nature rune, a loss of 42,229,782 GP. It becomes worth alching below 89,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="42319637" data-target="sell">42,319,637 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="42160005" data-target="buy">42,160,005 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="42211000" data-target="buy">42,211,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-686,760 GP (-1.63%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-686,760 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-737,755 GP (-1.75%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-737,755 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Hydra&#39;s claw</h2>
             <p class="text-secondary italic mb-4">“The claw of a ferocious hydra.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Hydra&#39;s claw was trading on the Grand Exchange at 42,319,637 GP (high) and 42,160,005 GP (low), with 6 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 42,229,775 GP after paying for the nature rune.</p>
+            <p class="mb-4">Hydra&#39;s claw is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 10 January 2019 and weighs 0.001 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Hydra&#39;s claw was trading on the Grand Exchange at 42,319,637 GP (high) and 42,211,000 GP (low), with 2 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 42,229,782 GP after paying for the nature rune. By GP traded in the last 24 hours (about 84,530,637 GP), Hydra&#39;s claw ranks #367 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">10 January 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.001 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">22966</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Hydra&#39;s claw price history</h3>
+            <p class="mb-4">Over the last 30 days Hydra&#39;s claw rose (+9.3%), from about 38,251,553 GP to 41,796,217 GP, trading between 37,760,483 GP and 42,620,000 GP with a 30-day average of 39,748,715 GP. In the past week it rose slightly (+3.7%). On an average day about 49 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Hydra&#39;s claw</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">41,751,463</td>
+                        <td class="col-high">41,840,971</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">41,872,918</td>
+                        <td class="col-high">41,980,793</td>
+                        <td class="col-volume">40</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">42,327,396</td>
+                        <td class="col-high">42,620,000</td>
+                        <td class="col-volume">52</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">42,429,673</td>
+                        <td class="col-high">42,535,751</td>
+                        <td class="col-volume">60</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">41,695,039</td>
+                        <td class="col-high">42,003,858</td>
+                        <td class="col-volume">75</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">40,714,364</td>
+                        <td class="col-high">41,016,090</td>
+                        <td class="col-volume">59</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">40,358,009</td>
+                        <td class="col-high">40,290,679</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Hydra&#39;s claw worth in OSRS?</h4>
+                    <p class="text-secondary">Hydra&#39;s claw last traded at 42,319,637 GP (instant buy) and 42,211,000 GP (instant sell). Its average over the last 30 days was 39,748,715 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Hydra&#39;s claw?</h4>
+                    <p class="text-secondary">You can buy 15 Hydra&#39;s claw every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 633,165,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Hydra&#39;s claw worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 90,000 GP, but buying one costs 42,319,637 GP plus 145 GP for a nature rune, a loss of 42,229,782 GP. It becomes worth alching below 89,855 GP.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/alchemical-hydra" class="text-accent hover:underline">Alchemical Hydra</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/drake-s-claw" class="text-accent hover:underline">Drake&#39;s claw</a></li>
@@ -869,6 +997,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

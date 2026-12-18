@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Mystic robe bottom (dark)","item":"https://osrs.lol/items/mystic-robe-bottom-dark"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Mystic Robe Bottom (dark) OSRS Price & Trends","url":"https://osrs.lol/items/mystic-robe-bottom-dark","description":"Mystic robe bottom (dark) OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. The lower half of a dark magical robe.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/4103.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Mystic robe bottom (dark) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Mystic robe bottom (dark) last traded at 52,000 GP (instant buy) and 48,090 GP (instant sell). Its average over the last 30 days was 47,847 GP."}},{"@type":"Question","name":"What is the GE buy limit for Mystic robe bottom (dark)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Mystic robe bottom (dark) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,366,300 GP."}},{"@type":"Question","name":"Is Mystic robe bottom (dark) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 52,000 GP plus 145 GP for a nature rune, a loss of 4,145 GP. It becomes worth alching below 47,855 GP."}},{"@type":"Question","name":"What do you need to wear Mystic robe bottom (dark)?","acceptedAnswer":{"@type":"Answer","text":"Mystic robe bottom (dark) needs 40 Magic and 20 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Mystic robe bottom (dark)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="49099" data-target="sell">49,099 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="47152" data-target="buy">47,152 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="52000" data-target="sell">52,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="48090" data-target="buy">48,090 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">966 GP (2.05%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">966 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">2,870 GP (5.97%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,870 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">327</span>
+                    <span class="font-bold text-primary">118</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Mystic robe bottom (dark)</h2>
             <p class="text-secondary italic mb-4">“The lower half of a dark magical robe.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Mystic robe bottom (dark) was trading on the Grand Exchange at 49,099 GP (high) and 47,152 GP (low), with 327 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 966 GP per item, or 67,620 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 1,237 GP after paying for the nature rune.</p>
+            <p class="mb-4">Mystic robe bottom (dark) is a members-only legs-slot item that needs 40 Magic and 20 Defence to equip. It was added to the game on 26 January 2005 and weighs 1.814 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Mystic robe bottom (dark) was trading on the Grand Exchange at 52,000 GP (high) and 48,090 GP (low), with 118 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 2,870 GP per item, or 200,900 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 4,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 5,905,310 GP), Mystic robe bottom (dark) ranks #971 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,176 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 January 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1.814 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">4103</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Mystic robe bottom (dark) price history</h3>
+            <p class="mb-4">Over the last 30 days Mystic robe bottom (dark) held steady (+0.5%), from about 47,926 GP to 48,175 GP, trading between 46,594 GP and 48,939 GP with a 30-day average of 47,847 GP. In the past week it held steady (+0.5%). On an average day about 1,810 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Mystic robe bottom (dark)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">47,411</td>
+                        <td class="col-high">48,939</td>
+                        <td class="col-volume">2,215</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">47,100</td>
+                        <td class="col-high">48,785</td>
+                        <td class="col-volume">1,397</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">47,223</td>
+                        <td class="col-high">48,895</td>
+                        <td class="col-volume">1,776</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">47,038</td>
+                        <td class="col-high">48,795</td>
+                        <td class="col-volume">1,846</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">47,401</td>
+                        <td class="col-high">48,891</td>
+                        <td class="col-volume">2,393</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">47,219</td>
+                        <td class="col-high">48,775</td>
+                        <td class="col-volume">1,787</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">47,061</td>
+                        <td class="col-high">48,769</td>
+                        <td class="col-volume">2,025</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 40 Magic and 20 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Mystic robe bottom (dark) comes in 4 versions that trade separately on the GE. 2 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Mystic robe bottom (dark) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/mystic-robe-bottom" class="text-accent hover:underline">Mystic robe bottom</a></th>
+                        <td class="col-low">47,282</td>
+                        <td class="col-high">49,994</td>
+                        
+                        <td class="col-volume">749</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Mystic robe bottom (dark)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">48,090</td>
+                        <td class="col-high">52,000</td>
+                        
+                        <td class="col-volume">118</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/mystic-robe-bottom-dusk" class="text-accent hover:underline">Mystic robe bottom (dusk)</a></th>
+                        <td class="col-low">45,008</td>
+                        <td class="col-high">63,731</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/mystic-robe-bottom-light" class="text-accent hover:underline">Mystic robe bottom (light)</a></th>
+                        <td class="col-low">55,687</td>
+                        <td class="col-high">48,106</td>
+                        
+                        <td class="col-volume">71</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Mystic robe bottom (dark) worth in OSRS?</h4>
+                    <p class="text-secondary">Mystic robe bottom (dark) last traded at 52,000 GP (instant buy) and 48,090 GP (instant sell). Its average over the last 30 days was 47,847 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Mystic robe bottom (dark)?</h4>
+                    <p class="text-secondary">You can buy 70 Mystic robe bottom (dark) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,366,300 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Mystic robe bottom (dark) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 52,000 GP plus 145 GP for a nature rune, a loss of 4,145 GP. It becomes worth alching below 47,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Mystic robe bottom (dark)?</h4>
+                    <p class="text-secondary">Mystic robe bottom (dark) needs 40 Magic and 20 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/mystic-robe-bottom" class="text-accent hover:underline">Mystic robe bottom</a></li>
@@ -876,6 +1086,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

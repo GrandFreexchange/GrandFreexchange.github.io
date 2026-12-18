@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Spectral sigil","item":"https://osrs.lol/items/spectral-sigil"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Spectral Sigil OSRS Price & Trends","url":"https://osrs.lol/items/spectral-sigil","description":"Spectral sigil OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value. A sigil in the shape of a spectral symbol.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12823.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Spectral sigil worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Spectral sigil last traded at 16,999,999 GP (instant buy) and 15,500,001 GP (instant sell). Its average over the last 29 days was 15,668,796 GP."}},{"@type":"Question","name":"What is the GE buy limit for Spectral sigil?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Spectral sigil every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 77,500,005 GP."}},{"@type":"Question","name":"Is Spectral sigil worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 450,000 GP, but buying one costs 16,999,999 GP plus 145 GP for a nature rune, a loss of 16,550,144 GP. It becomes worth alching below 449,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">1</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Spectral sigil</h2>
             <p class="text-secondary italic mb-4">“A sigil in the shape of a spectral symbol.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Spectral sigil was trading on the Grand Exchange at 16,999,999 GP (high) and 15,500,001 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,159,999 GP per item, or 5,799,995 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 16,550,137 GP after paying for the nature rune.</p>
+            <p class="mb-4">Spectral sigil is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 16 October 2014 and weighs 3 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Spectral sigil was trading on the Grand Exchange at 16,999,999 GP (high) and 15,500,001 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 1,159,999 GP per item, or 5,799,995 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 16,550,144 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">16 October 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">3 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12823</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Spectral sigil price history</h3>
+            <p class="mb-4">Over the last 29 days Spectral sigil held steady (-1.5%), from about 15,822,001 GP to 15,584,749 GP, trading between 14,320,711 GP and 17,371,700 GP with a 30-day average of 15,668,796 GP. In the past week it fell slightly (-6.2%). On an average day about 6 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Spectral sigil</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">15,440,067</td>
+                        <td class="col-high">15,729,430</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">15,599,522</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">16,189,162</td>
+                        <td class="col-high">16,500,000</td>
+                        <td class="col-volume">9</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">16,117,004</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">16,083,835</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">6</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">16,007,430</td>
+                        <td class="col-high">16,990,000</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">16,216,704</td>
+                        <td class="col-high">16,999,993</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Spectral sigil worth in OSRS?</h4>
+                    <p class="text-secondary">Spectral sigil last traded at 16,999,999 GP (instant buy) and 15,500,001 GP (instant sell). Its average over the last 29 days was 15,668,796 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Spectral sigil?</h4>
+                    <p class="text-secondary">You can buy 5 Spectral sigil every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 77,500,005 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Spectral sigil worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 450,000 GP, but buying one costs 16,999,999 GP plus 145 GP for a nature rune, a loss of 16,550,144 GP. It becomes worth alching below 449,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/spectral-spirit-shield" class="text-accent hover:underline">Spectral spirit shield</a></li>
@@ -869,6 +996,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

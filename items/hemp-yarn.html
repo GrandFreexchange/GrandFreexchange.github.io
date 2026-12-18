@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Hemp yarn","item":"https://osrs.lol/items/hemp-yarn"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Hemp Yarn OSRS Price & Trends","url":"https://osrs.lol/items/hemp-yarn","description":"Hemp yarn OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. Spun from hemp.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31466.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Hemp yarn worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Hemp yarn last traded at 999 GP (instant buy) and 668 GP (instant sell). Its average over the last 30 days was 713 GP."}},{"@type":"Question","name":"What is the GE buy limit for Hemp yarn?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Hemp yarn every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,684,000 GP."}},{"@type":"Question","name":"Is Hemp yarn worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 21 GP, but buying one costs 999 GP plus 145 GP for a nature rune, a loss of 1,123 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">154</span>
+                    <span class="font-bold text-primary">174</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Hemp yarn</h2>
             <p class="text-secondary italic mb-4">“Spun from hemp.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Hemp yarn was trading on the Grand Exchange at 999 GP (high) and 668 GP (low), with 154 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 312 GP per item, or 4,056,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 1,116 GP after paying for the nature rune.</p>
+            <p class="mb-4">Hemp yarn is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Hemp yarn was trading on the Grand Exchange at 999 GP (high) and 668 GP (low), with 174 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 312 GP per item, or 4,056,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 1,123 GP after paying for the nature rune. By GP traded in the last 24 hours (about 145,029 GP), Hemp yarn ranks #2,126 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,81 @@
                     <dd class="font-bold text-primary">31466</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Hemp yarn price history</h3>
+            <p class="mb-4">Over the last 30 days Hemp yarn held steady (-1.7%), from about 783 GP to 769 GP, trading between 500 GP and 1,870 GP with a 30-day average of 713 GP. In the past week it rose sharply (+48%). On an average day about 2,142 are traded on the GE. The price has swung by 73% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Hemp yarn</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">632</td>
+                        <td class="col-high">906</td>
+                        <td class="col-volume">223</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">769</td>
+                        <td class="col-high">797</td>
+                        <td class="col-volume">603</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">586</td>
+                        <td class="col-high">1,066</td>
+                        <td class="col-volume">229</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">700</td>
+                        <td class="col-high">968</td>
+                        <td class="col-volume">2,032</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">741</td>
+                        <td class="col-high">813</td>
+                        <td class="col-volume">1,319</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">550</td>
+                        <td class="col-high">553</td>
+                        <td class="col-volume">2,087</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">505</td>
+                        <td class="col-high">533</td>
+                        <td class="col-volume">380</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Hemp yarn worth in OSRS?</h4>
+                    <p class="text-secondary">Hemp yarn last traded at 999 GP (instant buy) and 668 GP (instant sell). Its average over the last 30 days was 713 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Hemp yarn?</h4>
+                    <p class="text-secondary">You can buy 13,000 Hemp yarn every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 8,684,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Hemp yarn worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 21 GP, but buying one costs 999 GP plus 145 GP for a nature rune, a loss of 1,123 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/hemp-seed" class="text-accent hover:underline">Hemp seed</a></li>
@@ -870,6 +989,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

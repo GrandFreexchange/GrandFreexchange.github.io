@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Emerald","item":"https://osrs.lol/items/emerald"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Emerald OSRS Price & Trends","url":"https://osrs.lol/items/emerald","description":"Emerald OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. This looks valuable.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1605.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Emerald worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Emerald last traded at 416 GP (instant buy) and 413 GP (instant sell). Its average over the last 30 days was 380 GP."}},{"@type":"Question","name":"What is the GE buy limit for Emerald?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Emerald every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,369,000 GP."}},{"@type":"Question","name":"Is Emerald worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 416 GP plus 145 GP for a nature rune, a loss of 261 GP. It becomes worth alching below 155 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Emerald</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="433" data-target="sell">433 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="416" data-target="buy">416 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="416" data-target="sell">416 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="413" data-target="buy">413 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">9 GP (2.16%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">9 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-5 GP (-1.21%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-5 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">377,418</span>
+                    <span class="font-bold text-primary">130,143</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Emerald</h2>
             <p class="text-secondary italic mb-4">“This looks valuable.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Emerald was trading on the Grand Exchange at 433 GP (high) and 416 GP (low), with 377,418 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 9 GP per item, or 117,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 271 GP after paying for the nature rune.</p>
+            <p class="mb-4">Emerald is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 8 May 2001 and weighs 0.002 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Emerald was trading on the Grand Exchange at 416 GP (high) and 413 GP (low), with 130,143 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 261 GP after paying for the nature rune. By GP traded in the last 24 hours (about 53,944,274 GP), Emerald ranks #448 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,94 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">8 May 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.002 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1605</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Emerald price history</h3>
+            <p class="mb-4">Over the last 30 days Emerald rose sharply (+39%), from about 306 GP to 424 GP, trading between 301 GP and 440 GP with a 30-day average of 380 GP. In the past week it held steady (-1.9%). On an average day about 2,597,236 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Emerald</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">418</td>
+                        <td class="col-high">429</td>
+                        <td class="col-volume">2,193,297</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">418</td>
+                        <td class="col-high">428</td>
+                        <td class="col-volume">2,267,661</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">414</td>
+                        <td class="col-high">425</td>
+                        <td class="col-volume">2,310,505</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">423</td>
+                        <td class="col-high">434</td>
+                        <td class="col-volume">2,271,383</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">426</td>
+                        <td class="col-high">437</td>
+                        <td class="col-volume">2,276,444</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">428</td>
+                        <td class="col-high">440</td>
+                        <td class="col-volume">2,676,993</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">426</td>
+                        <td class="col-high">437</td>
+                        <td class="col-volume">2,367,113</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Emerald worth in OSRS?</h4>
+                    <p class="text-secondary">Emerald last traded at 416 GP (instant buy) and 413 GP (instant sell). Its average over the last 30 days was 380 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Emerald?</h4>
+                    <p class="text-secondary">You can buy 13,000 Emerald every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 5,369,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Emerald worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300 GP, but buying one costs 416 GP plus 145 GP for a nature rune, a loss of 261 GP. It becomes worth alching below 155 GP.</p>
+                </div>
+            </div>
+            <p class="mt-6">Dropped by: <a href="/bosses/the-whisperer" class="text-accent hover:underline">The Whisperer</a>, <a href="/bosses/duke-sucellus" class="text-accent hover:underline">Duke Sucellus</a>, <a href="/bosses/the-leviathan" class="text-accent hover:underline">The Leviathan</a>, <a href="/bosses/vardorvis" class="text-accent hover:underline">Vardorvis</a>. See what each kill is worth.</p>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/emerald-amulet" class="text-accent hover:underline">Emerald amulet</a></li>
@@ -872,6 +1000,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

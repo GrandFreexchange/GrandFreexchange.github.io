@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Thammaron's sceptre (u)","item":"https://osrs.lol/items/thammaron-s-sceptre-u"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Thammaron's Sceptre (u) OSRS Price & Trends","url":"https://osrs.lol/items/thammaron-s-sceptre-u","description":"Thammaron's sceptre (u) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/22552.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Thammaron's sceptre (u) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Thammaron's sceptre (u) last traded at 1,732,048 GP (instant buy) and 1,670,006 GP (instant sell). Its average over the last 30 days was 1,742,368 GP."}},{"@type":"Question","name":"What is the GE buy limit for Thammaron's sceptre (u)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Thammaron's sceptre (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 13,360,048 GP."}},{"@type":"Question","name":"Is Thammaron's sceptre (u) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 72,000 GP, but buying one costs 1,732,048 GP plus 145 GP for a nature rune, a loss of 1,660,193 GP. It becomes worth alching below 71,855 GP."}},{"@type":"Question","name":"What do you need to wear Thammaron's sceptre (u)?","acceptedAnswer":{"@type":"Answer","text":"Thammaron's sceptre (u) needs 60 Magic to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Thammaron&#39;s sceptre (u)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1727679" data-target="sell">1,727,679 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1662002" data-target="buy">1,662,002 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1732048" data-target="sell">1,732,048 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1670006" data-target="buy">1,670,006 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">31,124 GP (1.87%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">31,124 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">27,402 GP (1.64%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">27,402 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">26</span>
+                    <span class="font-bold text-primary">20</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Thammaron&#39;s sceptre (u)</h2>
             <p class="text-secondary italic mb-4">“A mighty sceptre used in long forgotten battles.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Thammaron&#39;s sceptre (u) was trading on the Grand Exchange at 1,727,679 GP (high) and 1,662,002 GP (low), with 26 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 31,124 GP per item, or 248,992 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 1,655,817 GP after paying for the nature rune.</p>
+            <p class="mb-4">Thammaron&#39;s sceptre (u) is a members-only one-handed weapon (powered staff) that needs 60 Magic to equip. It was added to the game on 26 July 2018 and weighs 0.198 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Thammaron&#39;s sceptre (u) was trading on the Grand Exchange at 1,732,048 GP (high) and 1,670,006 GP (low), with 20 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 27,402 GP per item, or 219,216 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 1,660,193 GP after paying for the nature rune. By GP traded in the last 24 hours (about 34,020,540 GP), Thammaron&#39;s sceptre (u) ranks #534 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,162 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 July 2018</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.198 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">22552</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Thammaron&#39;s sceptre (u) price history</h3>
+            <p class="mb-4">Over the last 30 days Thammaron&#39;s sceptre (u) rose slightly (+4.5%), from about 1,606,939 GP to 1,679,520 GP, trading between 1,585,282 GP and 1,895,750 GP with a 30-day average of 1,742,368 GP. In the past week it held steady (-0.8%). On an average day about 148 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Thammaron&#39;s sceptre (u)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,654,625</td>
+                        <td class="col-high">1,704,415</td>
+                        <td class="col-volume">153</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,627,834</td>
+                        <td class="col-high">1,689,283</td>
+                        <td class="col-volume">156</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,624,219</td>
+                        <td class="col-high">1,669,894</td>
+                        <td class="col-volume">164</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,585,282</td>
+                        <td class="col-high">1,624,278</td>
+                        <td class="col-volume">160</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,628,325</td>
+                        <td class="col-high">1,645,415</td>
+                        <td class="col-volume">154</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,692,195</td>
+                        <td class="col-high">1,740,125</td>
+                        <td class="col-volume">181</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,663,766</td>
+                        <td class="col-high">1,720,792</td>
+                        <td class="col-volume">160</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+20</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 4 ticks (2.4 seconds per hit). Requirements: 60 Magic.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Thammaron&#39;s sceptre (u) comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Thammaron&#39;s sceptre (u) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/thammaron-s-sceptre-au" class="text-accent hover:underline">Thammaron&#39;s sceptre (au)</a></th>
+                        <td class="col-low">1,685,552</td>
+                        <td class="col-high">1,810,000</td>
+                        
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Thammaron&#39;s sceptre (u)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1,670,006</td>
+                        <td class="col-high">1,732,048</td>
+                        
+                        <td class="col-volume">20</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Thammaron&#39;s sceptre (u) worth in OSRS?</h4>
+                    <p class="text-secondary">Thammaron&#39;s sceptre (u) last traded at 1,732,048 GP (instant buy) and 1,670,006 GP (instant sell). Its average over the last 30 days was 1,742,368 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Thammaron&#39;s sceptre (u)?</h4>
+                    <p class="text-secondary">You can buy 8 Thammaron&#39;s sceptre (u) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 13,360,048 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Thammaron&#39;s sceptre (u) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 72,000 GP, but buying one costs 1,732,048 GP plus 145 GP for a nature rune, a loss of 1,660,193 GP. It becomes worth alching below 71,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Thammaron&#39;s sceptre (u)?</h4>
+                    <p class="text-secondary">Thammaron&#39;s sceptre (u) needs 60 Magic to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/thammaron-s-sceptre-au" class="text-accent hover:underline">Thammaron&#39;s sceptre (au)</a></li>
@@ -873,6 +1069,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

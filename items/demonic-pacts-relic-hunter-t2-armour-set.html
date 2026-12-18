@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Demonic pacts relic hunter (t2) armour set","item":"https://osrs.lol/items/demonic-pacts-relic-hunter-t2-armour-set"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Demonic Pacts Relic Hunter (t2) Armour Set OSRS Price & Trends","url":"https://osrs.lol/items/demonic-pacts-relic-hunter-t2-armour-set","description":"Demonic pacts relic hunter (t2) armour set OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33454.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Demonic pacts relic hunter (t2) armour set worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Demonic pacts relic hunter (t2) armour set last traded at 818,930 GP (instant buy) and 450,000 GP (instant sell). Its average over the last 28 days was 799,489 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Demonic pacts relic hunter (t2) armour set</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="793648" data-target="sell">793,648 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="818930" data-target="sell">818,930 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="450000" data-target="buy">450,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">327,776 GP (72.84%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">327,776 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">352,552 GP (78.34%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">352,552 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Demonic pacts relic hunter (t2) armour set</h2>
             <p class="text-secondary italic mb-4">“A set containing Demonic Pacts boots (t2), Demonic Pacts trousers (t2), Demonic Pacts top (t2) and Demonic Pacts hood (t2).”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Demonic pacts relic hunter (t2) armour set was trading on the Grand Exchange at 793,648 GP (high) and 450,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 327,776 GP per item.</p>
+            <p class="mb-4">Demonic pacts relic hunter (t2) armour set is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Demonic pacts relic hunter (t2) armour set was trading on the Grand Exchange at 818,930 GP (high) and 450,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 352,552 GP per item. By GP traded in the last 24 hours (about 634,465 GP), Demonic pacts relic hunter (t2) armour set ranks #1,650 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,112 @@
                     <dd class="font-bold text-primary">33454</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Demonic pacts relic hunter (t2) armour set price history</h3>
+            <p class="mb-4">Over the last 28 days Demonic pacts relic hunter (t2) armour set rose sharply (+65%), from about 726,604 GP to 1,200,000 GP, trading between 216,111 GP and 1,231,990 GP with a 30-day average of 799,489 GP. In the past week it rose sharply (+104%). On an average day about 3 are traded on the GE. The price has swung by 82% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Demonic pacts relic hunter (t2) armour set</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,200,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">407,347</td>
+                        <td class="col-high">1,006,112</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,000,000</td>
+                        <td class="col-high">1,119,803</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,098,748</td>
+                        <td class="col-high">1,231,990</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">800,000</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">356,356</td>
+                        <td class="col-high">818,930</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">10 Dec</th>
+                        <td class="col-low">347,327</td>
+                        <td class="col-high">1,145,974</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Demonic pacts relic hunter (t2) armour set comes in 3 versions that trade separately on the GE. 1 of the others is cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Demonic pacts relic hunter (t2) armour set and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/demonic-pacts-relic-hunter-t1-armour-set" class="text-accent hover:underline">Demonic pacts relic hunter (t1) armour set</a></th>
+                        <td class="col-low">26,005</td>
+                        <td class="col-high">52,976</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Demonic pacts relic hunter (t2) armour set</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">450,000</td>
+                        <td class="col-high">818,930</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/demonic-pacts-relic-hunter-t3-armour-set" class="text-accent hover:underline">Demonic pacts relic hunter (t3) armour set</a></th>
+                        <td class="col-low">4,343,223</td>
+                        <td class="col-high">5,143,434</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Demonic pacts relic hunter (t2) armour set worth in OSRS?</h4>
+                    <p class="text-secondary">Demonic pacts relic hunter (t2) armour set last traded at 818,930 GP (instant buy) and 450,000 GP (instant sell). Its average over the last 28 days was 799,489 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/demonic-pacts-relic-hunter-t1-armour-set" class="text-accent hover:underline">Demonic pacts relic hunter (t1) armour set</a></li>
@@ -876,6 +1026,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

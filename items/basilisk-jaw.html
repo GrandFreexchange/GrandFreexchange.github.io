@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Basilisk jaw","item":"https://osrs.lol/items/basilisk-jaw"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Basilisk Jaw OSRS Price & Trends","url":"https://osrs.lol/items/basilisk-jaw","description":"Basilisk jaw OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. The jaw of a Basilisk Knight.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/24268.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Basilisk jaw worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Basilisk jaw last traded at 10,587,094 GP (instant buy) and 10,224,700 GP (instant sell). Its average over the last 30 days was 9,853,547 GP."}},{"@type":"Question","name":"Is Basilisk jaw worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 300,000 GP, but buying one costs 10,587,094 GP plus 145 GP for a nature rune, a loss of 10,287,239 GP. It becomes worth alching below 299,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Basilisk jaw</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="10525123" data-target="sell">10,525,123 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10240313" data-target="buy">10,240,313 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="10587094" data-target="sell">10,587,094 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="10224700" data-target="buy">10,224,700 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">74,308 GP (0.73%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">74,308 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">150,653 GP (1.47%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">150,653 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">96</span>
+                    <span class="font-bold text-primary">65</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Basilisk jaw</h2>
             <p class="text-secondary italic mb-4">“The jaw of a Basilisk Knight.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Basilisk jaw was trading on the Grand Exchange at 10,525,123 GP (high) and 10,240,313 GP (low), with 96 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 74,308 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 10,225,261 GP after paying for the nature rune.</p>
+            <p class="mb-4">Basilisk jaw is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 26 September 2019 and weighs 0.005 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Basilisk jaw was trading on the Grand Exchange at 10,587,094 GP (high) and 10,224,700 GP (low), with 65 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 150,653 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 10,287,239 GP after paying for the nature rune. By GP traded in the last 24 hours (about 676,383,305 GP), Basilisk jaw ranks #107 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,89 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 September 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.005 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">24268</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Basilisk jaw price history</h3>
+            <p class="mb-4">Over the last 30 days Basilisk jaw rose slightly (+7.6%), from about 9,415,509 GP to 10,131,318 GP, trading between 8,828,010 GP and 11,155,818 GP with a 30-day average of 9,853,547 GP. In the past week it held steady (+1.9%). On an average day about 871 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Basilisk jaw</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">10,027,026</td>
+                        <td class="col-high">10,235,610</td>
+                        <td class="col-volume">779</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,172,714</td>
+                        <td class="col-high">10,372,804</td>
+                        <td class="col-volume">798</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">10,114,793</td>
+                        <td class="col-high">10,325,272</td>
+                        <td class="col-volume">728</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">10,009,705</td>
+                        <td class="col-high">10,207,613</td>
+                        <td class="col-volume">846</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">10,099,284</td>
+                        <td class="col-high">10,312,734</td>
+                        <td class="col-volume">1,038</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">10,332,980</td>
+                        <td class="col-high">10,557,459</td>
+                        <td class="col-volume">914</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">9,852,638</td>
+                        <td class="col-high">10,038,932</td>
+                        <td class="col-volume">810</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Basilisk jaw worth in OSRS?</h4>
+                    <p class="text-secondary">Basilisk jaw last traded at 10,587,094 GP (instant buy) and 10,224,700 GP (instant sell). Its average over the last 30 days was 9,853,547 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Basilisk jaw worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 300,000 GP, but buying one costs 10,587,094 GP plus 145 GP for a nature rune, a loss of 10,287,239 GP. It becomes worth alching below 299,855 GP.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/basalt" rel="prev" class="text-accent hover:underline">← Basalt</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +986,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

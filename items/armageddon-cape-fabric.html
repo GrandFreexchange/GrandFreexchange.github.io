@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Armageddon cape fabric","item":"https://osrs.lol/items/armageddon-cape-fabric"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Armageddon Cape Fabric OSRS Price & Trends","url":"https://osrs.lol/items/armageddon-cape-fabric","description":"Armageddon cape fabric OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/29628.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Armageddon cape fabric worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Armageddon cape fabric last traded at 7,999,000 GP (instant buy) and 8,000,000 GP (instant sell). Its average over the last 30 days was 4,034,371 GP."}},{"@type":"Question","name":"What is the GE buy limit for Armageddon cape fabric?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Armageddon cape fabric every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 40,000,000 GP."}},{"@type":"Question","name":"Is Armageddon cape fabric worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 15,000 GP, but buying one costs 7,999,000 GP plus 145 GP for a nature rune, a loss of 7,984,145 GP. It becomes worth alching below 14,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Armageddon cape fabric</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="7948000" data-target="sell">7,948,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="7999000" data-target="sell">7,999,000 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="8000000" data-target="buy">8,000,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-210,960 GP (-2.64%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-210,960 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-160,980 GP (-2.01%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-160,980 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">7</span>
+                    <span class="font-bold text-primary">2</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Armageddon cape fabric</h2>
             <p class="text-secondary italic mb-4">“Take this to Nigel to give the imbued Saradomin, Guthix or Zamorak Cape a cosmetic theme from Deadman: Armageddon.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Armageddon cape fabric was trading on the Grand Exchange at 7,948,000 GP (high) and 8,000,000 GP (low), with 7 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 7,933,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">Armageddon cape fabric is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 7 August 2024 and weighs 0.1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Armageddon cape fabric was trading on the Grand Exchange at 7,999,000 GP (high) and 8,000,000 GP (low), with 2 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 7,984,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 15,999,000 GP), Armageddon cape fabric ranks #711 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">7 August 2024</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">29628</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Armageddon cape fabric price history</h3>
+            <p class="mb-4">Over the last 30 days Armageddon cape fabric rose sharply (+68%), from about 4,060,293 GP to 6,811,889 GP, trading between 3,073,552 GP and 7,172,194 GP with a 30-day average of 4,034,371 GP. In the past week it rose sharply (+51%). On an average day about 53 are traded on the GE. The price has swung by 57% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Armageddon cape fabric</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">6,451,583</td>
+                        <td class="col-high">7,172,194</td>
+                        <td class="col-volume">32</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">4,972,897</td>
+                        <td class="col-high">5,078,188</td>
+                        <td class="col-volume">99</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">4,540,000</td>
+                        <td class="col-high">4,566,144</td>
+                        <td class="col-volume">46</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">4,451,081</td>
+                        <td class="col-high">4,589,464</td>
+                        <td class="col-volume">50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">4,452,554</td>
+                        <td class="col-high">4,874,829</td>
+                        <td class="col-volume">49</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">4,082,839</td>
+                        <td class="col-high">4,537,511</td>
+                        <td class="col-volume">62</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">4,492,217</td>
+                        <td class="col-high">4,548,680</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Armageddon cape fabric worth in OSRS?</h4>
+                    <p class="text-secondary">Armageddon cape fabric last traded at 7,999,000 GP (instant buy) and 8,000,000 GP (instant sell). Its average over the last 30 days was 4,034,371 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Armageddon cape fabric?</h4>
+                    <p class="text-secondary">You can buy 5 Armageddon cape fabric every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 40,000,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Armageddon cape fabric worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 15,000 GP, but buying one costs 7,999,000 GP plus 145 GP for a nature rune, a loss of 7,984,145 GP. It becomes worth alching below 14,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/armageddon-rug" class="text-accent hover:underline">Armageddon rug</a></li>
@@ -870,6 +997,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

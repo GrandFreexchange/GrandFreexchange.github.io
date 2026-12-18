@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bob's black shirt","item":"https://osrs.lol/items/bob-s-black-shirt"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bob's Black Shirt OSRS Price & Trends","url":"https://osrs.lol/items/bob-s-black-shirt","description":"Bob's black shirt OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10322.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bob's black shirt worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bob's black shirt last traded at 30,000 GP (instant buy) and 12,266 GP (instant sell). Its average over the last 30 days was 22,098 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bob's black shirt?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Bob's black shirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 49,064 GP."}},{"@type":"Question","name":"Is Bob's black shirt worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 30,000 GP plus 145 GP for a nature rune, a loss of 30,144 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Bob&#39;s black shirt</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="19746" data-target="sell">19,746 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="15000" data-target="buy">15,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="30000" data-target="sell">30,000 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="12266" data-target="buy">12,266 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">4,352 GP (29.01%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">4,352 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">17,134 GP (139.69%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">17,134 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">8</span>
+                    <span class="font-bold text-primary">4</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bob&#39;s black shirt</h2>
             <p class="text-secondary italic mb-4">“&#39;Bob says: A bank pin will keep your items secure.&#39;”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bob&#39;s black shirt was trading on the Grand Exchange at 19,746 GP (high) and 15,000 GP (low), with 8 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 4,352 GP per item, or 17,408 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 19,883 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bob&#39;s black shirt is a members-only body-slot item with no level requirement to equip. It was added to the game on 5 December 2006 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bob&#39;s black shirt was trading on the Grand Exchange at 30,000 GP (high) and 12,266 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 17,134 GP per item, or 68,536 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 30,144 GP after paying for the nature rune. By GP traded in the last 24 hours (about 84,532 GP), Bob&#39;s black shirt ranks #2,307 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10322</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bob&#39;s black shirt price history</h3>
+            <p class="mb-4">Over the last 30 days Bob&#39;s black shirt held steady (-1.6%), from about 20,033 GP to 19,708 GP, trading between 13,508 GP and 33,228 GP with a 30-day average of 22,098 GP. In the past week it rose (+12%). On an average day about 49 are traded on the GE. The price has swung by 59% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bob&#39;s black shirt</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">14,635</td>
+                        <td class="col-high">24,780</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">16,206</td>
+                        <td class="col-high">25,193</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">15,907</td>
+                        <td class="col-high">25,007</td>
+                        <td class="col-volume">49</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">14,453</td>
+                        <td class="col-high">19,815</td>
+                        <td class="col-volume">52</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">13,508</td>
+                        <td class="col-high">22,037</td>
+                        <td class="col-volume">65</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">13,694</td>
+                        <td class="col-high">25,373</td>
+                        <td class="col-volume">41</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">14,192</td>
+                        <td class="col-high">20,970</td>
+                        <td class="col-volume">38</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Bob&#39;s black shirt gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bob&#39;s black shirt worth in OSRS?</h4>
+                    <p class="text-secondary">Bob&#39;s black shirt last traded at 30,000 GP (instant buy) and 12,266 GP (instant sell). Its average over the last 30 days was 22,098 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bob&#39;s black shirt?</h4>
+                    <p class="text-secondary">You can buy 4 Bob&#39;s black shirt every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 49,064 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bob&#39;s black shirt worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 30,000 GP plus 145 GP for a nature rune, a loss of 30,144 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bob-s-blue-shirt" class="text-accent hover:underline">Bob&#39;s blue shirt</a></li>
@@ -876,6 +1006,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

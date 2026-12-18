@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Shorts (brown)","item":"https://osrs.lol/items/shorts-brown"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Shorts (brown) OSRS Price & Trends","url":"https://osrs.lol/items/shorts-brown","description":"Shorts (brown) OSRS GE price: live high and low prices, margin after tax, buy limit (150) and high alch value. These look great, on dwarves!","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/5042.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Shorts (brown) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Shorts (brown) last traded at 668 GP (instant buy) and 1,361 GP (instant sell). Its average over the last 30 days was 4,412 GP."}},{"@type":"Question","name":"What is the GE buy limit for Shorts (brown)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 150 Shorts (brown) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 204,150 GP."}},{"@type":"Question","name":"Is Shorts (brown) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 168 GP, but buying one costs 668 GP plus 145 GP for a nature rune, a loss of 645 GP. It becomes worth alching below 23 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Shorts (brown)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="2959" data-target="sell">2,959 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="668" data-target="sell">668 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1361" data-target="buy">1,361 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">1,539 GP (113.08%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,539 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-706 GP (-51.87%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-706 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Shorts (brown)</h2>
             <p class="text-secondary italic mb-4">“These look great, on dwarves!”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Shorts (brown) was trading on the Grand Exchange at 2,959 GP (high) and 1,361 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,539 GP per item, or 230,850 GP for a full buy limit of 150. Buying one at the high price and casting High Level Alchemy on it lost 2,929 GP after paying for the nature rune.</p>
+            <p class="mb-4">Shorts (brown) is a members-only legs-slot item with no level requirement to equip. It was added to the game on 31 May 2005 and weighs 0.1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Shorts (brown) was trading on the Grand Exchange at 668 GP (high) and 1,361 GP (low), with 1 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 645 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,015 GP), Shorts (brown) ranks #3,360 of 3,531 traded items, in the quietest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,135 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">31 May 2005</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">5042</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Shorts (brown) price history</h3>
+            <p class="mb-4">Over the last 30 days Shorts (brown) fell sharply (-26%), from about 1,305 GP to 970 GP, trading between 50 GP and 48,220 GP with a 30-day average of 4,412 GP. In the past week it fell sharply (-71%). On an average day about 7 are traded on the GE. The price has swung by 100% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Shorts (brown)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">970</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,352</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">1,516</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,361</td>
+                        <td class="col-high">1,096</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,912</td>
+                        <td class="col-high">1,894</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,361</td>
+                        <td class="col-high">1,350</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">5,827</td>
+                        <td class="col-high">945</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Shorts (brown) gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Shorts (brown) comes in 3 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Shorts (brown) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/shorts-blue" class="text-accent hover:underline">Shorts (blue)</a></th>
+                        <td class="col-low">500</td>
+                        <td class="col-high">1,056</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Shorts (brown)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1,361</td>
+                        <td class="col-high">668</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/shorts-yellow" class="text-accent hover:underline">Shorts (yellow)</a></th>
+                        <td class="col-low">3</td>
+                        <td class="col-high">1,266</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Shorts (brown) worth in OSRS?</h4>
+                    <p class="text-secondary">Shorts (brown) last traded at 668 GP (instant buy) and 1,361 GP (instant sell). Its average over the last 30 days was 4,412 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Shorts (brown)?</h4>
+                    <p class="text-secondary">You can buy 150 Shorts (brown) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 204,150 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Shorts (brown) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 168 GP, but buying one costs 668 GP plus 145 GP for a nature rune, a loss of 645 GP. It becomes worth alching below 23 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/shorts-blue" class="text-accent hover:underline">Shorts (blue)</a></li>
@@ -868,6 +1037,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

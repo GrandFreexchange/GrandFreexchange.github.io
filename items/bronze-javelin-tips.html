@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Bronze javelin tips","item":"https://osrs.lol/items/bronze-javelin-tips"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Bronze Javelin Tips OSRS Price & Trends","url":"https://osrs.lol/items/bronze-javelin-tips","description":"Bronze javelin tips OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. Needs a shaft.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/19570.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Bronze javelin tips worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Bronze javelin tips last traded at 36 GP (instant buy) and 36 GP (instant sell). Its average over the last 29 days was 23 GP."}},{"@type":"Question","name":"What is the GE buy limit for Bronze javelin tips?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Bronze javelin tips every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 360,000 GP."}},{"@type":"Question","name":"Is Bronze javelin tips worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 36 GP plus 145 GP for a nature rune, a loss of 166 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Bronze javelin tips</h2>
             <p class="text-secondary italic mb-4">“Needs a shaft.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Bronze javelin tips was trading on the Grand Exchange at 36 GP (high) and 36 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 159 GP after paying for the nature rune.</p>
+            <p class="mb-4">Bronze javelin tips is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 6 May 2016.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Bronze javelin tips was trading on the Grand Exchange at 36 GP (high) and 36 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 166 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">6 May 2016</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">19570</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Bronze javelin tips price history</h3>
+            <p class="mb-4">Over the last 29 days Bronze javelin tips rose sharply (+356%), from about 8 GP to 37 GP, trading between 1 GP and 36 GP with a 30-day average of 23 GP. In the past week it rose sharply (+115%). On an average day about 2,019 are traded on the GE. The price has swung by 97% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Bronze javelin tips</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">37</td>
+                        <td class="col-high">36</td>
+                        <td class="col-volume">1,470</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">34</td>
+                        <td class="col-volume">1,290</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">19</td>
+                        <td class="col-high">35</td>
+                        <td class="col-volume">291</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">36</td>
+                        <td class="col-volume">2,291</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">26</td>
+                        <td class="col-volume">1,785</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1</td>
+                        <td class="col-high">24</td>
+                        <td class="col-volume">777</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">17</td>
+                        <td class="col-volume">3,170</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Bronze javelin tips worth in OSRS?</h4>
+                    <p class="text-secondary">Bronze javelin tips last traded at 36 GP (instant buy) and 36 GP (instant sell). Its average over the last 29 days was 23 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Bronze javelin tips?</h4>
+                    <p class="text-secondary">You can buy 10,000 Bronze javelin tips every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 360,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Bronze javelin tips worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 15 GP, but buying one costs 36 GP plus 145 GP for a nature rune, a loss of 166 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/bronze-javelin" class="text-accent hover:underline">Bronze javelin</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

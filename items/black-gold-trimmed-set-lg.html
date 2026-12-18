@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Black gold-trimmed set (lg)","item":"https://osrs.lol/items/black-gold-trimmed-set-lg"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Black Gold-trimmed Set (lg) OSRS Price & Trends","url":"https://osrs.lol/items/black-gold-trimmed-set-lg","description":"Black gold-trimmed set (lg) OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12996.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Black gold-trimmed set (lg) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Black gold-trimmed set (lg) last traded at 363,094 GP (instant buy) and 301,888 GP (instant sell). Its average over the last 30 days was 309,714 GP."}},{"@type":"Question","name":"What is the GE buy limit for Black gold-trimmed set (lg)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Black gold-trimmed set (lg) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,415,104 GP."}},{"@type":"Question","name":"Is Black gold-trimmed set (lg) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 2,700 GP, but buying one costs 363,094 GP plus 145 GP for a nature rune, a loss of 360,539 GP. It becomes worth alching below 2,555 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Black gold-trimmed set (lg)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="315716" data-target="sell">315,716 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="284578" data-target="buy">284,578 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="363094" data-target="sell">363,094 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="301888" data-target="buy">301,888 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">24,824 GP (8.72%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">24,824 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">53,945 GP (17.87%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">53,945 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6</span>
+                    <span class="font-bold text-primary">16</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Black gold-trimmed set (lg)</h2>
             <p class="text-secondary italic mb-4">“A set containing a full helm, platebody, legs and kiteshield.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Black gold-trimmed set (lg) was trading on the Grand Exchange at 315,716 GP (high) and 284,578 GP (low), with 6 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 24,824 GP per item, or 198,592 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 313,154 GP after paying for the nature rune.</p>
+            <p class="mb-4">Black gold-trimmed set (lg) is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 26 February 2015 and weighs 6 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Black gold-trimmed set (lg) was trading on the Grand Exchange at 363,094 GP (high) and 301,888 GP (low), with 16 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 53,945 GP per item, or 431,560 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 360,539 GP after paying for the nature rune. By GP traded in the last 24 hours (about 5,319,856 GP), Black gold-trimmed set (lg) ranks #1,007 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,125 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">26 February 2015</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">6 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12996</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Black gold-trimmed set (lg) price history</h3>
+            <p class="mb-4">Over the last 30 days Black gold-trimmed set (lg) held steady (+0.8%), from about 314,362 GP to 316,851 GP, trading between 258,155 GP and 369,573 GP with a 30-day average of 309,714 GP. In the past week it rose (+9.3%). On an average day about 65 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Black gold-trimmed set (lg)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">305,147</td>
+                        <td class="col-high">328,555</td>
+                        <td class="col-volume">70</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">291,699</td>
+                        <td class="col-high">306,367</td>
+                        <td class="col-volume">93</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">298,064</td>
+                        <td class="col-high">332,311</td>
+                        <td class="col-volume">63</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">308,786</td>
+                        <td class="col-high">369,573</td>
+                        <td class="col-volume">82</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">305,628</td>
+                        <td class="col-high">338,418</td>
+                        <td class="col-volume">84</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">258,155</td>
+                        <td class="col-high">307,755</td>
+                        <td class="col-volume">125</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">274,413</td>
+                        <td class="col-high">305,171</td>
+                        <td class="col-volume">101</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Black gold-trimmed set (lg) comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Black gold-trimmed set (lg) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Black gold-trimmed set (lg)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">301,888</td>
+                        <td class="col-high">363,094</td>
+                        
+                        <td class="col-volume">16</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/black-gold-trimmed-set-sk" class="text-accent hover:underline">Black gold-trimmed set (sk)</a></th>
+                        <td class="col-low">236,000</td>
+                        <td class="col-high">331,000</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Black gold-trimmed set (lg) worth in OSRS?</h4>
+                    <p class="text-secondary">Black gold-trimmed set (lg) last traded at 363,094 GP (instant buy) and 301,888 GP (instant sell). Its average over the last 30 days was 309,714 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Black gold-trimmed set (lg)?</h4>
+                    <p class="text-secondary">You can buy 8 Black gold-trimmed set (lg) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,415,104 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Black gold-trimmed set (lg) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 2,700 GP, but buying one costs 363,094 GP plus 145 GP for a nature rune, a loss of 360,539 GP. It becomes worth alching below 2,555 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/black-full-helm-t" class="text-accent hover:underline">Black full helm (t)</a></li>
@@ -876,6 +1035,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

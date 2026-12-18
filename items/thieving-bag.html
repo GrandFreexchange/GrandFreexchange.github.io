@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Thieving bag","item":"https://osrs.lol/items/thieving-bag"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Thieving Bag OSRS Price & Trends","url":"https://osrs.lol/items/thieving-bag","description":"Thieving bag OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value. A good place to store your stolen goods.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/23224.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Thieving bag worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Thieving bag last traded at 54,739 GP (instant buy) and 65,000 GP (instant sell). Its average over the last 30 days was 26,307 GP."}},{"@type":"Question","name":"What is the GE buy limit for Thieving bag?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 Thieving bag every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 520,000 GP."}},{"@type":"Question","name":"Is Thieving bag worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 600 GP, but buying one costs 54,739 GP plus 145 GP for a nature rune, a loss of 54,284 GP. It becomes worth alching below 455 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">10</span>
+                    <span class="font-bold text-primary">6</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Thieving bag</h2>
             <p class="text-secondary italic mb-4">“A good place to store your stolen goods.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Thieving bag was trading on the Grand Exchange at 54,739 GP (high) and 65,000 GP (low), with 10 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 54,277 GP after paying for the nature rune.</p>
+            <p class="mb-4">Thieving bag is a members-only cape-slot item with no level requirement to equip. It was added to the game on 11 April 2019 and weighs 0.435 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Thieving bag was trading on the Grand Exchange at 54,739 GP (high) and 65,000 GP (low), with 6 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 54,284 GP after paying for the nature rune. By GP traded in the last 24 hours (about 359,217 GP), Thieving bag ranks #1,834 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,96 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">11 April 2019</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.435 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">23224</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Thieving bag price history</h3>
+            <p class="mb-4">Over the last 30 days Thieving bag rose sharply (+335%), from about 12,795 GP to 55,688 GP, trading between 6,715 GP and 63,882 GP with a 30-day average of 26,307 GP. In the past week it rose sharply (+82%). On an average day about 92 are traded on the GE. The price has swung by 89% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Thieving bag</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">47,493</td>
+                        <td class="col-high">63,882</td>
+                        <td class="col-volume">151</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">46,864</td>
+                        <td class="col-high">48,915</td>
+                        <td class="col-volume">212</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">30,843</td>
+                        <td class="col-high">45,024</td>
+                        <td class="col-volume">187</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">31,952</td>
+                        <td class="col-high">44,888</td>
+                        <td class="col-volume">165</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">30,702</td>
+                        <td class="col-high">40,038</td>
+                        <td class="col-volume">145</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">25,111</td>
+                        <td class="col-high">39,541</td>
+                        <td class="col-volume">110</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">25,177</td>
+                        <td class="col-high">36,177</td>
+                        <td class="col-volume">45</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Thieving bag gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Thieving bag worth in OSRS?</h4>
+                    <p class="text-secondary">Thieving bag last traded at 54,739 GP (instant buy) and 65,000 GP (instant sell). Its average over the last 30 days was 26,307 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Thieving bag?</h4>
+                    <p class="text-secondary">You can buy 8 Thieving bag every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 520,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Thieving bag worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 600 GP, but buying one costs 54,739 GP plus 145 GP for a nature rune, a loss of 54,284 GP. It becomes worth alching below 455 GP.</p>
+                </div>
+            </div>
             <nav aria-label="Browse items" class="flex flex-wrap justify-between gap-2 mt-6 text-sm">
                 <a href="/items/the-dogsword" rel="prev" class="text-accent hover:underline">← The dogsword</a>
                 <a href="/items/" class="text-accent hover:underline">All items</a>
@@ -863,6 +993,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

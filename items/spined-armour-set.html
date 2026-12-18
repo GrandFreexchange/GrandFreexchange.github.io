@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Spined armour set","item":"https://osrs.lol/items/spined-armour-set"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Spined Armour Set OSRS Price & Trends","url":"https://osrs.lol/items/spined-armour-set","description":"Spined armour set OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/31157.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Spined armour set worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Spined armour set last traded at 199,995 GP (instant buy) and 122,136 GP (instant sell). Its average over the last 29 days was 165,349 GP."}},{"@type":"Question","name":"Is Spined armour set worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 199,995 GP plus 145 GP for a nature rune, a loss of 113,140 GP. It becomes worth alching below 86,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Spined armour set</h2>
             <p class="text-secondary italic mb-4">“A set containing a Spined helm, Spined body, Spined chaps, Spined boots and Spined gloves.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Spined armour set was trading on the Grand Exchange at 199,995 GP (high) and 122,136 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 73,860 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 113,133 GP after paying for the nature rune.</p>
+            <p class="mb-4">Spined armour set is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Spined armour set was trading on the Grand Exchange at 199,995 GP (high) and 122,136 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 73,860 GP per item. Buying one at the high price and casting High Level Alchemy on it lost 113,140 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">31157</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Spined armour set price history</h3>
+            <p class="mb-4">Over the last 29 days Spined armour set rose sharply (+37%), from about 146,038 GP to 199,995 GP, trading between 96,068 GP and 199,995 GP with a 30-day average of 165,349 GP. In the past week it rose slightly (+5.3%). On an average day about 4 are traded on the GE. The price has swung by 52% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Spined armour set</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">199,995</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">122,136</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">115,555</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">199,995</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">115,555</td>
+                        <td class="col-high">199,995</td>
+                        <td class="col-volume">5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">128,242</td>
+                        <td class="col-high">199,995</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">180,000</td>
+                        <td class="col-high">199,995</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Spined armour set worth in OSRS?</h4>
+                    <p class="text-secondary">Spined armour set last traded at 199,995 GP (instant buy) and 122,136 GP (instant sell). Its average over the last 29 days was 165,349 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Spined armour set worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 87,000 GP, but buying one costs 199,995 GP plus 145 GP for a nature rune, a loss of 113,140 GP. It becomes worth alching below 86,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/spined-body" class="text-accent hover:underline">Spined body</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

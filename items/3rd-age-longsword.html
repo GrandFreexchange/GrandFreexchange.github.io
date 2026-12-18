@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"3rd Age longsword","item":"https://osrs.lol/items/3rd-age-longsword"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"3rd Age Longsword OSRS Price & Trends","url":"https://osrs.lol/items/3rd-age-longsword","description":"3rd Age longsword OSRS GE price: live high and low prices, margin after tax, buy limit (8) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12426.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is 3rd Age longsword worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"3rd Age longsword last traded at 796,444,000 GP (instant buy) and 790,179,000 GP (instant sell). Its average over the last 28 days was 757,881,820 GP."}},{"@type":"Question","name":"What is the GE buy limit for 3rd Age longsword?","acceptedAnswer":{"@type":"Answer","text":"You can buy 8 3rd Age longsword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,321,432,000 GP."}},{"@type":"Question","name":"Is 3rd Age longsword worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 90,000 GP, but buying one costs 796,444,000 GP plus 145 GP for a nature rune, a loss of 796,354,145 GP. It becomes worth alching below 89,855 GP."}},{"@type":"Question","name":"What do you need to wear 3rd Age longsword?","acceptedAnswer":{"@type":"Answer","text":"3rd Age longsword needs 65 Attack to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">3rd Age longsword</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="797555000" data-target="sell">797,555,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="796444000" data-target="sell">796,444,000 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="790179000" data-target="buy">790,179,000 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">2,376,000 GP (0.30%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">2,376,000 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">1,265,000 GP (0.16%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">1,265,000 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">N/A</span>
+                    <span class="font-bold text-primary">1</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About 3rd Age longsword</h2>
             <p class="text-secondary italic mb-4">“A beautifully crafted sword forged by ancient blacksmiths.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, 3rd Age longsword was trading on the Grand Exchange at 797,555,000 GP (high) and 790,179,000 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 2,376,000 GP per item, or 19,008,000 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 797,465,138 GP after paying for the nature rune.</p>
+            <p class="mb-4">3rd Age longsword is a members-only one-handed weapon (2h sword) that needs 65 Attack to equip. It was added to the game on 12 June 2014 and weighs 1 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, 3rd Age longsword was trading on the Grand Exchange at 796,444,000 GP (high) and 790,179,000 GP (low), with 1 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,265,000 GP per item, or 10,120,000 GP for a full buy limit of 8. Buying one at the high price and casting High Level Alchemy on it lost 796,354,145 GP after paying for the nature rune. By GP traded in the last 24 hours (about 793,311,500 GP), 3rd Age longsword ranks #91 of 3,531 traded items, one of the most heavily traded items in the game.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 June 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">1 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12426</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">3rd Age longsword price history</h3>
+            <p class="mb-4">Over the last 28 days 3rd Age longsword rose (+13%), from about 702,335,173 GP to 791,842,741 GP, trading between 692,004,010 GP and 820,000,000 GP with a 30-day average of 757,881,820 GP. In the past week it held steady (+1.9%). On an average day about 4 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for 3rd Age longsword</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">786,130,482</td>
+                        <td class="col-high">797,555,000</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">782,488,361</td>
+                        <td class="col-high">802,309,916</td>
+                        <td class="col-volume">8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">799,058,228</td>
+                        <td class="col-high">820,000,000</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">811,007,081</td>
+                        <td class="col-volume">3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">785,000,000</td>
+                        <td class="col-high">803,806,034</td>
+                        <td class="col-volume">7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">790,000,000</td>
+                        <td class="col-high">795,000,000</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">767,000,000</td>
+                        <td class="col-high">787,743,343</td>
+                        <td class="col-volume">4</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+72</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+60</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+2</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-profit">+75</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Attack speed: 5 ticks (3.0 seconds per hit). Requirements: 65 Attack.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is 3rd Age longsword worth in OSRS?</h4>
+                    <p class="text-secondary">3rd Age longsword last traded at 796,444,000 GP (instant buy) and 790,179,000 GP (instant sell). Its average over the last 28 days was 757,881,820 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for 3rd Age longsword?</h4>
+                    <p class="text-secondary">You can buy 8 3rd Age longsword every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 6,321,432,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is 3rd Age longsword worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 90,000 GP, but buying one costs 796,444,000 GP plus 145 GP for a nature rune, a loss of 796,354,145 GP. It becomes worth alching below 89,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear 3rd Age longsword?</h4>
+                    <p class="text-secondary">3rd Age longsword needs 65 Attack to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/3rd-age-kiteshield" class="text-accent hover:underline">3rd Age kiteshield</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

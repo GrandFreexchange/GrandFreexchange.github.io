@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Pirate's hook","item":"https://osrs.lol/items/pirate-s-hook"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Pirate's Hook OSRS Price & Trends","url":"https://osrs.lol/items/pirate-s-hook","description":"Pirate's hook OSRS GE price: live high and low prices, margin after tax, buy limit (4) and high alch value. You should see the shark...","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2997.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Pirate's hook worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Pirate's hook last traded at 448,874 GP (instant buy) and 431,999 GP (instant sell). Its average over the last 30 days was 446,505 GP."}},{"@type":"Question","name":"What is the GE buy limit for Pirate's hook?","acceptedAnswer":{"@type":"Answer","text":"You can buy 4 Pirate's hook every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,727,996 GP."}},{"@type":"Question","name":"Is Pirate's hook worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 53 GP, but buying one costs 448,874 GP plus 145 GP for a nature rune, a loss of 448,966 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Pirate&#39;s hook</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="500000" data-target="sell">500,000 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="448874" data-target="sell">448,874 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="431999" data-target="buy">431,999 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">58,001 GP (13.43%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">58,001 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">7,898 GP (1.83%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">7,898 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Pirate&#39;s hook</h2>
             <p class="text-secondary italic mb-4">“You should see the shark...”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Pirate&#39;s hook was trading on the Grand Exchange at 500,000 GP (high) and 431,999 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 58,001 GP per item, or 232,004 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 500,085 GP after paying for the nature rune.</p>
+            <p class="mb-4">Pirate&#39;s hook is a members-only hands-slot item with no level requirement to equip. It was added to the game on 27 July 2004 and weighs 0.3 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Pirate&#39;s hook was trading on the Grand Exchange at 448,874 GP (high) and 431,999 GP (low), with 3 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 7,898 GP per item, or 31,592 GP for a full buy limit of 4. Buying one at the high price and casting High Level Alchemy on it lost 448,966 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,321,310 GP), Pirate&#39;s hook ranks #1,418 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,126 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">27 July 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.3 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2997</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Pirate&#39;s hook price history</h3>
+            <p class="mb-4">Over the last 30 days Pirate&#39;s hook held steady (+0.8%), from about 504,025 GP to 507,812 GP, trading between 373,733 GP and 571,434 GP with a 30-day average of 446,505 GP. In the past week it rose (+9.7%). On an average day about 22 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Pirate&#39;s hook</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">444,189</td>
+                        <td class="col-high">571,434</td>
+                        <td class="col-volume">20</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">426,001</td>
+                        <td class="col-high">464,852</td>
+                        <td class="col-volume">20</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">428,860</td>
+                        <td class="col-high">454,288</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">411,365</td>
+                        <td class="col-high">464,548</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">403,200</td>
+                        <td class="col-high">469,183</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">422,181</td>
+                        <td class="col-high">499,611</td>
+                        <td class="col-volume">21</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">405,000</td>
+                        <td class="col-high">520,432</td>
+                        <td class="col-volume">23</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+1</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+5</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+3</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Pirate&#39;s hook worth in OSRS?</h4>
+                    <p class="text-secondary">Pirate&#39;s hook last traded at 448,874 GP (instant buy) and 431,999 GP (instant sell). Its average over the last 30 days was 446,505 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Pirate&#39;s hook?</h4>
+                    <p class="text-secondary">You can buy 4 Pirate&#39;s hook every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 1,727,996 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Pirate&#39;s hook worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 53 GP, but buying one costs 448,874 GP plus 145 GP for a nature rune, a loss of 448,966 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/pirate-s-hat" class="text-accent hover:underline">Pirate&#39;s hat</a></li>
@@ -868,6 +1028,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

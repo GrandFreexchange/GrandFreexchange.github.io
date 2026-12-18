@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Ring of wealth","item":"https://osrs.lol/items/ring-of-wealth"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Ring Of Wealth OSRS Price & Trends","url":"https://osrs.lol/items/ring-of-wealth","description":"Ring of wealth OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. It can be charged at the Fountain of Rune.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2572.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Ring of wealth worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Ring of wealth last traded at 11,700 GP (instant buy) and 11,600 GP (instant sell). Its average over the last 30 days was 11,431 GP."}},{"@type":"Question","name":"What is the GE buy limit for Ring of wealth?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Ring of wealth every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 116,000,000 GP."}},{"@type":"Question","name":"Is Ring of wealth worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 10,575 GP, but buying one costs 11,700 GP plus 145 GP for a nature rune, a loss of 1,270 GP. It becomes worth alching below 10,430 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Ring of wealth</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11408" data-target="sell">11,408 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11390" data-target="buy">11,390 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="11700" data-target="sell">11,700 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="11600" data-target="buy">11,600 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">-210 GP (-1.84%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-210 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-134 GP (-1.16%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-134 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">7,596</span>
+                    <span class="font-bold text-primary">9,437</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Ring of wealth</h2>
             <p class="text-secondary italic mb-4">“It can be charged at the Fountain of Rune.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Ring of wealth was trading on the Grand Exchange at 11,408 GP (high) and 11,390 GP (low), with 7,596 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 971 GP after paying for the nature rune.</p>
+            <p class="mb-4">Ring of wealth is a members-only ring-slot item with no level requirement to equip. It was added to the game on 20 April 2004 and weighs 0.006 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Ring of wealth was trading on the Grand Exchange at 11,700 GP (high) and 11,600 GP (low), with 9,437 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,270 GP after paying for the nature rune. By GP traded in the last 24 hours (about 109,941,050 GP), Ring of wealth ranks #323 of 3,531 traded items, in the busiest quarter of the market.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,128 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">20 April 2004</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.006 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2572</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Ring of wealth price history</h3>
+            <p class="mb-4">Over the last 30 days Ring of wealth rose slightly (+3.7%), from about 11,017 GP to 11,425 GP, trading between 11,003 GP and 11,807 GP with a 30-day average of 11,431 GP. In the past week it fell slightly (-2.7%). On an average day about 64,402 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Ring of wealth</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">11,403</td>
+                        <td class="col-high">11,447</td>
+                        <td class="col-volume">65,996</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">11,738</td>
+                        <td class="col-high">11,747</td>
+                        <td class="col-volume">67,360</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">11,755</td>
+                        <td class="col-high">11,761</td>
+                        <td class="col-volume">67,417</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">11,748</td>
+                        <td class="col-high">11,795</td>
+                        <td class="col-volume">72,041</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">11,734</td>
+                        <td class="col-high">11,741</td>
+                        <td class="col-volume">71,189</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">11,733</td>
+                        <td class="col-high">11,739</td>
+                        <td class="col-volume">69,966</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">11,743</td>
+                        <td class="col-high">11,747</td>
+                        <td class="col-volume">74,039</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <p>Ring of wealth gives no combat bonuses.</p>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Ring of wealth comes in 2 versions that trade separately on the GE. This one is currently the cheapest of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Ring of wealth and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Ring of wealth</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">11,600</td>
+                        <td class="col-high">11,700</td>
+                        
+                        <td class="col-volume">9,437</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/ring-of-wealth-5" class="text-accent hover:underline">Ring of wealth (5)</a></th>
+                        <td class="col-low">14,200</td>
+                        <td class="col-high">14,920</td>
+                        
+                        <td class="col-volume">8,300</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Ring of wealth worth in OSRS?</h4>
+                    <p class="text-secondary">Ring of wealth last traded at 11,700 GP (instant buy) and 11,600 GP (instant sell). Its average over the last 30 days was 11,431 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Ring of wealth?</h4>
+                    <p class="text-secondary">You can buy 10,000 Ring of wealth every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 116,000,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Ring of wealth worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 10,575 GP, but buying one costs 11,700 GP plus 145 GP for a nature rune, a loss of 1,270 GP. It becomes worth alching below 10,430 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/ring-of-the-gods" class="text-accent hover:underline">Ring of the gods</a></li>
@@ -872,6 +1034,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

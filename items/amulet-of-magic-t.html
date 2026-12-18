@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Amulet of magic (t)","item":"https://osrs.lol/items/amulet-of-magic-t"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Amulet Of Magic (t) OSRS Price & Trends","url":"https://osrs.lol/items/amulet-of-magic-t","description":"Amulet of magic (t) OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value. An enchanted sapphire amulet of magic.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10366.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Amulet of magic (t) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Amulet of magic (t) last traded at 12,421 GP (instant buy) and 11,000 GP (instant sell). Its average over the last 30 days was 14,865 GP."}},{"@type":"Question","name":"What is the GE buy limit for Amulet of magic (t)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Amulet of magic (t) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 55,000 GP."}},{"@type":"Question","name":"Is Amulet of magic (t) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 540 GP, but buying one costs 12,421 GP plus 145 GP for a nature rune, a loss of 12,026 GP. It becomes worth alching below 395 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">21</span>
+                    <span class="font-bold text-primary">17</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Amulet of magic (t)</h2>
             <p class="text-secondary italic mb-4">“An enchanted sapphire amulet of magic.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Amulet of magic (t) was trading on the Grand Exchange at 12,421 GP (high) and 11,000 GP (low), with 21 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,173 GP per item, or 5,865 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 12,019 GP after paying for the nature rune.</p>
+            <p class="mb-4">Amulet of magic (t) is a free-to-play neck-slot item with no level requirement to equip. It was added to the game on 5 December 2006 and weighs 0.01 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Amulet of magic (t) was trading on the Grand Exchange at 12,421 GP (high) and 11,000 GP (low), with 17 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 1,173 GP per item, or 5,865 GP for a full buy limit of 5. Buying one at the high price and casting High Level Alchemy on it lost 12,026 GP after paying for the nature rune. By GP traded in the last 24 hours (about 199,079 GP), Amulet of magic (t) ranks #2,005 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,158 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">5 December 2006</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.01 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10366</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Amulet of magic (t) price history</h3>
+            <p class="mb-4">Over the last 30 days Amulet of magic (t) rose slightly (+4.3%), from about 12,207 GP to 12,728 GP, trading between 10,163 GP and 26,429 GP with a 30-day average of 14,865 GP. In the past week it fell (-13%). On an average day about 164 are traded on the GE. The price has swung by 62% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Amulet of magic (t)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">12,114</td>
+                        <td class="col-high">13,341</td>
+                        <td class="col-volume">179</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">12,154</td>
+                        <td class="col-high">13,613</td>
+                        <td class="col-volume">199</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">12,880</td>
+                        <td class="col-high">13,867</td>
+                        <td class="col-volume">156</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">13,305</td>
+                        <td class="col-high">14,853</td>
+                        <td class="col-volume">173</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">13,444</td>
+                        <td class="col-high">15,293</td>
+                        <td class="col-volume">220</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">13,477</td>
+                        <td class="col-high">15,921</td>
+                        <td class="col-volume">164</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">13,396</td>
+                        <td class="col-high">15,948</td>
+                        <td class="col-volume">158</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-profit">+10</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">No level requirements.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Amulet of magic (t) comes in 2 versions that trade separately on the GE. This one is currently the most expensive of them.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Amulet of magic (t) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/amulet-of-magic" class="text-accent hover:underline">Amulet of magic</a></th>
+                        <td class="col-low">700</td>
+                        <td class="col-high">900</td>
+                        
+                        <td class="col-volume">3,050</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Amulet of magic (t)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">11,000</td>
+                        <td class="col-high">12,421</td>
+                        
+                        <td class="col-volume">17</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Amulet of magic (t) worth in OSRS?</h4>
+                    <p class="text-secondary">Amulet of magic (t) last traded at 12,421 GP (instant buy) and 11,000 GP (instant sell). Its average over the last 30 days was 14,865 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Amulet of magic (t)?</h4>
+                    <p class="text-secondary">You can buy 5 Amulet of magic (t) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 55,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Amulet of magic (t) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 540 GP, but buying one costs 12,421 GP plus 145 GP for a nature rune, a loss of 12,026 GP. It becomes worth alching below 395 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/amulet-of-magic" class="text-accent hover:underline">Amulet of magic</a></li>
@@ -873,6 +1065,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

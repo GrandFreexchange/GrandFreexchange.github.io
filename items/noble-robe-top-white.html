@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Noble robe top (white)","item":"https://osrs.lol/items/noble-robe-top-white"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Noble Robe Top (white) OSRS Price & Trends","url":"https://osrs.lol/items/noble-robe-top-white","description":"Noble robe top (white) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. Tied up with a bow.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33848.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Noble robe top (white) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Noble robe top (white) last traded at 46,208 GP (instant buy) and 51,199 GP (instant sell). Its average over the last 29 days was 87,256 GP."}},{"@type":"Question","name":"Is Noble robe top (white) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 46,208 GP plus 145 GP for a nature rune, a loss of 16,353 GP. It becomes worth alching below 29,855 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Noble robe top (white)</h2>
             <p class="text-secondary italic mb-4">“Tied up with a bow.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Noble robe top (white) was trading on the Grand Exchange at 46,208 GP (high) and 51,199 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 16,346 GP after paying for the nature rune.</p>
+            <p class="mb-4">Noble robe top (white) is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Noble robe top (white) was trading on the Grand Exchange at 46,208 GP (high) and 51,199 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 16,353 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,144 @@
                     <dd class="font-bold text-primary">33848</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Noble robe top (white) price history</h3>
+            <p class="mb-4">Over the last 29 days Noble robe top (white) fell sharply (-47%), from about 300,000 GP to 158,460 GP, trading between 23,001 GP and 843,798 GP with a 30-day average of 87,256 GP. In the past week it rose sharply (+380%). On an average day about 3 are traded on the GE. The price has swung by 97% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Noble robe top (white)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">185,161</td>
+                        <td class="col-high">131,759</td>
+                        <td class="col-volume">10</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">37,100</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">23,001</td>
+                        <td class="col-high">150,000</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">51,199</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">48,640</td>
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">68,143</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">–</td>
+                        <td class="col-high">32,999</td>
+                        <td class="col-volume">2</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Other versions</h3>
+            <p class="mb-4">Noble robe top (white) comes in 7 versions that trade separately on the GE. 3 of the others are cheaper right now.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Noble robe top (white) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/noble-robe-top-black" class="text-accent hover:underline">Noble robe top (black)</a></th>
+                        <td class="col-low">258,147</td>
+                        <td class="col-high">41,534</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/noble-robe-top-blue" class="text-accent hover:underline">Noble robe top (blue)</a></th>
+                        <td class="col-low">15,001</td>
+                        <td class="col-high">52,823</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/noble-robe-top-green" class="text-accent hover:underline">Noble robe top (green)</a></th>
+                        <td class="col-low">400,587</td>
+                        <td class="col-high">52,753</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/noble-robe-top-pink" class="text-accent hover:underline">Noble robe top (pink)</a></th>
+                        <td class="col-low">264,255</td>
+                        <td class="col-high">52,199</td>
+                        
+                        <td class="col-volume">1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/noble-robe-top-red" class="text-accent hover:underline">Noble robe top (red)</a></th>
+                        <td class="col-low">23,250</td>
+                        <td class="col-high">34,706</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Noble robe top (white)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">51,199</td>
+                        <td class="col-high">46,208</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/noble-robe-top-yellow" class="text-accent hover:underline">Noble robe top (yellow)</a></th>
+                        <td class="col-low">26,000</td>
+                        <td class="col-high">199,999</td>
+                        
+                        <td class="col-volume">–</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Noble robe top (white) worth in OSRS?</h4>
+                    <p class="text-secondary">Noble robe top (white) last traded at 46,208 GP (instant buy) and 51,199 GP (instant sell). Its average over the last 29 days was 87,256 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Noble robe top (white) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 30,000 GP, but buying one costs 46,208 GP plus 145 GP for a nature rune, a loss of 16,353 GP. It becomes worth alching below 29,855 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/noble-robe-top-red" class="text-accent hover:underline">Noble robe top (red)</a></li>
@@ -876,6 +1058,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

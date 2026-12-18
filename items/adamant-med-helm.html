@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Adamant med helm","item":"https://osrs.lol/items/adamant-med-helm"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Adamant Med Helm OSRS Price & Trends","url":"https://osrs.lol/items/adamant-med-helm","description":"Adamant med helm OSRS GE price: live high and low prices, margin after tax, buy limit (125) and high alch value. A medium sized helmet.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1145.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Adamant med helm worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Adamant med helm last traded at 1,190 GP (instant buy) and 977 GP (instant sell). Its average over the last 30 days was 859 GP."}},{"@type":"Question","name":"What is the GE buy limit for Adamant med helm?","acceptedAnswer":{"@type":"Answer","text":"You can buy 125 Adamant med helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 122,125 GP."}},{"@type":"Question","name":"Is Adamant med helm worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1,152 GP, but buying one costs 1,190 GP plus 145 GP for a nature rune, a loss of 183 GP. It becomes worth alching below 1,007 GP."}},{"@type":"Question","name":"What do you need to wear Adamant med helm?","acceptedAnswer":{"@type":"Answer","text":"Adamant med helm needs 30 Defence to equip."}}]}</script>
+</head>
 
 <body>
 
@@ -575,10 +618,10 @@
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
                     <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1190" data-target="sell">1,190 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="830" data-target="buy">830 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="977" data-target="buy">977 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">337 GP (40.60%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">337 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">190 GP (19.45%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">190 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">185</span>
+                    <span class="font-bold text-primary">72</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Adamant med helm</h2>
             <p class="text-secondary italic mb-4">“A medium sized helmet.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Adamant med helm was trading on the Grand Exchange at 1,190 GP (high) and 830 GP (low), with 185 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 337 GP per item, or 42,125 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 176 GP after paying for the nature rune.</p>
+            <p class="mb-4">Adamant med helm is a free-to-play head-slot item that needs 30 Defence to equip. It was added to the game on 4 January 2001 and weighs 2.267 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Adamant med helm was trading on the Grand Exchange at 1,190 GP (high) and 977 GP (low), with 72 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 190 GP per item, or 23,750 GP for a full buy limit of 125. Buying one at the high price and casting High Level Alchemy on it lost 183 GP after paying for the nature rune. By GP traded in the last 24 hours (about 78,012 GP), Adamant med helm ranks #2,330 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">No</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2001</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">2.267 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">1145</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Adamant med helm price history</h3>
+            <p class="mb-4">Over the last 30 days Adamant med helm fell (-15%), from about 940 GP to 802 GP, trading between 436 GP and 1,009 GP with a 30-day average of 859 GP. In the past week it fell (-9.5%). On an average day about 2,080 are traded on the GE. The price has swung by 57% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Adamant med helm</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">798</td>
+                        <td class="col-high">805</td>
+                        <td class="col-volume">2,515</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">757</td>
+                        <td class="col-high">910</td>
+                        <td class="col-volume">1,608</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">796</td>
+                        <td class="col-high">801</td>
+                        <td class="col-volume">2,120</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">840</td>
+                        <td class="col-high">891</td>
+                        <td class="col-volume">855</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">831</td>
+                        <td class="col-high">907</td>
+                        <td class="col-volume">2,205</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">848</td>
+                        <td class="col-high">887</td>
+                        <td class="col-volume">1,754</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">808</td>
+                        <td class="col-high">963</td>
+                        <td class="col-volume">980</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-3</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+14</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+15</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+13</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-1</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+14</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 30 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Adamant med helm worth in OSRS?</h4>
+                    <p class="text-secondary">Adamant med helm last traded at 1,190 GP (instant buy) and 977 GP (instant sell). Its average over the last 30 days was 859 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Adamant med helm?</h4>
+                    <p class="text-secondary">You can buy 125 Adamant med helm every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 122,125 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Adamant med helm worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1,152 GP, but buying one costs 1,190 GP plus 145 GP for a nature rune, a loss of 183 GP. It becomes worth alching below 1,007 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Adamant med helm?</h4>
+                    <p class="text-secondary">Adamant med helm needs 30 Defence to equip.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/adamant-mace" class="text-accent hover:underline">Adamant mace</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

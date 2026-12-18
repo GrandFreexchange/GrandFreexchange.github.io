@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Menaphite remedy(3)","item":"https://osrs.lol/items/menaphite-remedy-3"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Menaphite Remedy(3) OSRS Price & Trends","url":"https://osrs.lol/items/menaphite-remedy-3","description":"Menaphite remedy(3) OSRS GE price: live high and low prices, margin after tax, buy limit and high alch value. 3 doses of Menaphite remedy.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/27205.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Menaphite remedy(3) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Menaphite remedy(3) last traded at 1,214 GP (instant buy) and 1,489 GP (instant sell). Its average over the last 30 days was 1,286 GP."}},{"@type":"Question","name":"Is Menaphite remedy(3) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 66 GP, but buying one costs 1,214 GP plus 145 GP for a nature rune, a loss of 1,293 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">6,939</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Menaphite remedy(3)</h2>
             <p class="text-secondary italic mb-4">“3 doses of Menaphite remedy.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Menaphite remedy(3) was trading on the Grand Exchange at 1,214 GP (high) and 1,489 GP (low), with 6,939 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,286 GP after paying for the nature rune.</p>
+            <p class="mb-4">Menaphite remedy(3) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 24 August 2022 and weighs 0.035 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Menaphite remedy(3) was trading on the Grand Exchange at 1,214 GP (high) and 1,489 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 1,293 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,135 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">24 August 2022</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.035 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">27205</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Menaphite remedy(3) price history</h3>
+            <p class="mb-4">Over the last 30 days Menaphite remedy(3) held steady (+1.5%), from about 1,282 GP to 1,301 GP, trading between 1,166 GP and 1,499 GP with a 30-day average of 1,286 GP. In the past week it fell (-9.1%). On an average day about 10,456 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Menaphite remedy(3)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,388</td>
+                        <td class="col-high">1,214</td>
+                        <td class="col-volume">20,946</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,304</td>
+                        <td class="col-high">1,245</td>
+                        <td class="col-volume">13,557</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,389</td>
+                        <td class="col-high">1,263</td>
+                        <td class="col-volume">10,148</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,408</td>
+                        <td class="col-high">1,303</td>
+                        <td class="col-volume">12,256</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">1,400</td>
+                        <td class="col-high">1,301</td>
+                        <td class="col-volume">23,035</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">1,394</td>
+                        <td class="col-high">–</td>
+                        <td class="col-volume">3,301</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">1,364</td>
+                        <td class="col-high">1,499</td>
+                        <td class="col-volume">3,334</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Doses and prices</h3>
+            <p class="mb-4">Menaphite remedy(3) is sold in 4 dose sizes. At today's low prices the cheapest per dose is Menaphite remedy(1) at 400 GP a dose, against 500 GP for Menaphite remedy(4). Decanting the cheap doses into the dearer size is how decant flippers profit.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Versions of Menaphite remedy(3) and their prices</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col">Low</th>
+                            <th scope="col">High</th>
+                            <th scope="col">Per dose</th>
+                            <th scope="col">24h volume</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row"><a href="/items/menaphite-remedy-1" class="text-accent hover:underline">Menaphite remedy(1)</a></th>
+                        <td class="col-low">400</td>
+                        <td class="col-high">602</td>
+                        <td class="col-margin">400</td>
+                        <td class="col-volume">540</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/menaphite-remedy-2" class="text-accent hover:underline">Menaphite remedy(2)</a></th>
+                        <td class="col-low">889</td>
+                        <td class="col-high">889</td>
+                        <td class="col-margin">445</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><span class="text-primary font-bold">Menaphite remedy(3)</span> <span class="text-secondary">(this item)</span></th>
+                        <td class="col-low">1,489</td>
+                        <td class="col-high">1,214</td>
+                        <td class="col-margin">496</td>
+                        <td class="col-volume">–</td>
+                    </tr>
+                    <tr>
+                        <th scope="row"><a href="/items/menaphite-remedy-4" class="text-accent hover:underline">Menaphite remedy(4)</a></th>
+                        <td class="col-low">2,000</td>
+                        <td class="col-high">2,145</td>
+                        <td class="col-margin">500</td>
+                        <td class="col-volume">5,964</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Menaphite remedy(3) worth in OSRS?</h4>
+                    <p class="text-secondary">Menaphite remedy(3) last traded at 1,214 GP (instant buy) and 1,489 GP (instant sell). Its average over the last 30 days was 1,286 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Menaphite remedy(3) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 66 GP, but buying one costs 1,214 GP plus 145 GP for a nature rune, a loss of 1,293 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/menaphite-remedy-2" class="text-accent hover:underline">Menaphite remedy(2)</a></li>
@@ -872,6 +1041,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

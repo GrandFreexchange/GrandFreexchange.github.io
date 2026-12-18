@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Lassar teleport (tablet)","item":"https://osrs.lol/items/lassar-teleport-tablet"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Lassar Teleport (tablet) OSRS Price & Trends","url":"https://osrs.lol/items/lassar-teleport-tablet","description":"Lassar teleport (tablet) OSRS GE price: live high and low prices, margin after tax, buy limit (10,000) and high alch value. A teleport to Lassar.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/12780.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Lassar teleport (tablet) worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Lassar teleport (tablet) last traded at 1,311 GP (instant buy) and 1,172 GP (instant sell). Its average over the last 30 days was 1,320 GP."}},{"@type":"Question","name":"What is the GE buy limit for Lassar teleport (tablet)?","acceptedAnswer":{"@type":"Answer","text":"You can buy 10,000 Lassar teleport (tablet) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,720,000 GP."}},{"@type":"Question","name":"Is Lassar teleport (tablet) worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 1,311 GP plus 145 GP for a nature rune, a loss of 1,455 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Lassar teleport (tablet)</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1684" data-target="sell">1,684 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1594" data-target="buy">1,594 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="1311" data-target="sell">1,311 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="1172" data-target="buy">1,172 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">57 GP (3.58%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">57 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">113 GP (9.64%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">113 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3,146</span>
+                    <span class="font-bold text-primary">63</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Lassar teleport (tablet)</h2>
             <p class="text-secondary italic mb-4">“A teleport to Lassar.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Lassar teleport (tablet) was trading on the Grand Exchange at 1,684 GP (high) and 1,594 GP (low), with 3,146 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 57 GP per item, or 570,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 1,821 GP after paying for the nature rune.</p>
+            <p class="mb-4">Lassar teleport (tablet) is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 18 September 2014.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Lassar teleport (tablet) was trading on the Grand Exchange at 1,311 GP (high) and 1,172 GP (low), with 63 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 113 GP per item, or 1,130,000 GP for a full buy limit of 10,000. Buying one at the high price and casting High Level Alchemy on it lost 1,455 GP after paying for the nature rune. By GP traded in the last 24 hours (about 78,215 GP), Lassar teleport (tablet) ranks #2,329 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,93 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">18 September 2014</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">12780</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Lassar teleport (tablet) price history</h3>
+            <p class="mb-4">Over the last 30 days Lassar teleport (tablet) rose sharply (+41%), from about 1,107 GP to 1,565 GP, trading between 636 GP and 2,306 GP with a 30-day average of 1,320 GP. In the past week it rose sharply (+53%). On an average day about 6,828 are traded on the GE. The price has swung by 72% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Lassar teleport (tablet)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">1,312</td>
+                        <td class="col-high">1,818</td>
+                        <td class="col-volume">6,677</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">1,474</td>
+                        <td class="col-high">1,848</td>
+                        <td class="col-volume">5,274</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">1,217</td>
+                        <td class="col-high">1,772</td>
+                        <td class="col-volume">7,452</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">1,090</td>
+                        <td class="col-high">1,558</td>
+                        <td class="col-volume">6,195</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">752</td>
+                        <td class="col-high">1,064</td>
+                        <td class="col-volume">6,716</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">896</td>
+                        <td class="col-high">1,125</td>
+                        <td class="col-volume">5,901</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">965</td>
+                        <td class="col-high">1,083</td>
+                        <td class="col-volume">5,330</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Lassar teleport (tablet) worth in OSRS?</h4>
+                    <p class="text-secondary">Lassar teleport (tablet) last traded at 1,311 GP (instant buy) and 1,172 GP (instant sell). Its average over the last 30 days was 1,320 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Lassar teleport (tablet)?</h4>
+                    <p class="text-secondary">You can buy 10,000 Lassar teleport (tablet) every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 11,720,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Lassar teleport (tablet) worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 1,311 GP plus 145 GP for a nature rune, a loss of 1,455 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/kourend-castle-teleport-tablet" class="text-accent hover:underline">Kourend castle teleport (tablet)</a></li>
@@ -876,6 +1003,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

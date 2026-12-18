@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Premade w'm crun'","item":"https://osrs.lol/items/premade-w-m-crun"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Premade W'm Crun' OSRS Price & Trends","url":"https://osrs.lol/items/premade-w-m-crun","description":"Premade w'm crun' OSRS GE price: live high and low prices, margin after tax, buy limit (6,000) and high alch value. Some Premade Worm Crunchies.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/2237.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Premade w'm crun' worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Premade w'm crun' last traded at 46 GP (instant buy) and 368 GP (instant sell)."}},{"@type":"Question","name":"What is the GE buy limit for Premade w'm crun'?","acceptedAnswer":{"@type":"Answer","text":"You can buy 6,000 Premade w'm crun' every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,208,000 GP."}},{"@type":"Question","name":"Is Premade w'm crun' worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 51 GP, but buying one costs 46 GP plus 145 GP for a nature rune, a loss of 140 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+</head>
 
 <body>
 
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Premade w&#39;m crun&#39;</h2>
             <p class="text-secondary italic mb-4">“Some Premade Worm Crunchies.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Premade w&#39;m crun&#39; was trading on the Grand Exchange at 46 GP (high) and 368 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 133 GP after paying for the nature rune.</p>
+            <p class="mb-4">Premade w&#39;m crun&#39; is a members-only item that can be bought and sold on the Grand Exchange. It was added to the game on 12 December 2002 and weighs 0.25 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Premade w&#39;m crun&#39; was trading on the Grand Exchange at 46 GP (high) and 368 GP (low). At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 140 GP after paying for the nature rune.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,33 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">12 December 2002</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">0.25 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">2237</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Premade w&#39;m crun&#39; worth in OSRS?</h4>
+                    <p class="text-secondary">Premade w&#39;m crun&#39; last traded at 46 GP (instant buy) and 368 GP (instant sell).</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Premade w&#39;m crun&#39;?</h4>
+                    <p class="text-secondary">You can buy 6,000 Premade w&#39;m crun&#39; every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,208,000 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Premade w&#39;m crun&#39; worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 51 GP, but buying one costs 46 GP plus 145 GP for a nature rune, a loss of 140 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/premade-w-m-batta" class="text-accent hover:underline">Premade w&#39;m batta</a></li>
@@ -872,6 +939,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

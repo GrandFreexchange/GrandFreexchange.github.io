@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Annihilation weapon scroll","item":"https://osrs.lol/items/annihilation-weapon-scroll"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Annihilation Weapon Scroll OSRS Price & Trends","url":"https://osrs.lol/items/annihilation-weapon-scroll","description":"Annihilation weapon scroll OSRS GE price: live high and low prices, margin after tax, buy limit (5) and high alch value.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/33012.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Annihilation weapon scroll worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Annihilation weapon scroll last traded at 14,000,000 GP (instant buy) and 13,539,016 GP (instant sell). Its average over the last 30 days was 7,903,956 GP."}},{"@type":"Question","name":"What is the GE buy limit for Annihilation weapon scroll?","acceptedAnswer":{"@type":"Answer","text":"You can buy 5 Annihilation weapon scroll every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 67,695,080 GP."}}]}</script>
+</head>
 
 <body>
 
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">4</span>
+                    <span class="font-bold text-primary">N/A</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Annihilation weapon scroll</h2>
             <p class="text-secondary italic mb-4">“Take this to Nigel to give the Toxic Staff of the Dead, Bow of Faerdhinen (c) or Crystal armour a cosmetic theme from Deadman: Annihilation.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Annihilation weapon scroll was trading on the Grand Exchange at 14,000,000 GP (high) and 13,539,016 GP (low), with 4 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 180,984 GP per item, or 904,920 GP for a full buy limit of 5.</p>
+            <p class="mb-4">Annihilation weapon scroll is a members-only item that can be bought and sold on the Grand Exchange.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Annihilation weapon scroll was trading on the Grand Exchange at 14,000,000 GP (high) and 13,539,016 GP (low). After the 2% GE tax, buying at the low price and selling at the high price made about 180,984 GP per item, or 904,920 GP for a full buy limit of 5.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -849,6 +893,77 @@
                     <dd class="font-bold text-primary">33012</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Annihilation weapon scroll price history</h3>
+            <p class="mb-4">Over the last 30 days Annihilation weapon scroll rose sharply (+72%), from about 7,660,957 GP to 13,208,773 GP, trading between 6,131,458 GP and 13,688,367 GP with a 30-day average of 7,903,956 GP. In the past week it rose sharply (+61%). On an average day about 46 are traded on the GE. The price has swung by 55% this month, so check the live margin before buying in bulk.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Annihilation weapon scroll</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">12,729,179</td>
+                        <td class="col-high">13,688,367</td>
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">10,774,377</td>
+                        <td class="col-high">10,324,243</td>
+                        <td class="col-volume">78</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">9,534,131</td>
+                        <td class="col-high">10,080,071</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">9,093,011</td>
+                        <td class="col-high">9,418,825</td>
+                        <td class="col-volume">31</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">8,835,213</td>
+                        <td class="col-high">9,106,386</td>
+                        <td class="col-volume">30</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">8,636,078</td>
+                        <td class="col-high">9,024,421</td>
+                        <td class="col-volume">19</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">7,973,543</td>
+                        <td class="col-high">8,470,034</td>
+                        <td class="col-volume">29</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Annihilation weapon scroll worth in OSRS?</h4>
+                    <p class="text-secondary">Annihilation weapon scroll last traded at 14,000,000 GP (instant buy) and 13,539,016 GP (instant sell). Its average over the last 30 days was 7,903,956 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Annihilation weapon scroll?</h4>
+                    <p class="text-secondary">You can buy 5 Annihilation weapon scroll every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 67,695,080 GP.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/annihilation-teleport-scroll" class="text-accent hover:underline">Annihilation teleport scroll</a></li>
@@ -876,6 +991,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>

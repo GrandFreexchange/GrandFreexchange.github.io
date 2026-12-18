@@ -372,6 +372,48 @@
             color: var(--accent-gold);
         }
 
+        /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+        .item-table th,
+        .item-table td {
+            padding: 0.6rem 0.5rem;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .item-table th:first-child {
+            text-align: left;
+            white-space: normal;
+        }
+
+        .item-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .item-table tbody th {
+            font-weight: 500;
+        }
+
+        .market-table.item-table tbody tr,
+        .market-table.item-table tbody tr:hover {
+            cursor: default;
+            background-color: var(--bg-contrast);
+        }
+
+        /* Equipment bonuses: label left, value right */
+        .item-stats > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 4px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .item-stats dd {
+            font-weight: 700;
+        }
+
         /* Budget slider */
         #budget-slider {
             -webkit-appearance: none;
@@ -466,7 +508,8 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Granite body","item":"https://osrs.lol/items/granite-body"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Granite Body OSRS Price & Trends","url":"https://osrs.lol/items/granite-body","description":"Granite body OSRS GE price: live high and low prices, margin after tax, buy limit (70) and high alch value. Provides excellent protection.","dateModified":"2026-12-18","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/10564.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-    </head>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Granite body worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Granite body last traded at 58,744 GP (instant buy) and 51,001 GP (instant sell). Its average over the last 30 days was 51,181 GP."}},{"@type":"Question","name":"What is the GE buy limit for Granite body?","acceptedAnswer":{"@type":"Answer","text":"You can buy 70 Granite body every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,570,070 GP."}},{"@type":"Question","name":"Is Granite body worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 58,744 GP plus 145 GP for a nature rune, a loss of 10,889 GP. It becomes worth alching below 47,855 GP."}},{"@type":"Question","name":"What do you need to wear Granite body?","acceptedAnswer":{"@type":"Answer","text":"Granite body needs 50 Strength and 50 Defence to equip, and a members account."}}]}</script>
+</head>
 
 <body>
 
@@ -574,11 +617,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Granite body</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="55221" data-target="sell">55,221 GP</span></p>
-                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="51002" data-target="buy">51,002 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="58744" data-target="sell">58,744 GP</span></p>
+                    <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="51001" data-target="buy">51,001 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">3,115 GP (6.11%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">3,115 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">6,569 GP (12.88%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">6,569 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -586,7 +629,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">80</span>
+                    <span class="font-bold text-primary">31</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -822,7 +865,8 @@
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Granite body</h2>
             <p class="text-secondary italic mb-4">“Provides excellent protection.”</p>
-            <p class="mb-4">On 2026-12-18 08:00 UTC, Granite body was trading on the Grand Exchange at 55,221 GP (high) and 51,002 GP (low), with 80 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 3,115 GP per item, or 218,050 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 7,359 GP after paying for the nature rune.</p>
+            <p class="mb-4">Granite body is a members-only body-slot item that needs 50 Strength and 50 Defence to equip. It was added to the game on 4 January 2007 and weighs 22.679 kg.</p>
+            <p class="mb-4">On 2026-12-18 12:51 UTC, Granite body was trading on the Grand Exchange at 58,744 GP (high) and 51,001 GP (low), with 31 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 6,569 GP per item, or 459,830 GP for a full buy limit of 70. Buying one at the high price and casting High Level Alchemy on it lost 10,889 GP after paying for the nature rune. By GP traded in the last 24 hours (about 1,701,048 GP), Granite body ranks #1,336 of 3,531 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -845,10 +889,130 @@
                     <dd class="font-bold text-primary">Yes</dd>
                 </div>
                 <div>
+                    <dt class="text-sm text-secondary">Released</dt>
+                    <dd class="font-bold text-primary">4 January 2007</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-secondary">Weight</dt>
+                    <dd class="font-bold text-primary">22.679 kg</dd>
+                </div>
+                <div>
                     <dt class="text-sm text-secondary">Item ID</dt>
                     <dd class="font-bold text-primary">10564</dd>
                 </div>
             </dl>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Granite body price history</h3>
+            <p class="mb-4">Over the last 30 days Granite body rose (+14%), from about 51,357 GP to 58,643 GP, trading between 46,805 GP and 61,362 GP with a 30-day average of 51,181 GP. In the past week it rose (+15%). On an average day about 478 are traded on the GE.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <caption class="sr-only">Daily average Grand Exchange prices for Granite body</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day (UTC)</th>
+                            <th scope="col">Avg low</th>
+                            <th scope="col">Avg high</th>
+                            <th scope="col">Traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">17 Dec</th>
+                        <td class="col-low">55,924</td>
+                        <td class="col-high">61,362</td>
+                        <td class="col-volume">459</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">16 Dec</th>
+                        <td class="col-low">47,970</td>
+                        <td class="col-high">58,404</td>
+                        <td class="col-volume">414</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">15 Dec</th>
+                        <td class="col-low">47,887</td>
+                        <td class="col-high">53,219</td>
+                        <td class="col-volume">612</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">14 Dec</th>
+                        <td class="col-low">48,011</td>
+                        <td class="col-high">51,792</td>
+                        <td class="col-volume">510</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">13 Dec</th>
+                        <td class="col-low">47,264</td>
+                        <td class="col-high">50,147</td>
+                        <td class="col-volume">505</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">12 Dec</th>
+                        <td class="col-low">49,997</td>
+                        <td class="col-high">52,350</td>
+                        <td class="col-volume">560</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">11 Dec</th>
+                        <td class="col-low">48,628</td>
+                        <td class="col-high">53,598</td>
+                        <td class="col-volume">538</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Equipment stats</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Attack bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-22</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-loss">-5</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Defence bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Stab</dt><dd><span class="text-profit">+87</span></dd></div>
+                        <div><dt>Slash</dt><dd><span class="text-profit">+84</span></dd></div>
+                        <div><dt>Crush</dt><dd><span class="text-profit">+79</span></dd></div>
+                        <div><dt>Magic</dt><dd><span class="text-loss">-6</span></dd></div>
+                        <div><dt>Ranged</dt><dd><span class="text-profit">+97</span></dd></div>
+                    </dl>
+                </div>
+                <div>
+                    <h4 class="text-sm text-secondary mb-2">Other bonuses</h4>
+                    <dl class="item-stats">
+                        <div><dt>Melee strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Ranged strength</dt><dd><span class="text-secondary">0</span></dd></div>
+                        <div><dt>Magic damage</dt><dd><span class="text-secondary">0%</span></dd></div>
+                        <div><dt>Prayer</dt><dd><span class="text-secondary">0</span></dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p class="text-sm text-secondary mt-3">Requirements: 50 Strength and 50 Defence.</p>
+            <h3 class="text-lg font-bold section-title mt-8 mb-3">Questions</h3>
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-primary">How much is Granite body worth in OSRS?</h4>
+                    <p class="text-secondary">Granite body last traded at 58,744 GP (instant buy) and 51,001 GP (instant sell). Its average over the last 30 days was 51,181 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What is the GE buy limit for Granite body?</h4>
+                    <p class="text-secondary">You can buy 70 Granite body every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 3,570,070 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">Is Granite body worth high alching?</h4>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 48,000 GP, but buying one costs 58,744 GP plus 145 GP for a nature rune, a loss of 10,889 GP. It becomes worth alching below 47,855 GP.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-primary">What do you need to wear Granite body?</h4>
+                    <p class="text-secondary">Granite body needs 50 Strength and 50 Defence to equip, and a members account.</p>
+                </div>
+            </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
             <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
                 <li><a href="/items/granite-5kg" class="text-accent hover:underline">Granite (5kg)</a></li>
@@ -876,6 +1040,7 @@
                 <a href="/items/">All items</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
                 <a href="/tile-markers/">Tile markers</a>
