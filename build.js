@@ -245,6 +245,35 @@ function refreshGuidePages(mapping, latest, volumes, context) {
     }
 }
 
+// The newest weekly market report (build-market-report.js), so item pages it covers can link to it:
+// { week, items: Map(id -> link text) }
+function latestMarketReport() {
+    const dir = path.join(__dirname, 'data', 'market-report');
+    if (!fs.existsSync(dir)) return null;
+    const file = fs.readdirSync(dir).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().pop();
+    if (!file) return null;
+    try {
+        const report = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+        const start = new Date(`${report.week}T00:00:00Z`);
+        const end = new Date(start.getTime() + 6 * 86400000);
+        const month = d => d.toLocaleString('en-GB', { month: 'long', timeZone: 'UTC' });
+        const range = start.getUTCMonth() === end.getUTCMonth()
+            ? `${start.getUTCDate()}–${end.getUTCDate()} ${month(end)}`
+            : `${start.getUTCDate()} ${month(start)} – ${end.getUTCDate()} ${month(end)}`;
+        const pct = change => `${Math.abs(change * 100) >= 10 ? Math.abs(change * 100).toFixed(0) : Math.abs(change * 100).toFixed(1)}%`;
+        const items = new Map();
+        for (const r of report.risers || []) items.set(r.id, `up ${pct(r.change)} in the week of ${range}, one of the week's biggest risers`);
+        for (const r of report.fallers || []) items.set(r.id, `down ${pct(r.change)} in the week of ${range}, one of the week's biggest fallers`);
+        for (const list of [report.bigTicket, report.surges, report.mostTraded, report.newItems]) {
+            for (const r of list || []) if (!items.has(r.id)) items.set(r.id, `in the GE market report for ${range}`);
+        }
+        return { week: report.week, items };
+    } catch (err) {
+        console.warn(`⚠️ Couldn't read the market report data: ${err.message}`);
+        return null;
+    }
+}
+
 // Visible "About" section: the item's facts, a dated price summary and links to related items
 function renderItemDetails(item, latestPrice, volume, context) {
     const name = escapeHtml(item.name);
@@ -295,6 +324,9 @@ function renderItemDetails(item, latestPrice, volume, context) {
     const bosses = (context.bossDrops && context.bossDrops.get(item.id)) || [];
     const bossLinks = bosses.length ? `
             <p class="mt-6">Dropped by: ${bosses.slice(0, 4).map(boss => `<a href="/bosses/${boss.slug}" class="text-accent hover:underline">${escapeHtml(boss.name)}</a>`).join(', ')}. See what each kill is worth.</p>` : '';
+    const mention = context.marketReport && context.marketReport.items.get(item.id);
+    const reportLink = mention ? `
+            <p class="${guide || bosses.length ? 'mt-2' : 'mt-6'}">Market report: <a href="/market-report/${context.marketReport.week}" class="text-accent hover:underline">${escapeHtml(mention)}</a></p>` : '';
 
     const related = relatedItems(item, context.index);
     const relatedList = related.length === 0 ? '' : `
@@ -320,7 +352,7 @@ ${related.map(other => `                <li><a href="/items/${nameToSlug(other.n
             <p class="mb-4">${extras.intro}</p>
             <p class="mb-4">${summary}${extras.rank ? ` ${extras.rank}` : ''}</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">${facts}
-            </dl>${extras.sections}${guideLink}${bossLinks}${relatedList}${browse}
+            </dl>${extras.sections}${guideLink}${bossLinks}${reportLink}${relatedList}${browse}
         </section>
 ` };
 }
@@ -507,6 +539,7 @@ async function build() {
             snapshotTime: now.toISOString().replace('T', ' ').slice(0, 16),
             natureRunePrice: latest[561] ? latest[561].high : 0,
             index: buildItemIndex(mapping),
+            marketReport: latestMarketReport(),
             latest,
             volumes,
             history,
@@ -695,6 +728,31 @@ ${GUIDES.map(guide => `    <url>
         <lastmod>${today}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>${file === 'index.html' ? '0.9' : '0.7'}</priority>
+    </url>
+`;
+    }
+
+    // Weekly GE market reports (built by build-market-report.js): the archive, then one page per week
+    const reportDir = path.join(__dirname, 'market-report');
+    const reportWeeks = fs.existsSync(reportDir)
+        ? fs.readdirSync(reportDir).filter(f => /^\d{4}-\d{2}-\d{2}\.html$/.test(f)).map(f => f.slice(0, 10)).sort().reverse()
+        : [];
+    if (fs.existsSync(path.join(reportDir, 'index.html'))) {
+        sitemap += `    <url>
+        <loc>${baseUrl}/market-report/</loc>
+        <lastmod>${today}</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+`;
+    }
+    for (const week of reportWeeks) {
+        const published = new Date(Date.parse(`${week}T00:00:00Z`) + 7 * 86400000).toISOString().slice(0, 10);
+        sitemap += `    <url>
+        <loc>${baseUrl}/market-report/${week}</loc>
+        <lastmod>${published}</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
     </url>
 `;
     }

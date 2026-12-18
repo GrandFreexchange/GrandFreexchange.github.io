@@ -1,0 +1,60 @@
+name: Weekly GE Market Report
+
+# Builds last week's OSRS GE market report (/market-report/<monday>) early every Monday, once the
+# Wiki has Sunday's full day of prices. It also fills in any of the last few weeks that are missing.
+on:
+  schedule:
+    - cron: '30 0 * * 1'
+  workflow_dispatch:
+    inputs:
+      weeks:
+        description: 'Fill in any missing reports from this many weeks back'
+        default: '1'
+
+concurrency:
+  group: market-report
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+
+      - name: Build the market report
+        run: node build-market-report.js --weeks "${{ github.event.inputs.weeks || '2' }}"
+        timeout-minutes: 30
+
+      - name: Commit and push
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain market-report/ data/market-report/ sitemap.xml)" ]; then
+            echo "changes=false" >> $GITHUB_OUTPUT
+            exit 0
+          fi
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add -A market-report/ data/market-report/ sitemap.xml
+          git commit -m "chore: weekly GE market report [skip ci]"
+          git pull --rebase
+          git push
+          echo "changes=true" >> $GITHUB_OUTPUT
+
+      # Pushes made by workflows don't start the IndexNow workflow, so submit the new pages here
+      - name: Submit new pages to IndexNow
+        if: steps.commit.outputs.changes == 'true'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          sleep 90
+          node indexnow.js HEAD~1 HEAD
