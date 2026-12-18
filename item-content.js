@@ -193,7 +193,7 @@ function renderPriceHistory(item, history) {
     text += `trading between ${gp(month.min)} and ${gp(month.max)} with a 30-day average of ${gp(month.average)}.`;
     if (week) text += ` In the past week it ${trendWords(week.change)} (${pct(week.change)}).`;
     if (month.dailyVolume >= 1) {
-        text += ` On an average day about ${num(month.dailyVolume)} ${month.dailyVolume < 1.5 ? 'is' : 'are'} traded on the GE.`;
+        text += ` The Wiki's price data logged about ${num(month.dailyVolume)} traded a day.`;
     } else {
         text += ' It trades rarely, so a single sale can move these averages a lot.';
     }
@@ -232,7 +232,7 @@ ${tableRows.join('\n')}
                     </tbody>
                 </table>
             </div>
-            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data.</p>`;
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>`;
     return { html, month };
 }
 
