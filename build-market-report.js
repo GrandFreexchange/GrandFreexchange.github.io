@@ -39,6 +39,8 @@ const MIN_WEEK_VALUE = 25_000_000;   // GP traded in the week (average price x v
 const MIN_DAYS_TRADED = 5;           // days of the week with at least one trade
 const MIN_PRICE = 20;                // GP
 const LIST_SIZE = 10;
+const EXTREME_UP = 3;        // +300% in a week
+const EXTREME_DOWN = -0.75;  // −75% in a week
 
 const args = process.argv.slice(2);
 const argValue = name => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : null; };
@@ -416,7 +418,12 @@ async function buildWeek(weekStart) {
     };
 
     const ids = [...thisWeek.keys()].filter(id => items.has(id));
-    const active = ids.filter(id => eligible(thisWeek.get(id)) && eligible(lastWeek.get(id))).map(row);
+    const traded = ids.filter(id => eligible(thisWeek.get(id)) && eligible(lastWeek.get(id))).map(row);
+    // Moves of +300% or −75% in a week are nearly always a small group buying up a cheap item's supply,
+    // or the price falling back afterwards. They get their own list so they don't crowd out real moves.
+    const isExtreme = r => r.change >= EXTREME_UP || r.change <= EXTREME_DOWN;
+    const active = traded.filter(r => !isExtreme(r));
+    const extremes = traded.filter(isExtreme).sort((a, b) => Math.abs(Math.log(1 + b.change)) - Math.abs(Math.log(1 + a.change))).slice(0, 8);
     const byChange = [...active].sort((a, b) => b.change - a.change);
     const risers = byChange.filter(r => r.change > 0).slice(0, LIST_SIZE);
     const fallers = byChange.filter(r => r.change < 0).reverse().slice(0, LIST_SIZE);
@@ -444,7 +451,7 @@ async function buildWeek(weekStart) {
         r.spark = sparkline(hist, weekStart, r.daily);
     }
 
-    const changes = active.map(r => r.change);
+    const changes = traded.map(r => r.change);
     const totalValue = sum => [...sum.values()].reduce((t, s) => t + s.value, 0);
     const slim = r => {
         const out = { id: r.id, name: r.name, slug: r.slug, price: Math.round(r.price), prevPrice: r.prevPrice ? Math.round(r.prevPrice) : null, change: r.change, volume: r.volume, prevVolume: r.prevVolume, value: Math.round(r.value) };
@@ -456,7 +463,7 @@ async function buildWeek(weekStart) {
         week: isoDate(weekStart),
         generated: new Date().toISOString(),
         stats: {
-            active: active.length,
+            active: traded.length,
             medianChange: median(changes),
             up5: changes.filter(c => c >= 0.05).length,
             down5: changes.filter(c => c <= -0.05).length,
@@ -467,6 +474,7 @@ async function buildWeek(weekStart) {
         fallers: fallers.map(slim),
         bigTicket: bigTicket.map(slim),
         surges: surges.map(slim),
+        extremes: extremes.map(slim),
         mostTraded: mostTraded.map(slim),
         newItems: newItems.map(r => ({ id: r.id, name: r.name, slug: r.slug, price: Math.round(r.price), volume: r.volume, value: Math.round(r.value) })),
         news: news ? news.map(n => ({ title: n.title, url: n.url, date: isoDate(n.t - n.t % DAY) })) : []
@@ -678,6 +686,16 @@ function reportPage(r, prevWeek, nextWeek) {
                 <h2 id="fallers" class="report-h2">Biggest fallers</h2>
                 <p class="report-intro">The items whose average price dropped the most.</p>${r.fallers.length ? moverList(r.fallers, false, notes) : '<p class="text-muted">No actively traded item fell this week.</p>'}
             </section>`);
+    if (r.extremes && r.extremes.length) sections.push(`
+            <section class="card report-section" aria-labelledby="extreme">
+                <h2 id="extreme" class="report-h2">Extreme swings</h2>
+                <p class="report-intro">Moves of ${pct(EXTREME_UP)} or ${pct(EXTREME_DOWN)} in a week. On cheap items these usually mean a few players bought up the supply, or that a price pushed up that way is falling back, so they're kept out of the lists above. Treat these prices with care.</p>${table(r.extremes, [
+        { label: 'Last week', value: r => gp(r.prevPrice) },
+        { label: 'This week', value: r => gp(r.price) },
+        changeCell,
+        { label: 'Traded', cls: 'col-volume', value: r => count(r.volume) }
+    ])}
+            </section>`);
     if (r.bigTicket.length) sections.push(`
             <section class="card report-section" aria-labelledby="big-ticket">
                 <h2 id="big-ticket" class="report-h2">Big-ticket items</h2>
@@ -766,7 +784,7 @@ ${notes.intro.split(/\n\s*\n/).map(p => `                <p>${escapeHtml(p.trim(
 ` : ''}
             <nav aria-label="On this page" class="report-toc">
                 <a href="#risers">Risers</a>
-                <a href="#fallers">Fallers</a>${r.bigTicket.length ? '\n                <a href="#big-ticket">Big-ticket</a>' : ''}${r.surges.length ? '\n                <a href="#volume">Volume spikes</a>' : ''}
+                <a href="#fallers">Fallers</a>${r.extremes && r.extremes.length ? '\n                <a href="#extreme">Extreme swings</a>' : ''}${r.bigTicket.length ? '\n                <a href="#big-ticket">Big-ticket</a>' : ''}${r.surges.length ? '\n                <a href="#volume">Volume spikes</a>' : ''}
                 <a href="#most-traded">Most traded</a>${r.newItems.length ? '\n                <a href="#new-items">New items</a>' : ''}${r.news.length ? '\n                <a href="#news">Game updates</a>' : ''}
             </nav>
 ${sections.join('\n')}
