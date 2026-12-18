@@ -35,8 +35,8 @@ const NATURE_RUNE = 561;
 // Which items count as "actively traded" for the risers and fallers. Both weeks need all of these,
 // so a handful of odd trades on a quiet item can't put it at the top of the list.
 const MIN_WEEK_VOLUME = 100;         // items traded in the week
-const MIN_WEEK_VALUE = 25_000_000;   // GP traded in the week (average price x volume)
-const MIN_DAYS_TRADED = 5;           // days of the week with at least one trade
+const MIN_WEEK_VALUE = 100_000_000;  // GP traded in the week (average price x volume)
+const MIN_DAYS_TRADED = 7;           // days of the week with real trading (see weekStats)
 const MIN_PRICE = 20;                // GP
 const LIST_SIZE = 10;
 const EXTREME_UP = 3;        // +300% in a week
@@ -267,16 +267,21 @@ async function weekStats(weekStart) {
         const floor = Math.max(1, s.volume * 0.03);
         s.daily = s.daily.map((price, i) => (price && s.dailyVolume[i] >= floor ? price : null));
         const days = s.daily.filter(Boolean);
+        s.daysTraded = days.length;
         s.price = days.length ? median(days) : s.volume ? s.value / s.volume : null;
     }
     return stats;
 }
 
 // Up to a year of daily prices for one item
+const historyCache = new Map();
 async function history(id) {
+    if (historyCache.has(id)) return historyCache.get(id);
     try {
         const res = await getJSON(`${API}/timeseries?id=${id}&timestep=24h`);
-        return (res.data || []).map(x => ({ t: x.timestamp, price: dayPoint(x).price })).filter(x => x.price);
+        const hist = (res.data || []).map(x => ({ t: x.timestamp, price: dayPoint(x).price })).filter(x => x.price);
+        historyCache.set(id, hist);
+        return hist;
     } catch (err) {
         console.warn(`⚠️ No price history for item ${id}: ${err.message}`);
         return [];
@@ -315,6 +320,45 @@ async function weekNews(weekStart) {
 
 function eligible(s) {
     return s && s.price >= MIN_PRICE && s.volume >= MIN_WEEK_VOLUME && s.value >= MIN_WEEK_VALUE && s.daysTraded >= MIN_DAYS_TRADED;
+}
+
+// Weekly prices (median of daily prices) for the weeks before weekStart, newest first: [last week, the week before, ...]
+function weeklyHistory(hist, weekStart, weeks) {
+    const out = [];
+    for (let k = 1; k <= weeks; k++) {
+        const from = weekStart - k * 7 * DAY;
+        const days = hist.filter(x => x.t >= from && x.t < from + 7 * DAY).map(x => x.price);
+        out.push(days.length >= 4 ? median(days) : null);
+    }
+    return out;
+}
+
+// Risers and fallers are checked against each item's last three months, so a move only counts if it is
+// unusual for that item. Left out: items that normally swing this much from week to week (thin, noisy
+// markets), items that were already far off their usual price last week (this week is just the spike
+// unwinding), and items with less than six weeks of history.
+async function pickMovers(candidates, weekStart) {
+    const picked = [];
+    for (const r of candidates.slice(0, 60)) {
+        if (picked.length >= LIST_SIZE) break;
+        const weekly = weeklyHistory(await history(r.id), weekStart, 13);
+        const known = weekly.filter(Boolean);
+        if (known.length < 6) { console.log(`   skip ${r.name}: under 6 weeks of history`); continue; }
+        const moves = [];
+        for (let k = 1; k < weekly.length - 1; k++) {
+            if (weekly[k] && weekly[k + 1]) moves.push(Math.abs(Math.log(weekly[k] / weekly[k + 1])));
+        }
+        const typical = median(moves);
+        const baseline = median(weekly.slice(1).filter(Boolean));
+        const move = Math.abs(Math.log(1 + r.change));
+        if (move < Math.max(3 * typical, 0.05)) { console.log(`   skip ${r.name}: ${pct(r.change)} is normal for it (typical week ${pct(Math.exp(typical) - 1, { sign: false })})`); continue; }
+        if (baseline && Math.abs(Math.log(r.prevPrice / baseline)) > Math.log(1.4) && Math.sign(Math.log(r.price / r.prevPrice)) !== Math.sign(Math.log(r.prevPrice / baseline))) {
+            console.log(`   skip ${r.name}: last week was ${pct(r.prevPrice / baseline - 1)} off its usual price, this week undoes it`);
+            continue;
+        }
+        picked.push(r);
+    }
+    return picked;
 }
 
 // Plain-English notes from the numbers: how unusual the price is, when the move happened, volume,
@@ -425,8 +469,8 @@ async function buildWeek(weekStart) {
     const active = traded.filter(r => !isExtreme(r));
     const extremes = traded.filter(isExtreme).sort((a, b) => Math.abs(Math.log(1 + b.change)) - Math.abs(Math.log(1 + a.change))).slice(0, 8);
     const byChange = [...active].sort((a, b) => b.change - a.change);
-    const risers = byChange.filter(r => r.change > 0).slice(0, LIST_SIZE);
-    const fallers = byChange.filter(r => r.change < 0).reverse().slice(0, LIST_SIZE);
+    const risers = await pickMovers(byChange.filter(r => r.change > 0), weekStart);
+    const fallers = await pickMovers(byChange.filter(r => r.change < 0).reverse(), weekStart);
     const bigTicket = active.filter(r => r.price >= 100_000_000).sort((a, b) => Math.abs(b.change) - Math.abs(a.change)).slice(0, 8);
     const surges = active.filter(r => r.prevVolume && r.volume / r.prevVolume >= 2.5 && r.value >= 50_000_000)
         .sort((a, b) => b.volume / b.prevVolume - a.volume / a.prevVolume).slice(0, 8);
@@ -746,7 +790,7 @@ ${r.news.map(n => `                    <li><time datetime="${n.date}">${escapeHt
                 <h2 id="method" class="report-h2">How this report works</h2>
                 <div class="report-method">
                     <p>Prices come from the <a href="https://prices.runescape.wiki/" class="link">OSRS Wiki</a>'s real-time Grand Exchange data, Monday 00:00 to Sunday 23:59 UTC. Each item's price for the week is the middle (median) of its seven daily average prices, so one odd sale or one strange day can't put it at the top of the list.</p>
-                    <p>An item only counts for the risers and fallers if, in both weeks, it traded on at least ${MIN_DAYS_TRADED} days, at least ${MIN_WEEK_VOLUME} times, and for at least ${gp(MIN_WEEK_VALUE)} GP in total. The notes under each item are worked out from its price history: how long since the price was this high or low, which day the move happened, and how volume changed. They describe what happened, not why.</p>
+                    <p>An item only counts for the risers and fallers if, in both weeks, it traded every day, at least ${MIN_WEEK_VOLUME} times, and for at least ${gp(MIN_WEEK_VALUE)} GP in total. Each move is also checked against the item's last three months: an item that often swings this much, or whose price last week was already far off its usual level, is left out. The notes under each item are worked out from its price history: how long since the price was this high or low, which day the move happened, and how volume changed. They describe what happened, not why.</p>
                     <p>Volumes count the trades the Wiki records, which are a large sample of the Grand Exchange rather than every trade. For live prices and charts, open any item, or use the <a href="/" class="link">flipping tool</a>.</p>
                 </div>
             </section>`);
