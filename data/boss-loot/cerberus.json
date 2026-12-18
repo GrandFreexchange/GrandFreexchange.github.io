@@ -1,0 +1,623 @@
+{
+ "page": "Cerberus",
+ "fetched": "2026-12-18",
+ "source": "https://oldschool.runescape.wiki/w/Cerberus",
+ "combat": 318,
+ "hitpoints": 600,
+ "slayer": 91,
+ "unpriced": [],
+ "drops": [
+  {
+   "item": "Infernal ashes",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "Always",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Primordial crystal",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/520",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Pegasian crystal",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/520",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Eternal crystal",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/520",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Smouldering stone",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/520",
+   "rate": 0.0019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platebody",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "5/130",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Rune chainbody",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Black d'hide body",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Rune axe",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Rune pickaxe",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Battlestaff",
+   "quantity": "6 (noted)",
+   "low": 6,
+   "high": 6,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Rune full helm",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Lava battlestaff",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "2/130",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Rune halberd",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "2/130",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Fire rune",
+   "quantity": "300",
+   "low": 300,
+   "high": 300,
+   "rarity": "6/130",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "quantity": "100",
+   "low": 100,
+   "high": 100,
+   "rarity": "6/130",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Pure essence",
+   "quantity": "300 (noted)",
+   "low": 300,
+   "high": 300,
+   "rarity": "5/130",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "quantity": "60",
+   "low": 60,
+   "high": 60,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "quantity": "50",
+   "low": 50,
+   "high": 50,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bolts (unf)",
+   "quantity": "40",
+   "low": 40,
+   "high": 40,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "quantity": "100",
+   "low": 100,
+   "high": 100,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "quantity": "120 (noted)",
+   "low": 120,
+   "high": 120,
+   "rarity": "6/130",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Super restore(4)",
+   "quantity": "2",
+   "low": 2,
+   "high": 2,
+   "rarity": "6/130",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Summer pie",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "6/130",
+   "rate": 0.046153846153846156,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "quantity": "10000–20000",
+   "low": 10000,
+   "high": 20000,
+   "rarity": "5/130",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon bones",
+   "quantity": "20 (noted)",
+   "low": 20,
+   "high": 20,
+   "rarity": "5/130",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Unholy symbol",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "5/130",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Wine of Zamorak",
+   "quantity": "15 (noted)",
+   "low": 15,
+   "high": 15,
+   "rarity": "5/130",
+   "rate": 0.038461538461538464,
+   "rolls": 1
+  },
+  {
+   "item": "Ashes",
+   "quantity": "50 (noted)",
+   "low": 50,
+   "high": 50,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Fire orb",
+   "quantity": "20 (noted)",
+   "low": 20,
+   "high": 20,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy torstol",
+   "quantity": "6 (noted)",
+   "low": 6,
+   "high": 6,
+   "rarity": "4/130",
+   "rate": 0.03076923076923077,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "quantity": "5 (noted)",
+   "low": 5,
+   "high": 5,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "quantity": "5 (noted)",
+   "low": 5,
+   "high": 5,
+   "rarity": "3/130",
+   "rate": 0.023076923076923078,
+   "rolls": 1
+  },
+  {
+   "item": "Torstol seed",
+   "quantity": "3",
+   "low": 3,
+   "high": 3,
+   "rarity": "2/130",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "quantity": "2",
+   "low": 2,
+   "high": 2,
+   "rarity": "2/130",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Key master teleport",
+   "quantity": "7",
+   "low": 7,
+   "high": 7,
+   "rarity": "2/130",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "quantity": "3000",
+   "low": 3000,
+   "high": 3000,
+   "rarity": "1/264.13",
+   "rate": 0.003786014462575247,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,109.33",
+   "rate": 0.0009014450163612271,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/275.18",
+   "rate": 0.0036339850279816844,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/275.18",
+   "rate": 0.0036339850279816844,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,218.67",
+   "rate": 0.0004507204766819761,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/4,437.33",
+   "rate": 0.00022536074621450287,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,109.33",
+   "rate": 0.0009014450163612271,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "quantity": "67",
+   "low": 67,
+   "high": 67,
+   "rarity": "1/1,848.89",
+   "rate": 0.0005408650595762863,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,848.89",
+   "rate": 0.0005408650595762863,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,848.89",
+   "rate": 0.0005408650595762863,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "quantity": "45",
+   "low": 45,
+   "high": 45,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "quantity": "45",
+   "low": 45,
+   "high": 45,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "quantity": "150",
+   "low": 150,
+   "high": 150,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "quantity": "42",
+   "low": 42,
+   "high": 42,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "quantity": "20",
+   "low": 20,
+   "high": 20,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "quantity": "100 (noted)",
+   "low": 100,
+   "high": 100,
+   "rarity": "1/2,773.33",
+   "rate": 0.0003605773564631688,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/11,832.89",
+   "rate": 0.00008451020841062497,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/17,749.33",
+   "rate": 0.000056340154811477385,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/5,546.67",
+   "rate": 0.00018028835319209544,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/5,546.67",
+   "rate": 0.00018028835319209544,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/5,855.45",
+   "rate": 0.000170781067210889,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "quantity": "5",
+   "low": 5,
+   "high": 5,
+   "rarity": "1/35,498.67",
+   "rate": 0.000028170069470208323,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/11,710.9",
+   "rate": 0.0000853905336054445,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/15,614.53",
+   "rate": 0.00006404291387572985,
+   "rolls": 1
+  },
+  {
+   "item": "Ensouled hellhound head",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/15",
+   "rate": 0.06666666666666667,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/45",
+   "rate": 0.022222222222222223,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Souls",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,000",
+   "rate": 0.0005,
+   "rolls": 1
+  },
+  {
+   "item": "Hellpuppy",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/3,000",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  }
+ ]
+}

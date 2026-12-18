@@ -3,6 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
+const { buildBossPages, bossPagePaths } = require('./build-boss-loot.js');
 const itemContent = require('./item-content');
 
 // Read the dashboard template
@@ -290,6 +291,11 @@ function renderItemDetails(item, latestPrice, volume, context) {
     const guideLink = guide ? `
             <p class="mt-6">Guide: <a href="${guide.url}" class="text-accent hover:underline">${guide.linkText}</a></p>` : '';
 
+    // Boss loot pages that list this item as a drop (the bosses that drop the most of it first)
+    const bosses = (context.bossDrops && context.bossDrops.get(item.id)) || [];
+    const bossLinks = bosses.length ? `
+            <p class="mt-6">Dropped by: ${bosses.slice(0, 4).map(boss => `<a href="/bosses/${boss.slug}" class="text-accent hover:underline">${escapeHtml(boss.name)}</a>`).join(', ')}. See what each kill is worth.</p>` : '';
+
     const related = relatedItems(item, context.index);
     const relatedList = related.length === 0 ? '' : `
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
@@ -314,7 +320,7 @@ ${related.map(other => `                <li><a href="/items/${nameToSlug(other.n
             <p class="mb-4">${extras.intro}</p>
             <p class="mb-4">${summary}${extras.rank ? ` ${extras.rank}` : ''}</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">${facts}
-            </dl>${extras.sections}${guideLink}${relatedList}${browse}
+            </dl>${extras.sections}${guideLink}${bossLinks}${relatedList}${browse}
         </section>
 ` };
 }
@@ -509,6 +515,14 @@ async function build() {
             ranks: itemContent.marketRanks(mapping, latest, volumes)
         };
 
+        // Boss loot pages under /bosses/, priced with the same snapshot. Item pages link to them.
+        try {
+            context.bossDrops = buildBossPages(mapping, latest, { now });
+        } catch (err) {
+            console.warn(`⚠️ Boss loot pages not rebuilt: ${err.message}`);
+            context.bossDrops = new Map();
+        }
+
         // Generate pages in batches
         let processed = 0;
         const errors = [];
@@ -655,6 +669,17 @@ ${GUIDES.map(guide => `    <url>
         <lastmod>${today}</lastmod>
         <changefreq>daily</changefreq>
         <priority>${file === 'index.html' ? '0.9' : '0.8'}</priority>
+    </url>
+`;
+    }
+
+    // Boss loot pages (build-boss-loot.js, rebuilt daily above): the list first, then one per boss
+    for (const pagePath of bossPagePaths()) {
+        sitemap += `    <url>
+        <loc>${baseUrl}${pagePath}</loc>
+        <lastmod>${today}</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>${pagePath === '/bosses/' ? '0.9' : '0.8'}</priority>
     </url>
 `;
     }

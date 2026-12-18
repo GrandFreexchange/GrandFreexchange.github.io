@@ -1,0 +1,398 @@
+{
+ "page": "The Whisperer",
+ "fetched": "2026-12-18",
+ "source": "https://oldschool.runescape.wiki/w/The_Whisperer",
+ "combat": 791,
+ "hitpoints": 900,
+ "slayer": null,
+ "unpriced": [],
+ "drops": [
+  {
+   "item": "Bellator vestige",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/512",
+   "rate": 0.001953125,
+   "rolls": 1
+  },
+  {
+   "item": "Chromium ingot",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "3/512",
+   "rate": 0.005859375,
+   "rolls": 1
+  },
+  {
+   "item": "Siren's staff",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/512",
+   "rate": 0.001953125,
+   "rolls": 1
+  },
+  {
+   "item": "Virtus mask",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,536",
+   "rate": 0.0006510416666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Virtus robe top",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,536",
+   "rate": 0.0006510416666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Virtus robe bottom",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/1,536",
+   "rate": 0.0006510416666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Sirenic tablet",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/26.2",
+   "rate": 0.03816793893129771,
+   "rolls": 1
+  },
+  {
+   "item": "Awakener's orb",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/34.5",
+   "rate": 0.028985507246376812,
+   "rolls": 1
+  },
+  {
+   "item": "Shadow quartz",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/209.3",
+   "rate": 0.004777830864787386,
+   "rolls": 1
+  },
+  {
+   "item": "Ancient brew(2)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/5.5",
+   "rate": 0.18181818181818182,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(3)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/5.5",
+   "rate": 0.18181818181818182,
+   "rolls": 1
+  },
+  {
+   "item": "Manta ray",
+   "quantity": "3–4",
+   "low": 3,
+   "high": 4,
+   "rarity": "1/5.5",
+   "rate": 0.18181818181818182,
+   "rolls": 1
+  },
+  {
+   "item": "Bronze longsword",
+   "quantity": "16, 24 (noted)",
+   "low": 16,
+   "high": 24,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril longsword",
+   "quantity": "7, 10 (noted)",
+   "low": 7,
+   "high": 10,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant longsword",
+   "quantity": "9, 14 (noted)",
+   "low": 9,
+   "high": 14,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Battlestaff",
+   "quantity": "70, 105 (noted)",
+   "low": 70,
+   "high": 105,
+   "rarity": "2/100",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon plateskirt",
+   "quantity": "7, 10",
+   "low": 7,
+   "high": 10,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Pure essence",
+   "quantity": "280, 420 (noted)",
+   "low": 280,
+   "high": 420,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Iron ore",
+   "quantity": "88, 133 (noted)",
+   "low": 88,
+   "high": 133,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "quantity": "303, 455 (noted)",
+   "low": 303,
+   "high": 455,
+   "rarity": "8/100",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "quantity": "88, 133 (noted)",
+   "low": 88,
+   "high": 133,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril ore",
+   "quantity": "88, 133 (noted)",
+   "low": 88,
+   "high": 133,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "quantity": "105, 157 (noted)",
+   "low": 105,
+   "high": 157,
+   "rarity": "8/100",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "quantity": "42, 63 (noted)",
+   "low": 42,
+   "high": 63,
+   "rarity": "2/100",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Sapphire",
+   "quantity": "39, 59 (noted)",
+   "low": 39,
+   "high": 59,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Emerald",
+   "quantity": "39, 59 (noted)",
+   "low": 39,
+   "high": 59,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Ruby",
+   "quantity": "39, 59 (noted)",
+   "low": 39,
+   "high": 59,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "quantity": "58, 87 (noted)",
+   "low": 58,
+   "high": 87,
+   "rarity": "5/100",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "quantity": "58, 87 (noted)",
+   "low": 58,
+   "high": 87,
+   "rarity": "5/100",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon javelin tips",
+   "quantity": "84, 126",
+   "low": 84,
+   "high": 126,
+   "rarity": "8/100",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bolts (unf)",
+   "quantity": "84, 126",
+   "low": 84,
+   "high": 126,
+   "rarity": "8/100",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Raw monkfish",
+   "quantity": "700, 1050 (noted)",
+   "low": 700,
+   "high": 1050,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Water rune",
+   "quantity": "280, 420",
+   "low": 280,
+   "high": 420,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Steam rune",
+   "quantity": "466, 700",
+   "low": 466,
+   "high": 700,
+   "rarity": "8/100",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "quantity": "140, 210",
+   "low": 140,
+   "high": 210,
+   "rarity": "1/100",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "quantity": "466, 700",
+   "low": 466,
+   "high": 700,
+   "rarity": "8/100",
+   "rate": 0.08,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "quantity": "933, 1400",
+   "low": 933,
+   "high": 1400,
+   "rarity": "2/100",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/50",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (easy)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/160",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (medium)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/160",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/160",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/160",
+   "rate": 0.00625,
+   "rolls": 1
+  },
+  {
+   "item": "Wisp",
+   "quantity": "1",
+   "low": 1,
+   "high": 1,
+   "rarity": "1/2,000",
+   "rate": 0.0005,
+   "rolls": 1
+  }
+ ]
+}
