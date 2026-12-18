@@ -1,0 +1,1414 @@
+{
+ "name": "Dagannoth Kings",
+ "page": "Dagannoth Rex",
+ "fetched": "2026-12-18",
+ "combat": 303,
+ "methods": [
+  {
+   "label": "Solo tribrid",
+   "guide": "Killing Dagannoth Kings (Solo tribrid)",
+   "kph": 25,
+   "perKill": true,
+   "wikiProfitPerHour": 2178155,
+   "intensity": "Moderate",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "85+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "85+"
+    },
+    {
+     "skill": "Magic",
+     "level": "85+"
+    },
+    {
+     "skill": "Defence",
+     "level": "70+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "74+"
+    },
+    {
+     "skill": "Agility",
+     "level": "85+"
+    }
+   ],
+   "quests": [
+    "The Fremennik Trials to access Waterbirth Island"
+   ],
+   "inputs": [
+    {
+     "name": "Trident of the Swamp",
+     "qty": 15,
+     "perHour": false,
+     "ge": false,
+     "value": 469
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.05,
+     "perHour": false,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.24,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 0.04,
+     "perHour": false,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 0.08,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Super combat potion(4)",
+     "qty": 0.04,
+     "perHour": false,
+     "ge": true,
+     "value": 10836
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 0.04,
+     "perHour": false,
+     "ge": true,
+     "value": 2236
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dagannoth bones",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 11598
+    },
+    {
+     "name": "Berserker ring",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 3446703
+    },
+    {
+     "name": "Warrior ring",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 50826
+    },
+    {
+     "name": "Archers ring",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 2015424
+    },
+    {
+     "name": "Seers ring",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 605717
+    },
+    {
+     "name": "Adamant axe",
+     "qty": 0.0546875,
+     "perHour": false,
+     "ge": true,
+     "value": 555
+    },
+    {
+     "name": "Steel platebody",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 904
+    },
+    {
+     "name": "Mithril pickaxe",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 313
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Fremennik blade",
+     "qty": 0.046875,
+     "perHour": false,
+     "ge": false,
+     "value": 3000
+    },
+    {
+     "name": "Dragon axe",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 65374
+    },
+    {
+     "name": "Rune axe",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 7296
+    },
+    {
+     "name": "Fremennik shield",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": false,
+     "value": 3000
+    },
+    {
+     "name": "Fremennik helm",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": false,
+     "value": 3000
+    },
+    {
+     "name": "Ring of life",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1632
+    },
+    {
+     "name": "Rock-shell plate",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 37442
+    },
+    {
+     "name": "Rock-shell legs",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 38064
+    },
+    {
+     "name": "Earth battlestaff",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 8670
+    },
+    {
+     "name": "Water battlestaff",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 8629
+    },
+    {
+     "name": "Air battlestaff",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 8674
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.04296875,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Mud battlestaff",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 23561
+    },
+    {
+     "name": "Farseer helm",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 39227
+    },
+    {
+     "name": "Skeletal top",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 25475
+    },
+    {
+     "name": "Skeletal bottoms",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 22576
+    },
+    {
+     "name": "Seercull",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 38244
+    },
+    {
+     "name": "Archer helm",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 42112
+    },
+    {
+     "name": "Coal",
+     "qty": 1.5625,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Iron ore",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 61
+    },
+    {
+     "name": "Steel bar",
+     "qty": 0.17578125,
+     "perHour": false,
+     "ge": true,
+     "value": 509
+    },
+    {
+     "name": "Yew logs",
+     "qty": 3.90625,
+     "perHour": false,
+     "ge": true,
+     "value": 87
+    },
+    {
+     "name": "Iron knife",
+     "qty": 13.671875,
+     "perHour": false,
+     "ge": true,
+     "value": 41
+    },
+    {
+     "name": "Blood rune",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Nature rune",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 138
+    },
+    {
+     "name": "Death rune",
+     "qty": 0.859375,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Coins",
+     "qty": 132.87890625,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Steel kiteshield",
+     "qty": 0.1328125,
+     "perHour": false,
+     "ge": true,
+     "value": 211
+    },
+    {
+     "name": "Mithril warhammer",
+     "qty": 0.0859375,
+     "perHour": false,
+     "ge": true,
+     "value": 841
+    },
+    {
+     "name": "Prayer potion(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 3828
+    },
+    {
+     "name": "Super strength(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1249
+    },
+    {
+     "name": "Super defence(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1384
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 1.953125,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Air talisman",
+     "qty": 2.7377232142857,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Earth talisman",
+     "qty": 3.9095982142857,
+     "perHour": false,
+     "ge": true,
+     "value": 626
+    },
+    {
+     "name": "Water talisman",
+     "qty": 2.1088169642857,
+     "perHour": false,
+     "ge": true,
+     "value": 341
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.1328125,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Bass",
+     "qty": 0.2734375,
+     "perHour": false,
+     "ge": true,
+     "value": 46
+    },
+    {
+     "name": "Swordfish",
+     "qty": 0.15625,
+     "perHour": false,
+     "ge": true,
+     "value": 200
+    },
+    {
+     "name": "Shark",
+     "qty": 0.625,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Air rune",
+     "qty": 7.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Law rune",
+     "qty": 0.6640625,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Mud rune",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 98
+    },
+    {
+     "name": "Toadflax seed",
+     "qty": 0.021599264705882,
+     "perHour": false,
+     "ge": true,
+     "value": 665
+    },
+    {
+     "name": "Avantoe seed",
+     "qty": 0.010110294117647,
+     "perHour": false,
+     "ge": true,
+     "value": 222
+    },
+    {
+     "name": "Kwuarm seed",
+     "qty": 0.0068933823529412,
+     "perHour": false,
+     "ge": true,
+     "value": 700
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.0045955882352941,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Cadantine seed",
+     "qty": 0.0032169117647059,
+     "perHour": false,
+     "ge": true,
+     "value": 1721
+    },
+    {
+     "name": "Snape grass seed",
+     "qty": 0.0055147058823529,
+     "perHour": false,
+     "ge": true,
+     "value": 8203
+    },
+    {
+     "name": "Oyster pearls",
+     "qty": 0.0859375,
+     "perHour": false,
+     "ge": true,
+     "value": 552
+    },
+    {
+     "name": "Mithril knife",
+     "qty": 2.9296875,
+     "perHour": false,
+     "ge": true,
+     "value": 112
+    },
+    {
+     "name": "Red d'hide vambraces",
+     "qty": 0.0546875,
+     "perHour": false,
+     "ge": true,
+     "value": 1396
+    },
+    {
+     "name": "Rune thrownaxe",
+     "qty": 0.29296875,
+     "perHour": false,
+     "ge": true,
+     "value": 160
+    },
+    {
+     "name": "Adamant dart",
+     "qty": 0.68359375,
+     "perHour": false,
+     "ge": true,
+     "value": 33
+    },
+    {
+     "name": "Steel knife",
+     "qty": 3.90625,
+     "perHour": false,
+     "ge": true,
+     "value": 41
+    },
+    {
+     "name": "Spined body",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 3773
+    },
+    {
+     "name": "Spined chaps",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 19322
+    },
+    {
+     "name": "Steel arrow",
+     "qty": 5.859375,
+     "perHour": false,
+     "ge": true,
+     "value": 7
+    },
+    {
+     "name": "Iron arrow",
+     "qty": 14.0625,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Opal bolt tips",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 37
+    },
+    {
+     "name": "Runite limbs",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 8872
+    },
+    {
+     "name": "Ensouled dagannoth head",
+     "qty": 0.15,
+     "perHour": false,
+     "ge": true,
+     "value": 1723
+    },
+    {
+     "name": "Dagannoth hide",
+     "qty": 3,
+     "perHour": false,
+     "ge": true,
+     "value": 50
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.1875,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.234375,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    }
+   ]
+  },
+  {
+   "label": "Rex only",
+   "guide": "Killing Dagannoth Kings (Rex only)",
+   "kph": 28,
+   "perKill": true,
+   "wikiProfitPerHour": 995980,
+   "intensity": "Low",
+   "skills": [
+    {
+     "skill": "Magic",
+     "level": "50+"
+    },
+    {
+     "skill": "Defence",
+     "level": "40+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "43+"
+    },
+    {
+     "skill": "Agility",
+     "level": "85+"
+    }
+   ],
+   "quests": [
+    "The Fremennik Trials to access Waterbirth Island"
+   ],
+   "inputs": [
+    {
+     "name": "Iban Blast",
+     "qty": 23,
+     "perHour": false,
+     "ge": false,
+     "value": 243
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 0.035714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.017857142857143,
+     "perHour": false,
+     "ge": true,
+     "value": 8016
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 0.035714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Pineapple pizza",
+     "qty": 0.64285714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 861
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dagannoth bones",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 11598
+    },
+    {
+     "name": "Berserker ring",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 3446703
+    },
+    {
+     "name": "Warrior ring",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 50826
+    },
+    {
+     "name": "Steel kiteshield",
+     "qty": 0.1328125,
+     "perHour": false,
+     "ge": true,
+     "value": 211
+    },
+    {
+     "name": "Mithril warhammer",
+     "qty": 0.0859375,
+     "perHour": false,
+     "ge": true,
+     "value": 841
+    },
+    {
+     "name": "Adamant axe",
+     "qty": 0.0546875,
+     "perHour": false,
+     "ge": true,
+     "value": 555
+    },
+    {
+     "name": "Steel platebody",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 904
+    },
+    {
+     "name": "Mithril pickaxe",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 313
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Fremennik blade",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": false,
+     "value": 3000
+    },
+    {
+     "name": "Dragon axe",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 65374
+    },
+    {
+     "name": "Rune axe",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 7296
+    },
+    {
+     "name": "Fremennik shield",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": false,
+     "value": 3000
+    },
+    {
+     "name": "Fremennik helm",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": false,
+     "value": 3000
+    },
+    {
+     "name": "Mithril 2h sword",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1180
+    },
+    {
+     "name": "Ring of life",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1632
+    },
+    {
+     "name": "Rock-shell plate",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 37442
+    },
+    {
+     "name": "Rock-shell legs",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 38064
+    },
+    {
+     "name": "Antifire potion(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 359
+    },
+    {
+     "name": "Prayer potion(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 3828
+    },
+    {
+     "name": "Restore potion(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 35
+    },
+    {
+     "name": "Super attack(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 646
+    },
+    {
+     "name": "Super strength(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1249
+    },
+    {
+     "name": "Super defence(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 1384
+    },
+    {
+     "name": "Zamorak brew(2)",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 460
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 1.953125,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Coal",
+     "qty": 1.5625,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Iron ore",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 61
+    },
+    {
+     "name": "Steel bar",
+     "qty": 0.17578125,
+     "perHour": false,
+     "ge": true,
+     "value": 509
+    },
+    {
+     "name": "Air talisman",
+     "qty": 0.0011160714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Body talisman",
+     "qty": 0.0011160714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 1258
+    },
+    {
+     "name": "Earth talisman",
+     "qty": 0.0011160714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 626
+    },
+    {
+     "name": "Fire talisman",
+     "qty": 0.0011160714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 1776
+    },
+    {
+     "name": "Mind talisman",
+     "qty": 0.0011160714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 1057
+    },
+    {
+     "name": "Water talisman",
+     "qty": 0.0011160714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 341
+    },
+    {
+     "name": "Cosmic talisman",
+     "qty": 0.00044642857142857,
+     "perHour": false,
+     "ge": true,
+     "value": 155
+    },
+    {
+     "name": "Chaos talisman",
+     "qty": 0.00033478406427854,
+     "perHour": false,
+     "ge": true,
+     "value": 199
+    },
+    {
+     "name": "Nature talisman",
+     "qty": 0.00033478406427854,
+     "perHour": false,
+     "ge": true,
+     "value": 141
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.0546875,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Bass",
+     "qty": 0.2734375,
+     "perHour": false,
+     "ge": true,
+     "value": 46
+    },
+    {
+     "name": "Swordfish",
+     "qty": 0.15625,
+     "perHour": false,
+     "ge": true,
+     "value": 200
+    },
+    {
+     "name": "Shark",
+     "qty": 0.0390625,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Dagannoth hide",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 50
+    },
+    {
+     "name": "Ensouled dagannoth head",
+     "qty": 0.05,
+     "perHour": false,
+     "ge": true,
+     "value": 1723
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.0625,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.078125,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    },
+    {
+     "name": "Coins",
+     "qty": 0.078125,
+     "perHour": false,
+     "ge": false,
+     "value": 654.5
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Dagannoth bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Dagannoth hide",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Steel kiteshield",
+   "rate": 0.1328125,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril warhammer",
+   "rate": 0.0859375,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant axe",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Steel platebody",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril pickaxe",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant platebody",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Fremennik blade",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon axe",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune axe",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Fremennik shield",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Fremennik helm",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril 2h sword",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Ring of life",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Rock-shell plate",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Rock-shell legs",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Berserker ring",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Warrior ring",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Antifire potion(2)",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(2)",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Restore potion(2)",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Super attack(2)",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Super strength(2)",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Super defence(2)",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Zamorak brew(2)",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril ore",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite bar",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Iron ore",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Steel bar",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Air talisman",
+   "rate": 0.0011160714285714285,
+   "rolls": 1
+  },
+  {
+   "item": "Body talisman",
+   "rate": 0.0011160714285714285,
+   "rolls": 1
+  },
+  {
+   "item": "Earth talisman",
+   "rate": 0.0011160714285714285,
+   "rolls": 1
+  },
+  {
+   "item": "Fire talisman",
+   "rate": 0.0011160714285714285,
+   "rolls": 1
+  },
+  {
+   "item": "Mind talisman",
+   "rate": 0.0011160714285714285,
+   "rolls": 1
+  },
+  {
+   "item": "Water talisman",
+   "rate": 0.0011160714285714285,
+   "rolls": 1
+  },
+  {
+   "item": "Cosmic talisman",
+   "rate": 0.0004464285714285714,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos talisman",
+   "rate": 0.000334817691766833,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.000334817691766833,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy ranarr weed",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Bass",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Swordfish",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.010254306808859722,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.021973192704900023,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.010452597470471413,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.010452597470471413,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.010986596352450011,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.005493298176225006,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.00244140625,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0020599443815016993,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.0013732868246862041,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00048828125,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00048828125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.0005006784192580948,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.0006866434123431021,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.0002503392096290474,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.0001877546422335292,
+   "rolls": 1
+  },
+  {
+   "item": "Dagannoth ribs",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Ensouled dagannoth head",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "rate": 0.023809523809523808,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.016666666666666666,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.0013333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Pet Dagannoth Rex",
+   "rate": 0.0002,
+   "rolls": 1
+  }
+ ]
+}

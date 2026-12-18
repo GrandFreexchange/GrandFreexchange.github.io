@@ -1,0 +1,540 @@
+{
+ "name": "King Black Dragon",
+ "page": "King Black Dragon",
+ "fetched": "2026-12-18",
+ "combat": 276,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing the King Black Dragon",
+   "kph": 30,
+   "perKill": true,
+   "wikiProfitPerHour": 326861,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Attack",
+     "level": "80+"
+    },
+    {
+     "skill": "Ranged",
+     "level": "70+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "70+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "44+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Shark",
+     "qty": 90,
+     "perHour": true,
+     "ge": true,
+     "value": 752
+    },
+    {
+     "name": "Antidote++(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Extended antifire(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 309
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 15,
+     "perHour": true,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Super combat potion(4)",
+     "qty": 5,
+     "perHour": true,
+     "ge": true,
+     "value": 10836
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Dragon bones",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 3836
+    },
+    {
+     "name": "Black dragonhide",
+     "qty": 2,
+     "perHour": false,
+     "ge": true,
+     "value": 3397
+    },
+    {
+     "name": "Dragon pickaxe",
+     "qty": 0.001,
+     "perHour": false,
+     "ge": true,
+     "value": 542753
+    },
+    {
+     "name": "Rune longsword",
+     "qty": 0.078125,
+     "perHour": false,
+     "ge": true,
+     "value": 18579
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 0.0703125,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Adamant kiteshield",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 3017
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Air rune",
+     "qty": 23.4375,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Fire rune",
+     "qty": 11.71875,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Blood rune",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Law rune",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Iron arrow",
+     "qty": 53.90625,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Runite bolts",
+     "qty": 1.171875,
+     "perHour": false,
+     "ge": true,
+     "value": 61
+    },
+    {
+     "name": "Yew logs",
+     "qty": 11.71875,
+     "perHour": false,
+     "ge": true,
+     "value": 87
+    },
+    {
+     "name": "Adamantite bar",
+     "qty": 0.1171875,
+     "perHour": false,
+     "ge": true,
+     "value": 1752
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 0.37109375,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Dragon arrowtips",
+     "qty": 0.37109375,
+     "perHour": false,
+     "ge": true,
+     "value": 2627
+    },
+    {
+     "name": "Dragon javelin tips",
+     "qty": 0.5859375,
+     "perHour": false,
+     "ge": true,
+     "value": 854
+    },
+    {
+     "name": "Runite bar",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 11867
+    },
+    {
+     "name": "Gold ore",
+     "qty": 1.5625,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Amulet of power",
+     "qty": 0.0546875,
+     "perHour": false,
+     "ge": true,
+     "value": 2264
+    },
+    {
+     "name": "Shark",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Runite limbs",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 8872
+    },
+    {
+     "name": "Ensouled dragon head",
+     "qty": 0.0234375,
+     "perHour": false,
+     "ge": true,
+     "value": 7926
+    },
+    {
+     "name": "Draconic visage",
+     "qty": 0.0002,
+     "perHour": false,
+     "ge": true,
+     "value": 2615843
+    },
+    {
+     "name": "Rare drop table",
+     "qty": 0.0625,
+     "perHour": false,
+     "ge": false,
+     "value": 7562.1617393494
+    },
+    {
+     "name": "Gem drop table",
+     "qty": 0.015625,
+     "perHour": false,
+     "ge": false,
+     "value": 386.72497558594
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Dragon bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Black dragonhide",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon pickaxe",
+   "rate": 0.001,
+   "rolls": 1
+  },
+  {
+   "item": "Rune longsword",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant platebody",
+   "rate": 0.0703125,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant kiteshield",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Fire rune",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Air rune",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Iron arrow",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bolts",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Yew logs",
+   "rate": 0.078125,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite bar",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.0234375,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Amulet of power",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon arrowtips",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon dart tip",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon javelin tips",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Runite limbs",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.010254306808859722,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut sapphire",
+   "rate": 0.006347594261774787,
+   "rolls": 1
+  },
+  {
+   "item": "Loop half of key",
+   "rate": 0.00996412913511359,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key",
+   "rate": 0.00996412913511359,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.0031737971308873937,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.0015869237483138936,
+   "rolls": 1
+  },
+  {
+   "item": "Runite bar",
+   "rate": 0.00244140625,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Rune battleaxe",
+   "rate": 0.0014648365974775516,
+   "rolls": 1
+  },
+  {
+   "item": "Law rune",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Steel arrow",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Adamant javelin",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune sq shield",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Dragonstone",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Silver ore",
+   "rate": 0.0009765625,
+   "rolls": 1
+  },
+  {
+   "item": "Nature talisman",
+   "rate": 0.0005950928642414648,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.00039672778919472193,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.00048828125,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.00048828125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune spear",
+   "rate": 0.0004701612182817488,
+   "rolls": 1
+  },
+  {
+   "item": "Rune javelin",
+   "rate": 0.0001983642880804883,
+   "rolls": 1
+  },
+  {
+   "item": "Shield left half",
+   "rate": 0.0002350806091408744,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon spear",
+   "rate": 0.00017631056047364067,
+   "rolls": 1
+  },
+  {
+   "item": "Key (elite)",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.015384615384615385,
+   "rolls": 1
+  },
+  {
+   "item": "Kbd heads",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.0022222222222222222,
+   "rolls": 1
+  },
+  {
+   "item": "Prince Black Dragon",
+   "rate": 0.0003333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Draconic visage",
+   "rate": 0.0002,
+   "rolls": 1
+  }
+ ]
+}

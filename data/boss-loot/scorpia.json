@@ -1,0 +1,489 @@
+{
+ "name": "Scorpia",
+ "page": "Scorpia",
+ "fetched": "2026-12-18",
+ "combat": 225,
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Scorpia",
+   "kph": 72,
+   "perKill": true,
+   "wikiProfitPerHour": 1811848,
+   "intensity": "Moderate",
+   "skills": [
+    {
+     "skill": "Magic",
+     "level": "82+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "40+"
+    }
+   ],
+   "quests": [],
+   "inputs": [
+    {
+     "name": "Antidote++(4)",
+     "qty": 2,
+     "perHour": true,
+     "ge": true,
+     "value": 8684
+    },
+    {
+     "name": "Blighted super restore(4)",
+     "qty": 15,
+     "perHour": true,
+     "ge": true,
+     "value": 3754
+    },
+    {
+     "name": "Blighted manta ray",
+     "qty": 30,
+     "perHour": true,
+     "ge": true,
+     "value": 140
+    },
+    {
+     "name": "Revenant ether",
+     "qty": 1000,
+     "perHour": true,
+     "ge": true,
+     "value": 175
+    },
+    {
+     "name": "Blighted ancient ice sack",
+     "qty": 275,
+     "perHour": true,
+     "ge": true,
+     "value": 521
+    },
+    {
+     "name": "Forgotten brew(4)",
+     "qty": 2,
+     "perHour": true,
+     "ge": true,
+     "value": 3272
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Odium shard 3",
+     "qty": 0.00390625,
+     "perHour": false,
+     "ge": true,
+     "value": 213705
+    },
+    {
+     "name": "Malediction shard 3",
+     "qty": 0.00390625,
+     "perHour": false,
+     "ge": true,
+     "value": 239082
+    },
+    {
+     "name": "Battlestaff",
+     "qty": 0.3046875,
+     "perHour": false,
+     "ge": true,
+     "value": 7487
+    },
+    {
+     "name": "Rune 2h sword",
+     "qty": 0.0390625,
+     "perHour": false,
+     "ge": true,
+     "value": 37194
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.0390625,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.0390625,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Rune chainbody",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 29112
+    },
+    {
+     "name": "Rune platelegs",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 37168
+    },
+    {
+     "name": "Rune scimitar",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 14799
+    },
+    {
+     "name": "Rune warhammer",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 24042
+    },
+    {
+     "name": "Mystic earth staff",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 24334
+    },
+    {
+     "name": "Mystic robe top",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 69848
+    },
+    {
+     "name": "Mystic robe bottom",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 46337
+    },
+    {
+     "name": "Dragon scimitar",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 58292
+    },
+    {
+     "name": "Dragon 2h sword",
+     "qty": 0.0078125,
+     "perHour": false,
+     "ge": true,
+     "value": 129298
+    },
+    {
+     "name": "Death rune",
+     "qty": 7.8125,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 7.8125,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 10.9375,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Grimy kwuarm",
+     "qty": 0.48828125,
+     "perHour": false,
+     "ge": true,
+     "value": 1826
+    },
+    {
+     "name": "Grimy dwarf weed",
+     "qty": 0.48828125,
+     "perHour": false,
+     "ge": true,
+     "value": 1220
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 0.48828125,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    },
+    {
+     "name": "Grimy snapdragon",
+     "qty": 0.21484375,
+     "perHour": false,
+     "ge": true,
+     "value": 5849
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 0.8203125,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Uncut diamond",
+     "qty": 0.390625,
+     "perHour": false,
+     "ge": true,
+     "value": 2254
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.09375,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Dragon javelin tips",
+     "qty": 1.25,
+     "perHour": false,
+     "ge": true,
+     "value": 854
+    },
+    {
+     "name": "Onyx bolt tips",
+     "qty": 0.125,
+     "perHour": false,
+     "ge": true,
+     "value": 8362
+    },
+    {
+     "name": "Coins",
+     "qty": 1639.640625,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Blighted anglerfish",
+     "qty": 0.78125,
+     "perHour": false,
+     "ge": true,
+     "value": 74
+    },
+    {
+     "name": "Blighted super restore(4)",
+     "qty": 0.1953125,
+     "perHour": false,
+     "ge": true,
+     "value": 3679
+    },
+    {
+     "name": "Wilderness crabs teleport",
+     "qty": 0.03125,
+     "perHour": false,
+     "ge": true,
+     "value": 12845
+    },
+    {
+     "name": "Ensouled scorpion head",
+     "qty": 0.055555555555556,
+     "perHour": false,
+     "ge": true,
+     "value": 753
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Odium shard 3",
+   "rate": 0.00390625,
+   "rolls": 1
+  },
+  {
+   "item": "Malediction shard 3",
+   "rate": 0.00390625,
+   "rolls": 1
+  },
+  {
+   "item": "Battlestaff",
+   "rate": 0.046875,
+   "rolls": 1
+  },
+  {
+   "item": "Rune 2h sword",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune pickaxe",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune kiteshield",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Rune chainbody",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune platelegs",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune scimitar",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Rune warhammer",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic earth staff",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe top",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic robe bottom",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon scimitar",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon 2h sword",
+   "rate": 0.0078125,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.0625,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy kwuarm",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy dwarf weed",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy torstol",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy snapdragon",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.046875,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut diamond",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon javelin tips",
+   "rate": 0.03125,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolt tips",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.0546875,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted anglerfish",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Blighted super restore(4)",
+   "rate": 0.0390625,
+   "rolls": 1
+  },
+  {
+   "item": "Wilderness crabs teleport",
+   "rate": 0.015625,
+   "rolls": 1
+  },
+  {
+   "item": "Looting bag",
+   "rate": 0.3333333333333333,
+   "rolls": 1
+  },
+  {
+   "item": "Ensouled scorpion head",
+   "rate": 0.05555555555555555,
+   "rolls": 1
+  },
+  {
+   "item": "Brimstone key",
+   "rate": 0.013333333333333334,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (hard)",
+   "rate": 0.01,
+   "rolls": 1
+  },
+  {
+   "item": "Scorpia's offspring",
+   "rate": 0.0004960932655339203,
+   "rolls": 1
+  },
+  {
+   "item": "Larran's key",
+   "rate": 0.013888888888888888,
+   "rolls": 1
+  },
+  {
+   "item": "Slayer's enchantment",
+   "rate": 0.03333333333333333,
+   "rolls": 1
+  }
+ ]
+}

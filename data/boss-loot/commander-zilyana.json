@@ -1,477 +1,568 @@
 {
+ "name": "Commander Zilyana",
  "page": "Commander Zilyana",
  "fetched": "2026-12-18",
- "source": "https://oldschool.runescape.wiki/w/Commander_Zilyana",
  "combat": 596,
- "hitpoints": 255,
- "slayer": null,
- "unpriced": [],
+ "methods": [
+  {
+   "label": "Standard",
+   "guide": "Killing Commander Zilyana",
+   "kph": 27,
+   "perKill": true,
+   "wikiProfitPerHour": 2827108,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Combat level",
+     "level": "100+"
+    },
+    {
+     "skill": "Agility",
+     "level": "70"
+    },
+    {
+     "skill": "Ranged",
+     "level": "80+"
+    },
+    {
+     "skill": "Defence",
+     "level": "80+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "70+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "44+"
+    }
+   ],
+   "quests": [
+    "Partial completion of Troll Stronghold"
+   ],
+   "inputs": [
+    {
+     "name": "Teleport to house (tablet)",
+     "qty": 2,
+     "perHour": true,
+     "ge": true,
+     "value": 767
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 6,
+     "perHour": true,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 2,
+     "perHour": true,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 11,
+     "perHour": true,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Stamina potion(4)",
+     "qty": 5,
+     "perHour": true,
+     "ge": true,
+     "value": 2836
+    },
+    {
+     "name": "Amethyst dart",
+     "qty": 50,
+     "perHour": true,
+     "ge": true,
+     "value": 183
+    },
+    {
+     "name": "Zulrah's scales",
+     "qty": 167,
+     "perHour": true,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 70,
+     "perHour": true,
+     "ge": true,
+     "value": 2972
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Armadyl crossbow",
+     "qty": 0.0019685039370079,
+     "perHour": false,
+     "ge": true,
+     "value": 25308602
+    },
+    {
+     "name": "Godsword shard 1",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 147023
+    },
+    {
+     "name": "Godsword shard 2",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 148444
+    },
+    {
+     "name": "Godsword shard 3",
+     "qty": 0.0032808398950131,
+     "perHour": false,
+     "ge": true,
+     "value": 150070
+    },
+    {
+     "name": "Saradomin hilt",
+     "qty": 0.0019685039370079,
+     "perHour": false,
+     "ge": true,
+     "value": 19949855
+    },
+    {
+     "name": "Saradomin sword",
+     "qty": 0.0084320514623172,
+     "perHour": false,
+     "ge": true,
+     "value": 89768
+    },
+    {
+     "name": "Saradomin's light",
+     "qty": 0.0039370078740157,
+     "perHour": false,
+     "ge": true,
+     "value": 30566
+    },
+    {
+     "name": "Prayer potion(4)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 7856
+    },
+    {
+     "name": "Super defence(3)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 2187
+    },
+    {
+     "name": "Magic potion(3)",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 44
+    },
+    {
+     "name": "Saradomin brew(3)",
+     "qty": 0.14173228346457,
+     "perHour": false,
+     "ge": true,
+     "value": 4104
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 0.14173228346457,
+     "perHour": false,
+     "ge": true,
+     "value": 8356
+    },
+    {
+     "name": "Grimy ranarr weed",
+     "qty": 0.50393700787402,
+     "perHour": false,
+     "ge": true,
+     "value": 4697
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.1259842519685,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Magic seed",
+     "qty": 0.0078740157480315,
+     "perHour": false,
+     "ge": true,
+     "value": 64466
+    },
+    {
+     "name": "Adamant platebody",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 9223
+    },
+    {
+     "name": "Rune dart",
+     "qty": 2.3622047244094,
+     "perHour": false,
+     "ge": true,
+     "value": 322
+    },
+    {
+     "name": "Rune kiteshield",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 31418
+    },
+    {
+     "name": "Rune plateskirt",
+     "qty": 0.062992125984252,
+     "perHour": false,
+     "ge": true,
+     "value": 37185
+    },
+    {
+     "name": "Coins",
+     "qty": 6886.4940479881,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Diamond",
+     "qty": 0.37795275590551,
+     "perHour": false,
+     "ge": true,
+     "value": 1615
+    },
+    {
+     "name": "Law rune",
+     "qty": 7.5590551181102,
+     "perHour": false,
+     "ge": true,
+     "value": 115
+    },
+    {
+     "name": "Steel arrow",
+     "qty": 18.425196850394,
+     "perHour": false,
+     "ge": true,
+     "value": 7
+    },
+    {
+     "name": "Steel dart",
+     "qty": 18.425196850394,
+     "perHour": false,
+     "ge": true,
+     "value": 3
+    },
+    {
+     "name": "Monkfish",
+     "qty": 0.56692913385827,
+     "perHour": false,
+     "ge": true,
+     "value": 132
+    },
+    {
+     "name": "Summer pie",
+     "qty": 0.18897637795276,
+     "perHour": false,
+     "ge": true,
+     "value": 2072
+    },
+    {
+     "name": "Snape grass",
+     "qty": 0.82677165354331,
+     "perHour": false,
+     "ge": true,
+     "value": 643
+    },
+    {
+     "name": "Unicorn horn",
+     "qty": 1.1338582677165,
+     "perHour": false,
+     "ge": true,
+     "value": 1719
+    },
+    {
+     "name": "GWD rare drop table",
+     "qty": 0.078740157480315,
+     "perHour": false,
+     "ge": false,
+     "value": 5771.3306008948
+    }
+   ]
+  }
+ ],
  "drops": [
   {
    "item": "Bones",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "Always",
    "rate": 1,
    "rolls": 1
   },
   {
    "item": "Frozen key piece (Saradomin)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "Always",
    "rate": 1,
    "rolls": 1
   },
   {
    "item": "Saradomin sword",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/127",
    "rate": 0.007874015748031496,
    "rolls": 1
   },
   {
    "item": "Saradomin's light",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/254",
    "rate": 0.003937007874015748,
    "rolls": 1
   },
   {
    "item": "Armadyl crossbow",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/508",
    "rate": 0.001968503937007874,
    "rolls": 1
   },
   {
    "item": "Saradomin hilt",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/508",
    "rate": 0.001968503937007874,
    "rolls": 1
   },
   {
    "item": "Godsword shard 1",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/762",
    "rate": 0.0013123359580052493,
    "rolls": 1
   },
   {
    "item": "Godsword shard 2",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/762",
    "rate": 0.0013123359580052493,
    "rolls": 1
   },
   {
    "item": "Godsword shard 3",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/762",
    "rate": 0.0013123359580052493,
    "rolls": 1
   },
   {
    "item": "Adamant platebody",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Rune dart",
-   "quantity": "35–40",
-   "low": 35,
-   "high": 40,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Rune kiteshield",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Rune plateskirt",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Prayer potion(4)",
-   "quantity": "3",
-   "low": 3,
-   "high": 3,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Saradomin brew(3)",
-   "quantity": "3",
-   "low": 3,
-   "high": 3,
-   "rarity": "6/127",
    "rate": 0.047244094488188976,
    "rolls": 1
   },
   {
    "item": "Super restore(4)",
-   "quantity": "3",
-   "low": 3,
-   "high": 3,
-   "rarity": "6/127",
    "rate": 0.047244094488188976,
    "rolls": 1
   },
   {
    "item": "Super defence(3)",
-   "quantity": "3",
-   "low": 3,
-   "high": 3,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Magic potion(3)",
-   "quantity": "3",
-   "low": 3,
-   "high": 3,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Coins",
-   "quantity": "19500–20000",
-   "low": 19500,
-   "high": 20000,
-   "rarity": "31.2/127",
    "rate": 0.24566929133858267,
    "rolls": 1
   },
   {
    "item": "Diamond",
-   "quantity": "6 (noted)",
-   "low": 6,
-   "high": 6,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Law rune",
-   "quantity": "95–100",
-   "low": 95,
-   "high": 100,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Grimy ranarr weed",
-   "quantity": "5 (noted)",
-   "low": 5,
-   "high": 5,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Ranarr seed",
-   "quantity": "2",
-   "low": 2,
-   "high": 2,
-   "rarity": "8/127",
    "rate": 0.06299212598425197,
    "rolls": 1
   },
   {
    "item": "Magic seed",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/127",
    "rate": 0.007874015748031496,
    "rolls": 1
   },
   {
    "item": "Loop half of key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/94.93",
    "rate": 0.010534077741493732,
    "rolls": 1
   },
   {
    "item": "Tooth half of key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/99.58",
    "rate": 0.01004217714400482,
    "rolls": 1
   },
   {
    "item": "Uncut sapphire",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/156.31",
    "rate": 0.006397543343356151,
    "rolls": 1
   },
   {
    "item": "Uncut emerald",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/312.62",
    "rate": 0.0031987716716780756,
    "rolls": 1
   },
   {
    "item": "Rune shortsword",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/406.4",
    "rate": 0.0024606299212598425,
    "rolls": 1
   },
   {
    "item": "Uncut ruby",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/625.23",
    "rate": 0.0015994114165986915,
    "rolls": 1
   },
   {
    "item": "Nature rune",
-   "quantity": "62–67",
-   "low": 62,
-   "high": 67,
-   "rarity": "1/677.33",
    "rate": 0.001476385218431193,
    "rolls": 1
   },
   {
    "item": "Rune 2h sword",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/677.33",
    "rate": 0.001476385218431193,
    "rolls": 1
   },
   {
    "item": "Rune battleaxe",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/677.33",
    "rate": 0.001476385218431193,
    "rolls": 1
   },
   {
    "item": "Law rune",
-   "quantity": "40–45",
-   "low": 40,
-   "high": 45,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Death rune",
-   "quantity": "40–45",
-   "low": 40,
-   "high": 45,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Steel arrow",
-   "quantity": "145–150",
-   "low": 145,
-   "high": 150,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Rune arrow",
-   "quantity": "38–43",
-   "low": 38,
-   "high": 43,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Adamant javelin",
-   "quantity": "15–20",
-   "low": 15,
-   "high": 20,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Rune sq shield",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Dragonstone",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Silver ore",
-   "quantity": "100 (noted)",
-   "low": 100,
-   "high": 100,
-   "rarity": "1/1,016",
    "rate": 0.000984251968503937,
    "rolls": 1
   },
   {
    "item": "Chaos talisman",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/1,667.28",
    "rate": 0.0005997792812245094,
    "rolls": 1
   },
   {
    "item": "Rune kiteshield",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,032",
    "rate": 0.0004921259842519685,
    "rolls": 1
   },
   {
    "item": "Dragon med helm",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,032",
    "rate": 0.0004921259842519685,
    "rolls": 1
   },
   {
    "item": "Rune spear",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,110.31",
    "rate": 0.0004738640294553881,
    "rolls": 1
   },
   {
    "item": "Uncut diamond",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/2,500.92",
    "rate": 0.0003998528541496729,
    "rolls": 1
   },
   {
    "item": "Shield left half",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/4,220.62",
    "rate": 0.00023693201472769405,
    "rolls": 1
   },
   {
    "item": "Rune javelin",
-   "quantity": "5",
-   "low": 5,
-   "high": 5,
-   "rarity": "1/5,001.85",
    "rate": 0.00019992602736987314,
    "rolls": 1
   },
   {
    "item": "Dragon spear",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/5,627.5",
    "rate": 0.00017769880053309641,
    "rolls": 1
   },
   {
    "item": "Brimstone key",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/50",
    "rate": 0.02,
    "rolls": 1
   },
   {
    "item": "Clue scroll (elite)",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/250",
    "rate": 0.004,
    "rolls": 1
   },
   {
    "item": "Pet Zilyana",
-   "quantity": "1",
-   "low": 1,
-   "high": 1,
-   "rarity": "1/5,000",
    "rate": 0.0002,
    "rolls": 1
   }

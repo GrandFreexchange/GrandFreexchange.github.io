@@ -1,0 +1,745 @@
+{
+ "name": "Doom of Mokhaiotl",
+ "page": "Doom of Mokhaiotl",
+ "fetched": "2026-12-18",
+ "combat": 908,
+ "methods": [
+  {
+   "label": "Delve 1 to 8",
+   "guide": "Killing the Doom of Mokhaiotl (Delve 1-8)",
+   "kph": 6,
+   "perKill": true,
+   "wikiProfitPerHour": 9110804,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "70+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Completion of The Final Dawn"
+   ],
+   "inputs": [
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Dark crab",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 0.25,
+     "perHour": false,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Death Charge",
+     "qty": 8,
+     "perHour": false,
+     "ge": false,
+     "value": 1330
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 5,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    },
+    {
+     "name": "Superior Demonbane",
+     "qty": 17,
+     "perHour": false,
+     "ge": false,
+     "value": 841
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 20,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Ruby dragon bolts (e)",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 2590
+    },
+    {
+     "name": "Mokhaiotl waystone",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 37426
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Avernic treads",
+     "qty": 0.0062586886606494,
+     "perHour": false,
+     "ge": true,
+     "value": 131275785
+    },
+    {
+     "name": "Eye of Ayak (uncharged)",
+     "qty": 0.0067586886606494,
+     "perHour": false,
+     "ge": true,
+     "value": 29681364
+    },
+    {
+     "name": "Mokhaiotl cloth",
+     "qty": 0.0071586886606494,
+     "perHour": false,
+     "ge": false,
+     "value": 37163346
+    },
+    {
+     "name": "Demon tear",
+     "qty": 552.65817212638,
+     "perHour": false,
+     "ge": true,
+     "value": 267
+    },
+    {
+     "name": "Mokhaiotl waystone",
+     "qty": 0.76464906006847,
+     "perHour": false,
+     "ge": true,
+     "value": 36678
+    },
+    {
+     "name": "Aether catalyst",
+     "qty": 101.82375352278,
+     "perHour": false,
+     "ge": true,
+     "value": 381
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.38364538144318,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Mystic earth staff",
+     "qty": 0.38364538144318,
+     "perHour": false,
+     "ge": true,
+     "value": 24334
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 0.71922018596327,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.21086288271206,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Death rune",
+     "qty": 22.155566781794,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 22.155566781794,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Earth rune",
+     "qty": 277.83956903043,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Fire rune",
+     "qty": 277.83956903043,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 148.14405689074,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Onyx bolts",
+     "qty": 3.6218955871879,
+     "perHour": false,
+     "ge": true,
+     "value": 8055
+    },
+    {
+     "name": "Coal",
+     "qty": 11.962092705326,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold ore",
+     "qty": 14.742477839546,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Runite ore",
+     "qty": 1.5821402512928,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.23018722886591,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.23018722886591,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.28768807438531,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 22.153653195312,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Raw shark",
+     "qty": 6.3918265155947,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 8.1207266273253,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    }
+   ]
+  },
+  {
+   "label": "Delve 1 to 16",
+   "guide": "Killing the Doom of Mokhaiotl (Delve 1-16)",
+   "kph": 2.5,
+   "perKill": true,
+   "wikiProfitPerHour": 12215460,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Ranged",
+     "level": "90+"
+    },
+    {
+     "skill": "Defence",
+     "level": "70+"
+    },
+    {
+     "skill": "Hitpoints",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "80+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "77+"
+    }
+   ],
+   "quests": [
+    "Completion of The Final Dawn"
+   ],
+   "inputs": [
+    {
+     "name": "Divine ranging potion(4)",
+     "qty": 3,
+     "perHour": true,
+     "ge": true,
+     "value": 7175
+    },
+    {
+     "name": "Ranging potion(4)",
+     "qty": 6,
+     "perHour": true,
+     "ge": true,
+     "value": 2236
+    },
+    {
+     "name": "Anglerfish",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 1361
+    },
+    {
+     "name": "Super restore(4)",
+     "qty": 5,
+     "perHour": false,
+     "ge": true,
+     "value": 8526
+    },
+    {
+     "name": "Saradomin brew(4)",
+     "qty": 6,
+     "perHour": false,
+     "ge": true,
+     "value": 5665
+    },
+    {
+     "name": "Extended anti-venom+(4)",
+     "qty": 2.5,
+     "perHour": true,
+     "ge": true,
+     "value": 16324
+    },
+    {
+     "name": "Death Charge",
+     "qty": 56,
+     "perHour": true,
+     "ge": false,
+     "value": 1330
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 6,
+     "perHour": false,
+     "ge": false,
+     "value": 2346
+    },
+    {
+     "name": "Superior Demonbane",
+     "qty": 41,
+     "perHour": false,
+     "ge": false,
+     "value": 841
+    },
+    {
+     "name": "Seeking dragon arrow",
+     "qty": 40,
+     "perHour": false,
+     "ge": true,
+     "value": 2972
+    },
+    {
+     "name": "Ruby dragon bolts (e)",
+     "qty": 3.2,
+     "perHour": false,
+     "ge": true,
+     "value": 2590
+    },
+    {
+     "name": "Mokhaiotl waystone",
+     "qty": 1,
+     "perHour": false,
+     "ge": true,
+     "value": 37426
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Avernic treads",
+     "qty": 0.021073503475464,
+     "perHour": false,
+     "ge": true,
+     "value": 131275785
+    },
+    {
+     "name": "Eye of Ayak (uncharged)",
+     "qty": 0.021573503475464,
+     "perHour": false,
+     "ge": true,
+     "value": 29681364
+    },
+    {
+     "name": "Mokhaiotl cloth",
+     "qty": 0.021973503475464,
+     "perHour": false,
+     "ge": false,
+     "value": 37163346
+    },
+    {
+     "name": "Demon tear",
+     "qty": 1479.7349128671,
+     "perHour": false,
+     "ge": true,
+     "value": 267
+    },
+    {
+     "name": "Mokhaiotl waystone",
+     "qty": 1.560204615624,
+     "perHour": false,
+     "ge": true,
+     "value": 36678
+    },
+    {
+     "name": "Aether catalyst",
+     "qty": 227.88871078774,
+     "perHour": false,
+     "ge": true,
+     "value": 381
+    },
+    {
+     "name": "Dragon med helm",
+     "qty": 0.76612401392181,
+     "perHour": false,
+     "ge": true,
+     "value": 57448
+    },
+    {
+     "name": "Mystic earth staff",
+     "qty": 0.76612401392181,
+     "perHour": false,
+     "ge": true,
+     "value": 24334
+    },
+    {
+     "name": "Rune pickaxe",
+     "qty": 1.4841774509205,
+     "perHour": false,
+     "ge": true,
+     "value": 18307
+    },
+    {
+     "name": "Dragon platelegs",
+     "qty": 0.44035006219924,
+     "perHour": false,
+     "ge": true,
+     "value": 157669
+    },
+    {
+     "name": "Death rune",
+     "qty": 49.548686439913,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Chaos rune",
+     "qty": 49.548686439913,
+     "perHour": false,
+     "ge": true,
+     "value": 100
+    },
+    {
+     "name": "Earth rune",
+     "qty": 621.9173468082,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Fire rune",
+     "qty": 621.9173468082,
+     "perHour": false,
+     "ge": true,
+     "value": 5
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 331.58080902749,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Onyx bolts",
+     "qty": 8.0739468692391,
+     "perHour": false,
+     "ge": true,
+     "value": 8055
+    },
+    {
+     "name": "Coal",
+     "qty": 26.729592705326,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Gold ore",
+     "qty": 32.952285531854,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Runite ore",
+     "qty": 3.494533413686,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Celastrus seed",
+     "qty": 0.45967440835308,
+     "perHour": false,
+     "ge": true,
+     "value": 20073
+    },
+    {
+     "name": "Spirit seed",
+     "qty": 0.45967440835308,
+     "perHour": false,
+     "ge": false,
+     "value": 72962.163492063
+    },
+    {
+     "name": "Ranarr seed",
+     "qty": 0.59367098036821,
+     "perHour": false,
+     "ge": true,
+     "value": 22834
+    },
+    {
+     "name": "Dragon dart tip",
+     "qty": 49.542948067107,
+     "perHour": false,
+     "ge": true,
+     "value": 1173
+    },
+    {
+     "name": "Raw shark",
+     "qty": 13.879993182261,
+     "perHour": false,
+     "ge": true,
+     "value": 487
+    },
+    {
+     "name": "Shark lure",
+     "qty": 18.158495858094,
+     "perHour": false,
+     "ge": true,
+     "value": 221
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Avernic treads",
+   "rate": 0.0007407407407407407,
+   "rolls": 1
+  },
+  {
+   "item": "Eye of Ayak (uncharged)",
+   "rate": 0.0005,
+   "rolls": 1
+  },
+  {
+   "item": "Mokhaiotl cloth",
+   "rate": 0.0004,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon med helm",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon platelegs",
+   "rate": 0.009615384615384616,
+   "rolls": 1
+  },
+  {
+   "item": "Mystic earth staff",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Rune pickaxe",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Chaos rune",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Earth rune",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Fire rune",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Onyx bolts",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Celastrus seed",
+   "rate": 0.028846153846153848,
+   "rolls": 1
+  },
+  {
+   "item": "Ranarr seed",
+   "rate": 0.019230769230769232,
+   "rolls": 1
+  },
+  {
+   "item": "Spirit seed",
+   "rate": 0.028846153846153848,
+   "rolls": 1
+  },
+  {
+   "item": "Aether catalyst",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Dragon dart tip",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Raw shark",
+   "rate": 0.03205128205128205,
+   "rolls": 1
+  },
+  {
+   "item": "Shark lure",
+   "rate": 0.016025641025641024,
+   "rolls": 1
+  },
+  {
+   "item": "Sun-kissed bones",
+   "rate": 0.04807692307692308,
+   "rolls": 1
+  },
+  {
+   "item": "Tooth half of key (moon key)",
+   "rate": 0.009615384615384616,
+   "rolls": 1
+  },
+  {
+   "item": "Demon tear",
+   "rate": 0.0673076923076923,
+   "rolls": 1
+  },
+  {
+   "item": "Mokhaiotl waystone",
+   "rate": 0.0673076923076923,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.013333333333333334,
+   "rolls": 1
+  },
+  {
+   "item": "Dom",
+   "rate": 0.001,
+   "rolls": 1
+  },
+  {
+   "item": "Demon tear",
+   "rate": 1,
+   "rolls": 1
+  }
+ ]
+}

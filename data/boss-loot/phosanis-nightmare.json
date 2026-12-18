@@ -1,0 +1,507 @@
+{
+ "name": "Phosani's Nightmare",
+ "page": "Phosani's Nightmare",
+ "fetched": "2026-12-18",
+ "combat": 1024,
+ "methods": [
+  {
+   "label": "Solo",
+   "guide": "Killing Phosani's Nightmare",
+   "kph": 9.5,
+   "perKill": true,
+   "wikiProfitPerHour": 7852237,
+   "intensity": "High",
+   "skills": [
+    {
+     "skill": "Hitpoints",
+     "level": "90+"
+    },
+    {
+     "skill": "Magic",
+     "level": "90+"
+    },
+    {
+     "skill": "Prayer",
+     "level": "70+"
+    }
+   ],
+   "quests": [
+    "Priest in Peril completed to access Morytania"
+   ],
+   "inputs": [
+    {
+     "name": "Divine super combat potion(4)",
+     "qty": 0.37495313085864,
+     "perHour": false,
+     "ge": true,
+     "value": 16809
+    },
+    {
+     "name": "Sanfew serum(4)",
+     "qty": 1.25,
+     "perHour": false,
+     "ge": true,
+     "value": 16105
+    },
+    {
+     "name": "Dark crab",
+     "qty": 4,
+     "perHour": false,
+     "ge": true,
+     "value": 990
+    },
+    {
+     "name": "Eye of Ayak",
+     "qty": 30,
+     "perHour": false,
+     "ge": false,
+     "value": 272
+    },
+    {
+     "name": "Resurrect Greater Ghost",
+     "qty": 40,
+     "perHour": true,
+     "ge": false,
+     "value": 3123
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Nightmare staff",
+     "qty": 0.0019714285714286,
+     "perHour": false,
+     "ge": true,
+     "value": 17294475
+    },
+    {
+     "name": "Inquisitor's great helm",
+     "qty": 0.0014285714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 86907512
+    },
+    {
+     "name": "Inquisitor's hauberk",
+     "qty": 0.0014285714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 112882002
+    },
+    {
+     "name": "Inquisitor's plateskirt",
+     "qty": 0.0014285714285714,
+     "perHour": false,
+     "ge": true,
+     "value": 107762975
+    },
+    {
+     "name": "Inquisitor's mace",
+     "qty": 0.00088571428571429,
+     "perHour": false,
+     "ge": true,
+     "value": 123857686
+    },
+    {
+     "name": "Eldritch orb",
+     "qty": 0.000625,
+     "perHour": false,
+     "ge": true,
+     "value": 75567846
+    },
+    {
+     "name": "Volatile orb",
+     "qty": 0.000625,
+     "perHour": false,
+     "ge": true,
+     "value": 20956135
+    },
+    {
+     "name": "Harmonised orb",
+     "qty": 0.000625,
+     "perHour": false,
+     "ge": true,
+     "value": 288217874
+    },
+    {
+     "name": "Cosmic rune",
+     "qty": 13.34,
+     "perHour": false,
+     "ge": true,
+     "value": 111
+    },
+    {
+     "name": "Nature rune",
+     "qty": 9.4,
+     "perHour": false,
+     "ge": true,
+     "value": 138
+    },
+    {
+     "name": "Death rune",
+     "qty": 9.4,
+     "perHour": false,
+     "ge": true,
+     "value": 214
+    },
+    {
+     "name": "Blood rune",
+     "qty": 22.16,
+     "perHour": false,
+     "ge": true,
+     "value": 291
+    },
+    {
+     "name": "Soul rune",
+     "qty": 6.76,
+     "perHour": false,
+     "ge": true,
+     "value": 317
+    },
+    {
+     "name": "Steel cannonball",
+     "qty": 10.38,
+     "perHour": false,
+     "ge": true,
+     "value": 194
+    },
+    {
+     "name": "Rune arrow",
+     "qty": 20.535,
+     "perHour": false,
+     "ge": true,
+     "value": 40
+    },
+    {
+     "name": "Snapdragon seed",
+     "qty": 0.225,
+     "perHour": false,
+     "ge": true,
+     "value": 34166
+    },
+    {
+     "name": "Magic logs",
+     "qty": 2.7,
+     "perHour": false,
+     "ge": true,
+     "value": 686
+    },
+    {
+     "name": "Gold ore",
+     "qty": 9.4,
+     "perHour": false,
+     "ge": true,
+     "value": 127
+    },
+    {
+     "name": "Coal",
+     "qty": 13.56,
+     "perHour": false,
+     "ge": true,
+     "value": 147
+    },
+    {
+     "name": "Mithril ore",
+     "qty": 11.75,
+     "perHour": false,
+     "ge": true,
+     "value": 124
+    },
+    {
+     "name": "Adamantite ore",
+     "qty": 2.7,
+     "perHour": false,
+     "ge": true,
+     "value": 578
+    },
+    {
+     "name": "Grimy cadantine",
+     "qty": 0.78,
+     "perHour": false,
+     "ge": true,
+     "value": 1729
+    },
+    {
+     "name": "Grimy torstol",
+     "qty": 0.78,
+     "perHour": false,
+     "ge": true,
+     "value": 3061
+    },
+    {
+     "name": "Uncut emerald",
+     "qty": 1.62,
+     "perHour": false,
+     "ge": true,
+     "value": 450
+    },
+    {
+     "name": "Uncut ruby",
+     "qty": 1.305,
+     "perHour": false,
+     "ge": true,
+     "value": 997
+    },
+    {
+     "name": "Runite ore",
+     "qty": 0.37,
+     "perHour": false,
+     "ge": true,
+     "value": 10088
+    },
+    {
+     "name": "Shark",
+     "qty": 1.17,
+     "perHour": false,
+     "ge": true,
+     "value": 737
+    },
+    {
+     "name": "Bass",
+     "qty": 1.35,
+     "perHour": false,
+     "ge": true,
+     "value": 46
+    },
+    {
+     "name": "Prayer potion(3)",
+     "qty": 0.575,
+     "perHour": false,
+     "ge": true,
+     "value": 5705
+    },
+    {
+     "name": "Saradomin brew(3)",
+     "qty": 0.575,
+     "perHour": false,
+     "ge": true,
+     "value": 4104
+    },
+    {
+     "name": "Zamorak brew(3)",
+     "qty": 0.575,
+     "perHour": false,
+     "ge": true,
+     "value": 397
+    },
+    {
+     "name": "Sanfew serum(3)",
+     "qty": 0.45,
+     "perHour": false,
+     "ge": true,
+     "value": 11226
+    },
+    {
+     "name": "Coins",
+     "qty": 1150.07,
+     "perHour": false,
+     "ge": false,
+     "value": 1
+    },
+    {
+     "name": "Jar of Dreams",
+     "qty": 0.00025,
+     "perHour": false,
+     "ge": true,
+     "value": 716071
+    }
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "item": "Big bones",
+   "rate": 1,
+   "rolls": 1
+  },
+  {
+   "item": "Nightmare staff",
+   "rate": 0.0019714285714285715,
+   "rolls": 1
+  },
+  {
+   "item": "Inquisitor's great helm",
+   "rate": 0.0014285714285714286,
+   "rolls": 1
+  },
+  {
+   "item": "Inquisitor's hauberk",
+   "rate": 0.0014285714285714286,
+   "rolls": 1
+  },
+  {
+   "item": "Inquisitor's plateskirt",
+   "rate": 0.0014285714285714286,
+   "rolls": 1
+  },
+  {
+   "item": "Inquisitor's mace",
+   "rate": 0.0008857142857142857,
+   "rolls": 1
+  },
+  {
+   "item": "Eldritch orb",
+   "rate": 0.000625,
+   "rolls": 1
+  },
+  {
+   "item": "Harmonised orb",
+   "rate": 0.000625,
+   "rolls": 1
+  },
+  {
+   "item": "Volatile orb",
+   "rate": 0.000625,
+   "rolls": 1
+  },
+  {
+   "item": "Cosmic rune",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Nature rune",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Death rune",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Blood rune",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Soul rune",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Steel cannonball",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Rune arrow",
+   "rate": 0.03,
+   "rolls": 1
+  },
+  {
+   "item": "Mithril ore",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Coal",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Gold ore",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Adamantite ore",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Magic logs",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy cadantine",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Grimy torstol",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Snapdragon seed",
+   "rate": 0.03,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut emerald",
+   "rate": 0.03,
+   "rolls": 1
+  },
+  {
+   "item": "Uncut ruby",
+   "rate": 0.03,
+   "rolls": 1
+  },
+  {
+   "item": "Runite ore",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Bass",
+   "rate": 0.06,
+   "rolls": 1
+  },
+  {
+   "item": "Shark",
+   "rate": 0.06,
+   "rolls": 1
+  },
+  {
+   "item": "Prayer potion(3)",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Sanfew serum(3)",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Saradomin brew(3)",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Zamorak brew(3)",
+   "rate": 0.05,
+   "rolls": 1
+  },
+  {
+   "item": "Coins",
+   "rate": 0.02,
+   "rolls": 1
+  },
+  {
+   "item": "Clue scroll (elite)",
+   "rate": 0.02857142857142857,
+   "rolls": 1
+  },
+  {
+   "item": "Slepey tablet",
+   "rate": 0.04,
+   "rolls": 1
+  },
+  {
+   "item": "Parasitic egg",
+   "rate": 0.005,
+   "rolls": 1
+  },
+  {
+   "item": "Little Nightmare",
+   "rate": 0.0007142857142857143,
+   "rolls": 1
+  },
+  {
+   "item": "Jar of Dreams",
+   "rate": 0.00025,
+   "rolls": 1
+  }
+ ]
+}
