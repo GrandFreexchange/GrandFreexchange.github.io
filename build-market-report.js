@@ -15,7 +15,7 @@
    A hand note for an item is shown before the automatic notes.
 
    Data: the OSRS Wiki real-time prices API (one bulk request per day of data, plus one price history
-   request per mover), and the official OSRS news feed for the week's game news. */
+   request per mover), and the OSRS Wiki's list of game updates for the week. */
 
 const fs = require('fs');
 const path = require('path');
@@ -23,7 +23,7 @@ const https = require('https');
 
 const SITE = 'https://osrs.lol';
 const API = 'https://prices.runescape.wiki/api/v1/osrs';
-const NEWS_FEED = 'https://secure.runescape.com/m=news/latestNews.rss?oldschool=true';
+const WIKI_API = 'https://oldschool.runescape.wiki/api.php';
 const USER_AGENT = 'osrs.lol weekly market report (GrandFreexchange.github.io) - Contact @DOPEY on Discord';
 const MARKET_ASSET_VERSION = 1;
 const DATA_DIR = path.join(__dirname, 'data', 'market-report');
@@ -174,7 +174,7 @@ async function getJSON(url) {
 function fixture(url) {
     const read = file => fs.readFileSync(path.join(FIXTURES, file), 'utf8');
     let m;
-    if (url === NEWS_FEED) return read('news.rss');
+    if (url.startsWith(WIKI_API)) return read('updates.json');
     if (url.endsWith('/mapping')) return read('mapping.json');
     if ((m = url.match(/\/24h\?timestamp=(\d+)$/))) {
         const file = path.join(FIXTURES, `24h-${m[1]}.json`);
@@ -281,22 +281,23 @@ async function history(id) {
     }
 }
 
-// Official OSRS news posts in the week (titles and links only)
+// The week's game updates, from the OSRS Wiki's Category:Game updates (each official update post has a
+// Wiki page; the category records when it was added, which is the day the update came out)
 async function weekNews(weekStart) {
+    const iso = t => new Date(t * 1000).toISOString().replace(/\.\d+Z$/, 'Z');
+    const url = `${WIKI_API}?action=query&list=categorymembers&cmtitle=Category:Game_updates&cmprop=title|timestamp&cmsort=timestamp&cmdir=asc&cmstart=${iso(weekStart)}&cmend=${iso(weekStart + 7 * DAY - 1)}&cmlimit=50&format=json`;
     try {
-        const xml = await getText(NEWS_FEED, 2);
-        const decode = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim();
-        const tag = (block, name) => { const m = block.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`)); return m ? decode(m[1]) : ''; };
-        return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => ({
-            title: tag(m[1], 'title'),
-            url: tag(m[1], 'link'),
-            category: tag(m[1], 'category'),
-            t: Math.floor(Date.parse(tag(m[1], 'pubDate')) / 1000)
-        }))
-            .filter(n => n.title && /^https:\/\/(secure\.runescape\.com|www\.runescape\.com|oldschool\.runescape\.com)\//.test(n.url) && n.t >= weekStart && n.t < weekStart + 7 * DAY)
-            .sort((a, b) => a.t - b.t);
+        const res = await getJSON(url);
+        return ((res.query && res.query.categorymembers) || [])
+            .filter(m => /^Update:/.test(m.title))
+            .map(m => ({
+                title: m.title.replace(/^Update:/, ''),
+                url: `https://oldschool.runescape.wiki/w/${encodeURIComponent(m.title.replace(/ /g, '_')).replace(/%3A/g, ':')}`,
+                t: Math.floor(Date.parse(m.timestamp) / 1000)
+            }))
+            .filter(n => n.t >= weekStart && n.t < weekStart + 7 * DAY);
     } catch (err) {
-        console.warn(`⚠️ Couldn't read the OSRS news feed: ${err.message}`);
+        console.warn(`⚠️ Couldn't read the week's game updates from the Wiki: ${err.message}`);
         return null;
     }
 }
@@ -335,7 +336,7 @@ function autoNotes(row, ctx) {
     if (biggest && Math.abs(biggest.change) >= 0.05 && Math.sign(biggest.change) === Math.sign(row.change) && Math.abs(Math.log(1 + biggest.change)) >= 0.6 * Math.abs(total)) {
         const news = (ctx.news || []).filter(n => n.t >= biggest.day && n.t < biggest.day + DAY);
         let text = `Most of the move came on ${weekday(biggest.day)} ${dayMonth(biggest.day)} (${pct(biggest.change)} that day)`;
-        if (news.length) text += `, the day Jagex posted “${news[0].title}”`;
+        if (news.length) text += `, the day of the “${news[0].title}” game update`;
         notes.push(`${text}.`);
     } else if (steps.length >= 5) {
         const same = steps.filter(s => Math.sign(s.change) === Math.sign(row.change)).length;
@@ -706,8 +707,8 @@ function reportPage(r, prevWeek, nextWeek) {
             </section>`);
     if (r.news.length) sections.push(`
             <section class="card report-section" aria-labelledby="news">
-                <h2 id="news" class="report-h2">OSRS news this week</h2>
-                <p class="report-intro">Game updates and announcements from Jagex this week. New content is the most common reason for a big price move.</p>
+                <h2 id="news" class="report-h2">Game updates this week</h2>
+                <p class="report-intro">New content and changes are the most common reason for a big price move. Each link goes to the update's page on the OSRS Wiki.</p>
                 <ul class="report-news">
 ${r.news.map(n => `                    <li><time datetime="${n.date}">${escapeHtml(weekday(fromIso(n.date)))} ${escapeHtml(dayMonth(fromIso(n.date)))}</time> <a href="${escapeHtml(n.url)}" class="link" rel="noopener" target="_blank">${escapeHtml(n.title)}</a></li>`).join('\n')}
                 </ul>
@@ -756,7 +757,7 @@ ${notes.intro.split(/\n\s*\n/).map(p => `                <p>${escapeHtml(p.trim(
             <nav aria-label="On this page" class="report-toc">
                 <a href="#risers">Risers</a>
                 <a href="#fallers">Fallers</a>${r.bigTicket.length ? '\n                <a href="#big-ticket">Big-ticket</a>' : ''}${r.surges.length ? '\n                <a href="#volume">Volume spikes</a>' : ''}
-                <a href="#most-traded">Most traded</a>${r.newItems.length ? '\n                <a href="#new-items">New items</a>' : ''}${r.news.length ? '\n                <a href="#news">News</a>' : ''}
+                <a href="#most-traded">Most traded</a>${r.newItems.length ? '\n                <a href="#new-items">New items</a>' : ''}${r.news.length ? '\n                <a href="#news">Game updates</a>' : ''}
             </nav>
 ${sections.join('\n')}
 ${weekNav}

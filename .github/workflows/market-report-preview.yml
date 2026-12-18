@@ -22,17 +22,6 @@ jobs:
       - uses: actions/setup-node@v3
         with:
           node-version: '18'
-      - name: Probe news sources (temporary)
-        continue-on-error: true
-        run: |
-          UA='osrs.lol weekly market report (GrandFreexchange.github.io) - Contact @DOPEY on Discord'
-          for u in "https://secure.runescape.com/m=news/latestNews.rss?oldschool=1" "https://secure.runescape.com/m=news/latestNews.rss?oldschool" "https://secure.runescape.com/m=news/archive?oldschool=1" \
-                   "https://oldschool.runescape.wiki/api.php?action=query&list=categorymembers&cmtitle=Category:Game_updates&cmsort=timestamp&cmdir=desc&cmlimit=8&format=json" \
-                   "https://oldschool.runescape.wiki/api.php?action=query&list=allpages&apprefix=Christmas&apnamespace=112&aplimit=5&format=json" \
-                   "https://oldschool.runescape.wiki/api.php?action=query&meta=siteinfo&siprop=namespaces&format=json" \
-                   "https://oldschool.runescape.wiki/api.php?action=query&list=search&srsearch=intitle:Update%20December%202026&srnamespace=*&srlimit=8&format=json"; do
-            echo "=== $u"; curl -s -L -A "$UA" -o /tmp/out -w "HTTP %{http_code} %{content_type}\n" "$u"; head -c 1500 /tmp/out | tr '\n' ' '; echo
-          done
       - name: Build the last 6 weeks of reports
         run: |
           rm -f data/market-report/*.json
