@@ -372,6 +372,60 @@
             color: var(--accent-gold);
         }
 
+        /* Homepage "Most traded items" list */
+        .most-traded-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            vertical-align: middle;
+            color: var(--text-primary);
+        }
+
+        .most-traded-link img {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+            flex: none;
+        }
+
+        .most-traded-link:hover {
+            color: var(--accent-gold);
+            text-decoration: underline;
+        }
+
+        #most-traded .item-table tbody th,
+        #most-traded .item-table td {
+            vertical-align: middle;
+        }
+
+        .most-traded-short {
+            display: none;
+        }
+
+        /* Phones: short prices and no volume column, so the table fits without scrolling sideways */
+        @media (max-width: 639px) {
+            .most-traded-full,
+            .most-traded-volume {
+                display: none;
+            }
+
+            .most-traded-short {
+                display: inline;
+            }
+        }
+
+        @media (max-width: 359px) {
+            #most-traded .item-table {
+                font-size: 0.8rem;
+            }
+
+            #most-traded .item-table th,
+            #most-traded .item-table td {
+                padding-left: 0.25rem;
+                padding-right: 0.25rem;
+            }
+        }
+
         /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
         .item-table th,
         .item-table td {
@@ -816,6 +870,8 @@
                 </div>
             </div>
         </div>
+
+        <!-- most-traded:start --><!-- most-traded:end -->
 
         <!-- item-page:details -->
 

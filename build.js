@@ -245,6 +245,79 @@ function refreshGuidePages(mapping, latest, volumes, context) {
     }
 }
 
+// "Most traded items" on the homepage: the items with the most GP traded on the last full day, as plain
+// links in the HTML so crawlers reach the item pages most likely to rank. Each build rewrites the block
+// between the most-traded markers in index.html (dev.html keeps the markers empty, so item pages,
+// which are built from dev.html, don't get the list). Uses the Wiki's /24h data for that day rather than
+// /volumes, whose counts are several times lower and change during the day.
+const MOST_TRADED_COUNT = 20;
+function renderMostTraded(mapping, latest, context) {
+    const { days, byId } = context.history;
+    const lastDay = days.length - 1;
+    if (lastDay < 0) return null;
+    const traded = [];
+    for (const item of mapping) {
+        const day = (byId.get(item.id) || [])[lastDay];
+        if (!day) continue;
+        const price = latest[item.id] || {};
+        const mid = price.high && price.low ? Math.round((price.high + price.low) / 2) : (price.high || price.low || 0);
+        const volume = day.highVol + day.lowVol;
+        const value = (day.high || 0) * day.highVol + (day.low || 0) * day.lowVol;
+        if (mid && value) traded.push({ item, mid, volume, value });
+    }
+    traded.sort((a, b) => b.value - a.value);
+    const top = traded.slice(0, MOST_TRADED_COUNT);
+    if (top.length < MOST_TRADED_COUNT) return null;
+    const short = n => n >= 1e9 ? `${(n / 1e9).toFixed(2)}b` : n >= 1e6 ? `${(n / 1e6).toFixed(1)}m` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : n.toLocaleString('en-US');
+    const dayLabel = new Date(`${days[lastDay]}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+    const rows = top.map(({ item, mid, volume, value }) => `
+                        <tr>
+                            <th scope="row"><a href="/items/${nameToSlug(item.name)}" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/${item.id}.png" alt="" width="24" height="24" loading="lazy">${escapeHtml(item.name)}</a></th>
+                            <td class="col-high"><span class="most-traded-full">${mid.toLocaleString('en-US')}</span><span class="most-traded-short">${short(mid)}</span></td>
+                            <td class="col-volume most-traded-volume">${volume.toLocaleString('en-US')}</td>
+                            <td class="col-margin">${short(value)}</td>
+                        </tr>`).join('');
+    return `
+        <section id="most-traded" class="mt-8 card p-4 sm:p-6">
+            <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                <h2 class="text-2xl font-bold section-title">Most traded items</h2>
+                <p class="text-sm text-secondary">By GP traded on <time datetime="${days[lastDay]}">${dayLabel}</time></p>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <thead>
+                        <tr class="border-b border-custom">
+                            <th scope="col">Item</th>
+                            <th scope="col">Price</th>
+                            <th scope="col" class="most-traded-volume">Volume</th>
+                            <th scope="col">GP traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>${rows}
+                    </tbody>
+                </table>
+            </div>
+            <p class="mt-3 text-sm"><a href="/items/" class="text-accent hover:underline">Browse all ${mapping.length.toLocaleString('en-US')} items →</a></p>
+        </section>`;
+}
+
+function refreshHomepageMostTraded(mapping, latest, context) {
+    const filePath = path.join(__dirname, 'index.html');
+    const block = renderMostTraded(mapping, latest, context);
+    if (!block) {
+        console.warn('⚠️ Most traded list not refreshed: daily prices missing or too few items traded');
+        return;
+    }
+    const html = fs.readFileSync(filePath, 'utf8');
+    const updated = html.replace(/(<!-- most-traded:start -->)[\s\S]*?(<!-- most-traded:end -->)/, (m, start, end) => `${start}${block}\n        ${end}`);
+    if (updated === html && !html.includes('<!-- most-traded:start -->')) {
+        console.warn('⚠️ index.html has no most-traded markers');
+        return;
+    }
+    fs.writeFileSync(filePath, updated, 'utf8');
+    console.log('🏆 Refreshed the most traded list on the homepage');
+}
+
 // The newest weekly market report (build-market-report.js), so item pages it covers can link to it:
 // { week, items: Map(id -> link text) }
 function latestMarketReport() {
@@ -642,6 +715,9 @@ async function build() {
 
         // Refresh the price tables in guide pages
         refreshGuidePages(mapping, latest, volumes, context);
+
+        // Refresh the homepage's most traded list
+        refreshHomepageMostTraded(mapping, latest, context);
 
         // Generate updated sitemap
         console.log('🗺️ Generating sitemap...');
