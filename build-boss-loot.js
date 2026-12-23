@@ -19,7 +19,7 @@ const path = require('path');
 const https = require('https');
 const BOSSES = require('./boss-loot-config.js');
 
-const BOSS_ASSET_VERSION = 2;
+const BOSS_ASSET_VERSION = 3;
 const SITE = 'https://osrs.lol';
 const OUT_DIR = path.join(__dirname, 'bosses');
 const DATA_DIR = path.join(__dirname, 'data', 'boss-loot');

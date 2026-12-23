@@ -163,7 +163,7 @@ html[data-theme="light"] .main-title:hover {
     margin-bottom: 8px;
     font-family: 'Cinzel', Georgia, serif;
     font-weight: 700;
-    /* 2.25rem on desktop as before, scaling down on tablets and phones so it doesn't break into many lines */
+    /* 2.25rem on desktop as before, scaling down on phones so it doesn't break into many lines */
     font-size: clamp(1.375rem, 0.9rem + 2.2vw, 2.25rem);
     line-height: 1.2;
 }
@@ -189,6 +189,23 @@ html[data-theme="light"] .main-title:hover {
     position: absolute;
     top: 0;
     right: 0;
+}
+
+/* Tablets: no room for the title, both coins and the theme switch side by side, so drop the coins and size
+   the title to fit on one line beside the switch */
+@media (min-width: 640px) and (max-width: 1099px) {
+    .site-coin { display: none; }
+    .site-title { font-size: min(2.25rem, calc((100vw - 168px) / 21)); white-space: nowrap; }
+}
+
+/* Wider screens: the banner is as wide on the narrower section pages as on the homepage, so the title stays on one
+   line and the theme switch stays clear of the coins. 1088px is the homepage's content width */
+@media (min-width: 896px) {
+    .site-header {
+        --banner-width: min(1088px, calc(100vw - 80px));
+        width: var(--banner-width);
+        margin-left: calc((100% - var(--banner-width)) / 2);
+    }
 }
 
 /* Phones: drop the side coins and leave room for the theme switch so the title stays to a few lines */

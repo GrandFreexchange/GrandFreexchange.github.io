@@ -266,3 +266,22 @@ html .loot-more:hover {
     color: var(--accent-gold);
     box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.4);
 }
+
+/* The hub's six columns are a little wider than the card at the normal padding */
+.hub-table th,
+.hub-table td { padding-left: 10px; padding-right: 10px; }
+
+/* Phones: keep the boss, its profit per hour and kills per hour on screen without scrolling sideways.
+   Loot, supplies and the share from rares are on each boss's own page */
+@media (max-width: 639px) {
+    .hub-table tbody th { white-space: normal; }
+    .hub-table th, .hub-table td { padding-left: 8px; padding-right: 8px; }
+    .hub-table th:nth-child(3), .hub-table td:nth-child(3),
+    .hub-table th:nth-child(4), .hub-table td:nth-child(4),
+    .hub-table th:nth-child(6), .hub-table td:nth-child(6) { display: none; }
+}
+
+/* The narrowest phones only have room for the profit */
+@media (max-width: 374px) {
+    .hub-table th:nth-child(5), .hub-table td:nth-child(5) { display: none; }
+}
