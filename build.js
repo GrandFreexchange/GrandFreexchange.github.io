@@ -358,6 +358,17 @@ ${related.map(other => `                <li><a href="/items/${nameToSlug(other.n
 }
 
 // Generate HTML template for item page
+// Items the Wiki has never seen trade (no latest high or low price and no daily history) have a page
+// with no prices on it. Search Console lists these as "Crawled - currently not indexed", and hundreds of
+// empty pages make the rest of the site look thin, so they get noindex and stay out of the sitemap.
+// They are still built and linked (follow), so visitors and the directory still reach them.
+function isNeverTraded(item, latestPrice, context) {
+    if (!context.latestComplete) return false;
+    if (latestPrice.high || latestPrice.low) return false;
+    const rows = context.history && context.history.byId && context.history.byId.get(item.id);
+    return !(rows && rows.length);
+}
+
 function generateItemHTML(item, latestPrice, volume, context) {
     const slug = nameToSlug(item.name);
     const pageUrl = `https://osrs.lol/items/${slug}`;
@@ -375,6 +386,9 @@ function generateItemHTML(item, latestPrice, volume, context) {
     html = replaceOnce(html, /<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(titleName)} OSRS Price & Trends | Grand Exchange</title>`, '<title>');
     html = replaceOnce(html, /<meta name="description"[\s\S]*?>/, `<meta name="description" content="${escapeHtml(description)}">`, 'meta description');
     html = replaceOnce(html, '<link rel="canonical" href="https://osrs.lol/">', `<link rel="canonical" href="${pageUrl}">`, 'canonical link');
+    if (isNeverTraded(item, latestPrice, context)) {
+        html = html.replace(`<link rel="canonical" href="${pageUrl}">`, `<link rel="canonical" href="${pageUrl}">\n    <meta name="robots" content="noindex, follow">`);
+    }
 
     // 2. Social cards (Open Graph & Twitter) for this item instead of the homepage's
     html = html.replace(/\s*<meta property="(og|twitter):[^"]+"[^>]*>/g, '').replace(/\s*<!-- Twitter -->/, '');
@@ -541,6 +555,8 @@ async function build() {
             index: buildItemIndex(mapping),
             marketReport: latestMarketReport(),
             latest,
+            // Only trust "never traded" when the latest-prices download looks whole
+            latestComplete: !!latest && Object.keys(latest).length >= 1000,
             volumes,
             history,
             itemInfo: itemContent.loadItemInfo(),
@@ -629,7 +645,7 @@ async function build() {
 
         // Generate updated sitemap
         console.log('🗺️ Generating sitemap...');
-        generateSitemap(mapping);
+        generateSitemap(mapping.filter(item => !isNeverTraded(item, latest[item.id] || {}, context)));
         
         console.log('✅ Build complete!');
     } catch (err) {
