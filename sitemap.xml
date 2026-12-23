@@ -1083,16 +1083,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/accumulation-charm</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/30682.png</image:loc>
-            <image:title>Accumulation charm OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/accursed-sceptre-au</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -4133,16 +4123,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/archaic-emblem-tier-5</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/12751.png</image:loc>
-            <image:title>Archaic emblem (tier 5) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/archer-helm</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -5180,16 +5160,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/31045.png</image:loc>
             <image:title>Bale of flax OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/ball-of-cotton</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/31454.png</image:loc>
-            <image:title>Ball of cotton OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -7523,46 +7493,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/blighted-overload-1</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29640.png</image:loc>
-            <image:title>Blighted overload (1) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/blighted-overload-2</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29637.png</image:loc>
-            <image:title>Blighted overload (2) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/blighted-overload-3</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29634.png</image:loc>
-            <image:title>Blighted overload (3) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/blighted-overload-4</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29631.png</image:loc>
-            <image:title>Blighted overload (4) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/blighted-snare-sack</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -8760,16 +8690,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/22994.png</image:loc>
             <image:title>Bottomless compost bucket OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/bounty-supply-crate</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/30576.png</image:loc>
-            <image:title>Bounty supply crate OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -11813,16 +11733,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/cooked-chompy-roasted</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/7228.png</image:loc>
-            <image:title>Cooked chompy (roasted) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/cooked-dashing-kebbit</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -12020,96 +11930,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/436.png</image:loc>
             <image:title>Copper ore OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/cornflour</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/7466.png</image:loc>
-            <image:title>Cornflour OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-armadyl-godsword</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28537.png</image:loc>
-            <image:title>Corrupted armadyl godsword OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-dark-bow</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29599.png</image:loc>
-            <image:title>Corrupted dark bow OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-dragon-claws</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28534.png</image:loc>
-            <image:title>Corrupted dragon claws OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-scythe-of-vitur-uncharged</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28545.png</image:loc>
-            <image:title>Corrupted Scythe of Vitur (uncharged) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-tumeken-s-shadow-uncharged</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28549.png</image:loc>
-            <image:title>Corrupted tumeken's shadow (uncharged) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-twisted-bow</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28540.png</image:loc>
-            <image:title>Corrupted twisted bow OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-voidwaker</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28531.png</image:loc>
-            <image:title>Corrupted voidwaker OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/corrupted-volatile-nightmare-staff</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29602.png</image:loc>
-            <image:title>Corrupted Volatile Nightmare staff OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -12363,26 +12183,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/crystal-2h-axe</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28220.png</image:loc>
-            <image:title>Crystal 2h axe OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/crystal-2h-axe-inactive</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28223.png</image:loc>
-            <image:title>Crystal 2h axe (inactive) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/crystal-armour-seed</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -12390,16 +12190,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/23956.png</image:loc>
             <image:title>Crystal armour seed OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/crystal-ball-flatpack</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/8624.png</image:loc>
-            <image:title>Crystal ball (flatpack) OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -12420,16 +12210,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/989.png</image:loc>
             <image:title>Crystal key OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/crystal-of-power-flatpack</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/8628.png</image:loc>
-            <image:title>Crystal of power (flatpack) OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -13153,16 +12933,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/desert-camo-legs-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28854.png</image:loc>
-            <image:title>Desert camo legs (equipped) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/desert-camo-top</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -13170,16 +12940,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/10061.png</image:loc>
             <image:title>Desert camo top OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/desert-camo-top-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28851.png</image:loc>
-            <image:title>Desert camo top (equipped) OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -14183,16 +13943,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/dragon-chainshot-cannonball</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/31930.png</image:loc>
-            <image:title>Dragon chainshot cannonball OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/dragon-claws</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -14450,16 +14200,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/11256.png</image:loc>
             <image:title>Dragon impling jar OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/dragon-incendiary-cannonball</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/31944.png</image:loc>
-            <image:title>Dragon incendiary cannonball OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -15203,16 +14943,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/dummy-stymphike-feather</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33644.png</image:loc>
-            <image:title>Dummy stymphike feather OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/dust</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -15770,16 +15500,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/2890.png</image:loc>
             <image:title>Elemental shield OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/elemental-sphere-flatpack</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/8626.png</image:loc>
-            <image:title>Elemental sphere (flatpack) OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -22863,16 +22583,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/jungle-camo-legs-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28848.png</image:loc>
-            <image:title>Jungle camo legs (equipped) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/jungle-camo-top</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -22880,16 +22590,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/10057.png</image:loc>
             <image:title>Jungle camo top OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/jungle-camo-top-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28845.png</image:loc>
-            <image:title>Jungle camo top (equipped) OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -22980,16 +22680,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/3159.png</image:loc>
             <image:title>Karambwan vessel (baited) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/karidian-disguise</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/4595.png</image:loc>
-            <image:title>Karidian disguise OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -26993,16 +26683,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/morrigan-s-coif</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22638.png</image:loc>
-            <image:title>Morrigan's coif OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/morrigan-s-javelin</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -27010,36 +26690,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/22636.png</image:loc>
             <image:title>Morrigan's javelin OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/morrigan-s-leather-body</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22641.png</image:loc>
-            <image:title>Morrigan's leather body OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/morrigan-s-leather-chaps</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22644.png</image:loc>
-            <image:title>Morrigan's leather chaps OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/morrigan-s-throwing-axe</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22634.png</image:loc>
-            <image:title>Morrigan's throwing axe OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -27880,16 +27530,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/26231.png</image:loc>
             <image:title>Nihil shard OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/nimbleness-charm</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/30676.png</image:loc>
-            <image:title>Nimbleness charm OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -29133,16 +28773,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/osman-s-report</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26602.png</image:loc>
-            <image:title>Osman's report OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/osmumten-s-fang</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -29973,16 +29603,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/placeholder</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/34035.png</image:loc>
-            <image:title>Placeholder OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/plain-pizza</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -30103,16 +29723,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/polar-camo-legs-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28860.png</image:loc>
-            <image:title>Polar camo legs (equipped) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/polar-camo-top</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -30120,16 +29730,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/10065.png</image:loc>
             <image:title>Polar camo top OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/polar-camo-top-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28857.png</image:loc>
-            <image:title>Polar camo top (equipped) OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -33030,16 +32630,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/21754.png</image:loc>
             <image:title>Rock thrownhammer OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/rock-climbing-boots</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/2203.png</image:loc>
-            <image:title>Rock-climbing boots OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -36273,826 +35863,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/sigil-of-aggression</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26132.png</image:loc>
-            <image:title>Sigil of Aggression OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-agile-fortune</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28493.png</image:loc>
-            <image:title>Sigil of Agile Fortune OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-arcane-swiftness</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29679.png</image:loc>
-            <image:title>Sigil of Arcane Swiftness OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-barrows</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26009.png</image:loc>
-            <image:title>Sigil of Barrows OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-binding</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26066.png</image:loc>
-            <image:title>Sigil of Binding OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-consistency</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/25994.png</image:loc>
-            <image:title>Sigil of Consistency OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-deception</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29658.png</image:loc>
-            <image:title>Sigil of Deception OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-deft-strikes</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26012.png</image:loc>
-            <image:title>Sigil of Deft Strikes OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-devotion</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26099.png</image:loc>
-            <image:title>Sigil of Devotion OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-enhanced-harvest</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26018.png</image:loc>
-            <image:title>Sigil of Enhanced Harvest OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-escaping</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26069.png</image:loc>
-            <image:title>Sigil of Escaping OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-exaggeration</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26057.png</image:loc>
-            <image:title>Sigil of Exaggeration OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-faith</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28520.png</image:loc>
-            <image:title>Sigil of Faith OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-finality</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26126.png</image:loc>
-            <image:title>Sigil of Finality OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-fortification</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26006.png</image:loc>
-            <image:title>Sigil of Fortification OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-freedom</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26015.png</image:loc>
-            <image:title>Sigil of Freedom OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-garments</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26105.png</image:loc>
-            <image:title>Sigil of Garments OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-hoarding</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28481.png</image:loc>
-            <image:title>Sigil of Hoarding OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-last-recall</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26144.png</image:loc>
-            <image:title>Sigil of Last Recall OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-litheness</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29661.png</image:loc>
-            <image:title>Sigil of Litheness OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-meticulousness</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29649.png</image:loc>
-            <image:title>Sigil of Meticulousness OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-mobility</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26054.png</image:loc>
-            <image:title>Sigil of Mobility OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-nature</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26096.png</image:loc>
-            <image:title>Sigil of Nature OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-onslaught</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29667.png</image:loc>
-            <image:title>Sigil of Onslaught OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-pious-protection</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26129.png</image:loc>
-            <image:title>Sigil of Pious Protection OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-precision</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28514.png</image:loc>
-            <image:title>Sigil of Precision OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-preservation</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26123.png</image:loc>
-            <image:title>Sigil of Preservation OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-prosperity</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26081.png</image:loc>
-            <image:title>Sigil of Prosperity OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-rampage</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26135.png</image:loc>
-            <image:title>Sigil of Rampage OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-remote-storage</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26141.png</image:loc>
-            <image:title>Sigil of Remote Storage OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-resilience</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/25991.png</image:loc>
-            <image:title>Sigil of Resilience OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-resistance</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28490.png</image:loc>
-            <image:title>Sigil of Resistance OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-restoration</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29670.png</image:loc>
-            <image:title>Sigil of Restoration OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-revoked-limitation</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29652.png</image:loc>
-            <image:title>Sigil of Revoked Limitation OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-slaughter</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26108.png</image:loc>
-            <image:title>Sigil of Slaughter OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-specialised-strikes</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26060.png</image:loc>
-            <image:title>Sigil of Specialised Strikes OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-stamina</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26042.png</image:loc>
-            <image:title>Sigil of Stamina OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-storage</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26021.png</image:loc>
-            <image:title>Sigil of Storage OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-supreme-stamina</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26120.png</image:loc>
-            <image:title>Sigil of Supreme Stamina OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-sustenance</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28478.png</image:loc>
-            <image:title>Sigil of Sustenance OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-abyss</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26039.png</image:loc>
-            <image:title>Sigil of the Abyss OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-adroit</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29664.png</image:loc>
-            <image:title>Sigil of the Adroit OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-alchemaniac</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28484.png</image:loc>
-            <image:title>Sigil of the Alchemaniac OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-alchemist</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26027.png</image:loc>
-            <image:title>Sigil of the Alchemist OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-augmented-thrall</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28517.png</image:loc>
-            <image:title>Sigil of the Augmented Thrall OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-barbarians</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26090.png</image:loc>
-            <image:title>Sigil of the Barbarians OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-bloodhound</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28511.png</image:loc>
-            <image:title>Sigil of the Bloodhound OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-chef</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26033.png</image:loc>
-            <image:title>Sigil of the Chef OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-craftsman</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26036.png</image:loc>
-            <image:title>Sigil of the Craftsman OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-dwarves</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26084.png</image:loc>
-            <image:title>Sigil of the Dwarves OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-elves</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26087.png</image:loc>
-            <image:title>Sigil of the Elves OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-eternal-jeweller</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26048.png</image:loc>
-            <image:title>Sigil of the Eternal Jeweller OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-feral-fighter</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26075.png</image:loc>
-            <image:title>Sigil of the Feral Fighter OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-fletcher</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26030.png</image:loc>
-            <image:title>Sigil of the Fletcher OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-food-master</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28496.png</image:loc>
-            <image:title>Sigil of the Food Master OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-forager</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26102.png</image:loc>
-            <image:title>Sigil of the Forager OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-formidable-fighter</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/25997.png</image:loc>
-            <image:title>Sigil of the Formidable Fighter OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-fortune-farmer</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26111.png</image:loc>
-            <image:title>Sigil of the Fortune Farmer OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-gnomes</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26093.png</image:loc>
-            <image:title>Sigil of the Gnomes OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-guardian-angel</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26147.png</image:loc>
-            <image:title>Sigil of the Guardian Angel OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-gunslinger</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29676.png</image:loc>
-            <image:title>Sigil of the Gunslinger OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-hunter</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28487.png</image:loc>
-            <image:title>Sigil of the Hunter OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-infernal-chef</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28502.png</image:loc>
-            <image:title>Sigil of the Infernal Chef OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-infernal-smith</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28505.png</image:loc>
-            <image:title>Sigil of the Infernal Smith OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-lightbearer</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28508.png</image:loc>
-            <image:title>Sigil of the Lightbearer OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-menacing-mage</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26078.png</image:loc>
-            <image:title>Sigil of the Menacing Mage OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-meticulous-mage</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26003.png</image:loc>
-            <image:title>Sigil of the Meticulous Mage OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-ninja</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28526.png</image:loc>
-            <image:title>Sigil of the Ninja OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-porcupine</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26063.png</image:loc>
-            <image:title>Sigil of the Porcupine OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-potion-master</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26045.png</image:loc>
-            <image:title>Sigil of the Potion Master OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-rampart</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29655.png</image:loc>
-            <image:title>Sigil of the Rampart OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-rigorous-ranger</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26000.png</image:loc>
-            <image:title>Sigil of the Rigorous Ranger OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-ruthless-ranger</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26072.png</image:loc>
-            <image:title>Sigil of the Ruthless Ranger OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-serpent</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26117.png</image:loc>
-            <image:title>Sigil of the Serpent OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-skiller</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26138.png</image:loc>
-            <image:title>Sigil of the Skiller OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-smith</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26024.png</image:loc>
-            <image:title>Sigil of the Smith OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-swashbuckler</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/29673.png</image:loc>
-            <image:title>Sigil of the Swashbuckler OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-treasure-hunter</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26051.png</image:loc>
-            <image:title>Sigil of the Treasure Hunter OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-the-well-fed</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28499.png</image:loc>
-            <image:title>Sigil of the Well Fed OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-titanium</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28523.png</image:loc>
-            <image:title>Sigil of Titanium OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-versatility</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/26114.png</image:loc>
-            <image:title>Sigil of Versatility OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/sigil-of-woodcraft</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28529.png</image:loc>
-            <image:title>Sigil of Woodcraft OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/silk</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -38313,46 +37083,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/statius-s-full-helm</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22625.png</image:loc>
-            <image:title>Statius's full helm OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/statius-s-platebody</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22628.png</image:loc>
-            <image:title>Statius's platebody OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/statius-s-platelegs</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22631.png</image:loc>
-            <image:title>Statius's platelegs OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/statius-s-warhammer</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22622.png</image:loc>
-            <image:title>Statius's warhammer OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/steam-battlestaff</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -39280,16 +38010,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/2003.png</image:loc>
             <image:title>Stew OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/stockpiling-charm</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/30679.png</image:loc>
-            <image:title>Stockpiling charm OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -41683,16 +40403,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/the-dogsword</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33038.png</image:loc>
-            <image:title>The dogsword OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/thieving-bag</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -41740,16 +40450,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/1734.png</image:loc>
             <image:title>Thread OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/thunder-khopesh</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33041.png</image:loc>
-            <image:title>Thunder khopesh OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -43053,96 +41753,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/trinket-of-advanced-weaponry</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28567.png</image:loc>
-            <image:title>Trinket of advanced weaponry OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-avarice</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33044.png</image:loc>
-            <image:title>Trinket of avarice OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-fairies</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28564.png</image:loc>
-            <image:title>Trinket of fairies OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-fortuity-active</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33050.png</image:loc>
-            <image:title>Trinket of fortuity (active) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-fortuity-inactive</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33047.png</image:loc>
-            <image:title>Trinket of fortuity (inactive) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-undead</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28570.png</image:loc>
-            <image:title>Trinket of undead OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-vengeance</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28561.png</image:loc>
-            <image:title>Trinket of vengeance OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-vengeance-1</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33431.png</image:loc>
-            <image:title>Trinket of vengeance (1) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/trinket-of-vengeance-2</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/33428.png</image:loc>
-            <image:title>Trinket of vengeance (2) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/trousers-blue</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -44313,46 +42923,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/vesta-s-chainbody</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22616.png</image:loc>
-            <image:title>Vesta's chainbody OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/vesta-s-longsword</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22613.png</image:loc>
-            <image:title>Vesta's longsword OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/vesta-s-plateskirt</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22619.png</image:loc>
-            <image:title>Vesta's plateskirt OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/vesta-s-spear</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22610.png</image:loc>
-            <image:title>Vesta's spear OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/vial</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -44680,16 +43250,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/12771.png</image:loc>
             <image:title>Volcanic whip mix OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/vulnerability-charm</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/30685.png</image:loc>
-            <image:title>Vulnerability charm OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -45763,16 +44323,6 @@
         </image:image>
     </url>
     <url>
-        <loc>https://osrs.lol/items/wood-camo-legs-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28842.png</image:loc>
-            <image:title>Wood camo legs (equipped) OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
         <loc>https://osrs.lol/items/wood-camo-top</loc>
         <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
@@ -45780,16 +44330,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/10053.png</image:loc>
             <image:title>Wood camo top OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/wood-camo-top-equipped</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/28839.png</image:loc>
-            <image:title>Wood camo top (equipped) OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
     <url>
@@ -47530,46 +46070,6 @@
         <image:image>
             <image:loc>https://static.runelite.net/cache/item/icon/12934.png</image:loc>
             <image:title>Zulrah's scales OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/zuriel-s-hood</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22650.png</image:loc>
-            <image:title>Zuriel's hood OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/zuriel-s-robe-bottom</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22656.png</image:loc>
-            <image:title>Zuriel's robe bottom OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/zuriel-s-robe-top</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22653.png</image:loc>
-            <image:title>Zuriel's robe top OSRS Price &amp; Trends</image:title>
-        </image:image>
-    </url>
-    <url>
-        <loc>https://osrs.lol/items/zuriel-s-staff</loc>
-        <lastmod>2026-12-23</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://static.runelite.net/cache/item/icon/22647.png</image:loc>
-            <image:title>Zuriel's staff OSRS Price &amp; Trends</image:title>
         </image:image>
     </url>
 </urlset>
