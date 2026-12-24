@@ -69,7 +69,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/site.css?v=4">
+    <link rel="stylesheet" href="/assets/site.css?v=5">
     <script src="/assets/theme.js"></script>
     <style>
         /* Dashboard-only styles. Colours, buttons, header and footer come from /assets/site.css */
@@ -372,6 +372,60 @@
             color: var(--accent-gold);
         }
 
+        /* Homepage "Most traded items" list */
+        .most-traded-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            vertical-align: middle;
+            color: var(--text-primary);
+        }
+
+        .most-traded-link img {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+            flex: none;
+        }
+
+        .most-traded-link:hover {
+            color: var(--accent-gold);
+            text-decoration: underline;
+        }
+
+        #most-traded .item-table tbody th,
+        #most-traded .item-table td {
+            vertical-align: middle;
+        }
+
+        .most-traded-short {
+            display: none;
+        }
+
+        /* Phones: short prices and no volume column, so the table fits without scrolling sideways */
+        @media (max-width: 639px) {
+            .most-traded-full,
+            .most-traded-volume {
+                display: none;
+            }
+
+            .most-traded-short {
+                display: inline;
+            }
+        }
+
+        @media (max-width: 359px) {
+            #most-traded .item-table {
+                font-size: 0.8rem;
+            }
+
+            #most-traded .item-table th,
+            #most-traded .item-table td {
+                padding-left: 0.25rem;
+                padding-right: 0.25rem;
+            }
+        }
+
         /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
         .item-table th,
         .item-table td {
@@ -508,7 +562,7 @@
     </script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"All Items","item":"https://osrs.lol/items/"},{"@type":"ListItem","position":3,"name":"Pastry dough","item":"https://osrs.lol/items/pastry-dough"}]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org/","@type":"WebPage","name":"Pastry Dough OSRS Price & Trends","url":"https://osrs.lol/items/pastry-dough","description":"Pastry dough OSRS GE price: live high and low prices, margin after tax, buy limit (13,000) and high alch value. Potentially pastry.","dateModified":"2026-12-24","primaryImageOfPage":"https://static.runelite.net/cache/item/icon/1953.png","isPartOf":{"@type":"WebSite","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
-        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Pastry dough worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Pastry dough last traded at 182 GP (instant buy) and 167 GP (instant sell). Its average over the last 30 days was 169 GP."}},{"@type":"Question","name":"What is the GE buy limit for Pastry dough?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Pastry dough every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,171,000 GP."}},{"@type":"Question","name":"Is Pastry dough worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 182 GP plus 135 GP for a nature rune, a loss of 316 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is Pastry dough worth in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Pastry dough last traded at 159 GP (instant buy) and 167 GP (instant sell). Its average over the last 30 days was 169 GP."}},{"@type":"Question","name":"What is the GE buy limit for Pastry dough?","acceptedAnswer":{"@type":"Answer","text":"You can buy 13,000 Pastry dough every 4 hours on the Grand Exchange. Filling the whole limit at the current low price costs about 2,171,000 GP."}},{"@type":"Question","name":"Is Pastry dough worth high alching?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 159 GP plus 135 GP for a nature rune, a loss of 293 GP. Its alch value is less than a nature rune, so it never pays to alch."}}]}</script>
 </head>
 
 <body>
@@ -617,11 +671,11 @@
                             <h1 id="item-name-title" class="text-2xl font-bold text-primary">Pastry dough</h1>
                         </div>
                         <div id="price-info" class="space-y-3 text-lg">
-                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="182" data-target="sell">182 GP</span></p>
+                    <p><strong>High Price:</strong> <span class="text-profit clickable-price" data-price="159" data-target="sell">159 GP</span></p>
                     <p><strong>Low Price:</strong> <span class="text-loss clickable-price" data-price="167" data-target="buy">167 GP</span></p>
                     <hr class="my-3 border-custom">
-                    <p><strong>Net Margin:</strong> <span class="text-accent">12 GP (7.19%)</span></p>
-                    <p><strong>Profit/Flip:</strong> <span class="text-profit font-bold">12 GP</span></p>
+                    <p><strong>Net Margin:</strong> <span class="text-accent">-11 GP (-6.59%)</span></p>
+                    <p><strong>Profit/Flip:</strong> <span class="text-loss font-bold">-11 GP</span></p>
                 </div>
                         <div id="additional-info" class="space-y-3 text-base pt-3 border-t border-custom">
                 <div class="flex items-center justify-between">
@@ -629,7 +683,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">3,537</span>
+                    <span class="font-bold text-primary">5,625</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -861,12 +915,14 @@
             </div>
         </div>
 
+        <!-- most-traded:start --><!-- most-traded:end -->
+
         
         <section id="item-details" class="mt-8 card p-6">
             <h2 class="text-2xl font-bold section-title mb-3">About Pastry dough</h2>
             <p class="text-secondary italic mb-4">“Potentially pastry.”</p>
             <p class="mb-4">Pastry dough is a free-to-play item that can be bought and sold on the Grand Exchange. It was added to the game on 17 March 2001 and weighs 0.17 kg.</p>
-            <p class="mb-4">On 2026-12-24 08:41 UTC, Pastry dough was trading on the Grand Exchange at 182 GP (high) and 167 GP (low), with 3,537 traded in the previous 24 hours. After the 2% GE tax, buying at the low price and selling at the high price made about 12 GP per item, or 156,000 GP for a full buy limit of 13,000. Buying one at the high price and casting High Level Alchemy on it lost 316 GP after paying for the nature rune. By GP traded in the last 24 hours (about 617,207 GP), Pastry dough ranks #1,665 of 3,622 traded items.</p>
+            <p class="mb-4">On 2026-12-24 20:54 UTC, Pastry dough was trading on the Grand Exchange at 159 GP (high) and 167 GP (low), with 5,625 traded in the previous 24 hours. At those prices the margin did not cover the 2% GE tax, so it was not a profitable flip. Buying one at the high price and casting High Level Alchemy on it lost 293 GP after paying for the nature rune. By GP traded in the last 24 hours (about 916,875 GP), Pastry dough ranks #1,570 of 3,607 traded items.</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">
                 <div>
                     <dt class="text-sm text-secondary">Buy limit</dt>
@@ -965,7 +1021,7 @@
             <div class="space-y-4">
                 <div>
                     <h4 class="font-bold text-primary">How much is Pastry dough worth in OSRS?</h4>
-                    <p class="text-secondary">Pastry dough last traded at 182 GP (instant buy) and 167 GP (instant sell). Its average over the last 30 days was 169 GP.</p>
+                    <p class="text-secondary">Pastry dough last traded at 159 GP (instant buy) and 167 GP (instant sell). Its average over the last 30 days was 169 GP.</p>
                 </div>
                 <div>
                     <h4 class="font-bold text-primary">What is the GE buy limit for Pastry dough?</h4>
@@ -973,7 +1029,7 @@
                 </div>
                 <div>
                     <h4 class="font-bold text-primary">Is Pastry dough worth high alching?</h4>
-                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 182 GP plus 135 GP for a nature rune, a loss of 316 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
+                    <p class="text-secondary">Not at the moment. High Level Alchemy gives 1 GP, but buying one costs 159 GP plus 135 GP for a nature rune, a loss of 293 GP. Its alch value is less than a nature rune, so it never pays to alch.</p>
                 </div>
             </div>
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
@@ -1063,13 +1119,21 @@
         let itemMapping = [];
         let priceChart = null;
         let fetchController;
+        let priceRetryTimer;
+        let timeSeriesEnd = 0; // Unix time the chart ranges count back from
+        // The chart files are deferred scripts, which have all run (or failed) by DOMContentLoaded
+        const chartScriptsReady = document.readyState === 'loading'
+            ? new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, { once: true }))
+            : Promise.resolve();
         let currentItem = null;
         let lastSuggestedItem = null;
         let timeSeriesData = {}; // Store all timeframe data here
         let masterFlippableItems = []; // Holds the full sorted list of items
         let latestPriceData = {}; // Holds the latest price for ALL items
         let allVolumesData = {}; // Holds the volume for ALL traded items
+        let highRollerItems = []; // Profitable items over 250m, for the slider's last step
         let flippableItems = []; // Holds the current budget-filtered list
+        let homeItemName = null; // The homepage's random first item, shown again when Back returns to it
         let marketLoadedAt = 0; // When the suggestion list was last built from live prices
         let isApiThrottled = false; // Flag to prevent API spam
         let isAdvancedMode = false; // Flag to track current view mode
@@ -1090,6 +1154,11 @@
         const MAX_PRICE_AGE_SECONDS = 2 * 60 * 60; // Both the latest buy and sell must be this recent
         const MIN_NET_MARGIN_PERCENT = 0.5; // After tax, as a share of the buy price
         const MIN_DAILY_VOLUME = 24; // At least one trade an hour on average
+        // Items over 250m trade a few times a day on thin margins (the 2% tax caps at 5m), so the rules above
+        // would hide all of them. They only have to make a profit after tax and trade reasonably often
+        const HIGH_ROLLER_MIN_PRICE = 250000000;
+        const HIGH_ROLLER_MAX_PRICE_AGE_SECONDS = 4 * 60 * 60;
+        const HIGH_ROLLER_MIN_DAILY_VOLUME = 5;
         const MARKET_REFRESH_MS = 5 * 60 * 1000; // Rebuild the list before suggesting if it's older than this
 
         // GE tax: 2% of each item's sale price, rounded down and capped at 5m per item.
@@ -1177,6 +1246,16 @@
 
         // --- Core Functions ---
 
+        const PRICES_UNAVAILABLE = 'Live prices are unavailable right now. Retrying…';
+
+        // Runs a loader that returns true on success, waiting longer after each failure (5s, 10s, ... up to 60s)
+        async function retryUntilLoaded(load) {
+            for (let delay = 5000; !(await load()); delay = Math.min(delay * 2, 60000)) {
+                showError(PRICES_UNAVAILABLE);
+                await new Promise(resolve => setTimeout(resolve, delay));
+            }
+        }
+
         async function loadItemMapping() {
             try {
                 const response = await fetch('https://prices.runescape.wiki/api/v1/osrs/mapping');
@@ -1184,10 +1263,10 @@
 
                 // The mapping only lists items tradeable on the main-game Grand Exchange, so use all of it
                 itemMapping = await response.json();
-
-                await loadFlippableItems(); // Load dynamic list after mapping is ready
+                return true;
             } catch (error) {
-                showError('Could not load item data. Please refresh the page.');
+                console.error('Could not load item data:', error);
+                return false;
             }
         }
 
@@ -1207,7 +1286,7 @@
             }
         }
 
-        // Fetches high volume items and ranks them by a new flip score
+        // Fetches high volume items and ranks them by a new flip score. Returns false if prices couldn't be loaded
         async function loadFlippableItems() {
             suggestItemBtn.disabled = true;
             suggestItemBtn.textContent = 'Loading market…';
@@ -1232,6 +1311,7 @@
 
                 const allTradedItems = Object.keys(volumesData.data);
 
+                const highRollers = [];
                 const scoredItems = allTradedItems.map(id => {
                     const itemInfo = itemMapping.find(i => i.id == id);
                     const priceInfo = latestPriceData[id];
@@ -1241,18 +1321,13 @@
                         return null;
                     }
 
+                    const netProfit = (priceInfo.high - priceInfo.low) - geTaxPerItem(itemInfo.id, priceInfo.high);
+                    if (netProfit <= 0) return null;
+
                     // Skip items whose latest buy or sell is old: comparing a fresh price with a stale one
                     // shows a margin that isn't really there
-                    if (!priceInfo.highTime || !priceInfo.lowTime ||
-                        now - priceInfo.highTime > MAX_PRICE_AGE_SECONDS || now - priceInfo.lowTime > MAX_PRICE_AGE_SECONDS) {
-                        return null;
-                    }
-
-                    if (dailyVolume < MIN_DAILY_VOLUME) return null;
-
-                    const netProfit = (priceInfo.high - priceInfo.low) - geTaxPerItem(itemInfo.id, priceInfo.high);
-
-                    if (netProfit <= 0 || (netProfit / priceInfo.low) * 100 < MIN_NET_MARGIN_PERCENT) return null;
+                    if (!priceInfo.highTime || !priceInfo.lowTime) return null;
+                    const priceAge = now - Math.min(priceInfo.highTime, priceInfo.lowTime);
 
                     // The last hour's average prices must show a profit after tax too
                     const hour = hourData[id];
@@ -1263,18 +1338,28 @@
 
                     // NEW FORMULA: Prioritizes total profit potential
                     const flipScore = netProfit * dailyVolume;
+                    const scored = { itemInfo, priceInfo, flipScore };
 
-                    return { itemInfo, priceInfo, flipScore };
+                    if (priceInfo.low > HIGH_ROLLER_MIN_PRICE &&
+                        priceAge <= HIGH_ROLLER_MAX_PRICE_AGE_SECONDS && dailyVolume >= HIGH_ROLLER_MIN_DAILY_VOLUME) {
+                        highRollers.push(scored);
+                    }
+
+                    if (priceAge > MAX_PRICE_AGE_SECONDS || dailyVolume < MIN_DAILY_VOLUME) return null;
+                    if ((netProfit / priceInfo.low) * 100 < MIN_NET_MARGIN_PERCENT) return null;
+
+                    return scored;
                 }).filter(Boolean);
 
                 scoredItems.sort((a, b) => b.flipScore - a.flipScore);
 
                 masterFlippableItems = scoredItems;
+                highRollerItems = highRollers.sort((a, b) => b.flipScore - a.flipScore);
                 marketLoadedAt = Date.now();
-
+                return true;
             } catch (error) {
                 console.error("Could not load flippable items:", error);
-                showError("Could not load market data. Please refresh.")
+                return false;
             } finally {
                 suggestItemBtn.disabled = false;
                 suggestItemBtn.textContent = 'Suggest Item';
@@ -1287,8 +1372,7 @@
             const budget = budgetSteps[sliderIndex];
 
             if (budget === Number.MAX_SAFE_INTEGER) {
-                flippableItems = masterFlippableItems
-                    .filter(item => item.priceInfo.low > 250000000); // High Roller: items over 250m
+                flippableItems = highRollerItems; // High Roller: items over 250m
             } else {
                 flippableItems = masterFlippableItems
                     .filter(item => {
@@ -1299,28 +1383,38 @@
             }
 
             if (flippableItems.length === 0 && masterFlippableItems.length > 0) {
-                showError("No profitable items found for your budget. Try increasing it.");
+                showError(noItemsMessage());
             } else {
                 hideError();
             }
         }
 
+        function noItemsMessage() {
+            return budgetSteps[parseInt(budgetSlider.value)] === Number.MAX_SAFE_INTEGER
+                ? 'No items over 250m make a profit after tax right now. Try a lower budget.'
+                : 'No profitable items found for this budget right now. Try a different one.';
+        }
+
         // Now uses the dynamic flippableItems list
         function loadInitialItem() {
-            if (flippableItems.length === 0) return;
-            const item = flippableItems[Math.floor(Math.random() * flippableItems.length)];
+            const pool = flippableItems.length > 0 ? flippableItems : masterFlippableItems;
+            const item = pool[Math.floor(Math.random() * pool.length)];
             if (item) {
+                homeItemName = item.itemInfo.name;
                 fetchAllData(item.itemInfo.name, { initialLoad: true });
             }
         }
 
         // options.initialLoad: the homepage's random first item, which shouldn't change the URL or page title
+        // options.fromHistory: Back/Forward already changed the URL, so don't add another history entry
+        // options.retry: trying the same item again after a failure, so keep what is on screen
         async function fetchAllData(itemName, options = {}) {
             if (fetchController) {
                 fetchController.abort();
             }
             fetchController = new AbortController();
             const { signal } = fetchController;
+            clearTimeout(priceRetryTimer);
 
             calcQuantityInput.value = '1';
             calcBuyPriceInput.value = '';
@@ -1335,7 +1429,7 @@
             const showingSnapshot = resultsContainer.dataset.prerendered === itemName;
             delete resultsContainer.dataset.prerendered;
 
-            if (!showingSnapshot) {
+            if (!showingSnapshot && !options.retry) {
                 // Show skeleton placeholders instead of clearing (keeps height)
                 itemNameTitle.innerHTML = '<span class="skeleton h-8 w-48 block"></span>';
                 priceInfoDiv.innerHTML = `
@@ -1391,11 +1485,11 @@
                         url.searchParams.delete('item');
                         history.replaceState({}, '', url);
                     }
-                } else if (!options.initialLoad) {
+                } else if (!options.initialLoad && !options.fromHistory) {
                     // On homepage: Update URL for sharing/SPA behavior (not for the random first item)
                     const trackingSlug = `${item.id}-${item.name.replace(/ /g, '_').replace(/'/g, '')}`;
                     url.searchParams.set('item', trackingSlug);
-                    history.pushState({}, '', url);
+                    if (url.href !== window.location.href) history.pushState({}, '', url);
                 }
             } catch (e) {
                 console.warn("Could not handle URL update:", e);
@@ -1423,27 +1517,40 @@
                 const oneHourData = await oneHourRes.json();
                 const sixHourData = await sixHourRes.json();
 
-                timeSeriesData['1d'] = oneHourData.data.slice(-24);
-                timeSeriesData['5d'] = sixHourData.data.slice(-20);
-                // The API returns ~90 days (365 points) for 6h timesteps. 
-                // We enforce a hard slice to -120 (4 points/day * 30 days) for true 30-day view.
-                timeSeriesData['30d'] = sixHourData.data.slice(-120);
+                // The API leaves out hours with no trades, so cut each range by date. Counting points instead would
+                // reach back weeks on items that rarely trade. The newest trade of any item stands in for "now",
+                // in case the visitor's clock is wrong
+                timeSeriesEnd = Math.max(0, ...Object.values(latestData.data).map(p => Math.max(p.highTime || 0, p.lowTime || 0))) || Math.floor(Date.now() / 1000);
+                const since = (data, days) => data.filter(p => p.timestamp >= timeSeriesEnd - days * 86400);
+                timeSeriesData['1d'] = since(oneHourData.data, 1);
+                timeSeriesData['5d'] = since(sixHourData.data, 5);
+                timeSeriesData['30d'] = since(sixHourData.data, 30);
 
                 const dailyVolume = timeSeriesData['1d'].reduce((acc, p) => acc + (p.highPriceVolume || 0) + (p.lowPriceVolume || 0), 0);
 
                 displayItemInfo(item, latestData.data[item.id], dailyVolume);
                 calculateAndDisplayTrend(timeSeriesData['1d'], dailyVolume);
-                updateDynamicContent('5d');
-
-
-
             } catch (error) {
                 if (error.name !== 'AbortError') {
-                    showError('Error fetching price data. The API might be down.');
+                    console.error('Could not load prices:', error);
+                    showError(PRICES_UNAVAILABLE);
                     resultsContainer.classList.remove('is-loading'); // Item pages keep showing their snapshot
+                    priceRetryTimer = setTimeout(() => fetchAllData(itemName, { ...options, retry: true }), 15000);
                 }
+                return;
             } finally {
-                loader.classList.add('hidden');
+                // A newer request may have replaced this one; its spinner stays until it finishes
+                if (fetchController.signal === signal) loader.classList.add('hidden');
+            }
+
+            // The chart files load separately from the prices, so a problem with them is reported as its own
+            try {
+                await chartScriptsReady;
+                if (signal.aborted) return;
+                updateDynamicContent(timeframeControls.querySelector('.active').dataset.timeframe);
+            } catch (error) {
+                console.error('Could not draw the chart:', error);
+                showError("The price chart couldn't load, but the prices shown are live. Refresh the page to try again.");
             }
         }
 
@@ -1468,7 +1575,7 @@
             }
 
             if (flippableItems.length === 0) {
-                showError("No items found for your current budget. Try increasing it.");
+                showError(masterFlippableItems.length === 0 ? PRICES_UNAVAILABLE.replace(' Retrying…', ' Try again in a moment.') : noItemsMessage());
                 return;
             }
 
@@ -1570,7 +1677,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>
                         24h Volume
                     </span>
-                    <span class="font-bold text-primary">${dailyVolume ? dailyVolume.toLocaleString() : 'N/A'}</span>
+                    <span class="font-bold text-primary">${dailyVolume.toLocaleString()}</span>
                 </div>
                 <div class="flex items-center justify-between">
                     <span class="flex items-center text-secondary">
@@ -1605,7 +1712,7 @@
             // 1. Prepare data for linear regression (hours where only one side traded use that side's price,
             // hours with no trades are skipped, and each point keeps its hour so gaps don't distort the slope)
             const points = dailyData
-                .map((p, i) => ({ x: i, y: (p.avgHighPrice && p.avgLowPrice) ? (p.avgHighPrice + p.avgLowPrice) / 2 : (p.avgHighPrice || p.avgLowPrice) }))
+                .map(p => ({ x: (p.timestamp - dailyData[0].timestamp) / 3600, y: (p.avgHighPrice && p.avgLowPrice) ? (p.avgHighPrice + p.avgLowPrice) / 2 : (p.avgHighPrice || p.avgLowPrice) }))
                 .filter(p => p.y);
             const n = points.length;
             if (n < 2) {
@@ -1715,8 +1822,20 @@
             const lowPrices = dataPoints.map(p => p.avgLowPrice);
             const volumes = dataPoints.map(p => (p.highPriceVolume || 0) + (p.lowPriceVolume || 0));
 
-            const minDate = labels.length > 0 ? labels[0].getTime() : null;
-            const maxDate = labels.length > 0 ? labels[labels.length - 1].getTime() : null;
+            // The axis runs from the first point to the last, but still covers the whole range when an item
+            // didn't trade near the start or end of it
+            const days = { '1d': 1, '5d': 5, '30d': 30 }[timeframe];
+            const stepMs = (timeframe === '1d' ? 1 : 6) * 3600000;
+            const rangeEnd = timeSeriesEnd * 1000;
+            const rangeStart = rangeEnd - days * 86400000;
+            const firstDate = labels.length > 0 ? labels[0].getTime() : Infinity;
+            const lastDate = labels.length > 0 ? labels[labels.length - 1].getTime() : -Infinity;
+            const minDate = firstDate - rangeStart <= stepMs ? firstDate : rangeStart;
+            const maxDate = rangeEnd - lastDate <= 2 * stepMs ? lastDate : rangeEnd;
+            const rangeText = days === 1 ? '24 hours' : `${days} days`;
+            const chartTitle = labels.length > 0 ? `${itemName} price history` : `${itemName}: no trades in the last ${rangeText}`;
+            // Lines need two points, so mark the trades themselves when there are only a few
+            const pointRadius = labels.length < 5 ? 3 : 0;
 
             const timeUnit = (timeframe === '1d') ? 'hour' : 'day';
 
@@ -1769,7 +1888,7 @@
                             fill: true,
                             tension: 0,
                             borderWidth: 2.5,
-                            pointRadius: 0,
+                            pointRadius: pointRadius,
                             pointHoverRadius: 5,
                             yAxisID: 'y',
                             order: 1,
@@ -1784,7 +1903,7 @@
                             fill: true,
                             tension: 0,
                             borderWidth: 2.5,
-                            pointRadius: 0,
+                            pointRadius: pointRadius,
                             pointHoverRadius: 5,
                             yAxisID: 'y',
                             order: 1,
@@ -1823,7 +1942,7 @@
                                 })
                             }
                         },
-                        title: { display: true, text: `${itemName} price history`, color: textColor, font: { size: 15, weight: '600' }, padding: { bottom: 8 } },
+                        title: { display: true, text: chartTitle, color: textColor, font: { size: 15, weight: '600' }, padding: { bottom: 8 } },
                         tooltip: {
                             callbacks: {
                                 label: function (context) {
@@ -1904,22 +2023,25 @@
         }
 
         // --- Advanced View Functions ---
+        function setAdvancedMode(on) {
+            isAdvancedMode = on;
+            modeToggleBtn.textContent = on ? 'Simple' : 'Advanced';
+            advancedContainer.classList.toggle('hidden', !on);
+            if (on) populateAdvancedTable();
+        }
+
+        function scrollToElement(element) {
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            element.scrollIntoView({ block: 'start', behavior: reducedMotion ? 'auto' : 'smooth' });
+        }
+
         function toggleViewMode() {
+            setAdvancedMode(!isAdvancedMode);
+            if (isAdvancedMode) scrollToElement(advancedContainer); // The table opens below the chart, often off screen
+
             const url = new URL(window.location);
-            if (isAdvancedMode) {
-                // Switch to Simple mode (charts only)
-                isAdvancedMode = false;
-                modeToggleBtn.textContent = 'Advanced';
-                advancedContainer.classList.add('hidden');
-                url.searchParams.delete('view');
-            } else {
-                // Switch to Advanced mode (table + charts)
-                isAdvancedMode = true;
-                modeToggleBtn.textContent = 'Simple';
-                advancedContainer.classList.remove('hidden');
-                populateAdvancedTable();
-                url.searchParams.set('view', 'advanced');
-            }
+            if (isAdvancedMode) url.searchParams.set('view', 'advanced');
+            else url.searchParams.delete('view');
             try {
                 history.pushState({}, '', url);
             } catch (e) {
@@ -1933,7 +2055,7 @@
             food: ['shark', 'manta ray', 'anglerfish', 'karambwan', 'sea turtle'],
             herbs: ['ranarr weed', 'toadflax', 'irit leaf', 'avantoe', 'kwuarm', 'snapdragon', 'cadantine', 'lantadyme', 'dwarf weed', 'torstol'],
             logs: [' logs'],
-            potions: ['potion(', ' antifire(', ' super', ' restore(', ' ranging(', ' compost', 'antidote++'],
+            potions: ['potion(', ' antifire(', ' super', ' restore(', ' ranging(', 'antidote++'],
             runes: [' rune'],
             seeds: [' seed']
         };
@@ -1956,6 +2078,10 @@
                     return false;
                 }
 
+                // Lures, supply crates and raw fish aren't food, and crystal seeds aren't planted
+                if (category === 'food' && /\blure\b|\bcrate\b|^raw /.test(name)) return false;
+                if (category === 'seeds' && name.includes('crystal')) return false;
+
                 // Match runes and logs on the last word, so rune armour sets are left out and plain "Logs" is kept
                 if (category === 'runes') return name.endsWith(' rune');
                 if (category === 'logs') return name === 'logs' || name.endsWith(' logs');
@@ -1973,7 +2099,7 @@
             }
 
             if (!showAll && masterFlippableItems.length === 0) {
-                advancedTableBody.innerHTML = '<tr><td colspan="7" class="text-center py-4 text-secondary">No profitable items found. Try increasing your budget or check "Show All".</td></tr>';
+                advancedTableBody.innerHTML = '<tr><td colspan="7" class="text-center py-4 text-secondary">No profitable items found right now. Tick "Show All Items" to see the rest.</td></tr>';
                 return;
             }
 
@@ -2005,13 +2131,12 @@
                 return (item.priceInfo.high - item.priceInfo.low) - geTaxPerItem(item.itemInfo.id, item.priceInfo.high);
             };
 
-            const getVolume = item => {
+            const getVolume = item => allVolumesData[item.itemInfo.id] || 0;
+
+            // Worked out here rather than read from flipScore, which only the profitable items have
+            const getProfitVolume = item => {
                 const profit = getProfit(item);
-                if ('flipScore' in item && item.flipScore > 0 && profit > 0) {
-                    return Math.floor(item.flipScore / profit);
-                } else {
-                    return allVolumesData[item.itemInfo.id] || 0;
-                }
+                return isFinite(profit) ? profit * getVolume(item) : -Infinity;
             };
 
             const getMargin = item => {
@@ -2023,7 +2148,7 @@
             filteredItems.sort((a, b) => {
                 let valA, valB;
                 switch (advancedSortState.column) {
-                    case 'profit_volume': valA = a.flipScore || 0; valB = b.flipScore || 0; break;
+                    case 'profit_volume': valA = getProfitVolume(a); valB = getProfitVolume(b); break;
                     case 'profit': valA = getProfit(a); valB = getProfit(b); break;
                     case 'volume':
                         valA = getVolume(a);
@@ -2036,6 +2161,7 @@
                     default: return 0;
                 }
 
+                if (valA === valB) return 0; // Items without a price are both -Infinity, which can't be subtracted
                 return advancedSortState.direction === 'desc' ? valB - valA : valA - valB;
             });
 
@@ -2086,7 +2212,11 @@
                         itemNameInput.value = item.itemInfo.name;
                         // Keep advanced mode active if it's already active
                         resultsContainer.classList.remove('hidden'); 
-                        throttleApiCall(() => fetchAllData(item.itemInfo.name));
+                        throttleApiCall(() => {
+                            // The chart is above the table. Scroll before loading, while the spinner isn't pushing it down
+                            scrollToElement(resultsContainer);
+                            fetchAllData(item.itemInfo.name);
+                        });
                     });
                     row.addEventListener('keydown', (e) => {
                         if (e.key === 'Enter' || e.key === ' ') {
@@ -2140,6 +2270,9 @@
                 itemNameInput.value = bestMatch.name;
                 suggestionsDiv.classList.add('hidden');
                 fetchAllData(bestMatch.name);
+            } else {
+                suggestionsDiv.classList.add('hidden');
+                showError(itemMapping.length === 0 ? PRICES_UNAVAILABLE : `No item called "${itemNameInput.value.trim()}". Check the spelling or try part of the name.`);
             }
         }
 
@@ -2375,7 +2508,7 @@
                     const advancedCategory = document.getElementById('advanced-category');
                     if (advancedCategory) advancedCategory.value = categoryFromUrl;
                 }
-                toggleViewMode();
+                setAdvancedMode(true);
             }
 
             // Priority: 1. Preloaded Item (for SEO pages) 2. URL slug
@@ -2415,13 +2548,42 @@
                 applyBudget();
             });
 
-            await loadItemMapping();
+            await retryUntilLoaded(loadItemMapping);
 
+            const marketLoaded = await loadFlippableItems(); // Needs the mapping
             filterItemsByBudget();
             updatePlaceholder();
 
             onAppReady();
+
+            if (!marketLoaded) {
+                // An item can still load without the market list; the homepage's first item can't
+                await retryUntilLoaded(loadFlippableItems);
+                filterItemsByBudget();
+                updatePlaceholder();
+                if (isAdvancedMode) populateAdvancedTable();
+                if (!currentItem) loadInitialItem();
+            }
         }
+
+        // Back and Forward: show the item and view that belong to the address. The homepage without an item goes
+        // back to the item it first opened with
+        const homeTitle = document.title;
+        window.addEventListener('popstate', () => {
+            const params = new URLSearchParams(window.location.search);
+            const wantsAdvanced = params.get('view') === 'advanced';
+            if (wantsAdvanced !== isAdvancedMode) setAdvancedMode(wantsAdvanced);
+            if (window.PRELOAD_ITEM_NAME) return; // Item pages only ever show their own item
+
+            const itemId = (params.get('item') || '').split('-')[0];
+            const item = itemId && itemMapping.find(i => i.id == itemId);
+            const name = item ? item.name : homeItemName;
+            if (!item) document.title = homeTitle;
+            itemNameInput.value = item ? item.name : '';
+            if (name && (!currentItem || currentItem.name !== name)) {
+                fetchAllData(name, item ? { fromHistory: true } : { initialLoad: true });
+            }
+        });
 
         initialize();
 
