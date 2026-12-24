@@ -372,6 +372,60 @@
             color: var(--accent-gold);
         }
 
+        /* Homepage "Most traded items" list */
+        .most-traded-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            vertical-align: middle;
+            color: var(--text-primary);
+        }
+
+        .most-traded-link img {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+            flex: none;
+        }
+
+        .most-traded-link:hover {
+            color: var(--accent-gold);
+            text-decoration: underline;
+        }
+
+        #most-traded .item-table tbody th,
+        #most-traded .item-table td {
+            vertical-align: middle;
+        }
+
+        .most-traded-short {
+            display: none;
+        }
+
+        /* Phones: short prices and no volume column, so the table fits without scrolling sideways */
+        @media (max-width: 639px) {
+            .most-traded-full,
+            .most-traded-volume {
+                display: none;
+            }
+
+            .most-traded-short {
+                display: inline;
+            }
+        }
+
+        @media (max-width: 359px) {
+            #most-traded .item-table {
+                font-size: 0.8rem;
+            }
+
+            #most-traded .item-table th,
+            #most-traded .item-table td {
+                padding-left: 0.25rem;
+                padding-right: 0.25rem;
+            }
+        }
+
         /* Item page tables (price history, versions): market table colours, but rows aren't clickable */
         .item-table th,
         .item-table td {
@@ -816,6 +870,150 @@
                 </div>
             </div>
         </div>
+
+        <!-- most-traded:start -->
+        <section id="most-traded" class="mt-8 card p-4 sm:p-6">
+            <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                <h2 class="text-2xl font-bold section-title">Most traded items</h2>
+                <p class="text-sm text-secondary">By GP traded on <time datetime="2026-12-22">22 December</time></p>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm market-table item-table">
+                    <thead>
+                        <tr class="border-b border-custom">
+                            <th scope="col">Item</th>
+                            <th scope="col">Price</th>
+                            <th scope="col" class="most-traded-volume">Volume</th>
+                            <th scope="col">GP traded</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><a href="/items/obligator-uncharged" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/34717.png" alt="" width="24" height="24" loading="lazy">Obligator (uncharged)</a></th>
+                            <td class="col-high"><span class="most-traded-full">1,994,250,002</span><span class="most-traded-short">1.99b</span></td>
+                            <td class="col-volume most-traded-volume">211</td>
+                            <td class="col-margin">417.64b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/twisted-bow" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/20997.png" alt="" width="24" height="24" loading="lazy">Twisted bow</a></th>
+                            <td class="col-high"><span class="most-traded-full">1,385,199,500</span><span class="most-traded-short">1.39b</span></td>
+                            <td class="col-volume most-traded-volume">223</td>
+                            <td class="col-margin">308.64b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/tumeken-s-shadow-uncharged" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/27277.png" alt="" width="24" height="24" loading="lazy">Tumeken&#39;s shadow (uncharged)</a></th>
+                            <td class="col-high"><span class="most-traded-full">772,000,000</span><span class="most-traded-short">772.0m</span></td>
+                            <td class="col-volume most-traded-volume">341</td>
+                            <td class="col-margin">257.55b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/scythe-of-vitur-uncharged" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/22486.png" alt="" width="24" height="24" loading="lazy">Scythe of Vitur (uncharged)</a></th>
+                            <td class="col-high"><span class="most-traded-full">996,277,071</span><span class="most-traded-short">996.3m</span></td>
+                            <td class="col-volume most-traded-volume">256</td>
+                            <td class="col-margin">251.77b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/old-school-bond" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/13190.png" alt="" width="24" height="24" loading="lazy">Old school bond</a></th>
+                            <td class="col-high"><span class="most-traded-full">11,016,316</span><span class="most-traded-short">11.0m</span></td>
+                            <td class="col-volume most-traded-volume">12,180</td>
+                            <td class="col-margin">140.66b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/soulreaper-axe" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/28338.png" alt="" width="24" height="24" loading="lazy">Soulreaper axe</a></th>
+                            <td class="col-high"><span class="most-traded-full">297,950,000</span><span class="most-traded-short">297.9m</span></td>
+                            <td class="col-volume most-traded-volume">413</td>
+                            <td class="col-margin">121.87b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/ascension-crossbows" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/34681.png" alt="" width="24" height="24" loading="lazy">Ascension crossbows</a></th>
+                            <td class="col-high"><span class="most-traded-full">201,121,345</span><span class="most-traded-short">201.1m</span></td>
+                            <td class="col-volume most-traded-volume">511</td>
+                            <td class="col-margin">101.88b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/zaryte-crossbow" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/26374.png" alt="" width="24" height="24" loading="lazy">Zaryte crossbow</a></th>
+                            <td class="col-high"><span class="most-traded-full">310,249,998</span><span class="most-traded-short">310.2m</span></td>
+                            <td class="col-volume most-traded-volume">331</td>
+                            <td class="col-margin">100.66b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/horn-of-bran" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/34679.png" alt="" width="24" height="24" loading="lazy">Horn of Bran</a></th>
+                            <td class="col-high"><span class="most-traded-full">238,500,000</span><span class="most-traded-short">238.5m</span></td>
+                            <td class="col-volume most-traded-volume">320</td>
+                            <td class="col-margin">73.56b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/avernic-treads" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/31088.png" alt="" width="24" height="24" loading="lazy">Avernic treads</a></th>
+                            <td class="col-high"><span class="most-traded-full">133,476,138</span><span class="most-traded-short">133.5m</span></td>
+                            <td class="col-volume most-traded-volume">469</td>
+                            <td class="col-margin">61.77b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/torva-armour-set" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/31145.png" alt="" width="24" height="24" loading="lazy">Torva armour set</a></th>
+                            <td class="col-high"><span class="most-traded-full">418,950,000</span><span class="most-traded-short">418.9m</span></td>
+                            <td class="col-volume most-traded-volume">148</td>
+                            <td class="col-margin">60.50b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/elysian-spirit-shield" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/12817.png" alt="" width="24" height="24" loading="lazy">Elysian spirit shield</a></th>
+                            <td class="col-high"><span class="most-traded-full">403,161,500</span><span class="most-traded-short">403.2m</span></td>
+                            <td class="col-volume most-traded-volume">138</td>
+                            <td class="col-margin">58.71b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/inquisitor-s-mace" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/24417.png" alt="" width="24" height="24" loading="lazy">Inquisitor&#39;s mace</a></th>
+                            <td class="col-high"><span class="most-traded-full">132,329,706</span><span class="most-traded-short">132.3m</span></td>
+                            <td class="col-volume most-traded-volume">373</td>
+                            <td class="col-margin">47.48b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/ancestral-robes-set" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/21049.png" alt="" width="24" height="24" loading="lazy">Ancestral robes set</a></th>
+                            <td class="col-high"><span class="most-traded-full">183,349,257</span><span class="most-traded-short">183.3m</span></td>
+                            <td class="col-volume most-traded-volume">254</td>
+                            <td class="col-margin">46.00b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/noxious-halberd" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/29796.png" alt="" width="24" height="24" loading="lazy">Noxious halberd</a></th>
+                            <td class="col-high"><span class="most-traded-full">29,751,092</span><span class="most-traded-short">29.8m</span></td>
+                            <td class="col-volume most-traded-volume">1,532</td>
+                            <td class="col-margin">45.00b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/amulet-of-rancour" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/29801.png" alt="" width="24" height="24" loading="lazy">Amulet of rancour</a></th>
+                            <td class="col-high"><span class="most-traded-full">44,272,559</span><span class="most-traded-short">44.3m</span></td>
+                            <td class="col-volume most-traded-volume">1,033</td>
+                            <td class="col-margin">44.62b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/necklace-of-rupture" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/33639.png" alt="" width="24" height="24" loading="lazy">Necklace of rupture</a></th>
+                            <td class="col-high"><span class="most-traded-full">109,595,322</span><span class="most-traded-short">109.6m</span></td>
+                            <td class="col-volume most-traded-volume">402</td>
+                            <td class="col-margin">43.62b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/voidwaker" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/27690.png" alt="" width="24" height="24" loading="lazy">Voidwaker</a></th>
+                            <td class="col-high"><span class="most-traded-full">30,493,757</span><span class="most-traded-short">30.5m</span></td>
+                            <td class="col-volume most-traded-volume">1,476</td>
+                            <td class="col-margin">43.56b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/harmonised-orb" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/24511.png" alt="" width="24" height="24" loading="lazy">Harmonised orb</a></th>
+                            <td class="col-high"><span class="most-traded-full">293,309,641</span><span class="most-traded-short">293.3m</span></td>
+                            <td class="col-volume most-traded-volume">134</td>
+                            <td class="col-margin">39.53b</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/oathplate-armour-set" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/30744.png" alt="" width="24" height="24" loading="lazy">Oathplate armour set</a></th>
+                            <td class="col-high"><span class="most-traded-full">216,846,821</span><span class="most-traded-short">216.8m</span></td>
+                            <td class="col-volume most-traded-volume">181</td>
+                            <td class="col-margin">38.92b</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="mt-3 text-sm"><a href="/items/" class="text-accent hover:underline">Browse all 4,682 items →</a></p>
+        </section>
+        <!-- most-traded:end -->
 
         <!-- item-page:details -->
 
