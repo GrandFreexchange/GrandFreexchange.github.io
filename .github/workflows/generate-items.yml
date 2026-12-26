@@ -6,6 +6,8 @@ on:
     paths:
       - 'index.html'
       - 'dev.html'
+      - 'assets/dashboard.css'
+      - 'assets/dashboard.js'
       - 'build.js'
       - 'build-boss-loot.js'
       - 'data/boss-loot/**'

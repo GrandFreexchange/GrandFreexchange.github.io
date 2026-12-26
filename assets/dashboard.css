@@ -1,0 +1,483 @@
+/* Dashboard-only styles, for the homepage and every item page. Colours, buttons, header and footer come
+   from /assets/site.css. build.js updates the ?v= on each page when this file changes. */
+/* Search box */
+html .search-input {
+    padding: 14px 52px 14px 16px;
+    font-size: 1.0625rem;
+    background-color: var(--bg-main);
+    border-radius: 10px;
+}
+
+/* The search box and the two main buttons get a soft gold ring that sets them apart from the page
+   and brightens on hover (the original site's values) */
+html .search-input,
+html #suggest-item-btn,
+html #mode-toggle-btn {
+    --glow: 245, 158, 11;
+    border-color: var(--border-color);
+    transition: box-shadow 0.3s, border-color 0.3s, background-color 0.15s, color 0.15s;
+}
+
+html[data-theme="light"] .search-input,
+html[data-theme="light"] #suggest-item-btn,
+html[data-theme="light"] #mode-toggle-btn {
+    --glow: 138, 93, 0;
+}
+
+html .search-input {
+    box-shadow: 0 0 0 2px rgba(var(--glow), 0.35);
+}
+
+html .search-input:hover,
+html .search-input:focus {
+    border-color: var(--accent-gold);
+    box-shadow: 0 0 0 2px rgba(var(--glow), 0.5);
+}
+
+/* Suggest Item and Advanced keep the original site's look: dark buttons with muted text that turn gold on hover */
+html #suggest-item-btn,
+html #mode-toggle-btn {
+    min-height: 0;
+    padding: 8px 24px;
+    background-color: var(--bg-main);
+    color: var(--text-secondary);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    box-shadow: 0 0 0 2px rgba(var(--glow), 0.2);
+}
+
+html #suggest-item-btn:hover,
+html #mode-toggle-btn:hover {
+    background-color: var(--bg-main);
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+    box-shadow: 0 0 0 2px rgba(var(--glow), 0.4);
+}
+
+/* Hardcore links to the Hardcore Worlds section: same shape as Suggest Item, solid crimson */
+html #hardcore-btn {
+    min-height: 0;
+    padding: 8px 24px;
+    border-color: #dc143c;
+    background-color: #dc143c;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    box-shadow: 0 0 0 2px rgba(220, 20, 60, 0.25);
+    transition: box-shadow 0.3s, border-color 0.3s, background-color 0.15s;
+}
+
+html #hardcore-btn:hover {
+    border-color: #f0284f;
+    background-color: #f0284f;
+    box-shadow: 0 0 0 2px rgba(240, 40, 79, 0.45);
+}
+
+html[data-theme="light"] #hardcore-btn {
+    border-color: #b0102f;
+    background-color: #b0102f;
+}
+
+html[data-theme="light"] #hardcore-btn:hover {
+    border-color: #c8143a;
+    background-color: #c8143a;
+}
+
+/* Desktop order is Suggest Item, Advanced, Hardcore. Phones: three buttons don't fit on one line,
+   so Suggest Item and Hardcore share the first row and Advanced takes the full row below */
+@media (max-width: 767px) {
+    .tool-buttons { flex-wrap: wrap; }
+    html #suggest-item-btn { min-width: 0 !important; }
+    html #mode-toggle-btn { flex-basis: 100%; order: 3; }
+}
+
+/* Reset Zoom beside the timeframe picker uses the same original dark style, a size smaller */
+html #reset-zoom-btn {
+    --glow: 245, 158, 11;
+    min-height: 0;
+    padding: 4px 16px;
+    border-color: var(--border-color);
+    background-color: var(--bg-main);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    box-shadow: 0 0 0 2px rgba(var(--glow), 0.2);
+    transition: box-shadow 0.3s, border-color 0.3s, color 0.15s;
+}
+
+html[data-theme="light"] #reset-zoom-btn {
+    --glow: 138, 93, 0;
+}
+
+html #reset-zoom-btn:hover {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+    box-shadow: 0 0 0 2px rgba(var(--glow), 0.4);
+}
+
+html #suggest-item-btn:disabled {
+    background-color: var(--bg-contrast);
+    border-color: var(--border-color);
+    color: var(--text-secondary);
+    box-shadow: none;
+    opacity: 1;
+}
+
+html .search-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    padding: 0 16px;
+    color: var(--text-secondary);
+    border-radius: 0 10px 10px 0;
+}
+
+html .search-btn:hover {
+    color: var(--text-primary);
+}
+
+html .search-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+#suggestions {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-pop);
+}
+
+html .suggestion {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 12px;
+    text-align: left;
+    color: var(--text-primary);
+}
+
+html .suggestion:hover,
+html .suggestion:focus-visible {
+    background-color: var(--bg-contrast);
+}
+
+#suggestions::-webkit-scrollbar {
+    width: 8px;
+}
+
+#suggestions::-webkit-scrollbar-track {
+    background: var(--bg-main);
+}
+
+#suggestions::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+#suggestions::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
+
+.clickable-price,
+.clickable-limit {
+    cursor: pointer;
+}
+
+.clickable-price:hover,
+.clickable-limit:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Popovers (formula and confidence explanations) */
+.popover {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: var(--shadow-pop);
+}
+
+/* Profit calculator */
+.calc-panel {
+    background-color: var(--bg-contrast);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+html .calc-toggle {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 1.0625rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+html .calc-toggle:hover {
+    background-color: var(--bg-main);
+}
+
+.calc-arrow {
+    margin-left: auto;
+    transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.calc-toggle[aria-expanded="true"] .calc-arrow {
+    transform: rotate(180deg);
+}
+
+#calculator-body {
+    max-height: 500px;
+    transition: max-height 0.4s cubic-bezier(0.2, 0, 0, 1), padding 0.4s cubic-bezier(0.2, 0, 0, 1);
+    overflow: hidden;
+    border-top-width: 1px;
+}
+
+#calculator-body.collapsed {
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-top-width: 0px;
+}
+
+/* Market table: the original look, with darker rows set apart from the card and one colour per column */
+.market-table thead {
+    background-color: var(--bg-dark);
+    border-top: 1px solid var(--border-color);
+}
+
+.market-table th[data-sort] {
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.market-table th[data-sort="name"] {
+    cursor: default;
+}
+
+.market-table th[data-sort]:not([data-sort="name"]):hover {
+    color: var(--text-primary);
+}
+
+.market-table tbody tr {
+    cursor: pointer;
+    background-color: var(--bg-contrast);
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s;
+}
+
+.market-table tbody tr:hover,
+.market-table tbody tr:focus-visible {
+    background-color: var(--bg-dark);
+}
+
+.market-table .col-low,
+.market-table .col-loss { color: var(--chart-red); }
+.market-table .col-high,
+.market-table .col-profit { color: var(--accent-green); }
+.market-table .col-margin { color: var(--accent-gold); }
+.market-table .col-volume { color: var(--chart-blue); }
+
+.market-table td {
+    font-variant-numeric: tabular-nums;
+}
+
+.sort-icon {
+    display: inline-block;
+    margin-left: 6px;
+    font-size: 0.75em;
+    color: var(--accent-gold);
+}
+
+/* Homepage "Most traded items" list */
+.most-traded-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    vertical-align: middle;
+    color: var(--text-primary);
+}
+
+.most-traded-link img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex: none;
+}
+
+.most-traded-link:hover {
+    color: var(--accent-gold);
+    text-decoration: underline;
+}
+
+#most-traded .item-table tbody th,
+#most-traded .item-table td {
+    vertical-align: middle;
+}
+
+.most-traded-short {
+    display: none;
+}
+
+/* Phones: short prices and no volume column, so the table fits without scrolling sideways */
+@media (max-width: 639px) {
+    .most-traded-full,
+    .most-traded-volume {
+        display: none;
+    }
+
+    .most-traded-short {
+        display: inline;
+    }
+}
+
+@media (max-width: 359px) {
+    #most-traded .item-table {
+        font-size: 0.8rem;
+    }
+
+    #most-traded .item-table th,
+    #most-traded .item-table td {
+        padding-left: 0.25rem;
+        padding-right: 0.25rem;
+    }
+}
+
+/* Item page tables (price history, versions): market table colours, but rows aren't clickable */
+.item-table th,
+.item-table td {
+    padding: 0.6rem 0.5rem;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.item-table th:first-child {
+    text-align: left;
+    white-space: normal;
+}
+
+.item-table thead th {
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.item-table tbody th {
+    font-weight: 500;
+}
+
+.market-table.item-table tbody tr,
+.market-table.item-table tbody tr:hover {
+    cursor: default;
+    background-color: var(--bg-contrast);
+}
+
+/* Equipment bonuses: label left, value right */
+.item-stats > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-variant-numeric: tabular-nums;
+}
+
+.item-stats dd {
+    font-weight: 700;
+}
+
+/* Budget slider */
+#budget-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    height: 24px;
+}
+
+/* The original simple slider: a solid track and a plain gold knob that glows on hover */
+#budget-slider::-webkit-slider-runnable-track {
+    background-color: var(--border-color);
+    height: 8px;
+    border-radius: 4px;
+}
+
+#budget-slider::-moz-range-track {
+    background-color: var(--border-color);
+    height: 8px;
+    border-radius: 4px;
+}
+
+#budget-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    margin-top: -6px;
+    background: var(--accent-gold);
+    cursor: pointer;
+    border-radius: 50%;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+#budget-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: var(--accent-gold);
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+#budget-slider:hover::-webkit-slider-thumb,
+#budget-slider:active::-webkit-slider-thumb {
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.3);
+}
+
+#budget-slider:hover::-moz-range-thumb,
+#budget-slider:active::-moz-range-thumb {
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.3);
+}
+
+/* Loading & skeleton */
+.skeleton {
+    background-color: var(--bg-contrast);
+    background-image: linear-gradient(90deg, rgba(255, 255, 255, 0) 0, rgba(255, 255, 255, 0.06) 50%, rgba(255, 255, 255, 0) 100%);
+    background-size: 200% 100%;
+    animation: skeleton-pulse 1.5s infinite;
+    border-radius: 4px;
+}
+
+@keyframes skeleton-pulse {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.is-loading .content-fade {
+    opacity: 0.4;
+    transition: opacity 0.3s;
+}
+
+/* Keep the layout steady while data loads */
+#results-container {
+    min-height: 480px;
+}
+
+.chart-container-stable {
+    min-height: 320px;
+}
+
+#error {
+    background-color: color-mix(in srgb, var(--accent-red) 10%, transparent);
+    border: 1px solid var(--accent-red);
+    color: var(--accent-red);
+}

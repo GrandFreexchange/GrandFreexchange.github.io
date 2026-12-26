@@ -250,7 +250,7 @@
                             <th scope="col">Low</th>
                             <th scope="col">High</th>
                             <th scope="col">Margin</th>
-                            <th scope="col">24h volume</th>
+                            <th scope="col">Daily volume</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -582,7 +582,7 @@
                     renderTable(data);
                     renderCalc(data);
                     const status = document.getElementById('guide-price-status');
-                    status.innerHTML = 'Live prices from the <a href="https://prices.runescape.wiki/">OSRS Wiki</a>, updated just now. 24h volume is from today\'s snapshot.';
+                    status.innerHTML = 'Live prices from the <a href="https://prices.runescape.wiki/">OSRS Wiki</a>, updated just now. Daily volume is from the last full day.';
                 })
                 .catch(() => {
                     // Keep today's snapshot on screen if the live prices can't load

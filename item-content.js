@@ -80,15 +80,24 @@ async function fetchDailyHistory(fetchJSON, now = new Date(), pauseMs = 150) {
     return { days: loaded.map(day => day.date), byId };
 }
 
-// Rank every traded item by GP traded in 24 hours (volume x price)
-function marketRanks(mapping, latest, volumes) {
-    const traded = [];
-    for (const item of mapping) {
-        const price = latest[item.id] || {};
-        const mid = midPrice(price.high, price.low);
-        const volume = volumes[item.id] || 0;
-        if (mid && volume) traded.push({ id: item.id, value: mid * volume, volume });
+// Trades per item on the last full day in the history: { date, volumes: { id: count }, values: { id: GP } }.
+// Used for every daily volume on the site instead of the Wiki's /volumes, whose counts are much lower than
+// its own trade data (often 10 times) and change during the day.
+function lastFullDay(history) {
+    const index = history.days.length - 1;
+    const volumes = {}, values = {};
+    for (const [id, rows] of history.byId) {
+        const day = rows[index];
+        if (!day || !(day.highVol + day.lowVol)) continue;
+        volumes[id] = day.highVol + day.lowVol;
+        values[id] = (day.high || 0) * day.highVol + (day.low || 0) * day.lowVol;
     }
+    return { date: index >= 0 ? history.days[index] : null, volumes, values };
+}
+
+// Rank every traded item by GP traded on the last full day
+function marketRanks(mapping, lastDay) {
+    const traded = mapping.filter(item => lastDay.values[item.id]).map(item => ({ id: item.id, value: lastDay.values[item.id] }));
     const byValue = [...traded].sort((a, b) => b.value - a.value);
     const ranks = new Map();
     byValue.forEach((entry, index) => ranks.set(entry.id, { valueRank: index + 1, value: entry.value }));
@@ -232,7 +241,7 @@ ${tableRows.join('\n')}
                     </tbody>
                 </table>
             </div>
-            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. Its daily counts come from a different source than the 24h volume above, so the two differ.</p>`;
+            <p class="text-sm text-secondary mt-2">Daily averages of instant sells (low) and instant buys (high), from the OSRS Wiki's real-time price data. The 24h volume above covers the last 24 hours, so it can differ from the full days here.</p>`;
     return { html, month };
 }
 
@@ -352,7 +361,7 @@ function renderVersions(item, members, latest, volumes) {
                             <th scope="col">Low</th>
                             <th scope="col">High</th>
                             ${doses ? '<th scope="col">Per dose</th>' : ''}
-                            <th scope="col">24h volume</th>
+                            <th scope="col">Daily volume</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -364,14 +373,14 @@ ${rows.map(row => row.html).join('\n')}
 
 // ---------- market rank and Q&A ----------
 
-function rankSentence(item, rank, total) {
+function rankSentence(item, rank, total, date) {
     if (!rank) return '';
     const position = rank.valueRank;
     let band = '';
     if (position <= 100) band = ', one of the most heavily traded items in the game';
     else if (position <= total * 0.25) band = ', in the busiest quarter of the market';
     else if (position > total * 0.75) band = ', in the quietest quarter of the market';
-    return `By GP traded in the last 24 hours (about ${gp(rank.value)}), ${escapeHtml(item.name)} ranks #${position.toLocaleString('en-US')} of ${total.toLocaleString('en-US')} traded items${band}.`;
+    return `By GP traded on ${longDate(date)} (about ${gp(rank.value)}), ${escapeHtml(item.name)} ranks #${position.toLocaleString('en-US')} of ${total.toLocaleString('en-US')} traded items${band}.`;
 }
 
 function buildFaq(item, latestPrice, month, info, natureRunePrice) {
@@ -428,7 +437,7 @@ function itemExtras(item, latestPrice, context) {
     const faq = buildFaq(item, latestPrice, history.month, info, context.natureRunePrice);
     return {
         intro: describeItem(item, info),
-        rank: rankSentence(item, context.ranks.ranks.get(item.id), context.ranks.total),
+        rank: rankSentence(item, context.ranks.ranks.get(item.id), context.ranks.total, context.lastDay.date),
         facts: [
             info && info.released ? ['Released', longDate(info.released)] : null,
             info && typeof info.weight === 'number' ? ['Weight', `${info.weight} kg`] : null
@@ -438,4 +447,4 @@ function itemExtras(item, latestPrice, context) {
     };
 }
 
-module.exports = { loadItemInfo, loadVariationGroups, variationIndex, fetchDailyHistory, marketRanks, itemExtras, HISTORY_DAYS };
+module.exports = { loadItemInfo, loadVariationGroups, variationIndex, fetchDailyHistory, lastFullDay, marketRanks, itemExtras, longDate, HISTORY_DAYS };
