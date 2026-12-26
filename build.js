@@ -2,13 +2,28 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const https = require('https');
 const { buildBossPages, bossPagePaths } = require('./build-boss-loot.js');
 const itemContent = require('./item-content');
 
+// The dashboard's styles and script, shared by the homepage and every item page. Each page links them with
+// a ?v= taken from the file's contents, so a changed file is always downloaded again and never served
+// from an old browser cache. dev.html links them without one.
+function versionDashboardAssets(html) {
+    for (const file of ['dashboard.css', 'dashboard.js']) {
+        const contents = fs.readFileSync(path.join(__dirname, 'assets', file));
+        const version = crypto.createHash('sha256').update(contents).digest('hex').slice(0, 8);
+        const link = new RegExp(`/assets/${file.replace('.', '\\.')}(\\?v=\\w+)?"`);
+        if (!link.test(html)) throw new Error(`Page doesn't link /assets/${file}`);
+        html = html.replace(link, `/assets/${file}?v=${version}"`);
+    }
+    return html;
+}
+
 // Read the dashboard template
 const dashboardTemplatePath = path.join(__dirname, 'dev.html');
-const dashboardTemplate = fs.readFileSync(dashboardTemplatePath, 'utf8');
+const dashboardTemplate = versionDashboardAssets(fs.readFileSync(dashboardTemplatePath, 'utf8'));
 
 // Configuration
 const OUTPUT_DIR = path.join(__dirname, 'items');
@@ -69,7 +84,7 @@ function formatGp(value) {
     return `${Math.round(value).toLocaleString('en-US')} GP`;
 }
 
-// Same GE tax rules as the dashboard (dev.html): 2% per item, rounded down, capped at 5m per item
+// Same GE tax rules as the dashboard (assets/dashboard.js): 2% per item, rounded down, capped at 5m per item
 const GE_TAX_EXEMPT_IDS = new Set([13190, 1755, 5325, 1785, 2347, 1733, 233, 5341, 8794, 5329, 5343, 1735, 952, 5331]);
 function geTaxPerItem(itemId, sellPrice) {
     if (!sellPrice || GE_TAX_EXEMPT_IDS.has(itemId)) return 0;
@@ -135,14 +150,14 @@ function relatedItems(item, index) {
     return [...related.values()];
 }
 
-// Icons used by displayItemInfo() in dev.html
+// Icons used by displayItemInfo() in assets/dashboard.js
 const ICONS = {
     volume: '<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1zm4-2a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm4 2a1 1 0 00-1 1v10a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd" /></svg>',
     limit: '<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.414-1.415L11 9.586V6z" clip-rule="evenodd" /></svg>',
     alch: '<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor"><path d="M8.433 7.418c.158-.103.346-.195.574-.277a6.213 6.213 0 014.228 0c.228.082.416.174.574.277a1 1 0 01.348 1.311l-.348.347a1 1 0 01-1.414 0L11 8.414V14a1 1 0 11-2 0V8.414l-.879.879a1 1 0 01-1.414 0l-.348-.347a1 1 0 01.073-1.403z" /><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-2 0c0 .993-.241 1.929-.668 2.754l-1.524-1.525a3.998 3.998 0 00-5.656 0L6.92 12.754A7.963 7.963 0 016 10c0-4.418 3.582-8 8-8s8 3.582 8 8z" clip-rule="evenodd" /></svg>'
 };
 
-// Server-rendered copy of what displayItemInfo() in dev.html shows, so the page has real content
+// Server-rendered copy of what displayItemInfo() in assets/dashboard.js shows, so the page has real content
 // before any JavaScript runs; the dashboard swaps in live prices once they load
 function renderPriceSnapshot(item, latestPrice, volume) {
     let priceInfo = '<p class="text-secondary">No live price data available.</p>';
@@ -313,6 +328,14 @@ function refreshHomepageMostTraded(mapping, latest, context) {
     console.log('🏆 Refreshed the most traded list on the homepage');
 }
 
+// Point the homepage at the current dashboard styles and script
+function refreshHomepageAssetVersions() {
+    const filePath = path.join(__dirname, 'index.html');
+    const html = fs.readFileSync(filePath, 'utf8');
+    const updated = versionDashboardAssets(html);
+    if (updated !== html) fs.writeFileSync(filePath, updated, 'utf8');
+}
+
 // The newest weekly market report (build-market-report.js), so item pages it covers can link to it:
 // { week, items: Map(id -> link text) }
 function latestMarketReport() {
@@ -449,6 +472,9 @@ function generateItemHTML(item, latestPrice, volume, context) {
 
     // Use the dashboard from dev.html as our base template
     let html = dashboardTemplate;
+
+    // Old /?item= links only ever land on the homepage, so item pages don't need its redirect
+    html = replaceOnce(html, /    <!-- Redirect \/\?item= URLs[\s\S]*?<\/script>\n\n/, '', '/?item= redirect');
 
     // 1. Item-specific title, meta description and canonical URL
     html = replaceOnce(html, /<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(titleName)} OSRS Price & Trends | Grand Exchange</title>`, '<title>');
@@ -713,6 +739,7 @@ async function build() {
 
         // Refresh the homepage's most traded list
         refreshHomepageMostTraded(mapping, latest, context);
+        refreshHomepageAssetVersions();
 
         // Generate updated sitemap
         console.log('🗺️ Generating sitemap...');
@@ -1069,4 +1096,4 @@ if (require.main === module) {
     build();
 }
 
-module.exports = { refreshGuidePages };
+module.exports = { refreshGuidePages, refreshHomepageAssetVersions };
