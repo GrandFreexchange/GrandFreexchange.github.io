@@ -35,7 +35,7 @@ const TABLE_PREVIEW_ROWS = 25;
 const SKIP_DROPS = new Set(['Temple key (Desert Treasure II)', 'Ancient blood ornament kit']);
 const UNIT_PLURAL = { kill: 'kills', raid: 'raids', run: 'runs' };
 
-// Same GE tax rules as the dashboard (dev.html) and build.js
+// Same GE tax rules as the dashboard (assets/dashboard.js) and build.js
 const GE_TAX_EXEMPT_IDS = new Set([13190, 1755, 5325, 1785, 2347, 1733, 233, 5341, 8794, 5329, 5343, 1735, 952, 5331]);
 function geTaxPerItem(itemId, sellPrice) {
     if (!sellPrice || GE_TAX_EXEMPT_IDS.has(itemId)) return 0;
