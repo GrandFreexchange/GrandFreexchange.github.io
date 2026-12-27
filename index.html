@@ -1102,7 +1102,7 @@
         let timeSeriesData = {}; // Store all timeframe data here
         let masterFlippableItems = []; // Holds the full sorted list of items
         let latestPriceData = {}; // Holds the latest price for ALL items
-        let allVolumesData = {}; // Holds the volume for ALL traded items
+        let allVolumesData = {}; // Trades per item on the last full day, for ALL traded items
         let highRollerItems = []; // Profitable items over 250m, for the slider's last step
         let flippableItems = []; // Holds the current budget-filtered list
         let homeItemName = null; // The homepage's random first item, shown again when Back returns to it
@@ -1137,9 +1137,11 @@
         const GE_TAX_RATE = 0.02;
         const GE_TAX_CAP_PER_ITEM = 5000000;
 
+        const OLD_SCHOOL_BOND_ID = 13190;
+
         // Items with no GE tax: Old school bond and the low-level tools Jagex exempted.
         const taxExemptIds = new Set([
-            13190, // Old school bond
+            OLD_SCHOOL_BOND_ID,
             1755, 5325, 1785, 2347, 1733, 233, 5341, 8794, 5329, 5343, 1735, 952, 5331 // Chisel, Gardening trowel, Glassblowing pipe, Hammer, Needle, Pestle and mortar, Rake, Saw, Secateurs, Seed dibber, Shears, Spade, Watering can
         ]);
 
@@ -1258,30 +1260,51 @@
             }
         }
 
+        // Trades per item on the last full day (UTC), as { id: count }. The Wiki's /volumes is much lower than its own
+        // trade data (often 10 times) and changes during the day. Yesterday's data can be missing just after midnight
+        // or when the visitor's clock is wrong, so fall back to the newest full day the Wiki has
+        async function fetchDailyTrades() {
+            const dayUrl = 'https://prices.runescape.wiki/api/v1/osrs/24h';
+            const yesterday = (Math.floor(Date.now() / 86400000) - 1) * 86400;
+            const load = async url => {
+                const res = await fetch(url);
+                return res.ok ? (await res.json()).data || {} : {};
+            };
+            let data = await load(`${dayUrl}?timestamp=${yesterday}`).catch(() => ({}));
+            if (Object.keys(data).length < 1000) data = await load(dayUrl);
+
+            const trades = {};
+            for (const [id, day] of Object.entries(data)) {
+                const count = (day.highPriceVolume || 0) + (day.lowPriceVolume || 0);
+                if (count) trades[id] = count;
+            }
+            if (Object.keys(trades).length === 0) throw new Error('No daily trade data.');
+            return trades;
+        }
+
         // Fetches high volume items and ranks them by a new flip score. Returns false if prices couldn't be loaded
         async function loadFlippableItems() {
             suggestItemBtn.disabled = true;
             suggestItemBtn.textContent = 'Loading market…';
 
             try {
-                const [volumesRes, latestRes, hourRes] = await Promise.all([
-                    fetch('https://prices.runescape.wiki/api/v1/osrs/volumes'),
+                const [dailyTrades, latestRes, hourRes] = await Promise.all([
+                    fetchDailyTrades(),
                     fetch('https://prices.runescape.wiki/api/v1/osrs/latest'),
                     fetch('https://prices.runescape.wiki/api/v1/osrs/1h').catch(() => null) // Optional extra check
                 ]);
-                if (!volumesRes.ok || !latestRes.ok) throw new Error('Failed to fetch market data.');
+                if (!latestRes.ok) throw new Error('Failed to fetch market data.');
 
-                const volumesData = await volumesRes.json();
                 const latestData = await latestRes.json();
                 const hourData = hourRes && hourRes.ok ? (await hourRes.json().catch(() => ({}))).data || {} : {};
                 latestPriceData = latestData.data;
-                allVolumesData = volumesData.data;
+                allVolumesData = dailyTrades;
 
                 // Measure price age against the newest trade in the data rather than the user's clock
                 const newestTrade = Math.max(0, ...Object.values(latestPriceData).map(p => Math.max(p.highTime || 0, p.lowTime || 0)));
                 const now = newestTrade || Math.floor(Date.now() / 1000);
 
-                const allTradedItems = Object.keys(volumesData.data);
+                const allTradedItems = Object.keys(allVolumesData);
 
                 const highRollers = [];
                 const scoredItems = allTradedItems.map(id => {
@@ -1295,6 +1318,9 @@
 
                     const netProfit = (priceInfo.high - priceInfo.low) - geTaxPerItem(itemInfo.id, priceInfo.high);
                     if (netProfit <= 0) return null;
+
+                    // A bond bought on the GE can't be sold again without paying to make it tradeable
+                    if (itemInfo.id === OLD_SCHOOL_BOND_ID) return null;
 
                     // Skip items whose latest buy or sell is old: comparing a fresh price with a stale one
                     // shows a margin that isn't really there

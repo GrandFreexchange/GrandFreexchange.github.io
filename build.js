@@ -248,28 +248,23 @@ function refreshGuidePages(mapping, latest, volumes, context) {
 // "Most traded items" on the homepage: the items with the most GP traded on the last full day, as plain
 // links in the HTML so crawlers reach the item pages most likely to rank. Each build rewrites the block
 // between the most-traded markers in index.html (dev.html keeps the markers empty, so item pages,
-// which are built from dev.html, don't get the list). Uses the Wiki's /24h data for that day rather than
-// /volumes, whose counts are several times lower and change during the day.
+// which are built from dev.html, don't get the list). See lastFullDay in item-content.js.
 const MOST_TRADED_COUNT = 20;
 function renderMostTraded(mapping, latest, context) {
-    const { days, byId } = context.history;
-    const lastDay = days.length - 1;
-    if (lastDay < 0) return null;
+    const { date, volumes, values } = context.lastDay;
+    if (!date) return null;
     const traded = [];
     for (const item of mapping) {
-        const day = (byId.get(item.id) || [])[lastDay];
-        if (!day) continue;
         const price = latest[item.id] || {};
         const mid = price.high && price.low ? Math.round((price.high + price.low) / 2) : (price.high || price.low || 0);
-        const volume = day.highVol + day.lowVol;
-        const value = (day.high || 0) * day.highVol + (day.low || 0) * day.lowVol;
-        if (mid && value) traded.push({ item, mid, volume, value });
+        const value = values[item.id];
+        if (mid && value) traded.push({ item, mid, volume: volumes[item.id], value });
     }
     traded.sort((a, b) => b.value - a.value);
     const top = traded.slice(0, MOST_TRADED_COUNT);
     if (top.length < MOST_TRADED_COUNT) return null;
     const short = n => n >= 1e9 ? `${(n / 1e9).toFixed(2)}b` : n >= 1e6 ? `${(n / 1e6).toFixed(1)}m` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : n.toLocaleString('en-US');
-    const dayLabel = new Date(`${days[lastDay]}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+    const dayLabel = new Date(`${date}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
     const rows = top.map(({ item, mid, volume, value }) => `
                         <tr>
                             <th scope="row"><a href="/items/${nameToSlug(item.name)}" class="most-traded-link"><img src="https://static.runelite.net/cache/item/icon/${item.id}.png" alt="" width="24" height="24" loading="lazy">${escapeHtml(item.name)}</a></th>
@@ -281,7 +276,7 @@ function renderMostTraded(mapping, latest, context) {
         <section id="most-traded" class="mt-8 card p-4 sm:p-6">
             <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
                 <h2 class="text-2xl font-bold section-title">Most traded items</h2>
-                <p class="text-sm text-secondary">By GP traded on <time datetime="${days[lastDay]}">${dayLabel}</time></p>
+                <p class="text-sm text-secondary">By GP traded on <time datetime="${date}">${dayLabel}</time></p>
             </div>
             <div class="overflow-x-auto">
                 <table class="w-full text-sm market-table item-table">
@@ -355,7 +350,7 @@ function renderItemDetails(item, latestPrice, volume, context) {
     if (latestPrice.high && latestPrice.low) {
         const netMargin = (latestPrice.high - latestPrice.low) - geTaxPerItem(item.id, latestPrice.high);
         summary = `On ${context.snapshotTime} UTC, ${name} was trading on the Grand Exchange at ${formatGp(latestPrice.high)} (high) and ${formatGp(latestPrice.low)} (low)`;
-        summary += volume ? `, with ${volume.toLocaleString('en-US')} traded in the previous 24 hours. ` : '. ';
+        summary += volume ? `, with ${volume.toLocaleString('en-US')} traded on ${itemContent.longDate(context.lastDay.date)}. ` : '. ';
         if (netMargin > 0) {
             summary += `After the 2% GE tax, buying at the low price and selling at the high price made about ${formatGp(netMargin)} per item`;
             summary += item.limit ? `, or ${formatGp(netMargin * item.limit)} for a full buy limit of ${item.limit.toLocaleString('en-US')}.` : '.';
@@ -610,14 +605,13 @@ async function build() {
         const latestResponse = await fetchJSON('https://prices.runescape.wiki/api/v1/osrs/latest');
         const latest = latestResponse.data;
 
-        // Fetch volumes
-        console.log('📊 Fetching trading volumes...');
-        const volumesResponse = await fetchJSON('https://prices.runescape.wiki/api/v1/osrs/volumes');
-        const volumes = volumesResponse.data;
-
         // Extra per-item content: 30 days of daily prices (one bulk request per day), item facts and versions
         console.log('📈 Fetching 30 days of daily prices...');
         const history = await itemContent.fetchDailyHistory(fetchJSON);
+        const lastDay = itemContent.lastFullDay(history);
+        const volumes = lastDay.volumes;
+        if (lastDay.date) console.log(`📊 Daily volumes are from ${lastDay.date}`);
+        else console.warn('⚠️ No daily price data, so volumes will show as N/A');
         const variationGroups = await itemContent.loadVariationGroups(fetchJSON);
 
         const now = new Date();
@@ -631,10 +625,11 @@ async function build() {
             // Only trust "never traded" when the latest-prices download looks whole
             latestComplete: !!latest && Object.keys(latest).length >= 1000,
             volumes,
+            lastDay,
             history,
             itemInfo: itemContent.loadItemInfo(),
             variations: itemContent.variationIndex(variationGroups, new Map(mapping.map(item => [item.id, item])), nameToSlug),
-            ranks: itemContent.marketRanks(mapping, latest, volumes)
+            ranks: itemContent.marketRanks(mapping, lastDay)
         };
 
         // Boss loot pages under /bosses/, priced with the same snapshot. Item pages link to them.
