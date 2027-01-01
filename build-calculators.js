@@ -1,182 +1,17 @@
 #!/usr/bin/env node
 
-// Builds the skill calculator pages (calculators/*.html) from the data below.
-// Run `node build-calculators.js` after changing the data or the dashboard's header/footer.
+// Builds the skill calculator pages (calculators/*.html) from skill-data.js.
+// Run `node build-calculators.js` after changing that data or the dashboard's header/footer.
 // The pages are static so Google can read every method, level and XP value; assets/calc.js
 // fills in live GE prices from the OSRS Wiki in the browser.
 
 const fs = require('fs');
 const path = require('path');
+const SKILLS = require('./skill-data.js');
 
 const OUTPUT_DIR = path.join(__dirname, 'calculators');
 const dashboardTemplate = fs.readFileSync(path.join(__dirname, 'dev.html'), 'utf8');
-const CALC_ASSET_VERSION = 4;
-
-// ---------- Skill data ----------
-// Each action: name, level, xp, inputs/outputs as [itemId, quantity], optional coin fee.
-// `kind` ties an action to the methods that can use it (e.g. bones on an altar, ashes on an offering).
-// Methods multiply the XP; `save` is the chance the input isn't used up (Chaos altar).
-
-const SKILLS = [
-    {
-        slug: 'prayer',
-        example: ['Dragon bones', 'dragon bones on a Gilded altar'],
-        name: 'Prayer',
-        icon: 'https://oldschool.runescape.wiki/images/Prayer_icon.png',
-        title: 'OSRS Prayer Calculator - Bones Needed & Cost to 99 (Live GE Prices)',
-        description: 'OSRS Prayer calculator: bones or ashes needed for any level and the cost at live GE prices, for the Gilded altar, Chaos altar, Ectofuntus or burying.',
-        lead: 'How many bones or ashes you need for your target level, and what they cost at live Grand Exchange prices.',
-        methods: [
-            { id: 'gilded', label: 'Gilded altar (350%)', mult: 3.5, kinds: ['bone'] },
-            { id: 'chaos', label: 'Chaos altar (350%, 50% chance to keep the bone)', mult: 3.5, save: 0.5, kinds: ['bone'] },
-            { id: 'ecto', label: 'Ectofuntus (400%)', mult: 4, kinds: ['bone'] },
-            { id: 'sinister', label: 'Sinister offering (300%)', mult: 3, kinds: ['bone'] },
-            { id: 'demonic', label: 'Demonic offering (300%)', mult: 3, kinds: ['ash'] },
-            { id: 'bury', label: 'Bury bones or scatter ashes (100%)', mult: 1, kinds: ['bone', 'ash'] }
-        ],
-        actions: [
-            { name: 'Bones', id: 526, level: 1, xp: 4.5, kind: 'bone' },
-            { name: 'Big bones', id: 532, level: 1, xp: 15, kind: 'bone' },
-            { name: 'Wyrmling bones', id: 28899, level: 1, xp: 21, kind: 'bone' },
-            { name: 'Babydragon bones', id: 534, level: 1, xp: 30, kind: 'bone' },
-            { name: 'Wyrm bones', id: 22780, level: 1, xp: 50, kind: 'bone' },
-            { name: 'Dragon bones', id: 536, level: 1, xp: 72, kind: 'bone' },
-            { name: 'Wyvern bones', id: 6812, level: 1, xp: 72, kind: 'bone' },
-            { name: 'Drake bones', id: 22783, level: 1, xp: 80, kind: 'bone' },
-            { name: 'Lava dragon bones', id: 11943, level: 1, xp: 85, kind: 'bone' },
-            { name: 'Frost dragon bones', id: 31729, level: 1, xp: 100, kind: 'bone' },
-            { name: 'Hydra bones', id: 22786, level: 1, xp: 110, kind: 'bone' },
-            { name: 'Dagannoth bones', id: 6729, level: 1, xp: 125, kind: 'bone' },
-            { name: 'Ourg bones', id: 4834, level: 1, xp: 140, kind: 'bone' },
-            { name: 'Superior dragon bones', id: 22124, level: 70, xp: 150, kind: 'bone' },
-            { name: 'Fiendish ashes', id: 25766, level: 1, xp: 10, kind: 'ash' },
-            { name: 'Vile ashes', id: 25769, level: 1, xp: 25, kind: 'ash' },
-            { name: 'Malicious ashes', id: 25772, level: 1, xp: 65, kind: 'ash' },
-            { name: 'Abyssal ashes', id: 25775, level: 1, xp: 85, kind: 'ash' },
-            { name: 'Infernal ashes', id: 25778, level: 1, xp: 110, kind: 'ash' }
-        ].map(a => ({ ...a, inputs: [[a.id, 1]] })),
-        notes: [
-            'Prices are for the bones or ashes only. The Ectofuntus also needs a pot and a bucket of slime per bone, and the offering spells use runes.',
-            'On the Chaos altar in the Wilderness each bone has a 50% chance not to be used, so on average a bone gives twice the XP. Bring only what you can afford to lose.'
-        ],
-        guide: [
-            ['Which altar should I use?', 'A Gilded altar in a player-owned house with both burners lit gives 350% XP and is safe, so it is the usual choice. The Chaos altar gives the same 350% and keeps half your bones on average, which halves the cost, but it is in level 38 Wilderness. The Ectofuntus gives the most XP per bone (400%) but is slow.'],
-            ['Cheapest bones per XP', 'Sort the table by GP/XP to see which bone is cheapest right now. Dragon bones and wyvern bones give the same XP, so buy whichever is cheaper today. Superior dragon bones need level 70 Prayer.'],
-            ['Ashes', 'Demonic ashes from demons can be scattered or offered with the Demonic offering spell for 300% XP. Pick "Demonic offering" or "Bury or scatter" above to see them.']
-        ]
-    },
-    {
-        slug: 'construction',
-        example: ['Mahogany table', 'mahogany tables'],
-        name: 'Construction',
-        icon: 'https://oldschool.runescape.wiki/images/Construction_icon.png',
-        title: 'OSRS Construction Calculator - Planks Needed & Cost to 99 (Live GE Prices)',
-        description: 'OSRS Construction calculator: oak larders, mahogany tables and other builds needed for any level, with the plank cost at live GE prices.',
-        lead: 'How many builds and planks you need for your target level, and what the planks cost at live Grand Exchange prices.',
-        methods: [
-            { id: 'planks', label: 'Buy planks on the GE', mult: 1 },
-            {
-                id: 'sawmill', label: 'Buy logs and pay the sawmill', mult: 1,
-                // plank -> [log, sawmill fee per plank]
-                swap: { 960: [1511, 100], 8778: [1521, 250], 8780: [6333, 500], 8782: [6332, 1500] }
-            }
-        ],
-        bonus: { label: "Full carpenter's outfit (+2.5% XP)", mult: 1.025 },
-        actions: [
-            { name: 'Wooden bookcase', link: 960, level: 4, xp: 115, inputs: [[960, 4], [1539, 4]] },
-            { name: 'Oak chair', link: 8778, level: 19, xp: 120, inputs: [[8778, 2]] },
-            { name: 'Oak larder', link: 8778, level: 33, xp: 480, inputs: [[8778, 8]] },
-            { name: 'Mythical cape (mounted)', link: 8780, level: 47, xp: 370, inputs: [[8780, 3]] },
-            { name: 'Mahogany table', link: 8782, level: 52, xp: 840, inputs: [[8782, 6]] },
-            { name: 'Oak dungeon door', link: 8778, level: 74, xp: 600, inputs: [[8778, 10]] },
-            { name: 'Gnome bench', link: 8782, level: 77, xp: 840, inputs: [[8782, 6]] }
-        ],
-        notes: [
-            'Costs count planks (and nails for the bookcase) only, not a butler or the Plank Make spell. Removing furniture you built gives the materials back for the mythical cape, so the cape is not counted.',
-            'The sawmill option uses the log price plus the sawmill fee: 100 gp for a plank, 250 for oak, 500 for teak and 1,500 for mahogany.'
-        ],
-        guide: [
-            ['Fastest way to level', 'Oak larders from level 33 and mahogany tables from 52 are the usual training methods, with a demon butler fetching planks. Gnome benches give the same XP as mahogany tables and are quicker to build in a garden.'],
-            ['Buying planks or logs', 'Switch the method above to compare buying planks with buying logs and paying the sawmill fee. Whichever is cheaper changes with the market.'],
-            ['Mythical cape', 'Building and removing a mythical cape mount uses 3 teak planks for 370 XP. It needs the Dragon Slayer II cape, which you get back.']
-        ]
-    },
-    {
-        slug: 'herblore',
-        example: ['Prayer potion', 'prayer potions'],
-        name: 'Herblore',
-        icon: 'https://oldschool.runescape.wiki/images/Herblore_icon.png',
-        title: 'OSRS Herblore Calculator - Potions Needed & Profit per XP (Live GE Prices)',
-        description: 'OSRS Herblore calculator: potions needed for any level, with the cost and profit per XP for prayer potions, super restores and brews at live GE prices.',
-        lead: 'How many potions you need for your target level, and the profit or loss of each at live Grand Exchange prices.',
-        sellToggle: 'Sell the finished potions (after the 2% GE tax)',
-        actions: [
-            ['Attack potion', 3, 25, 249, 221, 121],
-            ['Strength potion', 12, 50, 253, 225, 115],
-            ['Prayer potion', 38, 87.5, 257, 231, 139],
-            ['Super attack', 45, 100, 259, 221, 145],
-            ['Super energy', 52, 117.5, 261, 2970, 3018],
-            ['Super strength', 55, 125, 263, 225, 157],
-            ['Super restore', 63, 142.5, 3000, 223, 3026],
-            ['Super defence', 66, 150, 265, 239, 163],
-            ['Antifire potion', 69, 157.5, 2481, 241, 2454],
-            ['Ranging potion', 72, 162.5, 267, 245, 169],
-            ['Magic potion', 76, 172.5, 2481, 3138, 3042],
-            ['Saradomin brew', 81, 180, 2998, 6693, 6687]
-        ].map(([name, level, xp, herb, secondary, potion]) => ({
-            name, level, xp, link: potion,
-            inputs: [[herb, 1], [secondary, 1], [227, 1]],
-            outputs: [[potion, 1]]
-        })),
-        notes: [
-            'Each potion is a clean herb, a vial of water and the secondary ingredient, making one 3-dose potion. Ingredients are priced at the instant-buy price and potions at the instant-sell price.',
-            'XP is for making the finished potion from the herb, including the unfinished potion step.'
-        ],
-        guide: [
-            ['Making money from Herblore', 'Sort by Profit to see which potions are worth making today. Prayer potions, super restores and Saradomin brews sell fast because players use them for bossing.'],
-            ['Cheapest XP', 'Sort by GP/XP. A negative number is what each XP costs you, a positive one means you make money while you train.'],
-            ['Buy limits', 'Herbs and secondaries have GE buy limits, so for big batches you may need to buy over several 4-hour windows. Check an ingredient on its osrs.lol price page for its limit.']
-        ]
-    },
-    {
-        slug: 'cooking',
-        example: ['Karambwan', 'karambwans'],
-        name: 'Cooking',
-        icon: 'https://oldschool.runescape.wiki/images/Cooking_icon.png',
-        title: 'OSRS Cooking Calculator - Fish Needed & Profit per XP (Live GE Prices)',
-        description: 'OSRS Cooking calculator: karambwans, sharks, wines and other food needed for any level, with the cost and profit at live GE prices.',
-        lead: 'How much food you need to cook for your target level, and the profit or loss at live Grand Exchange prices.',
-        sellToggle: 'Sell the cooked food (after the 2% GE tax)',
-        actions: [
-            ['Trout', 15, 70, 335, 333],
-            ['Salmon', 25, 90, 331, 329],
-            ['Tuna', 30, 100, 359, 361],
-            ['Karambwan', 30, 190, 3142, 3144],
-            ['Jug of wine', 35, 200, [[1987, 1], [1937, 1]], 1993],
-            ['Lobster', 40, 120, 377, 379],
-            ['Swordfish', 45, 140, 371, 373],
-            ['Monkfish', 62, 150, 7944, 7946],
-            ['Shark', 80, 210, 383, 385],
-            ['Sea turtle', 82, 211.3, 395, 397],
-            ['Anglerfish', 84, 230, 13439, 13441],
-            ['Dark crab', 90, 215, 11934, 11936],
-            ['Manta ray', 91, 216.2, 389, 391]
-        ].map(([name, level, xp, raw, cooked]) => ({
-            name, level, xp, link: cooked,
-            inputs: Array.isArray(raw) ? raw : [[raw, 1]],
-            outputs: [[cooked, 1]]
-        })),
-        notes: [
-            'The numbers assume nothing burns. At low levels you will burn some food, so you need a little more than shown.',
-            'Jug of wine is grapes plus a jug of water. It gives its XP when the wine finishes fermenting.'
-        ],
-        guide: [
-            ['Fastest Cooking XP', '1-tick karambwans from level 30 and wines from level 35 are the fastest methods. Wines are made from your bank, so you can train them anywhere.'],
-            ['Cooking for profit', 'Sort by Profit. Raw fish that sell for less than the cooked fish make money, but the margin moves with the market, so check before you buy in bulk.'],
-            ['Burning food', 'Every fish has a level where you stop burning it, lower with Cooking gauntlets or at the Hosidius kitchen. Until then budget some extra fish.']
-        ]
-    }
-];
+const CALC_ASSET_VERSION = 5;
 
 // ---------- Helpers ----------
 
@@ -423,7 +258,7 @@ ${levelForm(1, 99)}
 ${skill.notes.map(n => `                <p>${escapeHtml(n)}</p>`).join('\n')}
 ${skill.guide.map(([h, p]) => `                <h2>${escapeHtml(h)}</h2>\n                <p>${escapeHtml(p)}</p>`).join('\n')}
                 <h2>More calculators</h2>
-                <p>Try the ${others}, or see the full <a href="/calculators/#xp-table">OSRS XP table</a>.</p>
+                <p>See <a href="/cost-to-99/${skill.slug}">what 99 ${skill.name} costs today</a>, try the ${others}, or open the full <a href="/calculators/#xp-table">OSRS XP table</a>.</p>
             </section>
         </main>
 `;
@@ -435,7 +270,7 @@ ${skill.guide.map(([h, p]) => `                <h2>${escapeHtml(h)}</h2>\n      
         sell: !!skill.sellToggle,
         actions: actions.map(a => ({
             name: a.name, slug: a.slug, icon: a.icon, level: a.level, xp: a.xp, kind: a.kind || null,
-            inputs: a.inputs || [], outputs: a.outputs || []
+            inputs: a.inputs || [], outputs: a.outputs || [], fee: a.fee || 0
         })),
         // Names and page links for every ingredient, including the logs the sawmill option swaps in
         items: Object.fromEntries([...new Set([
@@ -499,6 +334,20 @@ ${levelForm(1, 99)}
                 </ul>
             </section>
 
+            <section class="card p-4 md:p-6 mb-6" aria-labelledby="more-tools-title">
+                <h2 id="more-tools-title" class="calc-h2">More tools</h2>
+                <ul class="calc-cards">
+                <li><a href="/cost-to-99/" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Stats_icon.png" alt="" width="28" height="28">
+                    <span><strong>Cost to 99</strong><span>Today's cheapest and fastest route to 99 in every buyable skill.</span></span>
+                </a></li>
+                <li><a href="/calculators/dry" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Skull_%28status%29_icon.png" alt="" width="28" height="28">
+                    <span><strong>Dry calculator</strong><span>How dry you are on any boss or raid, and the kills left for a 90% chance.</span></span>
+                </a></li>
+                </ul>
+            </section>
+
             <section class="card p-4 md:p-6" aria-labelledby="xp-table">
                 <h2 id="xp-table" class="calc-h2">OSRS XP table</h2>
                 <p class="text-secondary mb-4">The total XP needed for every level from 1 to 99. Level 99 needs ${fmt(XP_TABLE[99])} XP, and level 92 (${fmt(XP_TABLE[92])} XP) is roughly half of that. A skill can keep earning XP up to 200,000,000.</p>
@@ -516,7 +365,7 @@ ${levelForm(1, 99)}
 
     return page({
         title: 'OSRS Skill Calculators & XP Table - Cost to 99 at Live GE Prices',
-        description: 'Free OSRS skill calculators and XP table: XP to any level, Prayer, Construction, Herblore and Cooking costs, and armour repair profit at live GE prices.',
+        description: 'Free OSRS skill calculators and XP table: XP to any level, the cost of eight skills at live GE prices, a drop dry calculator and armour repair profit.',
         canonical: 'https://osrs.lol/calculators/',
         breadcrumb: [{ name: 'Skill calculators', url: 'https://osrs.lol/calculators/' }],
         body,
@@ -753,5 +602,3 @@ for (const skill of SKILLS) {
     fs.writeFileSync(path.join(OUTPUT_DIR, `${skill.slug}.html`), skillPage(skill));
 }
 console.log(`Wrote ${SKILLS.length + 3} calculator pages to ${OUTPUT_DIR}`);
-
-module.exports = { SKILLS };

@@ -14,10 +14,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OSRS Skill Calculators &amp; XP Table - Cost to 99 at Live GE Prices</title>
-    <meta name="description" content="Free OSRS skill calculators and XP table: XP to any level, Prayer, Construction, Herblore and Cooking costs, and armour repair profit at live GE prices.">
+    <meta name="description" content="Free OSRS skill calculators and XP table: XP to any level, the cost of eight skills at live GE prices, a drop dry calculator and armour repair profit.">
     <link rel="canonical" href="https://osrs.lol/calculators/">
     <meta property="og:title" content="OSRS Skill Calculators &amp; XP Table - Cost to 99 at Live GE Prices">
-    <meta property="og:description" content="Free OSRS skill calculators and XP table: XP to any level, Prayer, Construction, Herblore and Cooking costs, and armour repair profit at live GE prices.">
+    <meta property="og:description" content="Free OSRS skill calculators and XP table: XP to any level, the cost of eight skills at live GE prices, a drop dry calculator and armour repair profit.">
     <meta property="og:url" content="https://osrs.lol/calculators/">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="https://oldschool.runescape.wiki/images/Coins_10000.png">
@@ -26,7 +26,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/site.css?v=5">
     <script src="/assets/theme.js"></script>
-    <link rel="stylesheet" href="/assets/calc.css?v=4">
+    <link rel="stylesheet" href="/assets/calc.css?v=5">
     <link rel="stylesheet" href="/assets/tailwind.css?v=1">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"Skill calculators","item":"https://osrs.lol/calculators/"}]}</script>
 </head>
@@ -112,6 +112,22 @@
                     <img src="https://oldschool.runescape.wiki/images/Cooking_icon.png" alt="" width="28" height="28">
                     <span><strong>Cooking calculator</strong><span>How much food you need to cook for your target level, and the profit or loss at live Grand Exchange prices.</span></span>
                 </a></li>
+                <li><a href="/calculators/smithing" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Smithing_icon.png" alt="" width="28" height="28">
+                    <span><strong>Smithing calculator</strong><span>How many bars you need for your target level, and the profit or loss of each method at live Grand Exchange prices.</span></span>
+                </a></li>
+                <li><a href="/calculators/crafting" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Crafting_icon.png" alt="" width="28" height="28">
+                    <span><strong>Crafting calculator</strong><span>How many gems, staves, d&#39;hide bodies or glass items you need for your target level, and what they cost at live Grand Exchange prices.</span></span>
+                </a></li>
+                <li><a href="/calculators/fletching" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Fletching_icon.png" alt="" width="28" height="28">
+                    <span><strong>Fletching calculator</strong><span>How many bows, darts or arrows you need for your target level, and the profit or loss at live Grand Exchange prices.</span></span>
+                </a></li>
+                <li><a href="/calculators/magic" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Magic_icon.png" alt="" width="28" height="28">
+                    <span><strong>Magic calculator</strong><span>How many casts you need for your target level, and the profit or loss of each spell at live Grand Exchange prices.</span></span>
+                </a></li>
                 </ul>
             </section>
 
@@ -121,6 +137,20 @@
                 <li><a href="/calculators/armour-repair" class="calc-card">
                     <img src="https://oldschool.runescape.wiki/images/Smithing_icon.png" alt="" width="28" height="28">
                     <span><strong>Armour repair money making calculator</strong><span>Profit from buying broken Barrows, Moons of Peril or Torva armour, repairing it and selling it.</span></span>
+                </a></li>
+                </ul>
+            </section>
+
+            <section class="card p-4 md:p-6 mb-6" aria-labelledby="more-tools-title">
+                <h2 id="more-tools-title" class="calc-h2">More tools</h2>
+                <ul class="calc-cards">
+                <li><a href="/cost-to-99/" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Stats_icon.png" alt="" width="28" height="28">
+                    <span><strong>Cost to 99</strong><span>Today's cheapest and fastest route to 99 in every buyable skill.</span></span>
+                </a></li>
+                <li><a href="/calculators/dry" class="calc-card">
+                    <img src="https://oldschool.runescape.wiki/images/Skull_%28status%29_icon.png" alt="" width="28" height="28">
+                    <span><strong>Dry calculator</strong><span>How dry you are on any boss or raid, and the kills left for a 90% chance.</span></span>
                 </a></li>
                 </ul>
             </section>
@@ -242,11 +272,15 @@
                 <a href="/">Prices</a>
                 <a href="/items/">All items</a>
                 <a href="/market-report/">Market report</a>
+                <a href="/price-watch/">Price watch</a>
                 <a href="/hardcore/">Hardcore Worlds</a>
                 <a href="/guides/">Guides</a>
                 <a href="/bosses/">Boss loot</a>
+                <a href="/gear/">Gear setups</a>
+                <a href="/compare/">Compare items</a>
                 <a href="/merchanting">Merchanting guide</a>
                 <a href="/calculators/">Skill calculators</a>
+                <a href="/cost-to-99/">Cost to 99</a>
                 <a href="/tile-markers/">Tile markers</a>
                 <a href="/acknowledgements">Acknowledgements</a>
             </nav>
@@ -255,7 +289,7 @@
         </footer>
     </div>
     <script type="application/json" id="calc-data">{"skill":null,"methods":[],"actions":[]}</script>
-    <script src="/assets/calc.js?v=4"></script>
+    <script src="/assets/calc.js?v=5"></script>
 </body>
 
 </html>
