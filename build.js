@@ -210,6 +210,28 @@ const GUIDES = [
         tableIds: [34717, 34727, 34681, 34719, 34679, 34669, 34684, 34702, 34708, 34690, 34696],
         // Onyx and diamond bolt tips, for the bolt-making calculator
         extraIds: [9194, 9192]
+    },
+    {
+        file: 'fractured-archive-raids-4-guide.html',
+        url: '/guides/fractured-archive-raids-4-guide',
+        linkText: 'Fractured Archive (Raids 4) boss strategies',
+        tableIds: [27612, 10925, 12929, 11959, 12924, 4695, 4699, 29684, 6685, 3024, 23685, 23733],
+        extraIds: [],
+        // With uses, the table is a shopping list: item, buy price and what it's for
+        uses: {
+            27612: "Bounces between Moia's binders, jellies, imps and corpses",
+            10925: "Cures Moia's cough and the prayer drain that comes with it",
+            12929: 'Stops mushroom poison and softens the cough',
+            11959: "Clears Dreadnoth's jellies in one corner",
+            12924: "Fast Ranged damage, and the best answer to Xarth's corpses",
+            4695: "Water and air runes in one slot for the Dagon'hai",
+            4699: "Earth and fire runes in one slot for the Dagon'hai",
+            29684: "Quickest way there until you own the Archivist's folio",
+            6685: 'About three per player per run',
+            3024: 'About three per player per run',
+            23685: 'One per run for the crush phases',
+            23733: 'One per run for the Ranged phases'
+        }
     }
 ];
 
@@ -225,6 +247,13 @@ function renderGuidePriceRows(guide, itemsById, latest, volumes) {
         const volume = volumes[id] || 0;
         // Plain numbers, like the dashboard's market table, so the five columns fit on a phone
         const cell = value => value ? Math.round(value).toLocaleString('en-US') : '–';
+        if (guide.uses) {
+            return `                        <tr data-id="${id}">
+                            <th scope="row"><a href="/items/${nameToSlug(item.name)}">${escapeHtml(item.name)}</a></th>
+                            <td class="num" data-field="high">${cell(price.high)}</td>
+                            <td>${escapeHtml(guide.uses[id])}</td>
+                        </tr>`;
+        }
         let margin = '<td class="col-margin" data-field="margin">–</td>';
         if (price.high && price.low) {
             const net = (price.high - price.low) - geTaxPerItem(id, price.high);
