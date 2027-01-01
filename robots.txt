@@ -8,5 +8,6 @@ Disallow: /chart-test.html
 Allow: /
 
 Sitemap: https://osrs.lol/sitemap.xml
+Sitemap: https://osrs.lol/sitemap-best.xml
 
 Crawl-delay: 1

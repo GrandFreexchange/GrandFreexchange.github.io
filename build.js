@@ -743,7 +743,9 @@ async function build() {
 
         // Generate updated sitemap
         console.log('🗺️ Generating sitemap...');
-        generateSitemap(mapping.filter(item => !isNeverTraded(item, latest[item.id] || {}, context)));
+        const listedItems = mapping.filter(item => !isNeverTraded(item, latest[item.id] || {}, context));
+        generateSitemap(listedItems);
+        generateBestPagesSitemap(listedItems, lastDay);
         
         console.log('✅ Build complete!');
     } catch (err) {
@@ -893,6 +895,38 @@ ${GUIDES.map(guide => `    <url>
     if (fs.existsSync(path.join(__dirname, 'removed_sitemap_entries.txt'))) {
         fs.unlinkSync(path.join(__dirname, 'removed_sitemap_entries.txt'));
     }
+}
+
+// A short second sitemap with the pages most worth indexing: every page in sitemap.xml that isn't an item
+// page, plus the most traded items. sitemap.xml still lists everything. Google reads and reports on each
+// sitemap separately, so Search Console can show how well these pages do on their own.
+const BEST_ITEMS_COUNT = 200;
+function generateBestPagesSitemap(items, lastDay) {
+    const baseUrl = 'https://osrs.lol';
+    const today = new Date().toISOString().split('T')[0];
+    const full = fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8');
+
+    // Only give a date where it is true: pages this build rewrites with new prices, and dated reports
+    const entries = [];
+    for (const [, url, lastmod] of full.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) {
+        const pagePath = url.slice(baseUrl.length);
+        if (/^\/items\/./.test(pagePath)) continue;
+        const rebuiltDaily = pagePath === '/' || pagePath.startsWith('/bosses/') || GUIDES.some(guide => guide.url === pagePath);
+        const datedReport = /^\/market-report\/\d/.test(pagePath);
+        entries.push({ url, lastmod: rebuiltDaily ? today : datedReport ? lastmod : null });
+    }
+    items.filter(item => lastDay.values[item.id])
+        .sort((a, b) => lastDay.values[b.id] - lastDay.values[a.id])
+        .slice(0, BEST_ITEMS_COUNT)
+        .forEach(item => entries.push({ url: `${baseUrl}/items/${nameToSlug(item.name)}`, lastmod: today }));
+
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${entries.map(({ url, lastmod }) => `    <url><loc>${url}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n')}
+</urlset>
+`;
+    fs.writeFileSync(path.join(__dirname, 'sitemap-best.xml'), xml, 'utf8');
+    console.log(`⭐ Best pages sitemap: ${entries.length} URLs`);
 }
 
 // Automatically regenerate the item directory. It lives at items/index.html so it is served at
