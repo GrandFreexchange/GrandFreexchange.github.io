@@ -60,6 +60,7 @@ jobs:
       - name: Commit and push generated files
         if: steps.check_changes.outputs.changes == 'true'
         run: |
+          git add -A sitemap-best.xml
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add -A items/ guides/ bosses/ index.html sitemap.xml all_items.html
