@@ -744,7 +744,7 @@ async function build() {
         // Generate updated sitemap
         console.log('🗺️ Generating sitemap...');
         const listedItems = mapping.filter(item => !isNeverTraded(item, latest[item.id] || {}, context));
-        generateSitemap(listedItems);
+        generateSitemap(listedItems, lastDay);
         generateBestPagesSitemap(listedItems, lastDay);
         
         console.log('✅ Build complete!');
@@ -755,7 +755,7 @@ async function build() {
 }
 
 // Generate sitemap with all item pages (now including images and core pages)
-function generateSitemap(items) {
+function generateSitemap(items, lastDay) {
     const baseUrl = 'https://osrs.lol';
     const today = new Date().toISOString().split('T')[0];
 
@@ -890,11 +890,31 @@ ${GUIDES.map(guide => `    <url>
     }
 
     sitemap += `</urlset>`;
-    fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), sitemap, 'utf8');
+    fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), keepTrueDates(sitemap, items, lastDay), 'utf8');
 
     if (fs.existsSync(path.join(__dirname, 'removed_sitemap_entries.txt'))) {
         fs.unlinkSync(path.join(__dirname, 'removed_sitemap_entries.txt'));
     }
+}
+
+// Google only trusts <lastmod> when it is consistently true, and ignores it for the whole site otherwise.
+// So a page keeps a date only if its content really changed then: pages this build rewrites with new
+// prices, items that traded on the last full day, and dated market reports. Every other page gets none.
+function keepTrueDates(sitemap, items, lastDay) {
+    const baseUrl = 'https://osrs.lol';
+    const today = new Date().toISOString().split('T')[0];
+    const pricedToday = new Set(['/', ...GUIDES.map(guide => guide.url), ...bossPagePaths()]);
+    items.filter(item => lastDay.volumes[item.id]).forEach(item => pricedToday.add(`/items/${nameToSlug(item.name)}`));
+    const newestReport = (sitemap.match(/\/market-report\/\d[^<]*<\/loc>\s*<lastmod>([^<]+)/) || [])[1];
+
+    return sitemap.replace(/<loc>([^<]+)<\/loc>(\s*)<lastmod>([^<]+)<\/lastmod>/g, (entry, url, space, date) => {
+        const pagePath = url.slice(baseUrl.length);
+        const trueDate = pricedToday.has(pagePath) ? today
+            : pagePath === '/market-report/' ? newestReport
+            : pagePath.startsWith('/market-report/') ? date
+            : null;
+        return `<loc>${url}</loc>${trueDate ? `${space}<lastmod>${trueDate}</lastmod>` : ''}`;
+    });
 }
 
 // A short second sitemap with the pages most worth indexing: every page in sitemap.xml that isn't an item
@@ -903,22 +923,17 @@ ${GUIDES.map(guide => `    <url>
 const BEST_ITEMS_COUNT = 200;
 function generateBestPagesSitemap(items, lastDay) {
     const baseUrl = 'https://osrs.lol';
-    const today = new Date().toISOString().split('T')[0];
     const full = fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8');
 
-    // Only give a date where it is true: pages this build rewrites with new prices, and dated reports
-    const entries = [];
-    for (const [, url, lastmod] of full.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) {
-        const pagePath = url.slice(baseUrl.length);
-        if (/^\/items\/./.test(pagePath)) continue;
-        const rebuiltDaily = pagePath === '/' || pagePath.startsWith('/bosses/') || GUIDES.some(guide => guide.url === pagePath);
-        const datedReport = /^\/market-report\/\d/.test(pagePath);
-        entries.push({ url, lastmod: rebuiltDaily ? today : datedReport ? lastmod : null });
-    }
-    items.filter(item => lastDay.values[item.id])
+    // Same dates as sitemap.xml (see keepTrueDates)
+    const dates = new Map();
+    for (const [, url, lastmod] of full.matchAll(/<loc>([^<]+)<\/loc>(?:\s*<lastmod>([^<]+)<\/lastmod>)?/g)) dates.set(url, lastmod);
+    const isItem = url => url.startsWith(`${baseUrl}/items/`) && url !== `${baseUrl}/items/`;
+    const best = items.filter(item => lastDay.values[item.id])
         .sort((a, b) => lastDay.values[b.id] - lastDay.values[a.id])
         .slice(0, BEST_ITEMS_COUNT)
-        .forEach(item => entries.push({ url: `${baseUrl}/items/${nameToSlug(item.name)}`, lastmod: today }));
+        .map(item => `${baseUrl}/items/${nameToSlug(item.name)}`);
+    const entries = [...[...dates.keys()].filter(url => !isItem(url)), ...best].map(url => ({ url, lastmod: dates.get(url) }));
 
     const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
