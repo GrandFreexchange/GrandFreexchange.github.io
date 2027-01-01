@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JK70X6NNKM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-JK70X6NNKM');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSRS Raids 4 Guide: Fractured Archive Boss Strategies</title>
+    <meta name="description"
+        content="How to beat every Fractured Archive (OSRS Raids 4) boss: which to pick, what to bring, and what to pray at Moia, Dreadnoth, Ocellus and the rest.">
+    <link rel="canonical" href="https://osrs.lol/guides/fractured-archive-raids-4-guide">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="OSRS Raids 4 Guide: Fractured Archive Boss Strategies">
+    <meta property="og:description" content="How to beat every Fractured Archive (OSRS Raids 4) boss: which to pick, what to bring, and what to pray at Moia, Dreadnoth, Ocellus and the rest.">
+    <meta property="og:url" content="https://osrs.lol/guides/fractured-archive-raids-4-guide">
+    <meta property="og:image" content="https://static.runelite.net/cache/item/icon/34717.png">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://oldschool.runescape.wiki/images/Coins_10000.png">
+    <!-- Tailwind CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=5">
+    <script src="/assets/theme.js"></script>
+    <style>
+        .prose-site h3 {
+            margin-top: 1.75rem;
+            margin-bottom: 0.5rem;
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+        }
+
+        .guide-meta {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        /* Quick facts: label above value, like the item pages' details block */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            margin-bottom: 1.5rem;
+            padding: 16px;
+            background-color: var(--bg-contrast);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        @media (min-width: 768px) {
+            .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
+
+        .facts dt {
+            font-size: 0.8125rem;
+            color: var(--text-secondary);
+        }
+
+        .facts dd {
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        /* Price table: the dashboard's original market table colours */
+        .table-wrap {
+            overflow-x: auto;
+            margin-bottom: 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .market-table {
+            width: 100%;
+            font-size: 0.9375rem;
+            line-height: 1.4;
+            border-collapse: collapse;
+        }
+
+        .market-table thead {
+            background-color: var(--bg-dark);
+        }
+
+        .market-table th,
+        .market-table td {
+            padding: 10px 12px;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .market-table thead th {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .market-table th:first-child {
+            text-align: left;
+        }
+
+        .market-table tbody tr {
+            background-color: var(--bg-contrast);
+            border-top: 1px solid var(--border-color);
+        }
+
+        .market-table tbody th {
+            font-weight: 500;
+        }
+
+        .prose-site .market-table tbody th a {
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+
+        .prose-site .market-table tbody th a:hover {
+            color: var(--accent-gold);
+            text-decoration: underline;
+        }
+
+        .market-table td { font-variant-numeric: tabular-nums; }
+        .market-table .col-low,
+        .market-table .col-loss { color: var(--chart-red); }
+        .market-table .col-high,
+        .market-table .col-profit { color: var(--accent-green); }
+        .market-table .col-margin { color: var(--accent-gold); }
+        .market-table .col-volume { color: var(--chart-blue); }
+
+        .table-note {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        .prose-site h2 img {
+            display: inline-block;
+            vertical-align: -4px;
+            margin-right: 10px;
+        }
+
+        .prose-site h2,
+        .prose-site h3 { scroll-margin-top: 16px; }
+
+        .prose-site ol {
+            list-style: decimal;
+            padding-left: 1.25rem;
+            margin-bottom: 1.25rem;
+        }
+
+        /* Tables with sentences in them: left-aligned and allowed to wrap */
+        .text-table th,
+        .text-table td {
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .market-table.text-table th,
+        .market-table.text-table td { white-space: normal; }
+
+        @media (max-width: 480px) {
+            .market-table.text-table th,
+            .market-table.text-table td { padding: 8px 6px; }
+
+            .text-table { font-size: 0.875rem; }
+
+            /* Shopping list: item and price on one line, what it's for underneath */
+            #guide-prices tr {
+                display: grid;
+                grid-template-columns: 1fr auto;
+            }
+
+            #guide-prices th:last-child { display: none; }
+
+            #guide-prices td:last-child {
+                grid-column: 1 / -1;
+                padding-top: 0;
+                color: var(--text-secondary);
+            }
+        }
+
+        .text-table .num { text-align: right; }
+
+        .prose-site .table-wrap + p:not(.table-note) { margin-top: 1.25rem; }
+
+        .toc {
+            margin-bottom: 1.5rem;
+            padding: 16px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .prose-site .toc-title {
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .prose-site .toc ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            columns: 2;
+            column-gap: 24px;
+        }
+
+        .prose-site .toc li {
+            margin: 0;
+            padding: 4px 0;
+            break-inside: avoid;
+        }
+
+        @media (min-width: 768px) {
+            .prose-site .toc ul { columns: 3; }
+        }
+
+        /* Three-line summary at the top of each boss */
+        .brief {
+            margin-bottom: 1.25rem;
+            padding: 12px 16px;
+            background-color: var(--bg-contrast);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .brief > div { padding: 4px 0; }
+
+        .brief dt {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .brief dd { font-weight: 700; line-height: 1.4; }
+
+        @media (min-width: 640px) {
+            .brief > div {
+                display: grid;
+                grid-template-columns: 9.5rem 1fr;
+                align-items: baseline;
+            }
+        }
+
+        /* Ezekiel's lightning diagrams */
+        .bolt-grids {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            max-width: 480px;
+            margin-bottom: 0.75rem;
+            text-align: center;
+            font-size: 0.875rem;
+            line-height: 1.4;
+        }
+
+        .bolt-grids svg {
+            width: 100%;
+            max-width: 96px;
+            margin: 0 auto 8px;
+        }
+
+        .binder-map {
+            margin-bottom: 1rem;
+            font-size: 0.875rem;
+            line-height: 1.4;
+            color: var(--text-muted);
+        }
+
+        .binder-map svg {
+            width: 192px;
+            max-width: 100%;
+            margin-bottom: 8px;
+        }
+    </style>
+    <link rel="stylesheet" href="/assets/tailwind.css?v=1">
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://osrs.lol/guides/"},{"@type":"ListItem","position":3,"name":"Raids 4 boss guide","item":"https://osrs.lol/guides/fractured-archive-raids-4-guide"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Fractured Archive guide: how to beat every Raids 4 boss","description":"How to beat every Fractured Archive (OSRS Raids 4) boss: which to pick, what to bring, and what to pray at Moia, Dreadnoth, Ocellus and the rest.","url":"https://osrs.lol/guides/fractured-archive-raids-4-guide","image":"https://static.runelite.net/cache/item/icon/34717.png","datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Organization","name":"osrs.lol","url":"https://osrs.lol/"},"publisher":{"@type":"Organization","name":"osrs.lol","url":"https://osrs.lol/"},"about":{"@type":"VideoGame","name":"Old School RuneScape"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you start Raids 4 in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Complete While Guthix Sleeps, then go to the entrance in the Chasm of Tears. A Guthixian temple teleport is the quickest way there. Trying to enter for the first time starts a short miniquest."}},{"@type":"Question","name":"What is the easiest Fractured Archive route?","acceptedAnswer":{"@type":"Answer","text":"It depends on your spellbooks. Teams with a standard spellbook player usually go left: Ezekiel, Moia, Dagon'hai. Teams with Ancient Magicks usually go right: Bork, Dreadnoth, Xarth. You can also mix the two."}},{"@type":"Question","name":"Is Moia or Dreadnoth easier?","acceptedAnswer":{"@type":"Answer","text":"Dreadnoth is usually simpler to learn, because his big attacks come at fixed health marks and one player can handle the freezing. Pick Moia if your team has Venator bows and is quick at swapping prayers."}},{"@type":"Question","name":"Can you solo the Fractured Archive?","acceptedAnswer":{"@type":"Answer","text":"Yes, but bosses have the same health as they do for two players, and any death ends the raid. Jagex recommends teams of three to five."}},{"@type":"Question","name":"Does Raids 4 have a practice mode?","acceptedAnswer":{"@type":"Answer","text":"Yes, since 18 November 2026. You can practise any boss you have already reached, from any phase you have already seen. It costs no food or potions, but charged weapons still use charges."}}]}</script>
+</head>
+
+<body>
+
+    <div class="container mx-auto max-w-4xl p-4 md:p-8">
+
+        <header class="site-header">
+            <div class="site-banner">
+                <img src="https://oldschool.runescape.wiki/images/Coins_10000.png" alt="" width="48" height="48" class="site-coin">
+                <div class="site-banner-text">
+                    <a href="/" class="main-title"><p class="site-title">Quick and FREE OSRS GE Flipping Tool</p></a>
+                    <p class="site-tagline">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 14"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></svg>
+                        <span>Grand Exchange Live Item Prices &amp; Analysis</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg>
+                        <span>(osrs.lol)</span>
+                    </p>
+                </div>
+                <img src="https://oldschool.runescape.wiki/images/Coins_10000.png" alt="" width="48" height="48" class="site-coin site-coin-flip">
+            </div>
+            <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light theme">
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </button>
+        </header>
+
+        <nav aria-label="Breadcrumb" class="text-sm text-secondary mt-5">
+            <ol class="flex flex-wrap items-center gap-2">
+                <li><a href="/" class="text-accent hover:underline">Home</a></li>
+                <li aria-hidden="true">›</li>
+                <li><a href="/guides/" class="text-accent hover:underline">Guides</a></li>
+                <li aria-hidden="true">›</li>
+                <li aria-current="page">Raids 4 boss guide</li>
+            </ol>
+        </nav>
+
+        <div class="mt-5 mb-6">
+            <h1 class="page-title">Fractured Archive guide: how to beat every Raids 4 boss</h1>
+            <p class="page-lead">Which bosses to pick, what to bring, and how to survive all eight fights in OSRS Raids 4, including Moia, Dreadnoth and Ocellus.</p>
+            <p class="guide-meta mt-3">Updated 1 January 2027</p>
+        </div>
+
+        <main class="card p-6 md:p-10 prose-site">
+            <!-- Shapes for the Ezekiel lightning diagrams -->
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+                <defs>
+                    <symbol id="bg" viewBox="0 0 96 170" width="96" height="170">
+                        <g fill="var(--bg-contrast)" stroke="var(--text-muted)">
+                            <path d="M1 71h94v94H1zM32.500 71v94M63.500 71v94M1 102.500h94M1 133.500h94"/>
+                        </g>
+                    </symbol>
+                    <symbol id="hit" viewBox="0 0 32 32" width="32" height="32"><path d="M16 2 24 16 16 30 8 16z" fill="var(--chart-blue)" stroke="var(--chart-blue)" stroke-width="2"/></symbol>
+                    <symbol id="miss" viewBox="0 0 32 32" width="32" height="32"><path d="M16 2 24 16 16 30 8 16z" fill="none" stroke="var(--text-primary)" stroke-width="2"/></symbol>
+                    <symbol id="safe" viewBox="0 0 32 32" width="32" height="32"><path d="M3 2h26v28H3z" fill="var(--accent-green)"/></symbol>
+                </defs>
+            </svg>
+            <p>
+                The Fractured Archive (TFA, or Raids 4) is five boss fights in a row with no skilling rooms and no checkpoint. If the
+                whole team dies, you start again from the lobby. Most deaths come from the wrong overhead prayer or standing in the wrong place, so each boss below starts with what to pray.
+            </p>
+
+            <dl class="facts">
+                <div>
+                    <dt>Quest needed</dt>
+                    <dd>While Guthix Sleeps</dd>
+                </div>
+                <div>
+                    <dt>Best team size</dt>
+                    <dd>3 to 5 (1 to 8 allowed)</dd>
+                </div>
+                <div>
+                    <dt>Bosses per run</dt>
+                    <dd>5, from a pool of 8</dd>
+                </div>
+                <div>
+                    <dt>If the team wipes</dt>
+                    <dd>Raid over, gravestone outside</dd>
+                </div>
+            </dl>
+
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ul>
+                    <li><a href="#before-you-go">Before your first run</a></li>
+                    <li><a href="#route">Which bosses to pick</a></li>
+                    <li><a href="#gear">Gear and supplies</a></li>
+                    <li><a href="#archive-guardian">Archive Guardian</a></li>
+                    <li><a href="#ezekiel">Ezekiel</a></li>
+                    <li><a href="#bork">Bork and the Smorks</a></li>
+                    <li><a href="#moia">Moia</a></li>
+                    <li><a href="#dreadnoth">Dreadnoth the Jellied</a></li>
+                    <li><a href="#quartermaster">Quartermaster</a></li>
+                    <li><a href="#dagonhai">The Dagon'hai</a></li>
+                    <li><a href="#xarth">Xarth</a></li>
+                    <li><a href="#ocellus">Ocellus</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ul>
+            </nav>
+
+            <h2 id="before-you-go">Before your first run</h2>
+            <p>
+                Finish While Guthix Sleeps, then head for the Chasm of Tears. The quickest way without the raid's own
+                teleport is a <a href="/items/guthixian-temple-teleport">Guthixian temple teleport</a>, a scroll dropped
+                by Tormented Demons that lands close to the entrance. Without one, take a
+                <a href="/items/games-necklace-8">games necklace</a> to Tears of Guthix, then a light creature down into
+                the chasm, which needs a lit sapphire lantern. Your first visit starts a short miniquest.
+            </p>
+            <p>
+                The Wiki suggests 90 Attack, 95 Strength, 95 Ranged, 95 Hitpoints, and 75 in Defence and Magic. You can enter with lower stats, as only the quest is required.
+            </p>
+            <p>
+                <strong>Use practice mode.</strong> It arrived on 18 November 2026 and lets you fight any boss you have
+                already met, starting from any phase you have already seen. Bosses keep their real mechanics, and you
+                get a Guthixian root that heals and restores without running out. Beating a boss there from start to finish also opens the next one, even if you haven't met it in a real raid. Charged weapons still use their charges.
+            </p>
+            <p>
+                Deaths are dangerous here, including for hardcore accounts. If a teammate finishes the boss after you die, the raid goes on. If everyone dies, items go to a gravestone by the entrance and cost up to 500,000 GP to
+                reclaim, with 75% off until you have five clears.
+            </p>
+
+            <h2 id="route">Which bosses should you pick?</h2>
+            <p>
+                The Archive Guardian is always first and Ocellus is always last. For rooms two, three and four you choose
+                one door out of two:
+            </p>
+            <div class="table-wrap">
+                <table class="market-table text-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Room</th>
+                            <th scope="col">Left door</th>
+                            <th scope="col">Right door</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">2</th><td><a href="#ezekiel">Ezekiel</a>: strict positioning, one tank</td><td><a href="#bork">Bork and the Smorks</a>: shared tanking, two targets</td></tr>
+                        <tr><th scope="row">3</th><td><a href="#moia">Moia</a>: crowd control and prayer swaps</td><td><a href="#dreadnoth">Dreadnoth</a>: prayer swaps and jelly clearing</td></tr>
+                        <tr><th scope="row">4</th><td><a href="#dagonhai">Dagon'hai</a>: needs the standard spellbook</td><td><a href="#xarth">Xarth</a>: needs someone who can freeze</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                Let your spellbooks decide. Go left if someone is on the standard spellbook, because that player can charge Ezekiel's swords and then counter the Dagon'hai. Bring Ancient Magicks and the right side
+                gets easier: ice holds Dreadnoth and Xarth's corpses in place, and Blood Barrage cleans up jellies. The
+                right side also copes better with bigger teams.
+            </p>
+            <p>
+                Solo players still face bosses with a duo's worth of health, and Jagex calls solo clears "very
+                challenging". The Wiki's solo route is Ezekiel, Dreadnoth, Xarth. At least one other guide prefers the Dagon'hai for the fourth room, so try both in practice mode before you commit supplies.
+            </p>
+
+            <h2 id="gear">Gear and supplies</h2>
+            <p>
+                Crush and Ranged do most of the work in this raid. The <a href="/items/obligator-uncharged">Obligator</a> is the best crush weapon here, but an
+                <a href="/items/inquisitor-s-mace">Inquisitor's mace</a>, <a href="/items/abyssal-bludgeon">abyssal bludgeon</a>
+                or <a href="/items/zombie-axe">zombie axe</a> will do the job. For Ranged, take
+                <a href="/items/ascension-crossbows">Ascension crossbows</a>, a <a href="/items/twisted-bow">twisted bow</a>,
+                a toxic blowpipe or an <a href="/items/armadyl-crossbow">Armadyl crossbow</a>, in that rough order. Add two or
+                three pieces of Magic gear so that your utility spells land. The Bow of Faerdhinen
+                is usually a poor pick, because most bosses here have high defence against standard ranged.
+            </p>
+            <p>
+                These items each make a particular room easier:
+            </p>
+            <div class="table-wrap">
+                <table class="market-table text-table" id="guide-prices">
+                    <thead>
+                        <tr>
+                            <th scope="col">Item</th>
+                            <th scope="col" class="num">Buy price (GP)</th>
+                            <th scope="col">Why you want it</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- guide-prices:start -->
+                        <tr data-id="27612">
+                            <th scope="row"><a href="/items/venator-bow-uncharged">Venator bow (uncharged)</a></th>
+                            <td class="num" data-field="high">70,949,999</td>
+                            <td>Bounces between Moia&#39;s binders, jellies, imps and corpses</td>
+                        </tr>
+                        <tr data-id="10925">
+                            <th scope="row"><a href="/items/sanfew-serum-4">Sanfew serum(4)</a></th>
+                            <td class="num" data-field="high">16,245</td>
+                            <td>Cures Moia&#39;s cough and the prayer drain that comes with it</td>
+                        </tr>
+                        <tr data-id="12929">
+                            <th scope="row"><a href="/items/serpentine-helm-uncharged">Serpentine helm (uncharged)</a></th>
+                            <td class="num" data-field="high">2,491,494</td>
+                            <td>Stops mushroom poison and softens the cough</td>
+                        </tr>
+                        <tr data-id="11959">
+                            <th scope="row"><a href="/items/black-chinchompa">Black chinchompa</a></th>
+                            <td class="num" data-field="high">3,950</td>
+                            <td>Clears Dreadnoth&#39;s jellies in one corner</td>
+                        </tr>
+                        <tr data-id="12924">
+                            <th scope="row"><a href="/items/toxic-blowpipe-empty">Toxic blowpipe (empty)</a></th>
+                            <td class="num" data-field="high">8,437,846</td>
+                            <td>Fast Ranged damage, and the best answer to Xarth&#39;s corpses</td>
+                        </tr>
+                        <tr data-id="4695">
+                            <th scope="row"><a href="/items/mist-rune">Mist rune</a></th>
+                            <td class="num" data-field="high">99</td>
+                            <td>Water and air runes in one slot for the Dagon&#39;hai</td>
+                        </tr>
+                        <tr data-id="4699">
+                            <th scope="row"><a href="/items/lava-rune">Lava rune</a></th>
+                            <td class="num" data-field="high">36</td>
+                            <td>Earth and fire runes in one slot for the Dagon&#39;hai</td>
+                        </tr>
+                        <tr data-id="29684">
+                            <th scope="row"><a href="/items/guthixian-temple-teleport">Guthixian temple teleport</a></th>
+                            <td class="num" data-field="high">4,204</td>
+                            <td>Quickest way there until you own the Archivist&#39;s folio</td>
+                        </tr>
+                        <tr data-id="6685">
+                            <th scope="row"><a href="/items/saradomin-brew-4">Saradomin brew(4)</a></th>
+                            <td class="num" data-field="high">5,080</td>
+                            <td>About three per player per run</td>
+                        </tr>
+                        <tr data-id="3024">
+                            <th scope="row"><a href="/items/super-restore-4">Super restore(4)</a></th>
+                            <td class="num" data-field="high">8,200</td>
+                            <td>About three per player per run</td>
+                        </tr>
+                        <tr data-id="23685">
+                            <th scope="row"><a href="/items/divine-super-combat-potion-4">Divine super combat potion(4)</a></th>
+                            <td class="num" data-field="high">16,847</td>
+                            <td>One per run for the crush phases</td>
+                        </tr>
+                        <tr data-id="23733">
+                            <th scope="row"><a href="/items/divine-ranging-potion-4">Divine ranging potion(4)</a></th>
+                            <td class="num" data-field="high">6,898</td>
+                            <td>One per run for the Ranged phases</td>
+                        </tr>
+                        <!-- guide-prices:end -->
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note" id="guide-price-status">
+                Prices from the <a href="https://prices.runescape.wiki/">OSRS Wiki</a>, as of
+                <time data-guide-snapshot datetime="2027-01-01T04:08Z">2027-01-01 04:08 UTC</time>.
+            </p>
+            <p>
+                As a starting point for supplies, the Wiki's duo money-making page budgets three brews, three super
+                restores, one divine super combat and one divine ranging per player. Learners should bring more. Health,
+                prayer, run energy and special attack all refill after each boss, so don't save your special attack or your prayer for the next room.
+            </p>
+
+            <h3 id="defence">Defence drains worth calling</h3>
+            <p>
+                Some bosses stop losing Defence once 40% of it is gone. Past that floor, another drain is a wasted special. The rest can go all the way to zero. The last column counts specials that hit:
+            </p>
+            <div class="table-wrap">
+                <table class="market-table text-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Boss</th>
+                            <th scope="col" class="num">Start</th>
+                            <th scope="col" class="num">Floor</th>
+                            <th scope="col">Specials needed</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Archive Guardian</th><td class="num">260</td><td class="num">156</td><td>4 Ralos</td></tr>
+                        <tr><th scope="row">Ezekiel</th><td class="num">200</td><td class="num">120</td><td>2 maul or warhammer</td></tr>
+                        <tr><th scope="row">Bork</th><td class="num">300</td><td class="num">180</td><td>2 maul or warhammer</td></tr>
+                        <tr><th scope="row">The Smorks</th><td class="num">220</td><td class="num">0</td><td>2 maul + 4 Ralos</td></tr>
+                        <tr><th scope="row">Moia</th><td class="num">195</td><td class="num">117</td><td>2 Ralos</td></tr>
+                        <tr><th scope="row">Dreadnoth</th><td class="num">125</td><td class="num">0</td><td>5 Ralos</td></tr>
+                        <tr><th scope="row">Dagon'hai (each)</th><td class="num">100</td><td class="num">0</td><td>3 Ralos</td></tr>
+                        <tr><th scope="row">Xarth</th><td class="num">170</td><td class="num">102</td><td>2 Ralos</td></tr>
+                        <tr><th scope="row">Ocellus, phase 1</th><td class="num">215</td><td class="num">129</td><td>2 Ralos or 2 maul</td></tr>
+                        <tr><th scope="row">Ocellus, phase 3</th><td class="num">250</td><td class="num">150</td><td>2 maul or 3 Ralos</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="table-note">
+                Ralos is the <a href="/items/tonalztics-of-ralos-uncharged">Tonalztics of Ralos</a>, maul is the
+                <a href="/items/elder-maul">elder maul</a> and warhammer is the
+                <a href="/items/dragon-warhammer">dragon warhammer</a>.
+            </p>
+
+            <h2 id="archive-guardian"><img src="https://oldschool.runescape.wiki/images/Archive_Guardian_icon.png" alt="" width="25" height="25" loading="lazy">Archive Guardian strategy (room 1)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Missiles while it flies, Melee against the vines, Magic for the beam</dd></div>
+                <div><dt>Hit it with</dt><dd>Ranged in the air, crush on the ground. Weak to fire spells, immune to Ancient Magicks</dd></div>
+                <div><dt>What kills teams</dt><dd>Taking the beam alone in the last phase</dd></div>
+            </dl>
+            <p>
+                The Guardian floats behind a shield. Break the shield and it drops to the floor, where you have about 20
+                seconds to hit its real health with melee before it takes off again. The party leader tanks first, and the next player in the party list takes over each time it lands.
+            </p>
+            <p>
+                Its rocks hit everyone in front of it, so the tank should stand on one side, within about five tiles,
+                while the rest attack from another side. Every few attacks it plants mushrooms near players. Step next to one and
+                straight back out by two tiles to pop it safely. Teammates still standing nearby take the blast, so
+                call it or stack up before you pop.
+            </p>
+            <p>
+                Stand one tile clear when the shield breaks, because the landing hurts anyone underneath. On the ground
+                it grows vines that swipe a 3x3 area. Melee players should circle the boss in the same direction so that
+                nobody drags a vine onto someone else.
+            </p>
+            <p>
+                The stone guardians around the room are free damage. Breaking one strips 40% of the boss's shield, or
+                15% of its health if the shield is already down. Three of them can be attacked. Strong teams break both
+                western ones early, and everyone else can break one now and save the rest.
+            </p>
+            <p>
+                At a third of its health it stays in the air and alternates mushrooms with a beam aimed at one named
+                player. Everyone should stand on that player's tile or in the line of the beam, with Protect from Magic
+                on. The damage is split between the players it hits. Line the beam up with a stone guardian and it will
+                break that too.
+            </p>
+
+            <h2 id="ezekiel"><img src="https://oldschool.runescape.wiki/images/Ezekiel_icon.png" alt="" width="24" height="25" loading="lazy">Ezekiel strategy (room 2, left)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Melee, then Magic for the lightning</dd></div>
+                <div><dt>Hit him with</dt><dd>Crush. Slow, heavy weapons suit all the moving</dd></div>
+                <div><dt>What kills teams</dt><dd>Letting every sword miss him</dd></div>
+            </dl>
+            <p>
+                Whoever walks in first is the tank for the whole first phase. Ezekiel's swing covers everything except
+                the tiles directly behind him, so the tank holds still and everyone else stands at his back. If the tank walks out of reach, he hits the full team with heavy magic instead.
+            </p>
+            <p>After two swings, two things happen at once:</p>
+            <ul>
+                <li><strong>A star erupts around him, twice.</strong> Move two tiles away diagonally.</li>
+                <li><strong>Three or four swords line up at the edge of the room.</strong> About eight seconds later they
+                    fly across it. At least one has to hit Ezekiel.</li>
+            </ul>
+            <p>
+                A sword that connects hurts and stuns him. If they all miss, he heals and gets stronger. The tank drags him into a sword's lane, then everyone sidesteps at the moment the yellow bar
+                vanishes. A clean dodge gives back 5% special attack energy, and three separate swords can give 15%.
+            </p>
+            <p>
+                Wind spells cast at a sword charge it up for much more damage. That applies to you as well: a charged sword can
+                hit a player for up to 70, so only charge one you are sure you can dodge.
+            </p>
+            <h3 id="ezekiel-lightning">Ezekiel's lightning pattern</h3>
+            <p>
+                At around a third of his health he traps the team in a 3x3 square and hangs three swords in a V in front
+                of it. Lightning strikes two of them. <strong>Look for the sword that was not struck, then stand in the
+                back row of that same column.</strong> That one rule covers all three patterns:
+            </p>
+            <div class="bolt-grids">
+                <figure>
+                    <svg viewBox="0 0 96 170" role="img" aria-label="Left and centre swords struck: stand back right"><use href="#bg"/><use href="#hit" x="0" y="0"/><use href="#hit" x="32" y="22"/><use href="#miss" x="64" y="0"/><use href="#safe" x="64" y="134"/></svg>
+                    <figcaption>Right one spared:<br><strong>back right</strong></figcaption>
+                </figure>
+                <figure>
+                    <svg viewBox="0 0 96 170" role="img" aria-label="Right and centre swords struck: stand back left"><use href="#bg"/><use href="#miss" x="0" y="0"/><use href="#hit" x="32" y="22"/><use href="#hit" x="64" y="0"/><use href="#safe" x="0" y="134"/></svg>
+                    <figcaption>Left one spared:<br><strong>back left</strong></figcaption>
+                </figure>
+                <figure>
+                    <svg viewBox="0 0 96 170" role="img" aria-label="Left and right swords struck: stand back centre"><use href="#bg"/><use href="#hit" x="0" y="0"/><use href="#miss" x="32" y="22"/><use href="#hit" x="64" y="0"/><use href="#safe" x="32" y="134"/></svg>
+                    <figcaption>Centre one spared:<br><strong>back centre</strong></figcaption>
+                </figure>
+            </div>
+            <p class="table-note">
+                Blue swords were struck by lightning, the outlined one was spared, and green marks the safest tile. Ezekiel is at the
+                top.
+            </p>
+            <p>
+                He uses each pattern once per set of three, and the centre one is never last. See two and you already know
+                the third. Each timed dodge returns another 5% special energy, so save your strongest special for this
+                phase.
+            </p>
+
+            <h2 id="bork"><img src="https://oldschool.runescape.wiki/images/Bork_icon.png" alt="" width="25" height="25" loading="lazy">Bork and the Smorks strategy (room 2, right)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Melee on Bork, Missiles or Magic against the Smorks</dd></div>
+                <div><dt>Hit them with</dt><dd>Crush on Bork while he is stunned, Ranged on the Smorks</dd></div>
+                <div><dt>What kills teams</dt><dd>Killing the Smorks before Bork</dd></div>
+            </dl>
+            <p>
+                Bork chases one player with his drum while the Smorks shell everyone else from their cart. Bork's armour
+                takes 8 off every melee and ranged hit, and it climbs to 14 as the Smorks lose health. The answer is to
+                get him hit by the Smorks' own cannon, which stuns him and removes that armour for about 19 seconds.
+            </p>
+            <p>The Smorks repeat the same order, and they shout before the big attacks:</p>
+            <ul>
+                <li><strong>One to three normal shots.</strong> Tools need Protect from Missiles and potions need Protect
+                    from Magic.</li>
+                <li><strong>"Fireeeeeeeeee!", "Burny gloop!" or "Hot stuff!"</strong> means napalm on one player. Leave
+                    the tile, and stay out near the wall so the burning trail lands away from the tank.</li>
+                <li><strong>"Big bomb! Bork watch out!"</strong> means the cannonball. It comes after another one to three normal shots. The tank steps back two tiles so
+                    that it lands on Bork.</li>
+            </ul>
+            <p>
+                Unload on Bork while he is down. When he yells "Bork very angry!!" he is about to stomp four times, and
+                the only cover is behind the Smorks' cart. He then shouts the name of the next tank.
+            </p>
+            <p>
+                Bring the Smorks low, but don't finish them. If they die first, Bork stomps non-stop and there is no cart left
+                to hide behind. Kill Bork, then mop up. The Smorks fire every two ticks once he is dead, and their normal shots do up to 7 through prayer.
+            </p>
+
+            <h2 id="moia"><img src="https://oldschool.runescape.wiki/images/Moia_icon.png" alt="" width="25" height="25" loading="lazy">Moia strategy (room 3, left)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Missiles, flicking to Magic for the blade. Melee when she vanishes</dd></div>
+                <div><dt>Hit her with</dt><dd>Ranged first, then crush or stab once she stands in the middle. Weak to wind spells</dd></div>
+                <div><dt>What kills teams</dt><dd>Undead binders left alive when her timer ends</dd></div>
+            </dl>
+            <p>
+                Moia has no tank, and nearly everything she does hits the whole team. She starts with eight undead binders and adds more every 18 seconds. If all nine spots are full when she tries, she slams the
+                room for 30 to 40 and heals herself and every binder. Clear binders first and hit Moia in the gaps.
+            </p>
+            <h3>Phase 1: hold the north-west corner</h3>
+            <p>
+                Binders move one spot along a fixed loop every six seconds and hit anyone within two tiles. Stand in the
+                north-west corner. The next binder to reach you always comes from the centre of the room, so keep killing that one.
+                Staying put also stops Moia from teleporting across the room.
+            </p>
+            <figure class="binder-map">
+                <svg viewBox="0 0 192 192" role="img" aria-label="Binder loop: north-west, north, north-east, east, south-east, south, south-west, west, centre, then back to north-west">
+                    <defs><marker id="arrow" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--text-secondary)"/></marker></defs>
+                    <path d="M1 1h190v190H1z" fill="var(--bg-contrast)" stroke="var(--border-color)"/>
+                    <g stroke="var(--text-secondary)" stroke-width="2" fill="none"><path d="M44 38 84 58" marker-end="url(#arrow)"/><path d="M108 58 148 38" marker-end="url(#arrow)"/><path d="M160 45 160 83" marker-end="url(#arrow)"/><path d="M160 109 160 147" marker-end="url(#arrow)"/><path d="M148 154 108 134" marker-end="url(#arrow)"/><path d="M84 134 44 154" marker-end="url(#arrow)"/><path d="M32 147 32 109" marker-end="url(#arrow)"/><path d="M45 96 83 96" marker-end="url(#arrow)"/><path d="M87 87 41 41" marker-end="url(#arrow)"/></g>
+                    <path d="M23 23h18v18h-18z" fill="var(--accent-green)"/>
+                    <path d="M87 55h18v18h-18z" fill="var(--text-muted)"/>
+                    <path d="M151 23h18v18h-18z" fill="var(--text-muted)"/>
+                    <path d="M23 87h18v18h-18z" fill="var(--text-muted)"/>
+                    <path d="M87 87h18v18h-18z" fill="var(--chart-red)"/>
+                    <path d="M151 87h18v18h-18z" fill="var(--text-muted)"/>
+                    <path d="M23 151h18v18h-18z" fill="var(--text-muted)"/>
+                    <path d="M87 119h18v18h-18z" fill="var(--text-muted)"/>
+                    <path d="M151 151h18v18h-18z" fill="var(--text-muted)"/>
+                </svg>
+                <figcaption>The loop the binders walk, with north at the top. Stand on the green spot and kill whatever is on the red one.</figcaption>
+            </figure>
+            <p> Ranged never misses a binder and always hits near its maximum, which is why
+                the <a href="/items/venator-bow-uncharged">Venator bow</a> is so good here. When two of them bunch
+                up, its arrows bounce between both.
+            </p>
+            <p>Fit your damage on Moia around her two specials:</p>
+            <ul>
+                <li><strong>Magic blade.</strong> After three or four ranged attacks she teleports and throws a blade for
+                    up to 45. Keep Protect from Missiles on until you see her throwing animation, swap to Protect from
+                    Magic, then swap back. Her next ranged shot lands just before the blade, so swapping early hurts as
+                    well. You also stop attacking when she teleports, so click her again.</li>
+                <li><strong>Smoke.</strong> One player gets a cough that hits for 2, 5, 13 and then 20, and drains the same amount
+                    of prayer. Leave one empty tile between that player and everyone else. A
+                    <a href="/items/sanfew-serum-4">Sanfew serum</a> deals with both the poison and the prayer drain, while a
+                    <a href="/items/serpentine-helm-uncharged">serpentine helm</a> only softens the damage. Binders can
+                    catch the cough and pass it back to you.</li>
+            </ul>
+            <h3>Phase 2: race the timer</h3>
+            <p>
+                At about a third of her health she shouts "Cease this futile resistance!", heals the remaining binders and
+                disappears for six seconds. Work through this in order:
+            </p>
+            <ol>
+                <li>Switch to Protect from Melee and kill the binder in the centre of the room. She comes back on that spot and
+                    heals from it if it is alive.</li>
+                <li>Go back to Protect from Missiles when she reappears. The Magic blade continues, with only a tick to react.</li>
+                <li>Clear every other binder. You have 24 seconds before she explodes for roughly 25 damage per living
+                    binder.</li>
+                <li>Swap to melee once the last one falls. Her crush defence is far lower than her Ranged or Magic defence, and
+                    she is now in reach.</li>
+            </ol>
+            <p>
+                If the timer runs out with no binders alive, she summons six more and starts a slightly shorter count.
+                Most teams finish inside two counts. It helps to thin out the binders before you push her into this phase, because every one still standing is healed to
+                full.
+            </p>
+            <p class="table-note">Moia's health: 1,900 solo or duo, 2,760 trio, 3,550 with four, 4,350 with five.</p>
+
+            <h2 id="dreadnoth"><img src="https://oldschool.runescape.wiki/images/Dreadnoth_the_Jellied_icon.png" alt="" width="25" height="25" loading="lazy">Dreadnoth the Jellied strategy (room 3, right)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Melee for slams, Missiles for the three shots after</dd></div>
+                <div><dt>Hit him with</dt><dd>Ranged until 25% health, then melee if you have room to move. Weak to fire spells</dd></div>
+                <div><dt>What kills teams</dt><dd>Reaching 25% with jellies still on the floor</dd></div>
+            </dl>
+            <p>
+                Dreadnoth is slow. He moves one tile every two ticks, and a tick is 0.6 seconds. Standing beside him is never safe, because he punches whoever is there for up to 30, even through prayer. Keep him away from the team by having one player
+                freeze him with ice spells, or take turns with the Scorching bow's special. He resists freezes, so they
+                last only 60% as long as normal. He counts as a demon, but demonbane weapons get just a quarter of their
+                usual bonus.
+            </p>
+            <h3>The four health marks</h3>
+            <p>
+                His big attacks are tied to his health, so you can see each one coming:
+            </p>
+            <div class="table-wrap">
+                <table class="market-table text-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Health</th>
+                            <th scope="col">What happens</th>
+                            <th scope="col">What to do</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">85%</th><td>One slam, three shots, then jellies</td><td>Pray Melee, then Missiles, then back to Melee</td></tr>
+                        <tr><th scope="row">65%</th><td>Two slams, three shots, then jellies</td><td>Stay on Melee through both slams</td></tr>
+                        <tr><th scope="row">45%</th><td>Three slams, three shots, then jellies</td><td>Same again, then clear every jelly</td></tr>
+                        <tr><th scope="row">25%</th><td>"*glub glub*": he leaps from player to player</td><td>Pray Melee for the landing, then Missiles for the shot after it. Keep moving</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                Each slam or shot can do 30 damage, and the slams reach the whole room. He stands still for the entire sequence, so stop spending freezes
+                and Scorching bow specials when he gets close to a mark.
+            </p>
+            <h3>Clearing the jellies</h3>
+            <p>
+                Three jellies land around every player. Stack the team in one corner before they drop and all of them arrive in one
+                pile, ready for <a href="/items/black-chinchompa">black chinchompas</a>, a Venator bow or Blood Barrage.
+                Blood is the better barrage here, since it heals you and there are usually too many jellies for a freeze
+                to cover.
+            </p>
+            <p>
+                Protect from Melee stops their damage but turns it into prayer drain, so drink a dose before the pile
+                reaches you. Dead jellies leave red pools that tick for 6 to 8. Clear in one corner and fight in another.
+            </p>
+            <h3>Below 25%</h3>
+            <p>
+                Don't cross this line until the floor is clean. Dreadnoth absorbs any jelly he lands on and heals for
+                its remaining health, and landing on a player heals him for 30 to 40. He turns to face his next
+                target before he jumps, and he can't jump further than five tiles. If he is looking at you, start
+                running.
+            </p>
+            <p>
+                His normal punch is gone in this phase, so it is the best time for melee. When he dies, seven jellies spill out at half
+                health and the room only ends once they are dead. Keep your prayer up until then.
+            </p>
+            <p class="table-note">Dreadnoth's health: 2,100 solo or duo, 3,050 trio, 3,930 with four, 4,810 with five.</p>
+
+            <h2 id="quartermaster">Restocking at the quartermaster</h2>
+            <p>
+                After room three a quartermaster sets up in the main hall. You pay with supply credits earned in the first
+                three fights, about 22 or 23 for a deathless run and fewer if you died. Brews and super restores cost 3
+                credits each, prayer potions and manta rays cost 2. Anything dropped on the floor disappears when you enter
+                the next room, so sort out who needs what before anyone opens a door.
+            </p>
+
+            <h2 id="dagonhai"><img src="https://oldschool.runescape.wiki/images/Dagon%27hai_Elder_icon.png" alt="" width="25" height="25" loading="lazy">Dagon'hai strategy (room 4, left)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Missiles for the Elder's rocks, Magic for his Water Surge</dd></div>
+                <div><dt>Must have</dt><dd>One player on standard spells with runes for all four elements</dd></div>
+                <div><dt>What kills teams</dt><dd>Missing four spells or tomes, which fills the cauldron</dd></div>
+            </dl>
+            <p>
+                An Elder and two monks are running a ritual around a cauldron. All three share one health pool, and only
+                the Elder attacks you. Empty the pool five times to break the ritual. Every spell or tome you fail to
+                stop adds a quarter to the cauldron, and four of those usually ends the raid.
+            </p>
+            <h3>Countering the spells</h3>
+            <p>
+                When one of them channels, you have about ten seconds to hit that same one with a spell of the element they
+                name. Listen for the shout:
+            </p>
+            <div class="table-wrap">
+                <table class="market-table text-table">
+                    <thead><tr><th scope="col">They shout</th><th scope="col">Cast</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">"I'll feed the flames!"</th><td>Any fire spell</td></tr>
+                        <tr><th scope="row">"I'll guide the flow!"</th><td>Any water spell</td></tr>
+                        <tr><th scope="row">"I'll focus the winds!"</th><td>Any wind spell</td></tr>
+                        <tr><th scope="row">"I'll strengthen the bond!"</th><td>Any earth spell</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                Bring a Magic attack bonus of +75 so that the counter can't splash. <a href="/items/mist-rune">Mist runes</a>
+                and <a href="/items/lava-rune">lava runes</a> cover all four elements in two slots. A successful counter
+                stuns the caster and makes them take 15% more damage for about seven seconds.
+            </p>
+            <h3>Blocking the tomes</h3>
+            <p>
+                A monk who shouts "What have we here?" is about to throw a god book at the cauldron. Stand in the beam between the monk and the cauldron to block it. The books
+                always come in the same order:
+            </p>
+            <ul>
+                <li><strong>Zamorak:</strong> up to 30 damage and a burn for the blocker, then fireballs aimed at
+                    every player. Everyone should move off their tile.</li>
+                <li><strong>Bandos:</strong> up to 55 damage, so send someone with high health. A shockwave then spreads
+                    from the blocker. Everyone else should run into the wave, not away from it.</li>
+                <li><strong>Saradomin:</strong> letting this one through heals the whole team for 55. Teams often do it
+                    on purpose, which is fine as long as the cauldron isn't already at three quarters.</li>
+            </ul>
+            <p>
+                Each time the pool empties, two rifts open in a corner, then three on the last set. Stand between them to close them. If any imps
+                get out, kill them, because each one makes your next hit do 33% more. The
+                corners go clockwise, so you can be waiting at the next one.
+            </p>
+
+            <h2 id="xarth"><img src="https://oldschool.runescape.wiki/images/Xarth_icon.png" alt="" width="25" height="25" loading="lazy">Xarth strategy (room 4, right)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Magic in phase 1, Missiles in phase 2</dd></div>
+                <div><dt>Hit him with</dt><dd>Ranged first, then crush once his fire shield drops. Weak to water spells</dd></div>
+                <div><dt>What kills teams</dt><dd>Burn stacks, each adding 8% to the damage you take</dd></div>
+            </dl>
+            <p>
+                Melee does nothing in phase 1. After five attacks Xarth binds everyone and throws fireballs, so move as
+                soon as you can. He then sets off an explosion that does 45, or more if you are already burning. Get behind one of the three rubble pillars after the fireballs land. If the whole team hides too early, he burns everyone for about 25 instead. The whole team should
+                use the same pillar and approach from the same side, because each blast costs you a pillar and a split team can lose
+                two at once. Take turns tanking so that nobody collects all the burns.
+            </p>
+            <p>
+                The third explosion starts phase 2 and leaves fires on the floor. Now melee works, but he hits whoever is closest.
+                Step back one tile when you see his ranged attack leave, then step in and hit again.
+            </p>
+            <p>
+                Every four attacks he raises corpses that walk towards him and heal him. If two reach him within about a
+                minute, he explodes again. Freeze each one a tile before it arrives, so it stands beside him, then kill it with a
+                <a href="/items/toxic-blowpipe-empty">toxic blowpipe</a> or a Venator bow. The bow hits Xarth at the same time. Ice
+                Barrage holds a corpse for about 19 seconds, Undead Grasp for 6 and water spells for 5. Don't use fire
+                spells on them, as that raises more.
+            </p>
+
+            <h2 id="ocellus"><img src="https://oldschool.runescape.wiki/images/Ocellus_icon.png" alt="" width="25" height="25" loading="lazy">Ocellus strategy (final boss)</h2>
+            <dl class="brief">
+                <div><dt>Pray</dt><dd>Phase 1: Missiles for orange rocks, Magic for blue water. Phase 3: Melee. Phase 4: read the floor</dd></div>
+                <div><dt>Hit him with</dt><dd>Ranged in phases 1 and 2, crush in 3, both in 4</dd></div>
+                <div><dt>What kills teams</dt><dd>Being slow to leave a crumbling platform</dd></div>
+            </dl>
+            <h3>Phase 1: block the cracks</h3>
+            <p>
+                Ocellus walks to a corner, stops, and drains energy through seven cracks near his feet. Stand on the cracks to
+                block them. It stings a little, but it gives you charges that heal you when you attack. After the seventh, he slams
+                the ground around him, so back off two tiles.
+            </p>
+            <p>
+                At about two thirds of his shield he does a harder version from the centre. Here the slam follows every second
+                crack, and it happens four times: block, block, step out two tiles, repeat. He then fires whatever he
+                managed to collect at the team. This comes round once more later in the phase. The Wiki puts it at 25% and another guide at 33%, so be ready from a third.
+            </p>
+            <h3>Phase 2: follow the portals</h3>
+            <p>
+                Gather in one quarter of the room. Two orange portals mark a safe row and a safe column, so stand where
+                they cross. After five volleys the floor turns purple and an orange portal opens. Take it to the next quarter straight
+                away. Keep attacking the Blade in the middle throughout, because part of that damage is passed on to
+                Ocellus at each move.
+            </p>
+            <h3>Phase 3: four platforms</h3>
+            <p>
+                His Defence resets, so open with two elder maul specials. Four censers stand around the room and each works once. The Bandosian one makes your next melee hit land at full damage if you use it within six seconds, so start on its platform. One player is named as tank for each platform, starting with the party
+                leader. Everyone else stands directly opposite the tank, which adds 10% to their damage.
+            </p>
+            <ul>
+                <li><strong>On arrival,</strong> void pools hang over everyone but the tank and drop when you stop moving. Stack up
+                    at the platform's edge. The pools are copied to the platforms you haven't reached yet, so bad placement follows you.</li>
+                <li><strong>Normal attacks:</strong> two hits with Protect from Melee on, then a sweep in the direction he
+                    faces. If the tank stands diagonally to him, one step is enough to dodge.</li>
+                <li><strong>Void Spin:</strong> Protect from Melee for the spin, off as the purple pulse goes out, then on
+                    again as the saw blade forms. Dodge the falling rubble while you do it.</li>
+                <li><strong>Untether:</strong> he floats up. Stand under him, inside the purple border, and run out on its second bright
+                    flash.</li>
+                <li><strong>Insolence:</strong> repeated sweeps at random players that leave cracks. Hide under him between sweeps.</li>
+                <li><strong>Void bombs:</strong> kill them within 18 seconds. If a vine grabs a teammate, someone else has to cut
+                    them free.</li>
+            </ul>
+            <p>
+                At 75%, 50% and 25% he says "Obliteration..." or "Run... It matters not..." and destroys the platform. Stop
+                attacking and jump across the rocks at once. Anyone still on the platform or the rocks when they fall dies instantly.
+            </p>
+            <h3>Phase 4: the last platform</h3>
+            <p>
+                He alternates between two stances. In the air he reflects melee, so use Ranged. On the ground he reflects
+                Ranged, so use melee. In both, he takes half your health and leaves it on the floor as a soul fragment. Pick it up
+                once it is fully grown to get the health back. A chain also slams your tile every two ticks, so attack,
+                step, attack, step.
+            </p>
+            <p>
+                Six chains later he charges a blast, and the pattern under him tells you what to pray. Blades closing in
+                from the outside mean Melee, a pulsing circle with rays means Magic, and arrows pointing outwards mean Missiles.
+                The wrong prayer costs 40 to 60 health and heals him.
+            </p>
+
+            <h2 id="loot">What you get for it</h2>
+            <p>
+                A duo has a 1 in 17 chance of seeing a unique per clear, a trio 1 in 12.5 and a team of five 1 in 9.5.
+                Deaths lower those odds and cut the share of the person who died. Our
+                <a href="/guides/fractured-archive-raid-4-items">Raid 4 items guide</a> has live prices for every drop, and
+                <a href="/bosses/">boss loot</a> compares other bosses by GP per hour.
+            </p>
+
+            <h2 id="faq">Questions</h2>
+            <h3>How do you start Raids 4 in OSRS?</h3>
+            <p>Complete While Guthix Sleeps, then go to the entrance in the Chasm of Tears. A Guthixian temple teleport is the quickest way there. Trying to enter for the first time starts a short miniquest.</p>
+            <h3>What is the easiest Fractured Archive route?</h3>
+            <p>It depends on your spellbooks. Teams with a standard spellbook player usually go left: Ezekiel, Moia, Dagon'hai. Teams with Ancient Magicks usually go right: Bork, Dreadnoth, Xarth. You can also mix the two.</p>
+            <h3>Is Moia or Dreadnoth easier?</h3>
+            <p>Dreadnoth is usually simpler to learn, because his big attacks come at fixed health marks and one player can handle the freezing. Pick Moia if your team has Venator bows and is quick at swapping prayers.</p>
+            <h3>Can you solo the Fractured Archive?</h3>
+            <p>Yes, but bosses have the same health as they do for two players, and any death ends the raid. Jagex recommends teams of three to five.</p>
+            <h3>Does Raids 4 have a practice mode?</h3>
+            <p>Yes, since 18 November 2026. You can practise any boss you have already reached, from any phase you have already seen. It costs no food or potions, but charged weapons still use charges.</p>
+            <p class="guide-meta mt-8">
+                Mechanics were checked on 1 January 2027 against the
+                <a href="https://oldschool.runescape.wiki/w/The_Fractured_Archive/Strategies">OSRS Wiki</a>, Jagex's update
+                posts up to 16 December and other player guides. Where they disagree, we say so. Jagex is still
+                adjusting this raid, so check the Wiki if something looks different in game.
+            </p>
+
+        </main>
+
+        <footer class="site-footer">
+            <nav aria-label="Footer">
+                <a href="/">Prices</a>
+                <a href="/items/">All items</a>
+                <a href="/market-report/">Market report</a>
+                <a href="/hardcore/">Hardcore Worlds</a>
+                <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
+                <a href="/merchanting">Merchanting guide</a>
+                <a href="/calculators/">Skill calculators</a>
+                <a href="/tile-markers/">Tile markers</a>
+                <a href="/acknowledgements">Acknowledgements</a>
+            </nav>
+            <p>Price data from the <a href="https://prices.runescape.wiki/" class="link">OSRS Wiki</a>.</p>
+            <p>© osrs.lol. A fan site, not affiliated with Jagex Ltd. RuneScape and OSRS are registered trademarks of Jagex Ltd.</p>
+        </footer>
+
+    </div>
+    <!-- build.js refreshes the shopping list prices every day; this swaps in live ones -->
+    <script>
+        // A plain GET with no custom headers, so Firefox doesn't send a CORS preflight the Wiki rejects
+        fetch('https://prices.runescape.wiki/api/v1/osrs/latest')
+            .then(response => {
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                return response.json();
+            })
+            .then(json => {
+                const data = json && json.data;
+                if (!data) return;
+                document.querySelectorAll('#guide-prices tbody tr[data-id]').forEach(row => {
+                    const price = data[row.dataset.id];
+                    if (price && price.high) row.querySelector('[data-field="high"]').textContent = price.high.toLocaleString('en-US');
+                });
+                document.getElementById('guide-price-status').innerHTML = 'Live prices from the <a href="https://prices.runescape.wiki/">OSRS Wiki</a>, updated just now.';
+            })
+            .catch(() => {
+                // Keep today's snapshot on screen if the live prices can't load
+            });
+    </script>
+</body>
+
+</html>
