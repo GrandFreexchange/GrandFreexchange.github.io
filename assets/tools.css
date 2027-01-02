@@ -1,0 +1,261 @@
+/* Player tools: dry calculator, cost to 99, gear setups, item comparisons and update price watch.
+   Loaded after bossloot.css, which has the tables, facts and lists. Bump TOOLS_ASSET_VERSION in
+   page-kit.js after changing this file. */
+
+.tool-form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 16px;
+}
+
+@media (max-width: 639px) {
+    .tool-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tool-field-wide { grid-column: 1 / -1; }
+}
+
+@media (min-width: 640px) {
+    .tool-field-wide { grid-column: span 2; }
+}
+
+.tool-field label {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.tool-field .field,
+.market-table .field { font-variant-numeric: tabular-nums; }
+
+.tool-result {
+    margin: 16px 0;
+    color: var(--text-primary);
+    font-size: 1.0625rem;
+    line-height: 1.5;
+}
+
+.tool-result strong { color: var(--accent-gold); font-weight: 600; }
+
+@media (min-width: 768px) {
+    .facts.facts-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.facts-three { margin: 1rem 0 0.75rem; }
+.facts-three:first-child { margin-top: 0; }
+
+.tool-more { margin-top: 16px; }
+
+.tool-more summary {
+    color: var(--accent-gold);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tool-more[open] summary { margin-bottom: 12px; }
+
+.tool-more .tool-result { margin-bottom: 0; }
+
+/* Second line under a table's row name or figure */
+.market-table th small,
+.market-table td small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+    font-weight: 400;
+}
+
+.card .market-table tbody th a { color: var(--text-primary); text-decoration: none; }
+.card .market-table tbody th a:hover { color: var(--accent-gold); text-decoration: underline; }
+.card .market-table tbody th small a { color: var(--text-secondary); }
+
+/* Phones: tighter cells, and names and headings that wrap, so every table fits without scrolling */
+@media (max-width: 639px) {
+    .dry-table th, .dry-table td, .odds-table th, .odds-table td, .route-table th, .route-table td,
+    .methods-table th, .methods-table td, .skills-table th, .skills-table td,
+    .gear-table th, .gear-table td, .gear-hub-table th, .gear-hub-table td, .compare-table th, .compare-table td, .compare-hub-table th, .compare-hub-table td, .upgrade-table th, .upgrade-table td,
+    .watch-table th, .watch-table td, .watch-hub-table th, .watch-hub-table td { padding-left: 6px; padding-right: 6px; }
+    .dry-table th, .odds-table th, .route-table th, .methods-table th, .skills-table th,
+    .gear-table th, .gear-hub-table th, .compare-table th, .compare-hub-table th, .upgrade-table th, .watch-table th, .watch-hub-table th, .watch-hub-table td { white-space: normal; }
+    .odds-table th, .odds-table td { padding-left: 3px; padding-right: 3px; }
+}
+
+/* ---------- Dry calculator ---------- */
+.dry-table input.field {
+    width: 72px;
+    padding: 6px 8px;
+    text-align: right;
+}
+
+.dry-table .is-dry strong { color: var(--accent-red); }
+.dry-table .is-lucky strong { color: var(--accent-green); }
+.dry-table td strong { font-weight: 600; }
+.dry-table tr.is-any th { color: var(--accent-gold); }
+
+@media (max-width: 639px) {
+    .dry-table input.field { width: 52px; }
+    .dry-table td small { white-space: normal; }
+    .odds-table th:nth-child(5), .odds-table td:nth-child(5) { display: none; }
+    .dry-table th:nth-child(3), .dry-table td:nth-child(3),
+    .dry-table th:nth-child(6), .dry-table td:nth-child(6) { display: none; }
+}
+
+/* ---------- Cost to 99 ---------- */
+@media (min-width: 640px) {
+    .tool-form-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 639px) {
+    .tool-form-three .tool-field:last-child { grid-column: 1 / -1; }
+}
+
+.tool-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    margin-top: 8px;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.route-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+}
+
+@media (max-width: 639px) {
+    .route-cards { grid-template-columns: 1fr; }
+}
+
+.route-card {
+    padding: 14px 16px;
+    background-color: var(--bg-contrast);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.route-card h3 {
+    color: var(--accent-gold);
+    font-weight: 600;
+}
+
+.route-gp {
+    margin-top: 4px;
+    font-size: 1.375rem;
+    font-weight: 700;
+    line-height: 1.3;
+    font-variant-numeric: tabular-nums;
+}
+
+.route-hours {
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+}
+
+.card .route-table tbody th small a { color: var(--text-secondary); font-size: 0.875rem; }
+.route-table tbody th { font-variant-numeric: tabular-nums; }
+
+.skills-table tbody th a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skills-table tbody th img { width: 24px; height: 24px; object-fit: contain; }
+.skills-table td span { font-weight: 600; }
+
+@media (max-width: 639px) {
+    .methods-table th:nth-child(2), .methods-table td:nth-child(2),
+    .methods-table th:nth-child(3), .methods-table td:nth-child(3) { display: none; }
+}
+
+/* ---------- Gear setups ---------- */
+.gear-heading {
+    margin-top: 20px;
+    color: var(--accent-gold);
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.gear-why,
+.gear-next {
+    max-width: 68ch;
+    margin-top: 6px;
+    color: var(--text-primary);
+    line-height: 1.55;
+}
+
+.gear-next { margin-top: 14px; }
+
+.gear-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.gear-item img,
+.gear-blank { flex: 0 0 27px; width: 27px; height: 24px; object-fit: contain; }
+
+.gear-table th:first-child,
+.gear-table .own-cell { width: 44px; text-align: center; }
+.gear-table .own-cell input { width: 18px; height: 18px; vertical-align: middle; cursor: pointer; }
+.gear-table .own-cell input:disabled { visibility: hidden; }
+.gear-table th:nth-child(2) { text-align: left; }
+.gear-table .gear-group th {
+    width: auto;
+    padding-top: 14px;
+    color: var(--accent-gold);
+    text-align: left;
+}
+.gear-table .is-owned .gear-item,
+.gear-table .is-owned [data-f="cost"] { opacity: 0.55; }
+.gear-table .is-owned [data-f="cost"] { text-decoration: line-through; }
+.gear-table td.gear-earned { color: var(--text-secondary); white-space: normal; }
+
+.gear-hub-table tbody th a,
+.compare-hub-table tbody th a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+.gear-hub-table tbody th img,
+.compare-hub-table tbody th img { width: 27px; height: 24px; object-fit: contain; }
+
+/* ---------- Comparisons ---------- */
+.compare-earn {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin: 16px 0;
+    color: var(--text-primary);
+}
+
+.compare-earn input.field { width: 84px; }
+.compare-earn strong { color: var(--accent-gold); font-weight: 600; }
+
+@media (max-width: 639px) {
+    .compare-table thead th { font-size: 0.8125rem; }
+    .compare-table th, .compare-table td { padding-left: 4px; padding-right: 4px; }
+    .compare-hub-table th:nth-child(2), .compare-hub-table td:nth-child(2),
+    .compare-hub-table th:nth-child(3), .compare-hub-table td:nth-child(3) { display: none; }
+}
+
+/* ---------- Price watch ---------- */
+.watch-chart { display: inline-block; vertical-align: middle; }
+.watch-chart polyline { fill: none; stroke: var(--accent-gold); stroke-width: 1.5; stroke-linejoin: round; }
+.watch-chart line { stroke: var(--text-muted); stroke-dasharray: 2 2; }
+.watch-table th:first-child { text-align: left; }
+.watch-table tbody th { max-width: 260px; white-space: normal; }
+.watch-table + .gear-heading { margin-top: 24px; }
+.market-table td small.text-profit { color: var(--accent-green); }
+.market-table td small.text-loss { color: var(--accent-red); }
+
+@media (max-width: 639px) {
+    .watch-table th:last-child, .watch-table td:last-child,
+    .watch-table .gear-item img { display: none; }
+}

@@ -18,6 +18,8 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 const BOSSES = require('./boss-loot-config.js');
+const DRY_SLUGS = new Set(require('./dry-config.js').DRY_BOSSES.map(b => b.slug));
+const GEAR_SLUGS = new Set(require('./gear-config.js').SETUPS.map(b => b.slug));
 
 const BOSS_ASSET_VERSION = 3;
 const SITE = 'https://osrs.lol';
@@ -332,7 +334,14 @@ function priceBoss(boss, itemsByName, latest) {
 
 // ---------- Page shell (header, footer and head assets copied from dev.html) ----------
 
-function makeShell(dashboardTemplate) {
+// Other sections (page-kit.js) use the same shell with their own stylesheets, script and data block
+const BOSS_ASSETS = {
+    styles: [`bossloot.css?v=${BOSS_ASSET_VERSION}`],
+    script: `bossloot.js?v=${BOSS_ASSET_VERSION}`,
+    dataId: 'boss-data'
+};
+
+function makeShell(dashboardTemplate, assets = BOSS_ASSETS) {
     const part = (pattern, label) => {
         const match = dashboardTemplate.match(pattern);
         if (!match) throw new Error(`dev.html is missing ${label}`);
@@ -381,7 +390,7 @@ function makeShell(dashboardTemplate) {
     <meta property="og:image" content="${image}">
     <link rel="icon" type="image/png" href="https://oldschool.runescape.wiki/images/Coins_10000.png">
     ${siteHead}
-    <link rel="stylesheet" href="/assets/bossloot.css?v=${BOSS_ASSET_VERSION}">
+    ${assets.styles.map(file => `<link rel="stylesheet" href="/assets/${file}">`).join('\n    ')}
     ${tailwindLink}
     <script type="application/ld+json">${inlineJSON(breadcrumbSchema)}</script>${schema.map(s => `
     <script type="application/ld+json">${inlineJSON(s)}</script>`).join('')}
@@ -403,9 +412,9 @@ ${body}
 
     </div>
 
-    <!-- Today's snapshot from the daily build; bossloot.js swaps in live prices -->
-    <script type="application/json" id="boss-data">${inlineJSON(data)}</script>
-    <script src="/assets/bossloot.js?v=${BOSS_ASSET_VERSION}"></script>
+    <!-- Today's snapshot from the daily build; ${assets.script.split('?')[0]} swaps in live prices -->
+    <script type="application/json" id="${assets.dataId}">${inlineJSON(data)}</script>
+    <script src="/assets/${assets.script}"></script>
 </body>
 
 </html>
@@ -584,6 +593,20 @@ ${supplyRows || '                            <tr><td colspan="4">No supplies lis
             </section>`;
 }
 
+// The gear setups and dry calculator for this boss, when it has them
+function planLinks(b, nameHtml) {
+    const links = [
+        GEAR_SLUGS.has(b.slug) && `<a href="/gear/${b.slug}">${nameHtml} gear setups</a> for 100m, 250m and 500m`,
+        DRY_SLUGS.has(b.slug) && `<a href="/calculators/dry#${b.slug}">${nameHtml} dry calculator</a> for your drop luck`
+    ].filter(Boolean);
+    return links.length ? `            <h2 id="plan">Plan your kills</h2>
+            <ul>
+${links.map(link => `                <li>${link}</li>`).join('\n')}
+            </ul>
+
+` : '';
+}
+
 function bossPage(b, all, context) {
     const canonical = `${SITE}/bosses/${b.slug}`;
     const name = b.name;
@@ -655,7 +678,7 @@ ${b.untradeable.map(d => `                <li><span>${escapeHtml(d.item)}</span>
 ${faq.map(([q, a]) => `            <h3>${escapeHtml(q)}</h3>
             <p>${escapeHtml(a)}</p>`).join('\n')}
 
-            <h2 id="other-bosses">Other bosses by profit per hour</h2>
+${planLinks(b, nameHtml)}            <h2 id="other-bosses">Other bosses by profit per hour</h2>
             <ul class="chance-list boss-links">
 ${others.map(o => `                <li><a href="/bosses/${o.slug}">${escapeHtml(o.name)}</a><span>${shortGp(o.main.profitPerHour)}/hr</span></li>`).join('\n')}
             </ul>
@@ -854,4 +877,10 @@ if (require.main === module) {
     });
 }
 
-module.exports = { buildBossPages, bossPagePaths, BOSSES };
+module.exports = {
+    buildBossPages, bossPagePaths, BOSSES,
+    // Shared with the other generated sections through page-kit.js
+    makeShell, BOSS_ASSETS, SITE, DATA_DIR, PRICES,
+    escapeHtml, inlineJSON, nameToSlug, num, gp, signedGp, shortGp, chanceText, dateText, listText,
+    fetchJSON, geTaxPerItem
+};

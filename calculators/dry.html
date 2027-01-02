@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JK70X6NNKM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-JK70X6NNKM');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSRS Dry Calculator: Drop Chance, Luck and Kills Needed</title>
+    <meta name="description" content="OSRS dry calculator for 39 bosses and raids. Enter your kill count to see how dry you are, kills left for a 90% chance, and the GP you&#39;re missing.">
+    <link rel="canonical" href="https://osrs.lol/calculators/dry">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="OSRS Dry Calculator: Drop Chance, Luck and Kills Needed">
+    <meta property="og:description" content="OSRS dry calculator for 39 bosses and raids. Enter your kill count to see how dry you are, kills left for a 90% chance, and the GP you&#39;re missing.">
+    <meta property="og:url" content="https://osrs.lol/calculators/dry">
+    <meta property="og:image" content="https://static.runelite.net/cache/item/icon/20997.png">
+    <link rel="icon" type="image/png" href="https://oldschool.runescape.wiki/images/Coins_10000.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=5">
+    <script src="/assets/theme.js"></script>
+    <link rel="stylesheet" href="/assets/bossloot.css?v=3">
+    <link rel="stylesheet" href="/assets/tools.css?v=1">
+    <link rel="stylesheet" href="/assets/tailwind.css?v=1">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://osrs.lol/"},{"@type":"ListItem","position":2,"name":"Skill calculators","item":"https://osrs.lol/calculators/"},{"@type":"ListItem","position":3,"name":"Dry calculator","item":"https://osrs.lol/calculators/dry"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"OSRS dry calculator","url":"https://osrs.lol/calculators/dry","description":"OSRS dry calculator for 39 bosses and raids. Enter your kill count to see how dry you are, kills left for a 90% chance, and the GP you're missing.","applicationCategory":"GameApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does going dry mean in OSRS?","acceptedAnswer":{"@type":"Answer","text":"Going dry means passing the drop rate without getting the drop. A 1 in 500 drop isn't guaranteed at 500 kills: about 37% of players are still waiting at that point, 13.5% at 1,000 kills and 5% at 1,500."}},{"@type":"Question","name":"Does being dry make the next kill more likely to drop?","acceptedAnswer":{"@type":"Answer","text":"No, not for normal drops. Every kill is a fresh roll, so the kills for a 90% chance stay the same however dry you are. The four Desert Treasure II vestiges are the exception, because they count three hidden hits before they drop."}},{"@type":"Question","name":"How many kills do I need for a 90% chance?","acceptedAnswer":{"@type":"Answer","text":"About 2.3 times the drop rate. A 1 in 100 drop takes 230 kills for a 90% chance, a 1 in 500 drop takes 1,151 and a 1 in 5,000 pet takes 11,512."}},{"@type":"Question","name":"How dry can you go?","acceptedAnswer":{"@type":"Answer","text":"There is no limit. One player in 100 goes 4.6 times the drop rate without the drop. For the Elysian sigil (1 in 4,095) that is 18,856 Corporeal Beast kills."}}]}</script>
+</head>
+
+<body>
+
+    <div class="container mx-auto max-w-4xl p-4 md:p-8">
+
+        <header class="site-header">
+            <div class="site-banner">
+                <img src="https://oldschool.runescape.wiki/images/Coins_10000.png" alt="" width="48" height="48" class="site-coin">
+                <div class="site-banner-text">
+                    <a href="/" class="main-title"><p class="site-title">Quick and FREE OSRS GE Flipping Tool</p></a>
+                    <p class="site-tagline">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 14"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></svg>
+                        <span>Grand Exchange Live Item Prices &amp; Analysis</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg>
+                        <span>(osrs.lol)</span>
+                    </p>
+                </div>
+                <img src="https://oldschool.runescape.wiki/images/Coins_10000.png" alt="" width="48" height="48" class="site-coin site-coin-flip">
+            </div>
+            <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to light theme">
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </button>
+        </header>
+
+        <nav aria-label="Breadcrumb" class="text-sm text-secondary mt-5">
+            <ol class="flex flex-wrap items-center gap-2">
+                <li><a href="/" class="text-accent hover:underline">Home</a></li>
+                <li aria-hidden="true">›</li>
+                <li><a href="/calculators/" class="text-accent hover:underline">Skill calculators</a></li>
+                <li aria-hidden="true">›</li>
+                <li aria-current="page">Dry calculator</li>
+            </ol>
+        </nav>
+
+        <div class="mt-5 mb-6">
+            <h1 class="page-title">OSRS dry calculator</h1>
+            <p class="page-lead">How dry or lucky you are on any boss or raid, how many more kills give you a 90% chance, and what your missing drops are worth today.</p>
+        </div>
+
+        <main>
+            <section class="card p-4 md:p-6 mb-6" aria-label="Dry calculator">
+                <div class="tool-form">
+                    <div class="tool-field tool-field-wide">
+                        <label for="dry-boss">Boss or raid</label>
+                        <select id="dry-boss" class="field">
+                            <optgroup label="Raids">
+                                <option value="the-fractured-archive">The Fractured Archive (Raids 4)</option>
+                                <option value="chambers-of-xeric">Chambers of Xeric</option>
+                                <option value="theatre-of-blood">Theatre of Blood</option>
+                                <option value="tombs-of-amascut">Tombs of Amascut (solo 450)</option>
+                                <option value="tombs-of-amascut-545">Tombs of Amascut (solo 545)</option>
+                                <option value="fortis-colosseum">Fortis Colosseum</option>
+                                <option value="corrupted-gauntlet">Corrupted Gauntlet</option>
+                            </optgroup>
+                            <optgroup label="Bosses">
+                                <option value="vorkath" selected>Vorkath</option>
+                                <option value="zulrah">Zulrah</option>
+                                <option value="nex">Nex</option>
+                                <option value="phosanis-nightmare">Phosani&#39;s Nightmare</option>
+                                <option value="yama">Yama</option>
+                                <option value="doom-of-mokhaiotl">Doom of Mokhaiotl</option>
+                                <option value="maggot-king">Maggot King</option>
+                                <option value="vardorvis">Vardorvis</option>
+                                <option value="duke-sucellus">Duke Sucellus</option>
+                                <option value="the-leviathan">The Leviathan</option>
+                                <option value="the-whisperer">The Whisperer</option>
+                                <option value="araxxor">Araxxor</option>
+                                <option value="alchemical-hydra">Alchemical Hydra</option>
+                                <option value="cerberus">Cerberus</option>
+                                <option value="abyssal-sire">Abyssal Sire</option>
+                                <option value="kraken">Kraken</option>
+                                <option value="thermonuclear-smoke-devil">Thermonuclear smoke devil</option>
+                                <option value="grotesque-guardians">Grotesque Guardians</option>
+                                <option value="general-graardor">General Graardor</option>
+                                <option value="kree-arra">Kree&#39;arra</option>
+                                <option value="commander-zilyana">Commander Zilyana</option>
+                                <option value="kril-tsutsaroth">K&#39;ril Tsutsaroth</option>
+                                <option value="corporeal-beast">Corporeal Beast</option>
+                                <option value="phantom-muspah">Phantom Muspah</option>
+                                <option value="dagannoth-kings">Dagannoth Rex</option>
+                                <option value="hueycoatl">The Hueycoatl</option>
+                                <option value="callisto">Callisto</option>
+                                <option value="venenatis">Venenatis</option>
+                                <option value="vetion">Vet&#39;ion</option>
+                                <option value="kalphite-queen">Kalphite Queen</option>
+                                <option value="king-black-dragon">King Black Dragon</option>
+                                <option value="giant-mole">Giant Mole</option>
+                                <option value="sarachnis">Sarachnis</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="tool-field">
+                        <label for="dry-kc" id="dry-kc-label">Your kill count</label>
+                        <input id="dry-kc" class="field" type="number" inputmode="numeric" min="0" max="1000000" value="1000">
+                    </div>
+                    <div class="tool-field" id="dry-choice-field" hidden>
+                        <label for="dry-choice" id="dry-choice-label">Team size</label>
+                        <select id="dry-choice" class="field"></select>
+                    </div>
+                </div>
+
+                <p class="tool-result" id="dry-result" aria-live="polite">Enter your kill count, then how many of each drop you have.</p>
+
+                <div class="table-wrap">
+                    <table class="market-table dry-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Drop</th>
+                                <th scope="col">You have</th>
+                                <th scope="col">Expected</th>
+                                <th scope="col">Your luck</th>
+                                <th scope="col">Kills for 90%</th>
+                                <th scope="col">Worth each</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dry-body">
+                            <tr>
+                                <th scope="row"><a href="/items/skeletal-visage">Skeletal visage</a><small>1 in 5,000</small></th>
+                                <td><input class="field" type="number" value="0" min="0" aria-label="Skeletal visage drops received" disabled></td>
+                                <td>–</td>
+                                <td>–</td>
+                                <td>11,512</td>
+                                <td class="col-profit">11,106,340</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><a href="/items/draconic-visage">Draconic visage</a><small>1 in 5,000</small></th>
+                                <td><input class="field" type="number" value="0" min="0" aria-label="Draconic visage drops received" disabled></td>
+                                <td>–</td>
+                                <td>–</td>
+                                <td>11,512</td>
+                                <td class="col-profit">2,597,000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Vorki<small>1 in 3,000</small></th>
+                                <td><input class="field" type="number" value="0" min="0" aria-label="Vorki drops received" disabled></td>
+                                <td>–</td>
+                                <td>–</td>
+                                <td>6,907</td>
+                                <td class="col-profit">–</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note" id="dry-note"></p>
+
+                <dl class="facts facts-three" id="dry-gp">
+                    <div><dt>Expected from these drops</dt><dd data-f="expected">–</dd></div>
+                    <div><dt>What you got</dt><dd data-f="got">–</dd></div>
+                    <div><dt data-f="gap-label">Difference</dt><dd data-f="gap">–</dd></div>
+                </dl>
+                <p class="table-note" data-price-status>Prices from the daily snapshot on 1 January 2027.</p>
+
+                <details class="tool-more">
+                    <summary>Use your own drop rate</summary>
+                    <div class="tool-form">
+                        <div class="tool-field">
+                            <label for="own-rate">Drop rate: 1 in</label>
+                            <input id="own-rate" class="field" type="number" inputmode="decimal" min="1" step="any" value="128">
+                        </div>
+                        <div class="tool-field">
+                            <label for="own-kc">Kills</label>
+                            <input id="own-kc" class="field" type="number" inputmode="numeric" min="0" value="256">
+                        </div>
+                        <div class="tool-field">
+                            <label for="own-got">Drops you have</label>
+                            <input id="own-got" class="field" type="number" inputmode="numeric" min="0" value="0">
+                        </div>
+                    </div>
+                    <p class="tool-result" id="own-result" aria-live="polite"></p>
+                </details>
+            </section>
+
+            <section class="card p-6 md:p-10 prose-site">
+                <h2 id="how-it-works">How to read your result</h2>
+                <p>
+                    <strong>Expected</strong> is your kill count times the drop rate: what an average player would have by now.
+                    <strong>Your luck</strong> compares you with everyone else at the same kill count. "Drier than 90%" means nine in
+                    ten players would have more of that drop than you.
+                </p>
+                <p>
+                    <strong>Kills for 90%</strong> is how many more kills give you a 90% chance of the next one, starting from now.
+                    It doesn't shrink as you go dry, because each kill is a fresh roll.
+                </p>
+                <p>
+                    <strong>Worth each</strong> is today's instant-sell price after the 2% GE tax. Parts you can't sell count as their
+                    share of the item they make, less the other parts you need to buy: an Ultor vestige is the Ultor ring minus a
+                    Berserker ring, three chromium ingots and the blood runes. Pets and other drops with no GP value show a dash.
+                </p>
+
+                <h2 id="vestiges">Why vestiges work differently</h2>
+                <p>
+                    The Ultor, Magus, Venator and Bellator vestiges don't drop on a single roll. The boss makes a hidden roll that
+                    is three times as common as the listed rate, and the vestige drops on the third success. The average is the same,
+                    but results bunch closer to it, so a long dry streak is rarer than the listed rate suggests. This calculator counts
+                    that, which is why a vestige needs fewer kills for a 90% chance than a normal drop with the same rate.
+                </p>
+
+                <h2 id="kills-needed">Kills needed for popular drops</h2>
+                <p>How many kills or runs it takes to have a 50%, 90% or 99% chance of at least one.</p>
+                <div class="table-wrap">
+                    <table class="market-table odds-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Drop</th>
+                                <th scope="col">Rate</th>
+                                <th scope="col">50%</th>
+                                <th scope="col">90%</th>
+                                <th scope="col">99%</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <th scope="row">Vorki<small><a href="/bosses/vorkath">Vorkath</a></small></th>
+                            <td>1 in 3,000</td>
+                            <td>2,080</td>
+                            <td class="col-margin">6,907</td>
+                            <td>13,814</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/tanzanite-fang">Tanzanite fang</a><small><a href="/bosses/zulrah">Zulrah</a></small></th>
+                            <td>1 in 512</td>
+                            <td>355</td>
+                            <td class="col-margin">1,179</td>
+                            <td>2,357</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/primordial-crystal">Primordial crystal</a><small><a href="/bosses/cerberus">Cerberus</a></small></th>
+                            <td>1 in 520</td>
+                            <td>361</td>
+                            <td class="col-margin">1,197</td>
+                            <td>2,393</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/hydra-s-claw">Hydra&#39;s claw</a><small><a href="/bosses/alchemical-hydra">Alchemical Hydra</a></small></th>
+                            <td>1 in 1,001</td>
+                            <td>694</td>
+                            <td class="col-margin">2,304</td>
+                            <td>4,608</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Araxyte fang<small><a href="/bosses/araxxor">Araxxor</a></small></th>
+                            <td>1 in 600</td>
+                            <td>416</td>
+                            <td class="col-margin">1,381</td>
+                            <td>2,761</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/enhanced-crystal-weapon-seed">Enhanced crystal weapon seed</a><small><a href="/bosses/corrupted-gauntlet">Corrupted Gauntlet</a></small></th>
+                            <td>1 in 400</td>
+                            <td>277</td>
+                            <td class="col-margin">920</td>
+                            <td>1,840</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ultor vestige<small><a href="/bosses/vardorvis">Vardorvis</a></small></th>
+                            <td>1 in 1,088</td>
+                            <td>970</td>
+                            <td class="col-margin">1,929</td>
+                            <td>3,046</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Bellator vestige<small><a href="/bosses/the-whisperer">The Whisperer</a></small></th>
+                            <td>1 in 512</td>
+                            <td>457</td>
+                            <td class="col-margin">907</td>
+                            <td>1,432</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/oathplate-chest">Oathplate chest</a><small><a href="/bosses/yama">Yama</a></small></th>
+                            <td>1 in 600</td>
+                            <td>416</td>
+                            <td class="col-margin">1,381</td>
+                            <td>2,761</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Elder venator fang<small><a href="/bosses/maggot-king">Maggot King</a></small></th>
+                            <td>1 in 340</td>
+                            <td>236</td>
+                            <td class="col-margin">782</td>
+                            <td>1,564</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/avernic-treads">Avernic treads</a><small><a href="/bosses/doom-of-mokhaiotl">Doom of Mokhaiotl</a></small></th>
+                            <td>1 in 1,350</td>
+                            <td>936</td>
+                            <td class="col-margin">3,108</td>
+                            <td>6,215</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/bandos-chestplate">Bandos chestplate</a><small><a href="/bosses/general-graardor">General Graardor</a></small></th>
+                            <td>1 in 381</td>
+                            <td>264</td>
+                            <td class="col-margin">877</td>
+                            <td>1,753</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/armadyl-crossbow">Armadyl crossbow</a><small><a href="/bosses/commander-zilyana">Commander Zilyana</a></small></th>
+                            <td>1 in 508</td>
+                            <td>352</td>
+                            <td class="col-margin">1,169</td>
+                            <td>2,338</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/elysian-sigil">Elysian sigil</a><small><a href="/bosses/corporeal-beast">Corporeal Beast</a></small></th>
+                            <td>1 in 4,095</td>
+                            <td>2,839</td>
+                            <td class="col-margin">9,428</td>
+                            <td>18,856</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/twisted-bow">Twisted bow</a><small><a href="/bosses/chambers-of-xeric">Chambers of Xeric</a> (30,000 points)</small></th>
+                            <td>1 in 868</td>
+                            <td>602</td>
+                            <td class="col-margin">1,997</td>
+                            <td>3,994</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/scythe-of-vitur-uncharged">Scythe of Vitur</a><small><a href="/bosses/theatre-of-blood">Theatre of Blood</a> (4 players)</small></th>
+                            <td>1 in 692</td>
+                            <td>480</td>
+                            <td class="col-margin">1,592</td>
+                            <td>3,183</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/tumeken-s-shadow-uncharged">Tumeken&#39;s shadow</a><small><a href="/bosses/tombs-of-amascut">Tombs of Amascut (solo 450)</a></small></th>
+                            <td>1 in 268</td>
+                            <td>186</td>
+                            <td class="col-margin">617</td>
+                            <td>1,234</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/obligator-uncharged">Obligator</a><small>The Fractured Archive (Raids 4) (solo)</small></th>
+                            <td>1 in 255</td>
+                            <td>177</td>
+                            <td class="col-margin">587</td>
+                            <td>1,173</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="/items/inquisitor-s-mace">Inquisitor&#39;s mace</a><small><a href="/bosses/phosanis-nightmare">Phosani&#39;s Nightmare</a></small></th>
+                            <td>1 in 1,129</td>
+                            <td>783</td>
+                            <td class="col-margin">2,599</td>
+                            <td>5,198</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Callisto cub<small><a href="/bosses/callisto">Callisto</a></small></th>
+                            <td>1 in 1,500</td>
+                            <td>1,040</td>
+                            <td class="col-margin">3,453</td>
+                            <td>6,906</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 id="faq">Going dry: questions and answers</h2>
+            <h3>What does going dry mean in OSRS?</h3>
+            <p>Going dry means passing the drop rate without getting the drop. A 1 in 500 drop isn't guaranteed at 500 kills: about 37% of players are still waiting at that point, 13.5% at 1,000 kills and 5% at 1,500.</p>
+            <h3>Does being dry make the next kill more likely to drop?</h3>
+            <p>No, not for normal drops. Every kill is a fresh roll, so the kills for a 90% chance stay the same however dry you are. The four Desert Treasure II vestiges are the exception, because they count three hidden hits before they drop.</p>
+            <h3>How many kills do I need for a 90% chance?</h3>
+            <p>About 2.3 times the drop rate. A 1 in 100 drop takes 230 kills for a 90% chance, a 1 in 500 drop takes 1,151 and a 1 in 5,000 pet takes 11,512.</p>
+            <h3>How dry can you go?</h3>
+            <p>There is no limit. One player in 100 goes 4.6 times the drop rate without the drop. For the Elysian sigil (1 in 4,095) that is 18,856 Corporeal Beast kills.</p>
+
+                <h2 id="more">More tools</h2>
+                <p>See <a href="/bosses/">what every boss makes per hour</a>, work out <a href="/gear/">gear for a raid on a budget</a>, or open the <a href="/calculators/">skill calculators</a>.</p>
+
+                <p class="guide-meta mt-8">
+                    Drop rates come from the <a href="https://oldschool.runescape.wiki/">OSRS Wiki</a> (CC BY-NC-SA 3.0) and prices from the
+                    <a href="https://prices.runescape.wiki/">OSRS Wiki real-time prices</a>.
+                </p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <nav aria-label="Footer">
+                <a href="/">Prices</a>
+                <a href="/items/">All items</a>
+                <a href="/market-report/">Market report</a>
+                <a href="/price-watch/">Price watch</a>
+                <a href="/hardcore/">Hardcore Worlds</a>
+                <a href="/guides/">Guides</a>
+                <a href="/bosses/">Boss loot</a>
+                <a href="/gear/">Gear setups</a>
+                <a href="/compare/">Compare items</a>
+                <a href="/merchanting">Merchanting guide</a>
+                <a href="/calculators/">Skill calculators</a>
+                <a href="/cost-to-99/">Cost to 99</a>
+                <a href="/tile-markers/">Tile markers</a>
+                <a href="/acknowledgements">Acknowledgements</a>
+            </nav>
+            <p>Price data from the <a href="https://prices.runescape.wiki/" class="link">OSRS Wiki</a>.</p>
+            <p>© osrs.lol. A fan site, not affiliated with Jagex Ltd. RuneScape and OSRS are registered trademarks of Jagex Ltd.</p>
+        </footer>
+
+    </div>
+
+    <!-- Today's snapshot from the daily build; tools.js swaps in live prices -->
+    <script type="application/json" id="tool-data">{"page":"dry","first":"vorkath","bosses":[{"slug":"the-fractured-archive","name":"The Fractured Archive (Raids 4)","unit":"raid","page":null,"note":"Your own chance per raid with no deaths and an equal share of the contribution.","any":"Any unique","choice":{"selected":0,"label":"Team size","options":[["Solo",0.058823529411764705],["2 players",0.029411764705882353],["3 players",0.02666666666666667],["4 players",0.023809523809523808],["5 players",0.021052631578947368],["6 players",0.0196078431372549],["7 players",0.017857142857142856],["8 players",0.016666666666666666]]},"drops":[{"name":"Obligator (uncharged)","p":0.06666666666666667,"need":1,"id":34717,"slug":"obligator-uncharged","makes":null},{"name":"Ascension crossbows","p":0.13333333333333333,"need":1,"id":34681,"slug":"ascension-crossbows","makes":null},{"name":"Horn of Bran","p":0.2,"need":1,"id":34679,"slug":"horn-of-bran","makes":null},{"name":"Zorya's tome (uncharged)","p":0.26666666666666666,"need":1,"id":34727,"slug":"zorya-s-tome-uncharged","makes":null},{"name":"Rondache","p":0.3333333333333333,"need":1,"id":34719,"slug":"rondache","makes":null}]},{"slug":"chambers-of-xeric","name":"Chambers of Xeric","unit":"raid","page":"/bosses/chambers-of-xeric","note":"Normal mode, where every 8,676 points is a 1% chance of a unique.","any":"Any unique","choice":{"selected":2,"label":"Your points per raid","options":[["20,000",0.6666666666666666],["25,000",0.8333333333333334],["30,000",1],["35,000",1.1666666666666667],["40,000",1.3333333333333333],["50,000",1.6666666666666667]]},"drops":[{"name":"Twisted bow","p":0.001152604887044721,"need":1,"id":20997,"slug":"twisted-bow","makes":null},{"name":"Kodai insignia","p":0.001152604887044721,"need":1,"id":21043,"slug":"kodai-insignia","makes":null},{"name":"Elder maul","p":0.001152604887044721,"need":1,"id":21003,"slug":"elder-maul","makes":null},{"name":"Dragon claws","p":0.0017289073305670818,"need":1,"id":13652,"slug":"dragon-claws","makes":null},{"name":"Ancestral hat","p":0.002305209774089442,"need":1,"id":21018,"slug":"ancestral-hat","makes":null},{"name":"Ancestral robe top","p":0.002305209774089442,"need":1,"id":21021,"slug":"ancestral-robe-top","makes":null},{"name":"Ancestral robe bottom","p":0.002305209774089442,"need":1,"id":21024,"slug":"ancestral-robe-bottom","makes":null},{"name":"Dinh's bulwark","p":0.0017289073305670818,"need":1,"id":21015,"slug":"dinh-s-bulwark","makes":null},{"name":"Dragon hunter crossbow","p":0.002305209774089442,"need":1,"id":21012,"slug":"dragon-hunter-crossbow","makes":null},{"name":"Twisted buckler","p":0.002305209774089442,"need":1,"id":21000,"slug":"twisted-buckler","makes":null},{"name":"Dexterous prayer scroll","p":0.008068234209313048,"need":1,"id":21034,"slug":"dexterous-prayer-scroll","makes":null},{"name":"Arcane prayer scroll","p":0.008068234209313048,"need":1,"id":21079,"slug":"arcane-prayer-scroll","makes":null}]},{"slug":"theatre-of-blood","name":"Theatre of Blood","unit":"raid","page":"/bosses/theatre-of-blood","note":"Normal mode with no deaths: 1 in 9.1 raids has a unique, shared between the team.","any":"Any unique","choice":{"selected":3,"label":"Team size","options":[["Solo",1],["2 players",0.5],["3 players",0.3333333333333333],["4 players",0.25],["5 players",0.2]]},"drops":[{"name":"Scythe of Vitur (uncharged)","p":0.00578368999421631,"need":1,"id":22486,"slug":"scythe-of-vitur-uncharged","makes":null},{"name":"Ghrazi rapier","p":0.01156737998843262,"need":1,"id":22324,"slug":"ghrazi-rapier","makes":null},{"name":"Sanguinesti staff (uncharged)","p":0.01156737998843262,"need":1,"id":22481,"slug":"sanguinesti-staff-uncharged","makes":null},{"name":"Justiciar faceguard","p":0.01156737998843262,"need":1,"id":22326,"slug":"justiciar-faceguard","makes":null},{"name":"Justiciar chestguard","p":0.01156737998843262,"need":1,"id":22327,"slug":"justiciar-chestguard","makes":null},{"name":"Justiciar legguards","p":0.01156737998843262,"need":1,"id":22328,"slug":"justiciar-legguards","makes":null},{"name":"Avernic defender hilt","p":0.04626951995373048,"need":1,"id":22477,"slug":"avernic-defender-hilt","makes":null}]},{"slug":"tombs-of-amascut","name":"Tombs of Amascut (solo 450)","unit":"raid","page":"/bosses/tombs-of-amascut","note":"Solo at raid level 450 with no deaths. Lower raid levels and deaths cut the chance.","any":"Any unique","choice":null,"drops":[{"name":"Tumeken's shadow (uncharged)","p":0.0037277777777778,"need":1,"id":27277,"slug":"tumeken-s-shadow-uncharged","makes":null},{"name":"Masori body","p":0.0081333333333333,"need":1,"id":27229,"slug":"masori-body","makes":null},{"name":"Masori chaps","p":0.0081333333333333,"need":1,"id":27232,"slug":"masori-chaps","makes":null},{"name":"Masori mask","p":0.0081333333333333,"need":1,"id":27226,"slug":"masori-mask","makes":null},{"name":"Elidinis' ward","p":0.0122,"need":1,"id":25985,"slug":"elidinis-ward","makes":null},{"name":"Osmumten's fang","p":0.014911111111111,"need":1,"id":26219,"slug":"osmumten-s-fang","makes":null},{"name":"Lightbearer","p":0.014911111111111,"need":1,"id":25975,"slug":"lightbearer","makes":null}]},{"slug":"tombs-of-amascut-545","name":"Tombs of Amascut (solo 545)","unit":"raid","page":"/bosses/tombs-of-amascut","note":"Solo at raid level 545 with no deaths.","any":"Any unique","choice":null,"drops":[{"name":"Tumeken's shadow (uncharged)","p":0.0051636363636364,"need":1,"id":27277,"slug":"tumeken-s-shadow-uncharged","makes":null},{"name":"Masori body","p":0.010327272727273,"need":1,"id":27229,"slug":"masori-body","makes":null},{"name":"Masori chaps","p":0.010327272727273,"need":1,"id":27232,"slug":"masori-chaps","makes":null},{"name":"Masori mask","p":0.010327272727273,"need":1,"id":27226,"slug":"masori-mask","makes":null},{"name":"Elidinis' ward","p":0.015490909090909,"need":1,"id":25985,"slug":"elidinis-ward","makes":null},{"name":"Osmumten's fang","p":0.018089171974522,"need":1,"id":26219,"slug":"osmumten-s-fang","makes":null},{"name":"Lightbearer","p":0.015490909090909,"need":1,"id":25975,"slug":"lightbearer","makes":null}]},{"slug":"fortis-colosseum","name":"Fortis Colosseum","unit":"run","page":"/bosses/fortis-colosseum","note":"Per full run of all 12 waves, as in the Wiki guide.","any":null,"choice":null,"drops":[{"name":"Tonalztics of Ralos (uncharged)","p":0.012013399663597,"need":1,"id":28919,"slug":"tonalztics-of-ralos-uncharged","makes":null},{"name":"Sunfire fanatic helm","p":0.041554617368112,"need":1,"id":28933,"slug":"sunfire-fanatic-helm","makes":null},{"name":"Sunfire fanatic cuirass","p":0.041554617368112,"need":1,"id":28936,"slug":"sunfire-fanatic-cuirass","makes":null},{"name":"Sunfire fanatic chausses","p":0.041554617368112,"need":1,"id":28939,"slug":"sunfire-fanatic-chausses","makes":null}]},{"slug":"corrupted-gauntlet","name":"Corrupted Gauntlet","unit":"run","page":"/bosses/corrupted-gauntlet","note":"","any":null,"choice":null,"drops":[{"name":"Enhanced crystal weapon seed","p":0.0025,"need":1,"id":25859,"slug":"enhanced-crystal-weapon-seed","makes":null},{"name":"Crystal armour seed","p":0.02,"need":1,"id":23956,"slug":"crystal-armour-seed","makes":null},{"name":"Crystal weapon seed","p":0.02,"need":1,"id":4207,"slug":"crystal-weapon-seed","makes":null},{"name":"Youngllef","p":0.00125,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"vorkath","name":"Vorkath","unit":"kill","page":"/bosses/vorkath","note":"","any":null,"choice":null,"drops":[{"name":"Skeletal visage","p":0.00019999999999997797,"need":1,"id":22006,"slug":"skeletal-visage","makes":null},{"name":"Draconic visage","p":0.00019999999999997797,"need":1,"id":11286,"slug":"draconic-visage","makes":null},{"name":"Vorki","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"zulrah","name":"Zulrah","unit":"kill","page":"/bosses/zulrah","note":"","any":null,"choice":null,"drops":[{"name":"Tanzanite fang","p":0.0019521713256835938,"need":1,"id":12922,"slug":"tanzanite-fang","makes":null},{"name":"Magic fang","p":0.0019521713256835938,"need":1,"id":12932,"slug":"magic-fang","makes":null},{"name":"Serpentine visage","p":0.0019521713256835938,"need":1,"id":12927,"slug":"serpentine-visage","makes":null},{"name":"Uncut onyx","p":0.0019521713256835938,"need":1,"id":6571,"slug":"uncut-onyx","makes":null},{"name":"Tanzanite mutagen","p":0.00015258439802323664,"need":1,"id":0,"slug":"","makes":null},{"name":"Magma mutagen","p":0.00015258439802323664,"need":1,"id":0,"slug":"","makes":null},{"name":"Pet Snakeling","p":0.00024999999999997247,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"nex","name":"Nex","unit":"kill","page":"/bosses/nex","note":"Your share of the team's chance with an equal contribution.","any":null,"choice":{"selected":4,"label":"Team size","options":[["Solo",1],["2 players",0.5],["3 players",0.3333333333333333],["4 players",0.25],["5 players",0.2],["6 players",0.16666666666666666],["8 players",0.125],["10 players",0.1],["20 players",0.05],["40 players",0.025]]},"drops":[{"name":"Torva full helm (damaged)","p":0.003875968992248069,"need":1,"id":26376,"slug":"torva-full-helm-damaged","makes":null},{"name":"Torva platebody (damaged)","p":0.003875968992248069,"need":1,"id":26378,"slug":"torva-platebody-damaged","makes":null},{"name":"Torva platelegs (damaged)","p":0.003875968992248069,"need":1,"id":26380,"slug":"torva-platelegs-damaged","makes":null},{"name":"Nihil horn","p":0.003875968992248069,"need":1,"id":26372,"slug":"nihil-horn","makes":null},{"name":"Zaryte vambraces","p":0.005813953488372103,"need":1,"id":26235,"slug":"zaryte-vambraces","makes":null},{"name":"Ancient hilt","p":0.0019379844961240345,"need":1,"id":26370,"slug":"ancient-hilt","makes":null},{"name":"Nexling","p":0.0020000000000000018,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"phosanis-nightmare","name":"Phosani's Nightmare","unit":"kill","page":"/bosses/phosanis-nightmare","note":"","any":null,"choice":null,"drops":[{"name":"Inquisitor's mace","p":0.0008857142857142675,"need":1,"id":24417,"slug":"inquisitor-s-mace","makes":null},{"name":"Inquisitor's great helm","p":0.0014285714285714457,"need":1,"id":24419,"slug":"inquisitor-s-great-helm","makes":null},{"name":"Inquisitor's hauberk","p":0.0014285714285714457,"need":1,"id":24420,"slug":"inquisitor-s-hauberk","makes":null},{"name":"Inquisitor's plateskirt","p":0.0014285714285714457,"need":1,"id":24421,"slug":"inquisitor-s-plateskirt","makes":null},{"name":"Nightmare staff","p":0.001971428571428624,"need":1,"id":24422,"slug":"nightmare-staff","makes":null},{"name":"Harmonised orb","p":0.0006249999999999867,"need":1,"id":24511,"slug":"harmonised-orb","makes":null},{"name":"Eldritch orb","p":0.0006249999999999867,"need":1,"id":24517,"slug":"eldritch-orb","makes":null},{"name":"Volatile orb","p":0.0006249999999999867,"need":1,"id":24514,"slug":"volatile-orb","makes":null},{"name":"Little Nightmare","p":0.0007142857142856673,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"yama","name":"Yama","unit":"kill","page":"/bosses/yama","note":"","any":null,"choice":null,"drops":[{"name":"Oathplate helm","p":0.0016666666666667052,"need":1,"id":30750,"slug":"oathplate-helm","makes":null},{"name":"Oathplate chest","p":0.0016666666666667052,"need":1,"id":30753,"slug":"oathplate-chest","makes":null},{"name":"Oathplate legs","p":0.0016666666666667052,"need":1,"id":30756,"slug":"oathplate-legs","makes":null},{"name":"Soulflame horn","p":0.0033333333333332993,"need":1,"id":30759,"slug":"soulflame-horn","makes":null},{"name":"Yami","p":0.00039999999999995595,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"doom-of-mokhaiotl","name":"Doom of Mokhaiotl","unit":"kill","page":"/bosses/doom-of-mokhaiotl","note":"","any":null,"choice":null,"drops":[{"name":"Avernic treads","p":0.0007407407407407085,"need":1,"id":31088,"slug":"avernic-treads","makes":null},{"name":"Eye of Ayak (uncharged)","p":0.0004999999999999449,"need":1,"id":31115,"slug":"eye-of-ayak-uncharged","makes":null},{"name":"Mokhaiotl cloth","p":0.00039999999999995595,"need":1,"id":0,"slug":"","makes":{"id":31106,"name":"Confliction gauntlets","share":1,"parts":[[19544,1]]}},{"name":"Dom","p":0.0010000000000000009,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"maggot-king","name":"Maggot King","unit":"kill","page":"/bosses/maggot-king","note":"","any":null,"choice":null,"drops":[{"name":"Elder venator fang","p":0.002941176470588225,"need":1,"id":0,"slug":"","makes":{"id":33639,"name":"Necklace of rupture","share":1,"parts":[[19547,1]]}},{"name":"Crimson kisten","p":0.0019230769230769162,"need":1,"id":33631,"slug":"crimson-kisten","makes":null},{"name":"Maggot marquess","p":0.00028571428571433355,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"vardorvis","name":"Vardorvis","unit":"kill","page":"/bosses/vardorvis","note":"","any":null,"choice":null,"drops":[{"name":"Ultor vestige","p":0.0009191176470588758,"need":3,"id":0,"slug":"","makes":{"id":28307,"name":"Ultor ring","share":1,"parts":[[6737,1],[28276,3],[565,500]]}},{"name":"Executioner's axe head","p":0.0009191176470588758,"need":1,"id":0,"slug":"","makes":{"id":28338,"name":"Soulreaper axe","share":4,"parts":[[565,2000]]}},{"name":"Virtus mask","p":0.00030637254901966227,"need":1,"id":26241,"slug":"virtus-mask","makes":null},{"name":"Virtus robe top","p":0.00030637254901966227,"need":1,"id":26243,"slug":"virtus-robe-top","makes":null},{"name":"Virtus robe bottom","p":0.00030637254901966227,"need":1,"id":26245,"slug":"virtus-robe-bottom","makes":null},{"name":"Butch","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"duke-sucellus","name":"Duke Sucellus","unit":"kill","page":"/bosses/duke-sucellus","note":"","any":null,"choice":null,"drops":[{"name":"Magus vestige","p":0.001388888888888884,"need":3,"id":0,"slug":"","makes":{"id":28313,"name":"Magus ring","share":1,"parts":[[6731,1],[28276,3],[565,500]]}},{"name":"Eye of the Duke","p":0.001388888888888884,"need":1,"id":0,"slug":"","makes":{"id":28338,"name":"Soulreaper axe","share":4,"parts":[[565,2000]]}},{"name":"Virtus mask","p":0.0004629629629629983,"need":1,"id":26241,"slug":"virtus-mask","makes":null},{"name":"Virtus robe top","p":0.0004629629629629983,"need":1,"id":26243,"slug":"virtus-robe-top","makes":null},{"name":"Virtus robe bottom","p":0.0004629629629629983,"need":1,"id":26245,"slug":"virtus-robe-bottom","makes":null},{"name":"Baron","p":0.00039999999999995595,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"the-leviathan","name":"The Leviathan","unit":"kill","page":"/bosses/the-leviathan","note":"","any":null,"choice":null,"drops":[{"name":"Venator vestige","p":0.0013020833333333703,"need":3,"id":0,"slug":"","makes":{"id":28310,"name":"Venator ring","share":1,"parts":[[6733,1],[28276,3],[565,500]]}},{"name":"Leviathan's lure","p":0.0013020833333333703,"need":1,"id":0,"slug":"","makes":{"id":28338,"name":"Soulreaper axe","share":4,"parts":[[565,2000]]}},{"name":"Virtus mask","p":0.0004340277777777901,"need":1,"id":26241,"slug":"virtus-mask","makes":null},{"name":"Virtus robe top","p":0.0004340277777777901,"need":1,"id":26243,"slug":"virtus-robe-top","makes":null},{"name":"Virtus robe bottom","p":0.0004340277777777901,"need":1,"id":26245,"slug":"virtus-robe-bottom","makes":null},{"name":"Lil'viathan","p":0.00039999999999995595,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"the-whisperer","name":"The Whisperer","unit":"kill","page":"/bosses/the-whisperer","note":"","any":null,"choice":null,"drops":[{"name":"Bellator vestige","p":0.001953125,"need":3,"id":0,"slug":"","makes":{"id":28316,"name":"Bellator ring","share":1,"parts":[[6735,1],[28276,3],[565,500]]}},{"name":"Siren's staff","p":0.001953125,"need":1,"id":0,"slug":"","makes":{"id":28338,"name":"Soulreaper axe","share":4,"parts":[[565,2000]]}},{"name":"Virtus mask","p":0.0006510416666666297,"need":1,"id":26241,"slug":"virtus-mask","makes":null},{"name":"Virtus robe top","p":0.0006510416666666297,"need":1,"id":26243,"slug":"virtus-robe-top","makes":null},{"name":"Virtus robe bottom","p":0.0006510416666666297,"need":1,"id":26245,"slug":"virtus-robe-bottom","makes":null},{"name":"Wisp","p":0.0004999999999999449,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"araxxor","name":"Araxxor","unit":"kill","page":"/bosses/araxxor","note":"","any":null,"choice":null,"drops":[{"name":"Araxyte fang","p":0.0016666666666667052,"need":1,"id":0,"slug":"","makes":{"id":29801,"name":"Amulet of rancour","share":1,"parts":[[19553,1]]}},{"name":"Noxious pommel","p":0.0050000000000000044,"need":1,"id":0,"slug":"","makes":{"id":29796,"name":"Noxious halberd","share":3,"parts":[]}},{"name":"Noxious point","p":0.0050000000000000044,"need":1,"id":0,"slug":"","makes":{"id":29796,"name":"Noxious halberd","share":3,"parts":[]}},{"name":"Noxious blade","p":0.0050000000000000044,"need":1,"id":0,"slug":"","makes":{"id":29796,"name":"Noxious halberd","share":3,"parts":[]}},{"name":"Nid","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"alchemical-hydra","name":"Alchemical Hydra","unit":"kill","page":"/bosses/alchemical-hydra","note":"","any":null,"choice":null,"drops":[{"name":"Hydra's claw","p":0.0009990009990009652,"need":1,"id":22966,"slug":"hydra-s-claw","makes":null},{"name":"Hydra leather","p":0.0019455252918287869,"need":1,"id":22983,"slug":"hydra-leather","makes":null},{"name":"Hydra's eye","p":0.005521811154058476,"need":1,"id":0,"slug":"","makes":{"id":22975,"name":"Brimstone ring","share":3,"parts":[]}},{"name":"Hydra's fang","p":0.005521811154058476,"need":1,"id":0,"slug":"","makes":{"id":22975,"name":"Brimstone ring","share":3,"parts":[]}},{"name":"Hydra's heart","p":0.005521811154058476,"need":1,"id":0,"slug":"","makes":{"id":22975,"name":"Brimstone ring","share":3,"parts":[]}},{"name":"Ikkle Hydra","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"cerberus","name":"Cerberus","unit":"kill","page":"/bosses/cerberus","note":"","any":null,"choice":null,"drops":[{"name":"Primordial crystal","p":0.0019230769230769162,"need":1,"id":13231,"slug":"primordial-crystal","makes":null},{"name":"Pegasian crystal","p":0.0019230769230769162,"need":1,"id":13229,"slug":"pegasian-crystal","makes":null},{"name":"Eternal crystal","p":0.0019230769230769162,"need":1,"id":13227,"slug":"eternal-crystal","makes":null},{"name":"Smouldering stone","p":0.0019230769230769162,"need":1,"id":13233,"slug":"smouldering-stone","makes":null},{"name":"Hellpuppy","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"abyssal-sire","name":"Abyssal Sire","unit":"kill","page":"/bosses/abyssal-sire","note":"","any":null,"choice":null,"drops":[{"name":"Unsired","p":0.010000000000000009,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"kraken","name":"Kraken","unit":"kill","page":"/bosses/kraken","note":"","any":null,"choice":null,"drops":[{"name":"Kraken tentacle","p":0.0024999999999999467,"need":1,"id":12004,"slug":"kraken-tentacle","makes":null},{"name":"Trident of the Seas (full)","p":0.001953125,"need":1,"id":11905,"slug":"trident-of-the-seas-full","makes":null},{"name":"Pet Kraken","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"thermonuclear-smoke-devil","name":"Thermonuclear smoke devil","unit":"kill","page":"/bosses/thermonuclear-smoke-devil","note":"","any":null,"choice":null,"drops":[{"name":"Occult necklace","p":0.0028571428571428914,"need":1,"id":12002,"slug":"occult-necklace","makes":null},{"name":"Smoke battlestaff","p":0.001953125,"need":1,"id":11998,"slug":"smoke-battlestaff","makes":null},{"name":"Pet Smoke Devil","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"grotesque-guardians","name":"Grotesque Guardians","unit":"kill","page":"/bosses/grotesque-guardians","note":"","any":null,"choice":null,"drops":[{"name":"Granite hammer","p":0.002664888888888828,"need":1,"id":21742,"slug":"granite-hammer","makes":null},{"name":"Black tourmaline core","p":0.001998999999999973,"need":1,"id":21730,"slug":"black-tourmaline-core","makes":null},{"name":"Noon","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"general-graardor","name":"General Graardor","unit":"kill","page":"/bosses/general-graardor","note":"","any":null,"choice":null,"drops":[{"name":"Bandos chestplate","p":0.002624671916010457,"need":1,"id":11832,"slug":"bandos-chestplate","makes":null},{"name":"Bandos tassets","p":0.002624671916010457,"need":1,"id":11834,"slug":"bandos-tassets","makes":null},{"name":"Bandos boots","p":0.002624671916010457,"need":1,"id":11836,"slug":"bandos-boots","makes":null},{"name":"Bandos hilt","p":0.0019685039370078705,"need":1,"id":11812,"slug":"bandos-hilt","makes":null},{"name":"Pet General Graardor","p":0.00019999999999997797,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"kree-arra","name":"Kree'arra","unit":"kill","page":"/bosses/kree-arra","note":"","any":null,"choice":null,"drops":[{"name":"Armadyl helmet","p":0.002624671916010457,"need":1,"id":11826,"slug":"armadyl-helmet","makes":null},{"name":"Armadyl chestplate","p":0.002624671916010457,"need":1,"id":11828,"slug":"armadyl-chestplate","makes":null},{"name":"Armadyl chainskirt","p":0.002624671916010457,"need":1,"id":11830,"slug":"armadyl-chainskirt","makes":null},{"name":"Armadyl hilt","p":0.0019685039370078705,"need":1,"id":11810,"slug":"armadyl-hilt","makes":null},{"name":"Pet Kree'arra","p":0.00019999999999997797,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"commander-zilyana","name":"Commander Zilyana","unit":"kill","page":"/bosses/commander-zilyana","note":"","any":null,"choice":null,"drops":[{"name":"Armadyl crossbow","p":0.0019685039370078705,"need":1,"id":11785,"slug":"armadyl-crossbow","makes":null},{"name":"Saradomin hilt","p":0.0019685039370078705,"need":1,"id":11814,"slug":"saradomin-hilt","makes":null},{"name":"Saradomin sword","p":0.007874015748031482,"need":1,"id":11838,"slug":"saradomin-sword","makes":null},{"name":"Pet Zilyana","p":0.00019999999999997797,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"kril-tsutsaroth","name":"K'ril Tsutsaroth","unit":"kill","page":"/bosses/kril-tsutsaroth","note":"","any":null,"choice":null,"drops":[{"name":"Staff of the Dead","p":0.0019685039370078705,"need":1,"id":11791,"slug":"staff-of-the-dead","makes":null},{"name":"Zamorakian spear","p":0.007874015748031482,"need":1,"id":11824,"slug":"zamorakian-spear","makes":null},{"name":"Zamorak hilt","p":0.0019685039370078705,"need":1,"id":11816,"slug":"zamorak-hilt","makes":null},{"name":"Pet K'ril Tsutsaroth","p":0.00019999999999997797,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"corporeal-beast","name":"Corporeal Beast","unit":"kill","page":"/bosses/corporeal-beast","note":"Per kill for whoever gets the loot. In a team, divide your kill count by the team size.","any":null,"choice":null,"drops":[{"name":"Elysian sigil","p":0.00024420024420024333,"need":1,"id":12819,"slug":"elysian-sigil","makes":null},{"name":"Arcane sigil","p":0.00073260073260073,"need":1,"id":12827,"slug":"arcane-sigil","makes":null},{"name":"Spectral sigil","p":0.00073260073260073,"need":1,"id":12823,"slug":"spectral-sigil","makes":null},{"name":"Holy elixir","p":0.005859375,"need":1,"id":12833,"slug":"holy-elixir","makes":null},{"name":"Pet dark core","p":0.00019999999999997797,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"phantom-muspah","name":"Phantom Muspah","unit":"kill","page":"/bosses/phantom-muspah","note":"","any":null,"choice":null,"drops":[{"name":"Venator shard","p":0.010000000000000009,"need":1,"id":27614,"slug":"venator-shard","makes":null},{"name":"Ancient icon","p":0.020000000000000018,"need":1,"id":0,"slug":"","makes":null},{"name":"Muphin","p":0.00039999999999995595,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"dagannoth-kings","name":"Dagannoth Rex","unit":"kill","page":"/bosses/dagannoth-kings","note":"","any":null,"choice":null,"drops":[{"name":"Berserker ring","p":0.0078125,"need":1,"id":6737,"slug":"berserker-ring","makes":null},{"name":"Warrior ring","p":0.0078125,"need":1,"id":6735,"slug":"warrior-ring","makes":null},{"name":"Dragon axe","p":0.0078125,"need":1,"id":6739,"slug":"dragon-axe","makes":null},{"name":"Pet Dagannoth Rex","p":0.00019999999999997797,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"hueycoatl","name":"The Hueycoatl","unit":"kill","page":"/bosses/hueycoatl","note":"","any":null,"choice":null,"drops":[{"name":"Dragon hunter wand","p":0.00952380952380949,"need":1,"id":30070,"slug":"dragon-hunter-wand","makes":null},{"name":"Tome of Earth (empty)","p":0.011111111111111072,"need":1,"id":30066,"slug":"tome-of-earth-empty","makes":null},{"name":"Huberte","p":0.0024999999999999467,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"callisto","name":"Callisto","unit":"kill","page":"/bosses/callisto","note":"","any":null,"choice":null,"drops":[{"name":"Voidwaker hilt","p":0.002777777777777768,"need":1,"id":27681,"slug":"voidwaker-hilt","makes":null},{"name":"Dragon pickaxe","p":0.00390625,"need":1,"id":11920,"slug":"dragon-pickaxe","makes":null},{"name":"Callisto cub","p":0.0006666666666667043,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"venenatis","name":"Venenatis","unit":"kill","page":"/bosses/venenatis","note":"","any":null,"choice":null,"drops":[{"name":"Voidwaker gem","p":0.002777777777777768,"need":1,"id":27687,"slug":"voidwaker-gem","makes":null},{"name":"Dragon pickaxe","p":0.00390625,"need":1,"id":11920,"slug":"dragon-pickaxe","makes":null},{"name":"Venenatis spiderling","p":0.0006666666666667043,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"vetion","name":"Vet'ion","unit":"kill","page":"/bosses/vetion","note":"","any":null,"choice":null,"drops":[{"name":"Voidwaker blade","p":0.002777777777777768,"need":1,"id":27684,"slug":"voidwaker-blade","makes":null},{"name":"Ring of the gods","p":0.001953125,"need":1,"id":12601,"slug":"ring-of-the-gods","makes":null},{"name":"Dragon pickaxe","p":0.00390625,"need":1,"id":11920,"slug":"dragon-pickaxe","makes":null},{"name":"Vet'ion Jr.","p":0.0006666666666667043,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"kalphite-queen","name":"Kalphite Queen","unit":"kill","page":"/bosses/kalphite-queen","note":"","any":null,"choice":null,"drops":[{"name":"Dragon pickaxe","p":0.0024999999999999467,"need":1,"id":11920,"slug":"dragon-pickaxe","makes":null},{"name":"Kalphite Princess","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"king-black-dragon","name":"King Black Dragon","unit":"kill","page":"/bosses/king-black-dragon","note":"","any":null,"choice":null,"drops":[{"name":"Dragon pickaxe","p":0.0010000000000000009,"need":1,"id":11920,"slug":"dragon-pickaxe","makes":null},{"name":"Draconic visage","p":0.00019999999999997797,"need":1,"id":11286,"slug":"draconic-visage","makes":null},{"name":"Prince Black Dragon","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"giant-mole","name":"Giant Mole","unit":"kill","page":"/bosses/giant-mole","note":"","any":null,"choice":null,"drops":[{"name":"Baby Mole","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]},{"slug":"sarachnis","name":"Sarachnis","unit":"kill","page":"/bosses/sarachnis","note":"","any":null,"choice":null,"drops":[{"name":"Sarachnis cudgel","p":0.0026041666666666297,"need":1,"id":23528,"slug":"sarachnis-cudgel","makes":null},{"name":"Sraracha","p":0.0003333333333332966,"need":1,"id":0,"slug":"","makes":null}]}],"prices":{"565":{"high":296,"low":292},"4207":{"high":346664,"low":337323},"6571":{"high":2499999,"low":2305094},"6731":{"high":588526,"low":578036},"6733":{"high":2011559,"low":1927018},"6735":{"high":54031,"low":50221},"6737":{"high":3404608,"low":3300000},"6739":{"high":70864,"low":70000},"11286":{"high":2679929,"low":2650000},"11785":{"high":27247622,"low":26620122},"11791":{"high":4373999,"low":4235358},"11810":{"high":6399998,"low":6253002},"11812":{"high":13777777,"low":13502000},"11814":{"high":21800000,"low":21558008},"11816":{"high":16000000,"low":16050000},"11824":{"high":498451,"low":485110},"11826":{"high":8628112,"low":8322159},"11828":{"high":34242937,"low":33176754},"11830":{"high":25180000,"low":24689000},"11832":{"high":17700000,"low":18000000},"11834":{"high":12185659,"low":11892945},"11836":{"high":852532,"low":809376},"11838":{"high":109436,"low":99278},"11905":{"high":924494,"low":896198},"11920":{"high":613411,"low":600240},"11998":{"high":1838000,"low":1800000},"12002":{"high":299979,"low":291355},"12004":{"high":157537,"low":153000},"12601":{"high":1011111,"low":976966},"12819":{"high":516000000,"low":410289000},"12823":{"high":16999999,"low":18520000},"12827":{"high":126938552,"low":123600005},"12833":{"high":867394,"low":830000},"12922":{"high":8000000,"low":7838020},"12927":{"high":3085112,"low":2424840},"12932":{"high":2422653,"low":2420710},"13227":{"high":2648689,"low":2632000},"13229":{"high":89443,"low":84000},"13231":{"high":18477180,"low":17800009},"13233":{"high":3450000,"low":3419347},"13652":{"high":35000000,"low":34246621},"19544":{"high":17218889,"low":17218889},"19547":{"high":17356597,"low":16939515},"19553":{"high":17240831,"low":16909613},"20997":{"high":1398048000,"low":1395000000},"21000":{"high":12687485,"low":12349084},"21003":{"high":78234121,"low":76455917},"21012":{"high":30912107,"low":30216591},"21015":{"high":10871697,"low":10610000},"21018":{"high":44500000,"low":41371364},"21021":{"high":94511111,"low":93410000},"21024":{"high":65500000,"low":65000004},"21034":{"high":11750420,"low":11500000},"21043":{"high":57000000,"low":55000000},"21079":{"high":2299999,"low":2235295},"21730":{"high":482498,"low":510000},"21742":{"high":7552973,"low":7560123},"22006":{"high":11588997,"low":11333000},"22324":{"high":17278410,"low":16894121},"22326":{"high":10476151,"low":10201000},"22327":{"high":10315000,"low":9966888},"22328":{"high":8315562,"low":8062467},"22477":{"high":32563070,"low":31755580},"22481":{"high":14375843,"low":14162996},"22486":{"high":1007932288,"low":1003448162},"22966":{"high":42250000,"low":42160013},"22975":{"high":1375358,"low":1372595},"22983":{"high":8098321,"low":7872043},"23528":{"high":83999,"low":76003},"23956":{"high":5594986,"low":5446353},"24417":{"high":147119000,"low":145935001},"24419":{"high":84313136,"low":81735574},"24420":{"high":116788188,"low":114167142},"24421":{"high":113711762,"low":112214279},"24422":{"high":24153310,"low":23515252},"24511":{"high":338558727,"low":331418491},"24514":{"high":20748942,"low":20503873},"24517":{"high":85000000,"low":84608944},"25859":{"high":82904290,"low":80818167},"25975":{"high":4019415,"low":3898097},"25985":{"high":3445543,"low":3348293},"26219":{"high":13425000,"low":13196593},"26235":{"high":92077744,"low":91000000},"26241":{"high":4598454,"low":4472681},"26243":{"high":32403878,"low":31629022},"26245":{"high":20641024,"low":20000005},"26370":{"high":29388000,"low":30125000},"26372":{"high":280000000,"low":277123456},"26376":{"high":169288348,"low":168555000},"26378":{"high":132050000,"low":132088000},"26380":{"high":85000000,"low":85001122},"27226":{"high":15930611,"low":15901020},"27229":{"high":54323483,"low":53683817},"27232":{"high":36127443,"low":36127443},"27277":{"high":769767788,"low":767000000},"27614":{"high":13949998,"low":13711001},"27681":{"high":603539,"low":587000},"27684":{"high":664991,"low":632167},"27687":{"high":30100000,"low":30000000},"28276":{"high":59741,"low":51049},"28307":{"high":101000000,"low":99629905},"28310":{"high":65376168,"low":63678689},"28313":{"high":21988987,"low":21407681},"28316":{"high":16511625,"low":16072729},"28338":{"high":312241752,"low":306132250},"28919":{"high":127551020,"low":126678909},"28933":{"high":715000,"low":680748},"28936":{"high":1279209,"low":1206000},"28939":{"high":1999997,"low":1910240},"29796":{"high":30100000,"low":30113357},"29801":{"high":46366531,"low":45206968},"30066":{"high":1061490,"low":993742},"30070":{"high":12644774,"low":12260053},"30750":{"high":73591419,"low":71856190},"30753":{"high":74197333,"low":72419722},"30756":{"high":73582664,"low":72009697},"30759":{"high":1479997,"low":1420520},"31088":{"high":132186104,"low":131000000},"31106":{"high":58887629,"low":57500000},"31115":{"high":30932551,"low":30653867},"33631":{"high":42709999,"low":41750000},"33639":{"high":109546249,"low":107039212},"34679":{"high":228550000,"low":228550000},"34681":{"high":214391121,"low":213000000},"34717":{"high":2018663523,"low":2017092881},"34719":{"high":9979898,"low":9707340},"34727":{"high":30000000,"low":29327638}}}</script>
+    <script src="/assets/tools.js?v=1"></script>
+</body>
+
+</html>

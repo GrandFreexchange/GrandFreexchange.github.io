@@ -5,6 +5,11 @@ const path = require('path');
 const crypto = require('crypto');
 const https = require('https');
 const { buildBossPages, bossPagePaths } = require('./build-boss-loot.js');
+const { buildDryPage } = require('./build-dry.js');
+const { buildCostPages, costPagePaths } = require('./build-cost-to-99.js');
+const { buildGearPages, gearPagePaths } = require('./build-gear.js');
+const { buildComparePages, comparePagePaths } = require('./build-compare.js');
+const { buildPriceWatchPages, priceWatchPaths } = require('./build-price-watch.js');
 const itemContent = require('./item-content');
 
 // The dashboard's styles and script, shared by the homepage and every item page. Each page links them with
@@ -419,6 +424,10 @@ function renderItemDetails(item, latestPrice, volume, context) {
     const reportLink = mention ? `
             <p class="${guide || bosses.length ? 'mt-2' : 'mt-6'}">Market report: <a href="/market-report/${context.marketReport.week}" class="text-accent hover:underline">${escapeHtml(mention)}</a></p>` : '';
 
+    const tools = context.toolLinks && context.toolLinks.get(item.id);
+    const toolLinks = tools ? [['Gear setups', tools.gear], ['Compare', tools.compare], ['Price watch', tools.watch]].filter(([, pages]) => pages.size).map(([label, pages], i) => `
+            <p class="${i || guide || bosses.length || mention ? 'mt-2' : 'mt-6'}">${label}: ${[...pages].slice(0, 4).map(([url, text]) => `<a href="${url}" class="text-accent hover:underline">${escapeHtml(text)}</a>`).join(', ')}</p>`).join('') : '';
+
     const related = relatedItems(item, context.index);
     const relatedList = related.length === 0 ? '' : `
             <h3 class="text-lg font-bold section-title mt-8 mb-3">Related items</h3>
@@ -443,7 +452,7 @@ ${related.map(other => `                <li><a href="/items/${nameToSlug(other.n
             <p class="mb-4">${extras.intro}</p>
             <p class="mb-4">${summary}${extras.rank ? ` ${extras.rank}` : ''}</p>
             <dl class="grid grid-cols-2 md:grid-cols-3 gap-4">${facts}
-            </dl>${extras.sections}${guideLink}${bossLinks}${reportLink}${relatedList}${browse}
+            </dl>${extras.sections}${guideLink}${bossLinks}${reportLink}${toolLinks}${relatedList}${browse}
         </section>
 ` };
 }
@@ -666,6 +675,9 @@ async function build() {
             context.bossDrops = new Map();
         }
 
+        // Player tools: dry calculator, cost to 99, gear setups, comparisons and price watch
+        context.toolLinks = buildToolPages(mapping, latest, { now, history });
+
         // Generate pages in batches
         let processed = 0;
         const errors = [];
@@ -754,6 +766,45 @@ async function build() {
     }
 }
 
+// Each section builds on its own, so a problem in one leaves yesterday's pages up and the rest still update.
+// Returns the gear, comparison and price watch pages that feature each item: Map(id -> { gear, compare, watch }).
+function buildToolPages(mapping, latest, options) {
+    const links = new Map();
+    const add = (id, kind, url, name) => {
+        if (!links.has(id)) links.set(id, { gear: new Map(), compare: new Map(), watch: new Map() });
+        links.get(id)[kind].set(url, name);
+    };
+    const sections = {
+        'Dry calculator': () => buildDryPage(mapping, latest, options),
+        'Cost to 99 pages': () => buildCostPages(mapping, latest, options),
+        'Gear setup pages': () => {
+            for (const boss of buildGearPages(mapping, latest, options)) {
+                for (const row of boss.tiers.flatMap(tier => tier.rows)) {
+                    for (const [id] of row.parts) add(id, 'gear', `/gear/${boss.slug}`, boss.name);
+                }
+            }
+        },
+        'Comparison pages': () => {
+            for (const pair of buildComparePages(mapping, latest, options).all) {
+                for (const [id] of [...pair.a.parts, ...pair.b.parts]) add(id, 'compare', `/compare/${pair.slug}`, pair.title || `${pair.a.name} vs ${pair.b.name}`);
+            }
+        },
+        'Price watch pages': () => {
+            for (const update of buildPriceWatchPages(mapping, latest, options)) {
+                for (const row of [...update.groups.flatMap(group => group.rows), ...update.fresh]) add(row.item.id, 'watch', `/price-watch/${update.slug}`, update.name);
+            }
+        }
+    };
+    for (const [name, build] of Object.entries(sections)) {
+        try {
+            build();
+        } catch (err) {
+            console.warn(`⚠️ ${name} not rebuilt: ${err.message}`);
+        }
+    }
+    return links;
+}
+
 // Generate sitemap with all item pages (now including images and core pages)
 function generateSitemap(items, lastDay) {
     const baseUrl = 'https://osrs.lol';
@@ -829,6 +880,18 @@ ${GUIDES.map(guide => `    <url>
         <lastmod>${today}</lastmod>
         <changefreq>daily</changefreq>
         <priority>${pagePath === '/bosses/' ? '0.9' : '0.8'}</priority>
+    </url>
+`;
+    }
+
+    // Player tools rebuilt daily above (the dry calculator is listed with the skill calculators)
+    for (const pagePath of [...gearPagePaths(), ...comparePagePaths(), ...costPagePaths(), ...priceWatchPaths()]) {
+        if (!fs.existsSync(path.join(__dirname, pagePath.endsWith('/') ? `${pagePath}index.html` : `${pagePath}.html`))) continue;
+        sitemap += `    <url>
+        <loc>${baseUrl}${pagePath}</loc>
+        <lastmod>${today}</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>${pagePath.endsWith('/') ? '0.9' : '0.8'}</priority>
     </url>
 `;
     }

@@ -11,6 +11,21 @@ on:
       - 'build.js'
       - 'build-boss-loot.js'
       - 'data/boss-loot/**'
+      - 'page-kit.js'
+      - 'skill-data.js'
+      - 'build-dry.js'
+      - 'build-cost-to-99.js'
+      - 'build-gear.js'
+      - 'build-compare.js'
+      - 'build-price-watch.js'
+      - 'dry-config.js'
+      - 'cost-to-99-config.js'
+      - 'gear-config.js'
+      - 'compare-config.js'
+      - 'price-watch-config.js'
+      - 'data/compare/**'
+      - 'assets/tools.js'
+      - 'assets/tools.css'
       - 'item-content.js'
       - 'data/item-info.json'
       - 'data/item-variations.json'
@@ -51,7 +66,7 @@ jobs:
         id: check_changes
         # git status also sees brand-new item pages, which git diff misses
         run: |
-          if [ -z "$(git status --porcelain items/ guides/ bosses/ index.html sitemap.xml all_items.html)" ]; then
+          if [ -z "$(git status --porcelain items/ guides/ bosses/ calculators/dry.html cost-to-99/ gear/ compare/ price-watch/ data/price-watch/ index.html sitemap.xml all_items.html)" ]; then
             echo "changes=false" >> $GITHUB_OUTPUT
           else
             echo "changes=true" >> $GITHUB_OUTPUT
@@ -63,7 +78,7 @@ jobs:
           git add -A sitemap-best.xml
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add -A items/ guides/ bosses/ index.html sitemap.xml all_items.html
+          git add -A items/ guides/ bosses/ calculators/dry.html cost-to-99/ gear/ compare/ price-watch/ data/price-watch/ index.html sitemap.xml all_items.html
           git commit -m "chore: regenerate OSRS item pages [skip ci]"
           git push
 

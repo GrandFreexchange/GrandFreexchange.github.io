@@ -127,7 +127,7 @@
 
     // What one action needs from the GE: [{ id, qty, price, fee }], with the sawmill swap applied
     function materials(action, method) {
-        return action.inputs.map(([id, qty]) => {
+        return action.inputs.filter(([id]) => !(method.free || []).includes(id)).map(([id, qty]) => {
             const swap = method.swap && method.swap[id];
             const itemId = swap ? swap[0] : id;
             return { id: itemId, qty, price: buyPrice(itemId), fee: swap ? swap[1] : 0 };
@@ -135,8 +135,8 @@
     }
 
     // GE cost of one action's materials, or null while a price is missing
-    function priceEach(parts) {
-        let total = 0;
+    function priceEach(parts, coins) {
+        let total = coins || 0;
         for (const part of parts) {
             if (part.price === null) return null;
             total += (part.price + part.fee) * part.qty;
@@ -165,7 +165,7 @@
                 const xp = a.xp * mult / (1 - (method.save || 0));
                 const count = Math.ceil(s.xpLeft / xp);
                 const parts = materials(a, method);
-                const price = prices ? priceEach(parts) : null;
+                const price = prices ? priceEach(parts, a.fee) : null;
                 const sold = prices && selling() ? sellEach(a) : 0;
                 const net = price === null || sold === null ? null : sold - price;
                 return {
@@ -215,6 +215,7 @@
         });
         const fee = r.parts.reduce((sum, part) => sum + part.fee * part.qty, 0);
         if (fee) parts.push(`${fmt(fee)} sawmill fee`);
+        if (r.fee) parts.push(`${fmt(r.fee)} gp fee`);
         return `<div class="calc-mats">${parts.join(' · ')}</div>`;
     }
 

@@ -19,6 +19,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const PRICE_WATCH = require('./price-watch-config.js');
 const https = require('https');
 
 const SITE = 'https://osrs.lol';
@@ -621,6 +622,12 @@ function sparkSvg(points, up) {
                         </svg>`;
 }
 
+// Updates with their own price watch page link to it
+function priceWatchLink(title) {
+    const watch = PRICE_WATCH.find(u => u.news === title);
+    return watch ? ` (<a href="/price-watch/${watch.slug}" class="link">price watch</a>)` : '';
+}
+
 function itemLink(r, cls = '') {
     return `<a href="/items/${r.slug}"${cls ? ` class="${cls}"` : ''}>${escapeHtml(r.name)}</a>`;
 }
@@ -782,7 +789,7 @@ function reportPage(r, prevWeek, nextWeek) {
                 <h2 id="news" class="report-h2">Game updates this week</h2>
                 <p class="report-intro">New content and changes are the most common reason for a big price move. Each link goes to the update's page on the OSRS Wiki.</p>
                 <ul class="report-news">
-${r.news.map(n => `                    <li><time datetime="${n.date}">${escapeHtml(weekday(fromIso(n.date)))} ${escapeHtml(dayMonth(fromIso(n.date)))}</time> <a href="${escapeHtml(n.url)}" class="link" rel="noopener" target="_blank">${escapeHtml(n.title)}</a></li>`).join('\n')}
+${r.news.map(n => `                    <li><time datetime="${n.date}">${escapeHtml(weekday(fromIso(n.date)))} ${escapeHtml(dayMonth(fromIso(n.date)))}</time> <a href="${escapeHtml(n.url)}" class="link" rel="noopener" target="_blank">${escapeHtml(n.title)}</a>${priceWatchLink(n.title)}</li>`).join('\n')}
                 </ul>
             </section>`);
     sections.push(`
@@ -791,7 +798,7 @@ ${r.news.map(n => `                    <li><time datetime="${n.date}">${escapeHt
                 <div class="report-method">
                     <p>Prices come from the <a href="https://prices.runescape.wiki/" class="link">OSRS Wiki</a>'s real-time Grand Exchange data, Monday 00:00 to Sunday 23:59 UTC. Each item's price for the week is the middle (median) of its seven daily average prices, so one odd sale or one strange day can't put it at the top of the list.</p>
                     <p>An item only counts for the risers and fallers if, in both weeks, it traded every day, at least ${MIN_WEEK_VOLUME} times, and for at least ${gp(MIN_WEEK_VALUE)} GP in total. Each move is also checked against the item's last three months: an item that often swings this much, or whose price last week was already far off its usual level, is left out. The notes under each item are worked out from its price history: how long since the price was this high or low, which day the move happened, and how volume changed. They describe what happened, not why.</p>
-                    <p>Volumes count the trades the Wiki records, which are a large sample of the Grand Exchange rather than every trade. For live prices and charts, open any item, or use the <a href="/" class="link">flipping tool</a>.</p>
+                    <p>Volumes count the trades the Wiki records, which are a large sample of the Grand Exchange rather than every trade. To see how gear prices moved around one big update, use the <a href="/price-watch/" class="link">price watch</a>. For live prices and charts, open any item, or use the <a href="/" class="link">flipping tool</a>.</p>
                 </div>
             </section>`);
 
